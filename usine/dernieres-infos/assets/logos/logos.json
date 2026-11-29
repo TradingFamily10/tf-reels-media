@@ -663,5 +663,26 @@
   "img": "GLE.png",
   "tile": "#1A1A1A",
   "fit": "80%"
+ },
+ "SAN": {
+  "name": "Banco Santander",
+  "ticker": "SAN",
+  "img": "SAN.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "BBVA": {
+  "name": "BBVA",
+  "ticker": "BBVA",
+  "img": "BBVA.png",
+  "tile": "#004481",
+  "fit": "100%"
+ },
+ "IBE": {
+  "name": "Iberdrola",
+  "ticker": "IBE",
+  "img": "IBE.png",
+  "tile": "#FFFFFF",
+  "fit": "92%"
  }
 }
