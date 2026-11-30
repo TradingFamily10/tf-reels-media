@@ -684,5 +684,19 @@
   "img": "IBE.png",
   "tile": "#FFFFFF",
   "fit": "92%"
+ },
+ "CABK": {
+  "name": "CaixaBank",
+  "ticker": "CABK",
+  "img": "CABK.png",
+  "tile": "#FFFFFF",
+  "fit": "78%"
+ },
+ "SAB": {
+  "name": "Banco Sabadell",
+  "ticker": "SAB",
+  "img": "SAB.png",
+  "tile": "#FFFFFF",
+  "fit": "82%"
  }
 }
