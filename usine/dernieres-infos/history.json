@@ -983,5 +983,19 @@
    "youtube"
   ],
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "13:05",
+  "id": "ep71_bce_compte_rebours",
+  "topic": "BCE : J-16 avant une 3e hausse de taux (mar. 1/12, midi) : décision jeu. 17/12 14h15, hausse du taux de dépôt pricée à plus de 90 % (MondialChange 30/11, Admirals) ; dépôt 2,50 % inchangé depuis le 29/10, hausses en juin et septembre (Admirals, Reuters/Boursorama 30/11) ; inflation zone euro oct. 4,0 % (3,8 % sept.), énergie ≈ +21 % (Eurostat via Trading Economics, France Transactions 4/11) ; choc pétrolier Moyen-Orient / Ormuz ; PMI manufacturier zone euro nov. 53,0 (52,7 oct.), plus haut de 54 mois (S&P Global via PiQ Markets 1/12, Reuters/Boursorama 1/12) ; France 47,6, seule en contraction, plus bas depuis fév. 2025 (PiQ) ; Lagarde 30/11 : croissance 2026 supérieure aux prévisions de septembre (Reuters/Boursorama) ; inflation nov. France 3,2 % (3,7 %), Espagne 4,1 % (4,9 %) (MondialChange, Admirals) ; flash zone euro de novembre non disponible au moment du montage (non cité) ; aucune action citée ; captures Telegram tg_3435c02c_top + tg_1eaa56f0 (tg_4b2fa9a8 et tg_38e4f34b écartées : photo de personnalité)",
+  "hook_type": "headline",
+  "hook_formula": "compte à rebours",
+  "cta_angle": "Chaque matin, je fais le tri dans le bruit pour toi",
+  "title": "BCE : le compte à rebours avant le 17 décembre",
+  "caption": "J-16 : la BCE peut relever ses taux pour la 3e fois cette année.\nInflation à 4 % en octobre, industrie de la zone euro au plus haut depuis 4 ans et demi… mais la France est la seule à reculer. Le dilemme du 17 décembre.\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\nContenu éducatif, pas un conseil en investissement.\n#bce #inflation #tauxdinteret #economie #investfamily",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/e6a31fbd0eddcbc2252e07bc3d1a81feff598eb1/2026-12-01_ep71_bce_compte_rebours.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=9107530411877550676",
+  "tiktok": "metricool"
  }
 ]
