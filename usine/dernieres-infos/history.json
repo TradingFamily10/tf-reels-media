@@ -997,5 +997,19 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/e6a31fbd0eddcbc2252e07bc3d1a81feff598eb1/2026-12-01_ep71_bce_compte_rebours.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=9107530411877550676",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "14:55",
+  "id": "ep72_crypto_rebond",
+  "topic": "Crypto : rebond des valeurs crypto avant Wall Street malgré la Fed (mar. 1/12, avant-Bourse) : bitcoin +3,3 % (TokenPost, PANews 1/12), ≈ 61 301 $ (Yahoo Finance 1/12) ; Strategy +7 à +8,9 % (TokenPost +8,11 %, Bloomingbit > 7 %, PANews > 8 %, Reuters +8,9 %) ; Coinbase > 5 % (+6,07 % TokenPost, +6,8 % Reuters), Robinhood > 5 % (+6,48 % TokenPost, +7,2 % Reuters) ; rappel bitcoin −23 % en novembre, pire mois depuis juin 2022, 77 424 $ -> ≈ 59 200 $ (BigGo, Phemex 29/11), peur & avidité 10/100 ; IA qui se reprend : AMD +1,3 %, Broadcom +2,2 % (Reuters via KFGO 1/12) ; Fed : hausse de 25 pb à ≈ 95 % (CME FedWatch via Reuters) ; OpenAI peine à boucler 20 Md$ (FT via Reuters) ; ISM manufacturier 16 h (attendu 54,9), emploi US ven. 4/12 ; logos MSTR, COIN, HOOD, BTC, AMD, AVGO ; captures Telegram tg_3435c02c_top + tg_1eaa56f0 (sans photo de personnalité)",
+  "hook_type": "logowall",
+  "hook_formula": "contre-intuitif",
+  "cta_angle": "La prochaine secousse, tu veux l'apprendre ici ou la voir venir ?",
+  "title": "Crypto : le rebond qui défie la Fed",
+  "caption": "La Fed prépare une hausse de taux… et les valeurs crypto rebondissent quand même avant Wall Street.\nBitcoin +3,3 %, Strategy plus de 7 %, Coinbase et Robinhood plus de 5 % en avant-Bourse ce mardi, trois jours après le pire mois du bitcoin depuis juin 2022. Prochain test : l'ISM à 16 h, puis l'emploi américain vendredi.\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\nContenu éducatif, pas un conseil en investissement.\n#bitcoin #crypto #bourse #fed #investfamily",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/9e42c83fa77ffe78f2d58ff34ca09b2be5814f25/2026-12-01_ep72_crypto_rebond.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=8459296249697552492",
+  "tiktok": "metricool"
  }
 ]
