@@ -1,0 +1,472 @@
+{
+ "id": "ep70_cuivre_alerte",
+ "date_label": "1er décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "Comprendre ces signaux avant les autres au lieu de les subir",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://finance.biggo.com/news/4d9d11f2-8c43-4e4b-8dfa-955821e3cb9a",
+  "https://longbridge.com/en/news/307257823",
+  "https://www.brecorder.com/news/40451287/copper-edges-higher-but-heads-for-worst-month-in-15-years",
+  "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
+  "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-1-december-2026-01122026",
+  "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+  "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Tout le monde regarde Nvidia. Le vrai signal d'alarme, c'est le cuivre.",
+   "say": "Tout le monde regarde Nvidia... Le vrai signal d'alarme, c'est le cuivre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 1ER DÉCEMBRE 2026 · AVANT L'OUVERTURE",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "CUIVRE : SON PIRE",
+      "MOIS DEPUIS 2011",
+      "LME · CLÔTURE 30/11"
+     ]
+    },
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "NVDA · ce n'est pas lui le signal",
+     "pct": "",
+     "up": true,
+     "y": 380,
+     "at_word": 0,
+     "strike_at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "−14,55 % en novembre. Son pire mois depuis septembre 2011.",
+   "say": "Plus de quatorze pour cent de chute en novembre... Son pire mois depuis septembre deux mille onze.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CUIVRE · LME · NOVEMBRE 2026",
+     "value_from": 0,
+     "value_to": 14.55,
+     "decimals": 2,
+     "prefix": "−",
+     "suffix": " %",
+     "color": "red",
+     "pill": "PIRE MOIS DEPUIS SEPT. 2011",
+     "desc": "BigGo Finance · 30 nov. 2026 · Wallstreetcn, via Longbridge · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le seul : l'étain perd plus de 17 %, l'aluminium plus de 9 %.",
+   "say": "Et ce n'est pas le seul... l'étain perd plus de dix-sept pour cent, l'aluminium plus de neuf.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "ÉTAIN · LME · NOVEMBRE",
+      "value_to": 17.48,
+      "decimals": 2,
+      "prefix": "−",
+      "suffix": " %",
+      "color": "red",
+      "desc": "40 329 $ la tonne"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "ALUMINIUM · LME · NOVEMBRE",
+      "value_to": 9.09,
+      "decimals": 2,
+      "prefix": "−",
+      "suffix": " %",
+      "color": "red",
+      "desc": "2 790 $ la tonne · BigGo Finance · 30 nov. 2026 · Wallstreetcn, via Longbridge · 30 nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "À Londres, la tonne de cuivre finit à 12 094 dollars.",
+   "say": "À Londres, la tonne de cuivre finit à un peu plus de douze mille dollars.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "MÉTAUX · LONDON METAL EXCHANGE",
+     "right": "30 NOV.",
+     "tag": "CLÔTURE",
+     "headline": "Le cuivre termine à 12 094 $ la tonne, en baisse de 156 $ sur la séance",
+     "highlight": "12 094 $ la tonne",
+     "sub": "BigGo Finance · 30 nov. 2026 · Wallstreetcn, via Longbridge · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les traders l'appellent « Docteur Cuivre » : il est partout, des câbles aux data centers.",
+   "say": "Les traders l'appellent Docteur Cuivre... il est partout, des câbles aux data centers.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "« DOCTEUR",
+      "CUIVRE »"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Freeport, BHP, Rio Tinto : les géants du cuivre vivent au rythme de son prix.",
+   "say": "Freeport, B.H.P., Rio Tinto... les géants du cuivre vivent au rythme de son prix.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "LES GÉANTS DU CUIVRE",
+     "value_from": 0,
+     "value_to": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " GÉANTS",
+     "color": "gold",
+     "pill": "UN MÉTAL CLÉ POUR L'ÉCONOMIE",
+     "keys": [
+      "FCX",
+      "BHP",
+      "RIO"
+     ],
+     "desc": "Freeport-McMoRan · BHP · Rio Tinto"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui l'a fait plonger cette fois ?",
+   "say": "Alors... qui l'a fait plonger, cette fois ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI L'A FAIT",
+      "PLONGER ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce signal, je le décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce signal, je le décortique en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier suspect : l'enthousiasme pour les dépenses dans l'I.A. qui retombe.",
+   "say": "Premier suspect... l'enthousiasme pour les dépenses dans l'I.A., qui retombe.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "MÉTAUX · LES RAISONS",
+     "right": "30 NOV.",
+     "tag": "SUSPECT N°1",
+     "headline": "Le cuivre recule avec le refroidissement de l'enthousiasme pour les dépenses d'investissement dans l'IA",
+     "highlight": "dépenses d'investissement dans l'IA",
+     "sub": "BigGo Finance · 30 nov. 2026 · Wallstreetcn, via Longbridge · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Selon Bloomberg, le cuivre colle de plus en plus aux valeurs tech américaines.",
+   "say": "Selon Bloomberg, le cuivre colle de plus en plus aux valeurs tech américaines.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE CUIVRE SUIT",
+      "LA TECH US"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "Corrélation « nettement renforcée » selon Bloomberg · Wallstreetcn, via Longbridge · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Deuxième suspect : le dollar, au plus haut depuis plus d'un an et demi.",
+   "say": "Deuxième suspect... le dollar, au plus haut depuis plus d'un an et demi.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INDICE DOLLAR · LUNDI 30/11",
+     "value_from": 102,
+     "value_to": 104.59,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": "",
+     "color": "green",
+     "pill": "+2,4 % EN NOVEMBRE",
+     "desc": "Plus haut de 20 mois · Reuters, via Business Recorder · 1er déc. 2026 · Saxo Bank · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Même le pétrole lâche plus de 18 % sur le mois.",
+   "say": "Même le pétrole lâche plus de dix-huit pour cent sur le mois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PÉTROLE WTI · NOVEMBRE 2026",
+     "value_from": 0,
+     "value_to": 18.2,
+     "decimals": 1,
+     "prefix": "−",
+     "suffix": " %",
+     "color": "red",
+     "pill": "82,74 $ LE BARIL",
+     "desc": "1re baisse mensuelle depuis juin · BigGo Finance · 30 nov. 2026 · Wallstreetcn, via Longbridge · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pourtant hier soir, le Nasdaq rebondit et Alphabet s'envole de plus de 7 %.",
+   "say": "Pourtant hier soir, le Nasdaq rebondit... et Alphabet s'envole de plus de sept pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · LUNDI 30/11",
+     "rows": [
+      {
+       "key": "GOOGL",
+       "name": "Alphabet",
+       "pct": "+7,35 %",
+       "up": true,
+       "at_word": 7
+      }
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Nasdaq +1,45 % à 24 479 points · The Motley Fool · 30 nov. 2026 · Fox Business · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais Wall Street signe quand même son pire mois de novembre depuis 2008.",
+   "say": "Mais Wall Street signe quand même son pire mois de novembre depuis deux mille huit.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PIRE NOVEMBRE",
+      "DEPUIS 2008"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "S&P 500 et Nasdaq : pire novembre depuis 2008 · The Motley Fool · 30 nov. 2026 · Yahoo Finance · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "À surveiller : l'emploi américain vendredi, puis la Fed le 9 décembre.",
+   "say": "À surveiller... l'emploi américain vendredi, puis la Fed, le neuf décembre.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VEN. 4/12 : EMPLOI US · MER. 9/12 : FED",
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Hausse des taux attendue le 9/12 · Reuters, via Business Recorder · 1er déc. 2026 · Saxo Bank · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple trou d'air… ou premier symptôme d'un coup de froid mondial ? Dis-le en commentaire.",
+   "say": "Alors... simple trou d'air, ou premier symptôme d'un coup de froid mondial ? Dis-le en commentaire.",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TROU D'AIR OU",
+      "COUP DE FROID ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Si tu veux comprendre ces signaux avant les autres au lieu de les subir, rejoins plus de 22 000 personnes sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Lien en bio.",
+   "say": "Si tu veux comprendre ces signaux avant les autres, au lieu de les subir... rejoins plus de vingt-deux mille personnes sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Cuivre, dollar, pétrole : le signal à ne pas rater",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 17,
+     "bio_at_word": 39,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

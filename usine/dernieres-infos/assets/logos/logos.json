@@ -698,5 +698,19 @@
   "img": "SAB.png",
   "tile": "#FFFFFF",
   "fit": "82%"
+ },
+ "FCX": {
+  "name": "Freeport-McMoRan",
+  "ticker": "FCX",
+  "img": "FCX.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "BHP": {
+  "name": "BHP",
+  "ticker": "BHP",
+  "img": "BHP.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
  }
 }

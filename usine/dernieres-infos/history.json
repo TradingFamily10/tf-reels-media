@@ -964,5 +964,24 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/3c877bb4ac156423ac5a850938e4da764219da5d/2026-11-30_ep69_tesla_spacex.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=8506090962068195190",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-01",
+  "slot": "06:55",
+  "id": "ep70_cuivre_alerte",
+  "topic": "Cuivre : pire mois depuis 2011, le signal d'alarme que personne ne regarde (mar. 1/12, avant l'ouverture) : LME 12 094 $/t au 30/11, −156 $ sur la séance, −14,55 % en novembre, pire mois depuis sept. 2011 (BigGo 30/11, Wallstreetcn/Longbridge 30/11 ; Reuters/Business Recorder : > 13 % en séance) ; étain −17,48 % (40 329 $), aluminium −9,09 % (2 790 $) (BigGo, Longbridge) ; causes : refroidissement des dépenses IA + dollar fort (BigGo, Longbridge), corrélation cuivre/tech US nettement renforcée selon Bloomberg (Longbridge) ; indice dollar plus haut de 20 mois 104,59, +2,4 % en novembre (Reuters/Business Recorder 1/12 ; Saxo 1/12 : 19 mois, > 2 %) ; WTI −18,2 % à 82,74 $ (BigGo, Longbridge) ; Nasdaq +1,45 % à 24 479, Alphabet +7,35 % lun. 30/11 (Motley Fool, Fox Business ; Saxo > 7 %) ; S&P 500 et Nasdaq : pire novembre depuis 2008 (Motley Fool/Yahoo) ; emploi US ven. 4/12, Fed 9/12 hausse attendue (Reuters/Business Recorder, Saxo) ; logos NVDA, FCX + BHP (nvstly, ajoutés), RIO, GOOGL ; captures Telegram tg_3435c02c_top + tg_1eaa56f0 (sans photo de personnalité) ; b4b serveurs trop sombre remplacé (14906)",
+  "hook_type": "breaking",
+  "hook_formula": "personne n'en parle",
+  "cta_angle": "Comprendre ces signaux avant les autres au lieu de les subir",
+  "title": "Cuivre : le signal d'alarme que personne ne regarde",
+  "caption": "Pendant que tout le monde regarde Nvidia, le cuivre vient de signer son pire mois depuis 2011.\nIA qui refroidit, dollar au plus haut depuis plus d'un an et demi, pétrole en chute : ce que « Docteur Cuivre » dit de l'économie avant l'emploi américain et la Fed.\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\nContenu éducatif, pas un conseil en investissement.\n#cuivre #bourse #economie #matierespremieres #investfamily",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/d0246a81db79ea8ffddce050bbcbffa91e2ee908/2026-12-01_ep70_cuivre_alerte.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-3280706956081347923",
+  "networks": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "tiktok": "metricool"
  }
 ]
