@@ -1,0 +1,435 @@
+{
+ "id": "ep74_ormuz_mines",
+ "date_label": "2 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "coupable inattendu",
+ "cta_angle": "Ce que je viens de te montrer, mes abonnés l'ont lu avant tout le monde",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://gvwire.com/2026/12/01/oil-prices-rise-nearly-5-as-demand-rebounds-middle-east-supply-disrupted/",
+  "https://www.nationthailand.com/news/world/40074157",
+  "https://finscans.com/fr/news/2026/12/01/le-brent-touche-9191-alors-que-les-attaques-contre-des",
+  "https://www.abcbourse.com/marches/l-europe-attendue-pres-de-l-equilibre-le-petrole-continue-de-monter_706967",
+  "https://www.boursorama.com/bourse/actualites/l-europe-consolide-en-attendant-la-fed-apres-le-rebond-dans-la-tech-4a716b5d82c1c5e0695d4df206963b0d",
+  "https://political.org/2026/12/02/stocks-wobble-as-dollar-holds-near-21-month-high-on-bets-for-a-bigger-fed-rate-hike/",
+  "https://rallies.ai/news/us-energy-stocks-rise-as-oil-prices-gain-on-hormuz-shipping-disruptions-b2cbc3604ae8d097",
+  "https://eurasiabusinessnews.com/2026/12/02/u-s-stock-market-today-december-1-2026-nasdaq-climbs-1-3-oil-price-at-91-gold-at-3654/"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Ce n'est pas la Fed qui fait trembler les marchés cette semaine. Ce sont des mines.",
+   "say": "Ce n'est pas la Fède qui fait trembler les marchés cette semaine... Ce sont des mines.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 1ER DÉCEMBRE 2026 · DÉTROIT D'ORMUZ",
+     "until_beat": 1
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "3 PÉTROLIERS",
+      "SUR DES MINES",
+      "LE BRENT +4,8 %"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Mardi, 3 pétroliers ont heurté des mines en quittant le détroit d'Ormuz.",
+   "say": "Mardi, trois pétroliers ont heurté des mines en quittant le détroit d'Ormuz.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "DÉTROIT D'ORMUZ",
+     "right": "1ER DÉC.",
+     "tag": "ALERTE",
+     "headline": "Trois pétroliers heurtent des mines en quittant le détroit d'Ormuz : explosions et incendies",
+     "highlight": "Trois pétroliers",
+     "sub": "Gardiens de la révolution, cités par GV Wire (Reuters) · 1er déc. 2026 · Nation Thailand · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Explosions, incendies… le 3e a pris feu au large d'Oman.",
+   "say": "Explosions, incendies... le troisième a pris feu au large d'Oman.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "source",
+     "text": "GV Wire (Reuters) · 1er déc. 2026 · Nation Thailand · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : le Brent bondit de près de 5 % en une seule séance.",
+   "say": "Résultat... le baril de Brent bondit de près de cinq pour cent en une seule séance.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "BRENT · CLÔTURE DU 1ER DÉCEMBRE",
+     "value_from": 0,
+     "value_to": 4.81,
+     "decimals": 2,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "94,79 $ LE BARIL",
+     "desc": "WTI +4,87 % à 86,41 $ · GV Wire (Reuters) · 1er déc. 2026 · Nation Thailand · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce matin, il grimpe encore d'environ 1 %.",
+   "say": "Et ce matin... il grimpe encore d'environ un pour cent.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "PÉTROLE · CE MATIN",
+     "at_word": 2,
+     "rows": [
+      {
+       "name": "Brent · 95,70 $",
+       "pct": "+1 %",
+       "at_word": 4
+      },
+      {
+       "name": "WTI · 87,31 $",
+       "pct": "+1 %",
+       "at_word": 6
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "ABC Bourse · 2 déc. 2026 · Boursorama (Reuters) · 2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Téhéran menace : si l'Iran ne peut pas exporter son pétrole, personne d'autre ne devrait le pouvoir.",
+   "say": "Et Téhéran menace... si l'Iran ne peut pas exporter son pétrole, personne d'autre ne devrait le pouvoir.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "IRAN · NÉGOCIATEUR EN CHEF",
+     "right": "1ER DÉC.",
+     "tag": "CITATION",
+     "headline": "« Si l'Iran ne peut pas exporter son pétrole, personne d'autre ne devrait pouvoir le faire »",
+     "highlight": "personne d'autre",
+     "sub": "Propos rapportés par l'agence Fars · GV Wire (Reuters) · 1er déc. 2026 · Nation Thailand · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Depuis fin août, la capacité des pétroliers vides en route vers le Golfe a fondu de 40 %.",
+   "say": "Depuis fin août, la capacité des pétroliers vides en route vers le Golfe a fondu de quarante pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PÉTROLIERS VIDES VERS LE GOLFE",
+     "value_from": 0,
+     "value_to": 40,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": " %",
+     "color": "red",
+     "pill": "DEPUIS FIN AOÛT",
+     "desc": "Capacité de transport à vide · GV Wire (Reuters) · 1er déc. 2026 · Nation Thailand · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui va payer la facture ?",
+   "say": "Alors... qui va payer la facture ?",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.47
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI VA PAYER",
+      "LA FACTURE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ormuz, je le surveille en direct sur mon Telegram. Lien en bio.",
+   "say": "Ormuz, je le surveille en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 11
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Toi. Parce qu'un pétrole cher, c'est de l'inflation qui revient… jusqu'à la pompe.",
+   "say": "Toi. Parce qu'un pétrole cher, c'est de l'inflation qui revient... jusqu'à la pompe.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'INFLATION",
+      "REVIENT À LA POMPE"
+     ],
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Et l'inflation, c'est l'ennemi de la Fed, qui devrait remonter ses taux le 9 décembre.",
+   "say": "Et l'inflation, c'est l'ennemi de la Fède... qui devrait remonter ses taux le neuf décembre.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 9,
+     "left": "FED · RÉUNION DES 8 ET 9 DÉC.",
+     "right": "CME FEDWATCH",
+     "tag": "TAUX",
+     "headline": "Une hausse d'un quart de point reste le scénario central ; un pari sur un demi-point a fait son apparition",
+     "highlight": "un quart de point",
+     "sub": "Political.org · 2 déc. 2026 · Boursorama (Reuters) · 2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pendant ce temps, le taux américain à 10 ans dépasse déjà 5 %.",
+   "say": "Pendant ce temps, le taux américain à dix ans dépasse déjà cinq pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAUX US À 10 ANS",
+      "value_to": 5.07,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "Mercredi matin"
+     },
+     "b_at_word": 10,
+     "b": {
+      "kicker": "DOLLAR / YEN",
+      "value_to": 160.86,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " ¥",
+      "color": "gold",
+      "desc": "Au-dessus de 160 · ABC Bourse · 2 déc. 2026 · Boursorama (Reuters) · 2 déc. 2026 · Political.org · 2 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Les géants du pétrole, eux, montaient dès l'avant-Bourse mardi : Exxon +1 %, Chevron +1,2 %.",
+   "say": "Les géants du pétrole, eux, montaient dès l'avant-Bourse, mardi... Exxon, Chevron.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "AVANT-BOURSE · MARDI 1/12",
+     "rows": [
+      {
+       "name": "Exxon Mobil",
+       "pct": "+1 %",
+       "at_word": 9,
+       "key": "XOM"
+      },
+      {
+       "name": "Chevron",
+       "pct": "+1,2 %",
+       "at_word": 11,
+       "key": "CVX"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Rallies.ai · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le paradoxe ? Riyad s'apprête à baisser ses prix pour l'Asie. Le pétrole ne manque pas : c'est le passage qui fait peur.",
+   "say": "Le paradoxe ? Riyad s'apprête à baisser ses prix pour l'Asie. Le pétrole ne manque pas... c'est le passage qui fait peur.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "ARABIE SAOUDITE · ARAB LIGHT",
+     "right": "JANVIER",
+     "tag": "PARADOXE",
+     "headline": "Riyad devrait baisser pour le 3e mois de suite le prix de son brut vendu en Asie, signe d'une offre abondante",
+     "highlight": "3e mois de suite",
+     "sub": "GV Wire (Reuters) · 1er déc. 2026 · FinScans · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : vendredi avec l'emploi américain, puis la Fed le 9 décembre.",
+   "say": "Prochain test... vendredi, avec l'emploi américain. Puis la Fède, le neuf décembre.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VEN. 4/12 : EMPLOI US · MER. 9/12 : FED",
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Et toi : le baril à 100 dollars avant la fin de l'année, scénario possible ? Dis-le en commentaire.",
+   "say": "Et toi... le baril à cent dollars avant la fin de l'année, scénario possible ? Dis-le en commentaire.",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "100 $ LE BARIL",
+      "AVANT 2027 ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Ce que je viens de te montrer, mes abonnés l'ont lu avant tout le monde, sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Ce que je viens de te montrer, mes abonnés l'ont lu avant tout le monde, sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà... Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Ormuz : 3 pétroliers touchés, ce qui change",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 36,
+     "bio_at_word": 45,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
