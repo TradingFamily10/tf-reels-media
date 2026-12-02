@@ -1,0 +1,487 @@
+{
+ "id": "ep75_marvell_ia",
+ "date_label": "2 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "question",
+ "hook_formula": "question directe",
+ "cta_angle": "Les chiffres, tout le monde les lit ; ce qu'il y a derrière, je l'explique sur Telegram",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://za.investing.com/news/economy-news/nasdaq-futures-slip-as-ai-rebound-loses-momentum-4605695",
+  "https://piqmarkets.com/story/nasdaq-100-futures-fall-1-as-ai-share-rebound-stalls",
+  "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/",
+  "https://www.thestreet.com/latest-news/marvell-technology-mrvl-stock-q3-2027-earnings-call-updates",
+  "https://longbridge.com/en/news/307400725",
+  "https://en.oninvest.com/article/morning-in-new-york-the-ai-sector-s-rally-is-set-to-pause",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Tu crois qu'un record suffit à faire grimper une action ? Marvell vient de prouver le contraire.",
+   "say": "Tu crois qu'un record suffit à faire grimper une action ? Marvelle vient de prouver le contraire.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.55
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.42,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 2 DÉCEMBRE 2026 · AVANT WALL STREET",
+     "until_beat": 1
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN RECORD…",
+      "ET ÇA CHUTE ?"
+     ],
+     "at_word": 1
+    },
+    {
+     "type": "stock",
+     "key": "MRVL",
+     "name": "Marvell",
+     "sub": "MRVL · avant-Bourse",
+     "pct": "−8,4 %",
+     "up": false,
+     "size": "big",
+     "y": 560,
+     "at_word": 10
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : ce matin, c'est toute l'I.A. qui recule avant Wall Street.",
+   "say": "Et ce n'est pas le pire... ce matin, c'est toute l'I.A. qui recule avant Wall Street.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TOUTE L'I.A.",
+      "RECULE"
+     ],
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "Reuters (Investing.com) · 2 déc. 2026 · PiQ Markets · 2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Avant l'ouverture, l'action Marvell perd 8,4 %.",
+   "say": "Avant l'ouverture, l'action Marvelle perd plus de huit pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.7
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "MARVELL · AVANT-BOURSE MER. 2/12",
+     "value_from": 0,
+     "value_to": 8.4,
+     "decimals": 1,
+     "prefix": "−",
+     "suffix": " %",
+     "color": "red",
+     "pill": "MALGRÉ DES RÉSULTATS RECORD",
+     "desc": "Reuters (Investing.com) · 2 déc. 2026 · PiQ Markets · 2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pourtant, son chiffre d'affaires bondit de 52 %, à 3,16 milliards de dollars.",
+   "say": "Pourtant, son chiffre d'affaires bondit de cinquante-deux pour cent... à plus de trois milliards de dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "CHIFFRE D'AFFAIRES · SUR UN AN",
+      "value_to": 52,
+      "decimals": 0,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "3e trimestre de l'exercice"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "TRIMESTRE RECORD",
+      "value_to": 3.16,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "Attendu : 3,15 Md$ · TheStreet · 1er déc. 2026 · Longbridge · 1er déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et elle vise 3,9 milliards ce trimestre. Plus que prévu par les analystes.",
+   "say": "Et elle vise près de quatre milliards ce trimestre... Plus que prévu par les analystes.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.45
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "MARVELL · PRÉVISIONS",
+     "right": "1ER DÉC.",
+     "tag": "RÉSULTATS",
+     "headline": "Marvell prévoit 3,9 milliards de dollars de ventes ce trimestre, au-dessus du consensus d'environ 3,7 milliards",
+     "highlight": "3,9 milliards",
+     "sub": "Longbridge · 1er déc. 2026 · Oninvest · 2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mardi, l'action avait même bondi de 6 % juste avant les résultats.",
+   "say": "Mardi, l'action avait même bondi de six pour cent... juste avant les résultats.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MRVL",
+     "name": "Marvell",
+     "sub": "Clôture mar. 1/12 · 153,67 $",
+     "pct": "+6 %",
+     "up": true,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "PreMarket Daily · 2 déc. 2026 · Motley Fool · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qu'est-ce qui coince ?",
+   "say": "Alors... qu'est-ce qui coince ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QU'EST-CE",
+      "QUI COINCE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce feuilleton de l'I.A., je le décrypte en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce feuilleton de l'I.A., je le décrypte en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Un nom : Lumentum. Marvell veut racheter ce spécialiste de l'optique… en payant uniquement en actions.",
+   "say": "Un nom... Lumentum. Marvelle veut racheter ce spécialiste de l'optique... en payant uniquement en actions.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "LITE",
+     "name": "Lumentum",
+     "sub": "Rachat 100 % en actions",
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Reuters (Investing.com) · 2 déc. 2026 · Longbridge · 1er déc. 2026 · TheStreet · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "4,5 actions Marvell par action Lumentum : les actionnaires craignent la dilution.",
+   "say": "Quatre actions et demie Marvelle par action Lumentum... les actionnaires craignent la dilution.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.42
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PARITÉ DE L'OFFRE",
+     "value_from": 0,
+     "value_to": 4.5,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": "",
+     "color": "gold",
+     "pill": "ACTIONS MARVELL POUR 1 LUMENTUM",
+     "desc": "Inquiétude sur la dilution · Longbridge · 1er déc. 2026 · Reuters (Investing.com) · 2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et la contagion gagne le secteur : Nvidia −2,4 %, AMD −4 %, Micron −3,7 %, Broadcom −2,2 %.",
+   "say": "Et la contagion gagne le secteur... Nvidia, A.M.D., Micron, Broadcom.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "AVANT-BOURSE · MER. 2/12",
+     "rows": [
+      {
+       "name": "Nvidia",
+       "pct": "−2,4 %",
+       "at_word": 6,
+       "key": "NVDA"
+      },
+      {
+       "name": "AMD",
+       "pct": "−4 %",
+       "at_word": 8,
+       "key": "AMD"
+      },
+      {
+       "name": "Micron",
+       "pct": "−3,7 %",
+       "at_word": 10,
+       "key": "MU"
+      },
+      {
+       "name": "Broadcom",
+       "pct": "−2,2 %",
+       "at_word": 12,
+       "key": "AVGO"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters (Investing.com) · 2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les contrats sur le Nasdaq 100 reculent d'environ 1 % avant l'ouverture.",
+   "say": "Les contrats sur le Nasdaq cent reculent d'environ un pour cent avant l'ouverture.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "CONTRATS NASDAQ 100 · AVANT-BOURSE",
+     "value_from": 0,
+     "value_to": 1,
+     "decimals": 0,
+     "prefix": "≈ −",
+     "suffix": " %",
+     "color": "red",
+     "pill": "LE REBOND DE L'I.A. CALE",
+     "keys": [
+      "MRVL",
+      "NVDA",
+      "AMD",
+      "MU",
+      "AVGO",
+      "CRWV"
+     ],
+     "desc": "Reuters (Investing.com) · 2 déc. 2026 · PiQ Markets · 2 déc. 2026 · PreMarket Daily · 2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En toile de fond, la Fed : une hausse de taux est quasi acquise le 9 décembre.",
+   "say": "En toile de fond, la Fède... une hausse de taux est quasi acquise le neuf décembre.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 7,
+     "left": "FED · RÉUNION DES 8 ET 9 DÉC.",
+     "right": "CME FEDWATCH",
+     "tag": "TAUX",
+     "headline": "Une hausse d'un quart de point en décembre est quasiment entièrement intégrée par les marchés",
+     "highlight": "quasiment entièrement",
+     "sub": "PreMarket Daily · 2 déc. 2026 · Reuters (Investing.com) · 2 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le pari d'une hausse d'un demi-point a doublé, à 10 %. Le taux à 10 ans reste au-dessus de 5 %.",
+   "say": "Et le pari d'une hausse d'un demi-point a doublé, à dix pour cent... Le taux à dix ans reste au-dessus de cinq pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PARI : HAUSSE DE 0,50 PT",
+      "value_to": 10,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "Doublé en une séance"
+     },
+     "b_at_word": 12,
+     "b": {
+      "kicker": "TAUX US À 10 ANS",
+      "value_to": 5.07,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "Reuters (Investing.com) · 2 déc. 2026 · PiQ Markets · 2 déc. 2026 · PreMarket Daily · 2 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Prochains tests : Nvidia au Sénat jeudi, puis l'emploi américain vendredi.",
+   "say": "Prochains tests... Nvidia au Sénat, jeudi. Puis l'emploi américain, vendredi.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEU. 3/12 : NVIDIA AU SÉNAT · VEN. 4/12 : EMPLOI US",
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Et toi : simple trou d'air, ou début d'une vraie correction de l'I.A. ? Dis-le en commentaire.",
+   "say": "Et toi... simple trou d'air, ou début d'une vraie correction de l'I.A. ? Dis-le en commentaire.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TROU D'AIR",
+      "OU CORRECTION ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Les chiffres, tout le monde les lit. Ce qu'il y a derrière, je te l'explique chaque jour sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Les chiffres, tout le monde les lit... Ce qu'il y a derrière, je te l'explique chaque jour sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà... Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Marvell −8 % malgré un record : ce qui coince",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 38,
+     "bio_at_word": 47,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

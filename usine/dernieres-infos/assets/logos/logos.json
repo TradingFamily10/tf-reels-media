@@ -740,5 +740,12 @@
   "img": "BAC.png",
   "tile": "#FFFFFF",
   "fit": "82%"
+ },
+ "LITE": {
+  "name": "Lumentum",
+  "ticker": "LITE",
+  "img": "LITE.png",
+  "tile": "#FFFFFF",
+  "fit": "92%"
  }
 }
