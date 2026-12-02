@@ -712,5 +712,33 @@
   "img": "BHP.png",
   "tile": "#FFFFFF",
   "fit": "80%"
+ },
+ "BRK": {
+  "name": "Berkshire Hathaway",
+  "ticker": "BRK.B",
+  "img": "BRK.png",
+  "tile": "#1B2A4A",
+  "fit": "70%"
+ },
+ "KO": {
+  "name": "Coca-Cola",
+  "ticker": "KO",
+  "img": "KO.png",
+  "tile": "#FFFFFF",
+  "fit": "86%"
+ },
+ "AXP": {
+  "name": "American Express",
+  "ticker": "AXP",
+  "img": "AXP.png",
+  "tile": "#FFFFFF",
+  "fit": "86%"
+ },
+ "BAC": {
+  "name": "Bank of America",
+  "ticker": "BAC",
+  "img": "BAC.png",
+  "tile": "#FFFFFF",
+  "fit": "82%"
  }
 }
