@@ -34,6 +34,22 @@
 > 6. **Pas de redite sur ce compte** : jamais un sujet déjà publié sur CETTE marque dans les 14 derniers jours
 >    (getScheduledPosts de la marque sur 14 jours + historiques du dépôt), sauf élément vraiment nouveau du jour, annoncé dans
 >    l'accroche.
+>
+> **🎬 VIDÉOS — ACTU FINANCIÈRE IMPACTANTE DU JOUR MÊME (Clément, 3 déc. 2026 : « pour les vidéos aussi ça doit être sur
+> l'ACTU financière IMPACTANTE du jour même ! et si possible une actu en France » — ne s'applique PAS aux vidéos de setup)**
+> — pour CHAQUE vidéo de cette usine, en plus des points 1 à 6, qu'elle durcit :
+> - **Jour même** : le fait date d'aujourd'hui (pour un créneau avant 12 h : d'aujourd'hui ou d'hier soir après 18 h, ex.
+>   clôture de Wall Street, annonce du soir). Plus de tolérance à 48 h pour les vidéos, sauf élément nouveau du jour.
+> - **Impactante** : une actu financière qui fait les gros titres du jour (Les Échos, BFM Business, Boursorama, Le Figaro
+>   Économie, AFP…) : décision qui touche l'argent des Français (taux, impôts, prix, retraite, épargne), gros mouvement de
+>   marché (CAC 40 ou une de ses actions, grand indice, or, pétrole, bitcoin), grosse annonce d'entreprise (rachat, résultats
+>   choc, plan social, faillite). Jamais une petite action étrangère, ni un sujet de fond sans fait du jour.
+> - **France d'abord, si possible** : à impact comparable, prends l'actu française (économie française, Bourse de Paris,
+>   entreprises françaises, décisions de l'État, du Parlement ou de la BCE qui touchent les Français). Sinon, la plus forte
+>   actu mondiale du jour, racontée avec son effet concret pour un Français (prix, épargne, PEA, euro). Ligne crypto : une
+>   actu crypto du jour, avec un angle français dès que possible (AMF, fiscalité, plateformes en France).
+> - Le format de l'usine (actions à surveiller, simulation, plan-séquence, décryptage, collage, actu…) ne change pas : seul le
+>   sujet suit l'actu du jour.
 
 
 > **📲 DEPUIS LE 8 NOV. 2026 — TIKTOK À LA MAIN, LE RESTE RESTE DANS METRICOOL** (Clément : « ne les mets plus dans Metricool […] ça plafonne à 0 les vues. Et envoie des alertes par mail aux heures où je dois poster », puis : « je veux que tu gardes Metricool pour les comptes Facebook et YouTube en lien, je voulais juste arrêter pour TikTok »).
