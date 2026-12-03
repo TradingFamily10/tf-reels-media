@@ -1,5 +1,41 @@
 # Usine « Dernières Infos » — Invest Family Fr (3 reels / jour)
 
+> **📰 RÈGLE PRIORITAIRE — ACTU FORTE DU JOUR (Clément, 3 déc. 2026 : « il faut surtout que ça soit en lien avec l'actualité
+> forte du jour », puis « go »)** — s'applique au CHOIX DU SUJET et à l'ACCROCHE (1re slide, premières secondes, titre,
+> miniature) de CHAQUE publication de cette usine, sur tous les comptes. Elle prime sur le reste de ce fichier, sur les
+> RUNBOOK, les STYLE et le texte des tâches planifiées pour le choix du sujet et l'accroche, et complète le bloc 🎯 « Ce qui
+> marche sur TikTok » de la tâche s'il existe. Elle ne passe JAMAIS avant le bloc 🛡️ anti-bannissement, les règles de
+> créneaux / 3 h, la réservation de sujet entre usines, ni l'appel Telegram (inchangé).
+>
+> Pourquoi : du 23 au 29 nov., les publications qui ont explosé traitaient une actu chaude avec un impact chiffré sur l'argent
+> du lecteur (malus auto 2027 : 26 269 vues ; cumul emploi-retraite 2027 : 24 476 ; calcul du Livret A : 16 327 ; PER avant
+> le 31 déc. : 14 835). Les 1er et 2 déc., les usines ont repris des sujets vieux ou déjà postés (DPE voté le 17 nov., timbre,
+> LMNP, Smic, taxe foncière) : 500 à 950 vues partout, plus aucun hit.
+>
+> 1. **Sujet = une des actus les plus fortes du jour** : un fait daté d'hier ou d'aujourd'hui (vote, chiffre officiel,
+>    annonce, décision, record, chute, décès…) repris par plusieurs grands médias (Les Échos, BFM Business, Le Figaro,
+>    Le Monde, Le Parisien, AFP, Reuters…). Vérifie la DATE du fait avant de le choisir et note-la dans tes sources. Un fait
+>    de plus de 48 h est refusé, sauf élément vraiment nouveau aujourd'hui (nouveau vote, chiffre officiel, nouvelle date) :
+>    l'accroche annonce alors cet élément nouveau.
+> 2. **Angle = ce que ça change pour l'argent du lecteur**, à l'intérieur de ta ligne éditoriale. Dans l'accroche, un chiffre
+>    concret et sourcé, de préférence en euros, sur ce que le lecteur PAIE, REÇOIT ou PERD (impôt, pension, facture, prix,
+>    crédit, épargne). Quand plusieurs actus fortes se valent, priorité à : retraite, impôts, voiture / carburant, épargne
+>    réglementée. Ligne crypto, marchés ou setup : un chiffre précis et sourcé suffit (variation, niveau, date).
+> 3. **Jamais de promesse de gain dans l'accroche** : jamais ce que le lecteur pourrait gagner en investissant
+>    (« X € deviennent Y € », rendement, « +30 % »…). Une simulation de placement reste dans le contenu, avec la mention
+>    « hypothèse, pas une prévision ».
+> 4. **Format pédagogique** (setup, actions à surveiller, simulation, quiz…) : garde ton format, ton kit et tes règles
+>    (ex. graphiques schématiques sans actif réel ni prix pour les setups), mais relie la publication à l'actu forte du jour :
+>    l'actif, le secteur, les entreprises, la règle ou le chiffre dont tout le monde parle aujourd'hui, cité dès l'accroche.
+> 5. **Une actu = un seul compte par jour** : avant de choisir, getScheduledPosts (lecture seule) sur TOUTES les marques du
+>    compte Metricool (liste de getBrandSettings), Europe/Paris, d'aujourd'hui 00:00 à demain 00:00. Si le même événement, la
+>    même annonce ou le même chiffre-phare est déjà publié ou programmé sur une autre marque, prends l'actu forte suivante
+>    (le 1er déc., le Smic est parti sur 3 comptes le même jour : plus jamais ça).
+> 6. **Pas de redite sur ce compte** : jamais un sujet déjà publié sur CETTE marque dans les 14 derniers jours
+>    (getScheduledPosts de la marque sur 14 jours + historiques du dépôt), sauf élément vraiment nouveau du jour, annoncé dans
+>    l'accroche.
+
+
 > **📲 DEPUIS LE 8 NOV. 2026 — TIKTOK À LA MAIN, LE RESTE RESTE DANS METRICOOL** (Clément : « ne les mets plus dans Metricool […] ça plafonne à 0 les vues. Et envoie des alertes par mail aux heures où je dois poster », puis : « je veux que tu gardes Metricool pour les comptes Facebook et YouTube en lien, je voulais juste arrêter pour TikTok »).
 > - Metricool (§8) : programmer comme avant sur TOUS les réseaux reliés à la marque 7946352 d'après getBrandSettings **SAUF TikTok** (jamais `{"network":"tiktok"}` ni `tiktokData`). Facebook Reel aujourd'hui ; YouTube Short s'il est relié un jour.
 > - TikTok : **envoyer le MP4 à Clément dans la conversation (SendUserFile, display "attach", status "proactive")** et écrire dans `history.json` `title`, `caption` (légende prête à copier) et `media_url`, poussés sur main AVANT l'heure du créneau. À 06:55 · 13:05 · 14:55, les tâches planifiées « Alerte mail — Dernières Infos » envoient à clement.istasse@gmail.com le lien du MP4 + la légende : Clément poste lui-même sur TikTok.
