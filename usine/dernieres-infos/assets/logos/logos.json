@@ -747,5 +747,40 @@
   "img": "LITE.png",
   "tile": "#FFFFFF",
   "fit": "92%"
+ },
+ "CRWD": {
+  "name": "CrowdStrike",
+  "ticker": "CRWD",
+  "img": "CRWD.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "NET": {
+  "name": "Cloudflare",
+  "ticker": "NET",
+  "img": "NET.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "IBM": {
+  "name": "IBM",
+  "ticker": "IBM",
+  "img": "IBM.png",
+  "tile": "#1F70C1",
+  "fit": "80%"
+ },
+ "ZS": {
+  "name": "Zscaler",
+  "ticker": "ZS",
+  "img": "ZS.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "QBTS": {
+  "name": "D-Wave",
+  "ticker": "QBTS",
+  "img": "QBTS.png",
+  "tile": "#0B1B2B",
+  "fit": "80%"
  }
 }
