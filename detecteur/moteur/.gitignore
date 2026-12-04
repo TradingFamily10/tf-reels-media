@@ -1,0 +1,5 @@
+data/
+apercus/
+__pycache__/
+*.pyc
+candidats.json

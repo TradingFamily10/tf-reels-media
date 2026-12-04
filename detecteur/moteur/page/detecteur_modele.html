@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le Détecteur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE : un outil de travail premium, calme et précis, dans l'univers Haute Précision.
+   IDEA : une table lumineuse de chartiste, où chaque figure est posée comme une planche.
+   PICTURE : les graphiques eux-mêmes, dessinés à la main dans le navigateur (corps des bougies, tracés or).
+   COLOUR and TYPE : noir profond, or lumineux, blanc cassé ; Montserrat pour les titres, Inter pour le texte.
+   LAYOUT : écran d'entrée à deux choix, puis le mode choisi en pleine largeur. */
+:root{color-scheme:dark;--bg:#0a0a0a;--panel:#111111;--line:#232323;--ink:#f2f2f2;--muted:#9a9a9a;--or:#f5c33b;--or2:#b8902a}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.1;margin:0;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(18px,3vw,36px) max(4vw,14px) 40px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.tete{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.tete img{width:56px;height:56px;flex:none}
+.tete h1{font-size:clamp(28px,4.4vw,42px);font-weight:800}
+.tete p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.maj{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 0;margin-bottom:26px}
+.maj b{color:var(--ink);font-weight:600}
+</style>
+<header class="tete">
+  <img id="logo" alt="Trading Family">
+  <div>
+    <h1>Le Détecteur</h1>
+    <p>Les figures chartistes de haute qualité repérées sur les marchés de ton centre de test, du D1 au M15.</p>
+  </div>
+</header>
+<div class="maj" id="maj"></div>
+
+<style>
+.choix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.carte-choix{position:relative;text-align:left;background:linear-gradient(160deg,#151515,#0d0d0d);border:1px solid #2a2a2a;border-radius:18px;padding:22px 22px 24px;transition:border-color .2s,transform .2s;display:flex;flex-direction:column;gap:12px;min-height:250px}
+.carte-choix:hover{border-color:var(--or2);transform:translateY(-2px)}
+.carte-choix h2{font-size:clamp(22px,2.6vw,28px);font-weight:700}
+.carte-choix p{margin:0;color:#cfcfcf;font-size:15.5px;max-width:42ch}
+.carte-choix .go{margin-top:auto;color:var(--or);font-weight:600}
+.carte-choix svg{width:100%;height:92px}
+@media(max-width:640px){.choix{grid-template-columns:1fr}.carte-choix{min-height:0}}
+</style>
+<section id="ecran-choix" class="choix" aria-label="Choisis ton mode">
+  <button class="carte-choix" data-mode="trouver">
+    <svg viewBox="0 0 300 92" aria-hidden="true"><g id="mini1"></g></svg>
+    <h2>Je trouve la figure</h2>
+    <p>Le graphique arrive sans aucun tracé. Tu reconnais la figure, tu la traces si tu veux, puis je te montre la mienne.</p>
+    <span class="go">Commencer l'exercice →</span>
+  </button>
+  <button class="carte-choix" data-mode="regarder">
+    <svg viewBox="0 0 300 92" aria-hidden="true"><g id="mini2"></g></svg>
+    <h2>Je regarde les figures</h2>
+    <p>Toutes les figures du moment, tracées sur les corps des bougies, avec ce qui les rend propres.</p>
+    <span class="go">Voir les figures →</span>
+  </button>
+</section>
+
+<style>
+.barre{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:18px}
+.retour{background:none;border:1px solid #2e2e2e;border-radius:999px;padding:8px 14px;font-size:14px;color:#d8d8d8;min-height:40px}
+.retour:hover{border-color:var(--or2);color:var(--ink)}
+.filtres{display:flex;flex-wrap:wrap;gap:8px}
+.puce{background:#141414;border:1px solid #2a2a2a;border-radius:999px;padding:7px 13px;font-size:14px;min-height:38px}
+.puce[aria-pressed=true]{background:var(--or);border-color:var(--or);color:#111;font-weight:600}
+select{background:#141414;color:var(--ink);border:1px solid #2a2a2a;border-radius:999px;padding:8px 12px;font:inherit;font-size:14px;min-height:40px}
+.grille{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:860px){.grille{grid-template-columns:1fr}}
+.fig{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.fig .haut{padding:16px 18px 8px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 12px;align-items:flex-start}
+.fig h3{font-size:21px;font-weight:700}
+.fig .nom{color:var(--or);font-weight:600;margin-top:4px}
+.etat{font-size:13px;color:#d0d0d0;border:1px solid #333;border-radius:999px;padding:4px 10px;max-width:100%}
+.cv{display:block;width:100%;height:clamp(240px,34vw,330px);touch-action:none}
+.fig .bas{padding:10px 18px 16px;display:flex;justify-content:space-between;gap:16px;align-items:flex-end}
+.fig ul{margin:0;padding-left:18px;color:#cfcfcf;font-size:14.5px}
+.note{text-align:right;flex:none}
+.note small{display:block;color:var(--muted);font-size:13px}
+.note b{font-family:Montserrat,sans-serif;font-size:24px;color:var(--or)}
+.vide{background:var(--panel);border:1px dashed #333;border-radius:16px;padding:34px 22px;text-align:center;color:#cfcfcf}
+.vide h3{font-size:22px;margin-bottom:8px;color:var(--ink)}
+</style>
+<section id="ecran-regarder" hidden>
+  <div class="barre">
+    <button class="retour" data-aller="choix">← Changer de mode</button>
+    <div class="filtres" id="f-ut" role="group" aria-label="Unité de temps"></div>
+    <select id="f-type" aria-label="Type de figure"></select>
+    <select id="f-cat" aria-label="Type de marché"></select>
+  </div>
+  <div class="grille" id="grille"></div>
+</section>
+
+<style>
+.exo{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:900px){.exo{grid-template-columns:1fr}}
+.exo .fig .haut{padding-bottom:4px}
+.panneau{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.etape{margin-bottom:18px}
+.etape h3{font-size:17px;font-weight:700;margin-bottom:10px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.opt{background:#161616;border:1px solid #2c2c2c;border-radius:12px;padding:10px 12px;text-align:left;font-size:14.5px;min-height:46px}
+.opt:hover{border-color:#555}
+.opt[aria-pressed=true]{border-color:var(--or);background:#1d190c}
+.opt.bon{border-color:#e9d48a;background:#2a230d}
+.opt.faux{opacity:.5;text-decoration:line-through}
+.outils{display:flex;flex-wrap:wrap;gap:8px}
+.btn{background:#161616;border:1px solid #2c2c2c;border-radius:999px;padding:9px 15px;font-size:14.5px;min-height:42px}
+.btn.actif{border-color:var(--or);color:var(--or)}
+.btn-or{background:var(--or);border:0;color:#111;font-weight:700;border-radius:999px;padding:12px 20px;min-height:46px;width:100%;font-size:16px}
+.btn-or[disabled]{opacity:.4;cursor:not-allowed}
+.aide{color:var(--muted);font-size:13.5px;margin:8px 0 0}
+.verdict{border-left:3px solid var(--or);padding:4px 0 4px 12px;margin:4px 0 14px}
+.verdict b{font-family:Montserrat,sans-serif;font-size:19px}
+.score{display:flex;justify-content:space-between;color:var(--muted);font-size:14px;margin-bottom:12px}
+.score b{color:var(--ink)}
+</style>
+<section id="ecran-trouver" hidden>
+  <div class="barre">
+    <button class="retour" data-aller="choix">← Changer de mode</button>
+  </div>
+  <div class="exo">
+    <div class="fig">
+      <div class="haut"><div><h3 id="x-titre"></h3><div class="nom" id="x-sous">Quelle figure se cache ici ?</div></div><span class="etat" id="x-prog"></span></div>
+      <canvas class="cv" id="x-cv" aria-label="Graphique de l'exercice"></canvas>
+    </div>
+    <div class="panneau" id="x-panneau"></div>
+  </div>
+</section>
+
+<style>
+.pied{margin-top:30px;color:#777;font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+<p class="pied">Tracés sur les corps des bougies. Détection de figures à but pédagogique, ce n'est pas un conseil d'investissement.</p>
+</div>
+
+<script>
+window.DETECTEUR = /*DONNEES*/null;
+</script>
+<script>
+{
+const LOGO = '/*LOGO*/';
+const SOURCE = 'https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/main/detecteur/detecteur.json';
+const NOMS = ['Triangle symétrique','Triangle ascendant','Triangle descendant','Biseau descendant','Biseau ascendant','Rectangle','Drapeau','Fanion','Double sommet','Double creux','Triple sommet','Triple creux','Épaule-tête-épaule','Épaule-tête-épaule inversée'];
+const CATS = {crypto:'Crypto',fx:'Forex',indices:'Indices',matieres:'Matières premières',actions:'Actions'};
+const $ = s => document.querySelector(s);
+const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D = {figures: []};
+$('#logo').src = LOGO;
+
+/* ── dessin d'un graphique ── */
+function prixTxt(v, ref){const a=Math.abs(ref);const d=a>=100?2:a>=10?3:a>=1?4:a>=0.1?5:6;return v.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});}
+function dateTxt(t, ut){const x=new Date(t);const j=String(x.getDate()).padStart(2,'0')+'/'+String(x.getMonth()+1).padStart(2,'0');return (ut==='D1'||ut==='H4')?j:j+' '+x.getHours()+'h';}
+function dessiner(cv, f, o){
+  o = o || {};
+  const dpr = window.devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight;
+  if(!W || !H) return null;
+  cv.width = Math.round(W*dpr); cv.height = Math.round(H*dpr);
+  const g = cv.getContext('2d'); g.setTransform(dpr,0,0,dpr,0,0); g.clearRect(0,0,W,H);
+  const B = f.bougies, fin = o.jusqua != null ? o.jusqua : B.length-1;
+  const n = B.length + 5, pl = 8, pr = W < 520 ? 58 : 70, pt = 12, pb = 24;
+  const lo = Math.min(...B.slice(0,fin+1).map(b=>b[3])), hi = Math.max(...B.slice(0,fin+1).map(b=>b[2]));
+  const m = (hi-lo)*0.06 || hi*0.01, y0 = lo-m, y1 = hi+m;
+  const X = i => pl + (i+0.5)*(W-pl-pr)/n, Y = v => pt + (y1-v)/(y1-y0)*(H-pt-pb);
+  const pas = (W-pl-pr)/n;
+  g.font = '11px Inter, sans-serif'; g.fillStyle = '#7d7d7d'; g.strokeStyle = '#1d1d1d'; g.lineWidth = 1;
+  for(let k=0;k<=4;k++){const v=y0+(y1-y0)*k/4;const y=Y(v);g.beginPath();g.moveTo(pl,y);g.lineTo(W-pr,y);g.stroke();g.textAlign='left';g.fillText(prixTxt(v,B[fin][4]),W-pr+6,y+4);}
+  const nt = W < 520 ? 3 : 5;
+  for(let k=0;k<nt;k++){const i=Math.round(k*(fin)/(nt-1));g.textAlign=k===0?'left':k===nt-1?'right':'center';g.fillText(dateTxt(B[i][0],f.ut),X(i),H-6);}
+  if(f.ema){[['20','rgba(255,231,163,.45)'],['50','rgba(217,180,74,.45)'],['100','rgba(143,122,58,.55)'],['200','rgba(255,255,255,.3)']].forEach(([k,c])=>{const e=f.ema[k];if(!e)return;g.strokeStyle=c;g.lineWidth=1.2;g.beginPath();for(let i=0;i<=fin;i++){const y=Y(e[i]);i?g.lineTo(X(i),y):g.moveTo(X(i),y);}g.stroke();});}
+  const w = Math.max(1, pas*0.62);
+  for(let i=0;i<=fin;i++){const [t,op,h,l,c]=B[i];const up=c>=op;g.strokeStyle=up?'#b8902a':'#6e6e6e';g.lineWidth=1;g.beginPath();g.moveTo(X(i),Y(h));g.lineTo(X(i),Y(l));g.stroke();
+    g.fillStyle=up?'#f5c33b':'#4a4a4a';const yt=Y(Math.max(op,c)),yb=Y(Math.min(op,c));g.fillRect(X(i)-w/2,yt,w,Math.max(1,yb-yt));}
+  const lab = (txt,x,y,col) => {g.font='600 12px Inter, sans-serif';const tw=g.measureText(txt).width;g.fillStyle='rgba(10,10,10,.85)';g.fillRect(x-tw/2-4,y-12,tw+8,16);g.fillStyle=col;g.textAlign='center';g.fillText(txt,x,y);};
+  if(o.figure){
+    const col = o.couleur || '#f2f2f2';
+    g.lineWidth = 2.4; g.strokeStyle = col; g.lineCap = 'round';
+    (f.lignes||[]).forEach(L=>{g.beginPath();g.moveTo(X(L[0]),Y(L[1]));g.lineTo(X(L[2]),Y(L[3]));g.stroke();});
+    if(f.cou){g.beginPath();g.moveTo(X(f.cou[0]),Y(f.cou[1]));g.lineTo(X(f.cou[2]),Y(f.cou[3]));g.stroke();lab('Ligne de cou',X(f.cou[0])+44,Y(f.cou[1])-6,col);}
+    if(f.mat){g.setLineDash([6,5]);g.strokeStyle='#f5c33b';g.beginPath();g.moveTo(X(f.mat[0]),Y(f.mat[1]));g.lineTo(X(f.mat[2]),Y(f.mat[3]));g.stroke();g.setLineDash([]);lab('Mât',(X(f.mat[0])+X(f.mat[2]))/2-22,(Y(f.mat[1])+Y(f.mat[3]))/2,'#f5c33b');}
+    (f.points||[]).forEach(p=>{g.fillStyle='#f5c33b';g.strokeStyle='#0a0a0a';g.lineWidth=1.5;g.beginPath();g.arc(X(p[0]),Y(p[1]),4.5,0,7);g.fill();g.stroke();if(p[2])lab(p[2],X(p[0]),Y(p[1])+(p[3]>0?-10:22),'#f5c33b');});
+    if(f.cassure!=null && f.cassure<=fin){const i=f.cassure;lab('Cassure',X(i),f.sens>0?Y(B[i][2])-8:Y(B[i][3])+20,'#f2f2f2');}
+    if(f.retest!=null && f.retest<=fin){const i=f.retest;lab('Retest',X(i),f.sens>0?Y(B[i][3])+20:Y(B[i][2])-8,'#f5c33b');}
+  }
+  (o.traits||[]).forEach(L=>{g.setLineDash([7,5]);g.strokeStyle='#ffffff';g.lineWidth=2;g.beginPath();g.moveTo(X(L[0]),Y(L[1]));g.lineTo(X(L[2]),Y(L[3]));g.stroke();g.setLineDash([]);});
+  if(o.enCours){const [i,v,xi,xv]=o.enCours;g.setLineDash([4,4]);g.strokeStyle='#ffffff';g.lineWidth=1.5;g.beginPath();g.moveTo(X(i),Y(v));g.lineTo(X(xi),Y(xv));g.stroke();g.setLineDash([]);}
+  if(o.fond){g.fillStyle='rgba(245,195,59,.06)';g.fillRect(X(o.fond)-pas/2,pt,W-pr-X(o.fond)+pas/2,H-pt-pb);}
+  return {versDonnee:(x,y)=>[(x-pl)/pas-0.5, y1-(y-pt)/(H-pt-pb)*(y1-y0)]};
+}
+
+/* ── écran d'entrée : deux mini-dessins ── */
+function mini(id, avecTrace){
+  const el = document.getElementById(id); let s=''; const bas=[70,62,66,52,58,44,50,40,46,36,42,38,44,40,46,42];
+  bas.forEach((v,i)=>{const x=14+i*17,up=i%2===1,h=up?16:12;s+=`<line x1="${x+4}" x2="${x+4}" y1="${v-h-6}" y2="${v+6}" stroke="${up?'#b8902a':'#6e6e6e'}"/><rect x="${x}" y="${v-h}" width="8" height="${h}" fill="${up?'#f5c33b':'#4a4a4a'}"/>`;});
+  if(avecTrace) s+='<line x1="14" y1="40" x2="290" y2="22" stroke="#f2f2f2" stroke-width="2.4" stroke-linecap="round"/><line x1="14" y1="78" x2="290" y2="44" stroke="#f2f2f2" stroke-width="2.4" stroke-linecap="round"/>';
+  else s+='<line x1="30" y1="20" x2="150" y2="34" stroke="#ffffff" stroke-width="2" stroke-dasharray="7 5"/><circle cx="150" cy="34" r="4" fill="#f5c33b"/>';
+  el.innerHTML = s;
+}
+mini('mini1', false); mini('mini2', true);
+
+/* ── navigation ── */
+function aller(e){
+  ['choix','regarder','trouver'].forEach(k=>{$('#ecran-'+k).hidden = k!==e;});
+  try{localStorage.setItem('tf-detecteur-mode', e);}catch(_){}
+  if(e==='regarder') rendreGrille();
+  if(e==='trouver') demarrerExo();
+  window.scrollTo({top:0});
+}
+document.querySelectorAll('[data-mode]').forEach(b=>b.addEventListener('click',()=>aller(b.dataset.mode)));
+document.querySelectorAll('[data-aller]').forEach(b=>b.addEventListener('click',()=>aller(b.dataset.aller)));
+
+/* ── mode « Je regarde les figures » ── */
+const F = {ut:'Toutes', type:'Toutes', cat:'Tous'};
+function construireFiltres(){
+  $('#f-ut').innerHTML = ['Toutes','D1','H4','H1','M15'].map(u=>`<button class="puce" aria-pressed="${u===F.ut}" data-ut="${u}">${u==='Toutes'?'Toutes les UT':u}</button>`).join('');
+  const types = [...new Set(D.figures.map(f=>f.nom))].sort();
+  $('#f-type').innerHTML = ['Toutes'].concat(types).map(t=>`<option value="${esc(t)}">${t==='Toutes'?'Toutes les figures':esc(t)}</option>`).join('');
+  const cats = [...new Set(D.figures.map(f=>f.cat))];
+  $('#f-cat').innerHTML = ['Tous'].concat(cats).map(c=>`<option value="${esc(c)}">${c==='Tous'?'Tous les marchés':esc(CATS[c]||c)}</option>`).join('');
+  $('#f-ut').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{F.ut=b.dataset.ut;construireFiltres();rendreGrille();}));
+  $('#f-type').value = F.type; $('#f-cat').value = F.cat;
+}
+$('#f-type').addEventListener('change',e=>{F.type=e.target.value;rendreGrille();});
+$('#f-cat').addEventListener('change',e=>{F.cat=e.target.value;rendreGrille();});
+const observes = new Map();
+const ro = new ResizeObserver(es=>es.forEach(e=>{const f=observes.get(e.target);if(f)dessiner(e.target,f.fig,f.opt);}));
+function rendreGrille(){
+  const liste = D.figures.filter(f=>(F.ut==='Toutes'||f.ut===F.ut)&&(F.type==='Toutes'||f.nom===F.type)&&(F.cat==='Tous'||f.cat===F.cat)).slice(0,12);
+  const G = $('#grille');
+  observes.forEach((_,c)=>ro.unobserve(c)); observes.clear();
+  if(!liste.length){G.innerHTML=`<div class="vide"><h3>${D.figures.length?'Aucune figure avec ces filtres':'Aucune figure assez propre en ce moment'}</h3><p>${D.figures.length?'Change de filtre pour voir les autres figures.':'Je préfère ne rien montrer qu\'une figure moyenne. '+prochainTxt()}</p></div>`;return;}
+  G.innerHTML = liste.map((f,k)=>`<article class="fig"><div class="haut"><div><h3>${esc(f.marche)} · ${esc(f.ut)}</h3><div class="nom">${esc(f.nom)} ${f.sens>0?'haussier':'baissier'}</div></div><span class="etat">${esc(f.etat)}</span></div><canvas class="cv" data-k="${k}" aria-label="${esc(f.nom)} sur ${esc(f.marche)}"></canvas><div class="bas"><ul>${f.pourquoi.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="note"><small>Qualité</small><b>${Number(f.note)}/100</b></div></div></article>`).join('');
+  G.querySelectorAll('canvas').forEach(c=>{const f=liste[+c.dataset.k];observes.set(c,{fig:f,opt:{figure:true}});ro.observe(c);});
+}
+
+/* ── mode « Je trouve la figure » ── */
+let X = null;
+const cvx = $('#x-cv');
+function melanger(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function demarrerExo(){
+  const ordre = melanger(D.figures.map((_,i)=>i));
+  X = {ordre, k:0, points:0, total:0};
+  if(!ordre.length){$('#x-titre').textContent='';$('#x-prog').textContent='';$('#x-sous').textContent='';$('#x-panneau').innerHTML=`<div class="vide"><h3>Pas de figure à trouver pour l'instant</h3><p>${prochainTxt()}</p></div>`;dessinerVide();return;}
+  question();
+}
+function dessinerVide(){const g=cvx.getContext('2d');g.clearRect(0,0,cvx.width,cvx.height);}
+function figCourante(){return D.figures[X.ordre[X.k]];}
+function question(){
+  const f = figCourante();
+  const pieges = melanger(NOMS.filter(n=>n!==f.nom)).slice(0,3);
+  X.q = {opts: melanger([f.nom].concat(pieges)), choix:null, sens:null, traits:[], outil:false, a:null, revele:false, survol:null};
+  $('#x-titre').textContent = f.marche + ' · ' + f.ut;
+  $('#x-sous').textContent = 'Quelle figure se cache ici ?';
+  $('#x-prog').textContent = 'Figure ' + (X.k+1) + ' sur ' + X.ordre.length;
+  panneau(); redessinerExo();
+}
+function redessinerExo(){
+  const f = figCourante(), q = X.q;
+  const o = q.revele ? {figure:true, couleur:'#f5c33b', traits:q.traits, fond:f.coupe<f.bougies.length-1?f.coupe+1:null} : {jusqua:f.coupe, traits:q.traits, enCours:q.a&&q.survol?[q.a[0],q.a[1],q.survol[0],q.survol[1]]:null};
+  X.geo = dessiner(cvx, f, o);
+}
+new ResizeObserver(()=>{if(X&&X.q)redessinerExo();}).observe(cvx);
+function pos(e){const r=cvx.getBoundingClientRect();return X.geo?X.geo.versDonnee(e.clientX-r.left,e.clientY-r.top):null;}
+cvx.addEventListener('pointerdown',e=>{if(!X||!X.q||!X.q.outil||X.q.revele)return;const p=pos(e);if(!p)return;const q=X.q;if(!q.a){q.a=p;}else{q.traits.push([q.a[0],q.a[1],p[0],p[1]]);q.a=null;q.survol=null;if(q.traits.length>=3)q.outil=false;panneau();}redessinerExo();});
+cvx.addEventListener('pointermove',e=>{if(!X||!X.q||!X.q.a)return;X.q.survol=pos(e);redessinerExo();});
+function panneau(){
+  const f = figCourante(), q = X.q, P = $('#x-panneau');
+  const sensQ = /creux|sommet|tête/i.test(f.nom) ? 'Si elle se valide, le prix devrait partir…' : 'Elle devrait sortir…';
+  let h = `<div class="score"><span>Score de la séance</span><b>${X.points} / ${X.total}</b></div>`;
+  h += `<div class="etape"><h3>1. Quelle figure vois-tu ?</h3><div class="opts">${q.opts.map(n=>{let c='';if(q.revele){c=n===f.nom?' bon':(n===q.choix?' faux':'');}return `<button class="opt${c}" data-opt="${esc(n)}" aria-pressed="${q.choix===n}" ${q.revele?'disabled':''}>${esc(n)}</button>`;}).join('')}</div></div>`;
+  h += `<div class="etape"><h3>2. ${sensQ}</h3><div class="opts">${[[1,'Par le haut'],[-1,'Par le bas']].map(([v,t])=>{let c='';if(q.revele){c=v===f.sens?' bon':(v===q.sens?' faux':'');}return `<button class="opt${c}" data-sens="${v}" aria-pressed="${q.sens===v}" ${q.revele?'disabled':''}>${t}</button>`;}).join('')}</div></div>`;
+  if(!q.revele){
+    h += `<div class="etape"><h3>3. Trace-la (facultatif)</h3><div class="outils"><button class="btn${q.outil?' actif':''}" id="x-tracer" ${q.traits.length>=3?'disabled':''}>${q.outil?(q.a?'Clique le 2e point…':'Clique le 1er point…'):'Tracer une ligne'}</button><button class="btn" id="x-effacer" ${q.traits.length?'':'disabled'}>Effacer</button></div><p class="aide">Jusqu'à 3 lignes, en 2 clics chacune, sur les corps des bougies.</p></div>`;
+    h += `<button class="btn-or" id="x-reveler" ${q.choix&&q.sens?'':'disabled'}>Révéler la figure</button>`;
+  } else {
+    const ok1 = q.choix===f.nom, ok2 = q.sens===f.sens;
+    h += `<div class="verdict"><b>${ok1&&ok2?'Bien vu !':ok1?'Bonne figure, mauvais sens.':'La bonne réponse : '+esc(f.nom).toLowerCase()+'.'}</b><div>${esc(f.nom)} ${f.sens>0?'haussier':'baissier'} · ${esc(f.etat)}</div></div>`;
+    h += `<ul style="margin:0 0 16px;padding-left:18px;color:#cfcfcf;font-size:14.5px">${f.pourquoi.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`;
+    if(f.coupe<f.bougies.length-1) h += `<p class="aide" style="margin:-6px 0 14px">La zone dorée, c'est la suite du graphique après le moment de l'exercice.</p>`;
+    if(q.traits.length) h += `<p class="aide" style="margin:-6px 0 14px">Tes tracés sont en pointillés blancs, les miens en or.</p>`;
+    h += X.k < X.ordre.length-1 ? `<button class="btn-or" id="x-suivant">Figure suivante →</button>` : `<button class="btn-or" id="x-fin">Voir mon score</button>`;
+  }
+  P.innerHTML = h;
+  P.querySelectorAll('[data-opt]').forEach(b=>b.addEventListener('click',()=>{q.choix=b.dataset.opt;panneau();}));
+  P.querySelectorAll('[data-sens]').forEach(b=>b.addEventListener('click',()=>{q.sens=+b.dataset.sens;panneau();}));
+  const t=$('#x-tracer'); if(t) t.addEventListener('click',()=>{q.outil=!q.outil;q.a=null;q.survol=null;panneau();redessinerExo();});
+  const ef=$('#x-effacer'); if(ef) ef.addEventListener('click',()=>{q.traits=[];q.a=null;panneau();redessinerExo();});
+  const rv=$('#x-reveler'); if(rv) rv.addEventListener('click',()=>{q.revele=true;q.outil=false;q.a=null;X.total+=2;X.points+=(q.choix===f.nom?1:0)+(q.sens===f.sens?1:0);$('#x-sous').textContent=f.nom+(f.sens>0?' haussier':' baissier');panneau();redessinerExo();});
+  const sv=$('#x-suivant'); if(sv) sv.addEventListener('click',()=>{X.k++;question();});
+  const fi=$('#x-fin'); if(fi) fi.addEventListener('click',()=>{P.innerHTML=`<div class="score"><span>Séance terminée</span><b>${X.points} / ${X.total}</b></div><div class="verdict"><b>${X.points===X.total?'Sans faute !':X.points>=X.total*0.7?'Très bonne séance.':'Continue, l\'œil se travaille.'}</b><div>Les figures changent à chaque passage du détecteur, reviens dans quelques heures.</div></div><button class="btn-or" id="x-rejouer">Recommencer</button>`;$('#x-rejouer').addEventListener('click',demarrerExo);});
+}
+
+/* ── mise à jour ── */
+function hTxt(iso){const d=new Date(iso);return String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+' à '+d.getHours()+'h'+String(d.getMinutes()).padStart(2,'0');}
+function prochainTxt(){return D.prochain?'Prochain passage du détecteur vers '+new Date(D.prochain).getHours()+'h.':'';}
+function afficherMaj(){
+  const n = D.figures.length;
+  $('#maj').innerHTML = `<span>Dernier passage : <b>${D.maj?hTxt(D.maj):'—'}</b></span><span>${esc(prochainTxt())}</span><span><b>${n}</b> figure${n>1?'s':''} retenue${n>1?'s':''}${D.marches?' sur '+Number(D.marches)+' marchés':''}</span>`;
+}
+function demarrer(data){
+  D = data && Array.isArray(data.figures) ? data : {figures:[]};
+  D.figures.sort((a,b)=>b.note-a.note);
+  afficherMaj(); construireFiltres();
+  let m = null; try{m = localStorage.getItem('tf-detecteur-mode');}catch(_){}
+  aller('choix');
+}
+if(window.DETECTEUR) demarrer(window.DETECTEUR);
+else fetch(SOURCE+'?t='+Date.now()).then(r=>r.json()).then(demarrer).catch(()=>demarrer(null));
+}
+</script>
+</body>
+</html>
