@@ -10,8 +10,8 @@ OUT = os.path.join(os.path.dirname(__file__), 'apercus')
 os.makedirs(OUT, exist_ok=True)
 
 
-def tracer(f, nom):
-    d = detect.charger(f['sym'], f['ut'])
+def tracer(f, nom, d=None):
+    d = d or detect.charger(f['sym'], f['ut'])
     n = d['n']
     a0 = max(0, int(f['x0']) - 45)
     idx = np.arange(a0, n)
@@ -35,7 +35,14 @@ def tracer(f, nom):
         i0, v0, s = f['neck']
         xs = np.array([f['x0'], n - 1])
         ax.plot(xs, v0 + s * (xs - i0), color='purple', lw=1.5)
-        ax.scatter(f['extremes'], [d['bt'][i] if f['sens'] == -1 else d['bb'][i] for i in f['extremes']], color='blue', zorder=5)
+        if 'etiquettes' in f:
+            for e in f['etiquettes']:
+                ax.scatter([e[0]], [e[1]], color='blue', zorder=5)
+                ax.annotate(e[2], (e[0], e[1]), xytext=(0, 10 if e[3] > 0 else -14), textcoords='offset points', ha='center', fontsize=8, color='blue')
+        else:
+            ax.scatter(f['extremes'], [d['bt'][i] if f['sens'] == -1 else d['bb'][i] for i in f['extremes']], color='blue', zorder=5)
+    if 'courbe' in f:
+        ax.plot([p[0] for p in f['courbe']], [p[1] for p in f['courbe']], color='purple', lw=1.5)
     if 'mat' in f:
         A0, Av, B0, Bv = f['mat']
         ax.plot([A0, B0], [Av, Bv], color='orange', lw=2)

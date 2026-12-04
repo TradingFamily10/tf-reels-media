@@ -13,7 +13,11 @@ def qualite(f):
     f['note_fig'] = round(det['bornes'] / 25 * 45 + det['forme'] / 15 * 35 + ctx / 10 * 20)
     pq = []
     t = f['type']
-    if t not in REVERS:
+    if t.startswith('tasse'):
+        pq.append(('fond arrondi en U' if t == 'tasse' else 'sommet arrondi en U inversé') + ', bords au même niveau')
+        pq.append(f"anse qui ne reprend que {round(f['anse'] * 100)} % de la tasse")
+        pq.append(f"tendance {'haussière' if f['sens'] == 1 else 'baissière'} avant la tasse")
+    elif t not in REVERS:
         pq.append(f"{len(f['touches_haut'])} touches en haut, {len(f['touches_bas'])} en bas")
         if t.startswith('biseau'):
             pq.append('resserrement net des deux bornes')

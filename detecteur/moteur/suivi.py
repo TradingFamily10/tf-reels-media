@@ -67,7 +67,17 @@ def geo_depuis_figure(f, d, depuis):
     if 'mat' in f:
         A0, Av, B0, Bv = f['mat']
         g['mat'] = [T(A0), r6(Av), T(B0), r6(Bv)]
-    if 'neck' in f:
+    if 'courbe' in f:
+        g['courbe'] = [[T(i), r6(v)] for i, v in f['courbe']]
+    if 'cou_nom' in f:
+        g['cou_nom'] = f['cou_nom']
+    if 'neck' in f and 'etiquettes' in f:
+        i0, v0, s = f['neck']
+        j = fin if fin > i0 else n - 1
+        g['cou'] = [T(i0), r6(v0), T(j), r6(v0 + s * (j - i0))]
+        g['points'] += [[T(e[0]), r6(e[1]), e[2], int(e[3])] for e in f['etiquettes']]
+        g['cle_v'] = r6(f['cle_v'])
+    elif 'neck' in f:
         i0, v0, s = f['neck']
         j = fin if fin > i0 else n - 1
         g['cou'] = [T(i0), r6(v0), T(j), r6(v0 + s * (j - i0))]
@@ -112,9 +122,10 @@ def mettre_a_jour(g, d):
                 if (sens == 1 and c[i] > N(i)) or (sens == -1 and c[i] < N(i)):
                     bk = i
                 elif (sens == 1 and c[i] < g['cle_v'] - 0.3 * a) or (sens == -1 and c[i] > g['cle_v'] + 0.3 * a):
-                    return None, 'dernier extrême dépassé'
+                    return None, 'anse enfoncée' if g['type'].startswith('tasse') else 'dernier extrême dépassé'
             elif i > bk and ((sens == 1 and c[i] < N(i) - 0.15 * a) or (sens == -1 and c[i] > N(i) + 0.15 * a)):
-                return None, 'retour de l\'autre côté de la ligne de cou'
+                return None, ('retour sous le bord de la tasse' if g['type'] == 'tasse' else 'retour au-dessus du bord de la tasse'
+                              if g['type'] == 'tasse_inv' else 'retour de l\'autre côté de la ligne de cou')
         ref = N
     else:
         return None, 'géométrie inconnue'
@@ -150,7 +161,7 @@ def page_depuis_geo(g, d, t_max=None, coupe_t=None, fin_lignes_t=None):
         bk = None
     e = {
         'id': g['id'], 'marche': g['tk'], 'cat': g['cat'], 'ut': render.UTN[g['ut']], 'type': g['type'],
-        'nom': g['nom'], 'sens': g['sens'], 'etat': render.etat_figure({'statut': g['statut'], 'sens': g['sens']}),
+        'nom': g['nom'], 'sens': g['sens'], 'etat': render.etat_figure({'statut': g['statut'], 'sens': g['sens'], 'type': g['type']}),
         'note': g['note'], 'pourquoi': g['pourquoi'], 'depuis': g['depuis'],
         'bougies': [[int(d['t'][i]), r6(d['o'][i]), r6(d['h'][i]), r6(d['l'][i]), r6(d['c'][i])] for i in range(a0, n_eff)],
         'ema': {k: [r6(d['e' + k][i]) for i in range(a0, n_eff)] for k in ('20', '50', '100', '200')},
@@ -172,6 +183,10 @@ def page_depuis_geo(g, d, t_max=None, coupe_t=None, fin_lignes_t=None):
         for L in g['lignes']:
             f = ligne(d, L)
             e['lignes'].append([rel(deb), r6(f(deb)), rel(fl), r6(f(fl))])
+    if g.get('courbe'):
+        e['courbe'] = [[rel(idx_t(d, t)), v] for t, v in g['courbe'] if a0 <= idx_t(d, t) < n_eff]
+    if g.get('cou_nom'):
+        e['cou_nom'] = g['cou_nom']
     if 'mat' in g:
         e['mat'] = [rel(max(a0, idx_t(d, g['mat'][0]))), g['mat'][1], rel(idx_t(d, g['mat'][2])), g['mat'][3]]
     if 'cou' in g:

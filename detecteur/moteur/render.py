@@ -42,14 +42,19 @@ def statut_txt(f):
 
 
 def etat_figure(f):
+    t = f.get('type', '')
     cote = 'par le haut' if f['sens'] == 1 else 'par le bas'
+    cou = t.startswith(('double', 'triple', 'ete'))
     if f['statut'] == 'mure':
         return 'en formation'
     if f['statut'] == 'formation':
+        if t.startswith('tasse'):
+            return 'en formation, bord de la tasse à casser'
         return 'en formation, ligne de cou à casser'
     if f['statut'] == 'cassure':
         return f'cassure {cote} en cours'
-    return f'cassée {cote}, retest de la borne'
+    quoi = 'du bord de la tasse' if t.startswith('tasse') else ('de la ligne de cou' if cou else 'de la borne')
+    return f'cassée {cote}, retest {quoi}'
 
 
 def tracer(f, chemin, d=None, figure_seule=False, mention=None):

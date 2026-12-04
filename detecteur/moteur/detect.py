@@ -483,6 +483,7 @@ NOMS = {
     'drapeau': 'Drapeau', 'fanion': 'Fanion',
     'double_sommet': 'Double sommet', 'double_creux': 'Double creux', 'triple_sommet': 'Triple sommet',
     'triple_creux': 'Triple creux', 'ete': 'Épaule-tête-épaule', 'ete_inv': 'Épaule-tête-épaule inversée',
+    'tasse': 'Tasse avec anse', 'tasse_inv': 'Tasse avec anse inversée',
 }
 
 
@@ -1222,6 +1223,124 @@ def triple_ou_ete(d, ctx, zz, P):
                               [('divergence', 'divergence RSI (tête)', div)] if a_div else [], p_forme)
 
 
+# ───────────────────────── tasse avec anse ─────────────────────────
+def tasses(d, ctx, zz):
+    out = []
+    for normal in (True, False):
+        best = None
+        for r in tasse(d, ctx, zz, normal):
+            if best is None or r['note'] > best['note']:
+                best = r
+        if best:
+            out.append(best)
+    return out
+
+
+def tasse(d, ctx, zz, normal):
+    """Tasse avec anse (haussière) ou inversée (baissière). Règles écrites une seule fois : sg retourne le graphique.
+    Bords = deux sommets de corps au même niveau ; fond arrondi en U (pas en V, pas de gros rebond au milieu) ;
+    tendance dans le sens de la sortie avant la tasse ; anse = petit repli dans la moitié haute (≤ ~1/3 de la profondeur)."""
+    n = d['n']
+    sg = 1 if normal else -1
+    typ = 'tasse' if normal else 'tasse_inv'
+    A = d['bt'] if normal else -d['bb']      # bords de la tasse, sommet de l'anse
+    B = d['bb'] if normal else -d['bt']      # fond de la tasse, creux de l'anse
+    M = sg * (d['bt'] + d['bb']) / 2
+    C = sg * d['c']
+    cote = 'H' if normal else 'L'
+    piv = [p for p in zz if p[2] == cote]
+    res = []
+    for R in piv[-4:]:
+        iR = R[0]
+        if n - 1 - iR > 60:
+            continue
+        vR = A[iR]
+        for L in piv:
+            iL = L[0]
+            dur = iR - iL
+            if dur < 30 or dur > 300:
+                continue
+            vL = A[iL]
+            a = float(np.nanmedian(d['atr'][iL:iR + 1]))
+            fond_i = iL + int(np.argmin(B[iL:iR + 1]))
+            fond = B[fond_i]
+            prof = min(vL, vR) - fond
+            if prof < 4 * a or A[iL + 1:iR].max() > max(vL, vR) + 0.15 * a:
+                continue
+            ECHECS.clear()
+            if abs(vL - vR) > 0.12 * prof:
+                if echec(f'{typ}: bords pas au même niveau'):
+                    continue
+            pos = (fond_i - iL) / dur
+            if not 0.33 <= pos <= 0.67:
+                if echec(f'{typ}: fond trop décalé, tasse déséquilibrée'):
+                    continue
+            y = (M[iL:iR + 1] - fond) / prof
+            x = np.linspace(-1, 1, dur + 1)
+            c2, c1, c0 = np.polyfit(x, y, 2)
+            fit = c2 * x * x + c1 * x + c0
+            r2 = 1 - float(np.sum((y - fit) ** 2)) / max(float(np.sum((y - y.mean()) ** 2)), 1e-12)
+            xv = -c1 / (2 * c2) if c2 > 0 else 9.0
+            if c2 <= 0 or abs(xv) > 0.5 or r2 < 0.75:
+                if echec(f'{typ}: fond pas arrondi (pas une forme en U)'):
+                    continue
+            if np.mean(y <= 0.33) < 0.33 or np.sum(y <= 0.15) < max(3, 0.06 * dur):
+                if echec(f'{typ}: fond en V, pas en U'):
+                    continue
+            bas_i = np.nonzero(y <= 0.33)[0]
+            kl, kr = bas_i[0], dur - bas_i[-1]
+            if not 0.4 <= kl / max(kr, 1) <= 2.5:
+                if echec(f'{typ}: parois pas symétriques (un côté en chute, l autre en pente douce)'):
+                    continue
+            mil = [p for p in zz if p[2] == cote and iL + 0.15 * dur < p[0] < iR - 0.15 * dur]
+            if any((A[p[0]] - fond) / prof > 0.6 for p in mil):
+                if echec(f'{typ}: gros rebond au milieu, pas une tasse'):
+                    continue
+            w = min(iL, max(60, 2 * dur))
+            if w < 30 or A[iL - w:iL].max() > vL + 0.15 * a or B[iL - w:iL].min() > vL - 0.6 * prof:
+                if echec(f'{typ}: pas de tendance {"haussière" if normal else "baissière"} avant la tasse'):
+                    continue
+            bk = next((i for i in range(iR + 1, n) if C[i] > vR), None)
+            fin_a = bk if bk is not None else n
+            if fin_a - iR - 1 < 3:
+                if echec(f'{typ}: pas d anse'):
+                    continue
+            ia = iR + 1 + int(np.argmin(B[iR + 1:fin_a]))
+            pa = vR - B[ia]
+            if ia - iR < 2:
+                if echec(f'{typ}: anse d une seule bougie'):
+                    continue
+            if pa < max(1.0 * a, 0.1 * prof):
+                if echec(f'{typ}: anse trop petite'):
+                    continue
+            if pa > 0.36 * prof:
+                if echec(f'{typ}: anse trop profonde, plus d un tiers de la tasse'):
+                    continue
+            if fin_a - iR - 1 > 0.5 * dur:
+                if echec(f'{typ}: anse trop longue'):
+                    continue
+            rim = float(sg * vR)
+            neck = Ligne(iL, rim, iL + 1, rim)
+            cle_v = float(sg * B[ia])
+            etiq = [[iL, float(sg * vL), '', sg], [fond_i, float(sg * fond), 'Fond', -sg],
+                    [iR, rim, '', sg], [ia, cle_v, 'Anse', -sg]]
+            courbe = []
+            for k in range(13):
+                t = 1 - k / 12
+                courbe.append([int(round(iL + (fond_i - iL) * k / 12)), float(sg * (fond + (vL - fond) * t * t))])
+            for k in range(1, 13):
+                t = k / 12
+                courbe.append([int(round(fond_i + (iR - fond_i) * k / 12)), float(sg * (fond + (vR - fond) * t * t))])
+            p_forme = (5 if r2 >= 0.88 else 3) + (5 if abs(vL - vR) <= 0.05 * prof else 3) + \
+                      (5 if pa <= 0.3 * prof and fin_a - iR - 1 <= dur / 3 else 3)
+            extra = {'etiquettes': etiq, 'courbe': courbe, 'cou_nom': 'Bord de la tasse', 'cle_v': cle_v,
+                     'anse': float(pa / prof), 'rond': float(r2), 'extremes': [iL, iR], 'creux': [fond_i]}
+            r = finir_retournement(d, ctx, zz, typ, sg, neck, iL, ia, float(prof), ia, cle_v, extra, a, [], p_forme)
+            if r:
+                res.append(r)
+    return res
+
+
 # ───────────────────────── scan ─────────────────────────
 def scanner(sym, ut):
     d = charger(sym, ut)
@@ -1233,7 +1352,7 @@ def scanner(sym, ut):
         return [], None
     ctx = Contexte(sym, ut)
     zz = zigzag(d, k=3, seuil=1.0)
-    figs = deux_bornes(d, ctx, zz) + drapeaux(d, ctx, zz) + retournements(d, ctx, zz)
+    figs = deux_bornes(d, ctx, zz) + drapeaux(d, ctx, zz) + retournements(d, ctx, zz) + tasses(d, ctx, zz)
     for f in figs:
         f.update(sym=sym, tk=d['tk'], nom=d['nom'], ut=ut, cat=d['cat'])
     return figs, d
