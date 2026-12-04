@@ -84,6 +84,9 @@ select{background:#141414;color:var(--ink);border:1px solid #2a2a2a;border-radiu
 .fig h3{font-size:21px;font-weight:700}
 .fig .nom{color:var(--or);font-weight:600;margin-top:4px}
 .etat{font-size:13px;color:#d0d0d0;border:1px solid #333;border-radius:999px;padding:4px 10px;max-width:100%}
+.tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+.neuf{font-size:13px;font-weight:600;color:#111;background:var(--or);border-radius:999px;padding:4px 10px;white-space:nowrap}
+.age{font-size:13px;color:#a8a8a8;border:1px dashed #3a3a3a;border-radius:999px;padding:4px 10px;white-space:nowrap}
 .cv{display:block;width:100%;height:clamp(240px,34vw,330px);touch-action:none}
 .fig .bas{padding:10px 18px 16px;display:flex;justify-content:space-between;gap:16px;align-items:flex-end}
 .fig ul{margin:0;padding-left:18px;color:#cfcfcf;font-size:14.5px}
@@ -153,6 +156,8 @@ window.DETECTEUR = /*DONNEES*/null;
 {
 const LOGO = '/*LOGO*/';
 const SOURCE = 'https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/main/detecteur/detecteur.json';
+const ARCHIVE = 'https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/main/detecteur/archive/';
+const VERSION = Math.floor(Date.now()/300000);
 const NOMS = ['Triangle symétrique','Triangle ascendant','Triangle descendant','Biseau descendant','Biseau ascendant','Rectangle','Drapeau','Fanion','Double sommet','Double creux','Triple sommet','Triple creux','Épaule-tête-épaule','Épaule-tête-épaule inversée'];
 const CATS = {crypto:'Crypto',fx:'Forex',indices:'Indices',matieres:'Matières premières',actions:'Actions'};
 const $ = s => document.querySelector(s);
@@ -241,22 +246,42 @@ function rendreGrille(){
   const G = $('#grille');
   observes.forEach((_,c)=>ro.unobserve(c)); observes.clear();
   if(!liste.length){G.innerHTML=`<div class="vide"><h3>${D.figures.length?'Aucune figure avec ces filtres':'Aucune figure assez propre en ce moment'}</h3><p>${D.figures.length?'Change de filtre pour voir les autres figures.':'Je préfère ne rien montrer qu\'une figure moyenne. '+prochainTxt()}</p></div>`;return;}
-  G.innerHTML = liste.map((f,k)=>`<article class="fig"><div class="haut"><div><h3>${esc(f.marche)} · ${esc(f.ut)}</h3><div class="nom">${esc(f.nom)} ${f.sens>0?'haussier':'baissier'}</div></div><span class="etat">${esc(f.etat)}</span></div><canvas class="cv" data-k="${k}" aria-label="${esc(f.nom)} sur ${esc(f.marche)}"></canvas><div class="bas"><ul>${f.pourquoi.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="note"><small>Qualité</small><b>${Number(f.note)}/100</b></div></div></article>`).join('');
+  G.innerHTML = liste.map((f,k)=>`<article class="fig"><div class="haut"><div><h3>${esc(f.marche)} · ${esc(f.ut)}</h3><div class="nom">${esc(f.nom)} ${f.sens>0?'haussier':'baissier'}</div></div><div class="tags">${badge(f)}<span class="etat">${esc(f.etat)}</span></div></div><canvas class="cv" data-k="${k}" aria-label="${esc(f.nom)} sur ${esc(f.marche)}"></canvas><div class="bas"><ul>${f.pourquoi.map(p=>`<li>${esc(p)}</li>`).join('')}</ul><div class="note"><small>Qualité</small><b>${Number(f.note)}/100</b></div></div></article>`).join('');
   G.querySelectorAll('canvas').forEach(c=>{const f=liste[+c.dataset.k];observes.set(c,{fig:f,opt:{figure:true}});ro.observe(c);});
+}
+
+function badge(f){
+  if(!f.depuis) return '';
+  const h = (Date.now()-new Date(f.depuis).getTime())/3600000;
+  if(h < 4.5) return '<span class="neuf">Nouvelle</span>';
+  return '<span class="age">En ligne depuis '+(h<48?Math.round(h)+' h':Math.round(h/24)+' j')+'</span>';
 }
 
 /* ── mode « Je trouve la figure » ── */
 let X = null;
 const cvx = $('#x-cv');
 function melanger(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
-function demarrerExo(){
-  const ordre = melanger(D.figures.map((_,i)=>i));
-  X = {ordre, k:0, points:0, total:0};
+async function chargerArchive(){
+  if(window.DETECTEUR_ARCHIVE) return melanger(window.DETECTEUR_ARCHIVE.slice()).slice(0,10);
+  try{
+    const idx = await fetch(ARCHIVE+'index.json?v='+VERSION).then(r=>{if(!r.ok)throw 0;return r.json();});
+    const choix = melanger(idx.slice()).slice(0,10);
+    const fiches = await Promise.all(choix.map(h=>fetch(ARCHIVE+encodeURIComponent(h.id)+'.json?v='+VERSION).then(r=>r.json()).then(x=>Object.assign(x.figure,{publie:h.publie})).catch(()=>null)));
+    return fiches.filter(Boolean);
+  }catch(_){return null;}
+}
+async function demarrerExo(){
+  $('#x-titre').textContent=''; $('#x-prog').textContent=''; $('#x-sous').textContent='Chargement des graphiques…';
+  $('#x-panneau').innerHTML='<p class="aide">Je prépare ta séance avec des figures repérées par le détecteur…</p>'; X=null; dessinerVide();
+  let liste = await chargerArchive();
+  if(!liste || !liste.length) liste = melanger(D.figures.slice());
+  X = {liste, ordre:liste.map((_,i)=>i), k:0, points:0, total:0};
+  const ordre = X.ordre;
   if(!ordre.length){$('#x-titre').textContent='';$('#x-prog').textContent='';$('#x-sous').textContent='';$('#x-panneau').innerHTML=`<div class="vide"><h3>Pas de figure à trouver pour l'instant</h3><p>${prochainTxt()}</p></div>`;dessinerVide();return;}
   question();
 }
 function dessinerVide(){const g=cvx.getContext('2d');g.clearRect(0,0,cvx.width,cvx.height);}
-function figCourante(){return D.figures[X.ordre[X.k]];}
+function figCourante(){return X.liste[X.k];}
 function question(){
   const f = figCourante();
   const pieges = melanger(NOMS.filter(n=>n!==f.nom)).slice(0,3);
@@ -288,7 +313,7 @@ function panneau(){
     const ok1 = q.choix===f.nom, ok2 = q.sens===f.sens;
     h += `<div class="verdict"><b>${ok1&&ok2?'Bien vu !':ok1?'Bonne figure, mauvais sens.':'La bonne réponse : '+esc(f.nom).toLowerCase()+'.'}</b><div>${esc(f.nom)} ${f.sens>0?'haussier':'baissier'} · ${esc(f.etat)}</div></div>`;
     h += `<ul style="margin:0 0 16px;padding-left:18px;color:#cfcfcf;font-size:14.5px">${f.pourquoi.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`;
-    if(f.coupe<f.bougies.length-1) h += `<p class="aide" style="margin:-6px 0 14px">La zone dorée, c'est la suite du graphique après le moment de l'exercice.</p>`;
+    if(f.coupe<f.bougies.length-1) h += `<p class="aide" style="margin:-6px 0 14px">La zone dorée, c'est ce que le prix a fait ensuite, après le moment de l'exercice.</p>`;
     if(q.traits.length) h += `<p class="aide" style="margin:-6px 0 14px">Tes tracés sont en pointillés blancs, les miens en or.</p>`;
     h += X.k < X.ordre.length-1 ? `<button class="btn-or" id="x-suivant">Figure suivante →</button>` : `<button class="btn-or" id="x-fin">Voir mon score</button>`;
   }
@@ -297,14 +322,14 @@ function panneau(){
   P.querySelectorAll('[data-sens]').forEach(b=>b.addEventListener('click',()=>{q.sens=+b.dataset.sens;panneau();}));
   const t=$('#x-tracer'); if(t) t.addEventListener('click',()=>{q.outil=!q.outil;q.a=null;q.survol=null;panneau();redessinerExo();});
   const ef=$('#x-effacer'); if(ef) ef.addEventListener('click',()=>{q.traits=[];q.a=null;panneau();redessinerExo();});
-  const rv=$('#x-reveler'); if(rv) rv.addEventListener('click',()=>{q.revele=true;q.outil=false;q.a=null;X.total+=2;X.points+=(q.choix===f.nom?1:0)+(q.sens===f.sens?1:0);$('#x-sous').textContent=f.nom+(f.sens>0?' haussier':' baissier');panneau();redessinerExo();});
+  const rv=$('#x-reveler'); if(rv) rv.addEventListener('click',()=>{q.revele=true;q.outil=false;q.a=null;X.total+=2;X.points+=(q.choix===f.nom?1:0)+(q.sens===f.sens?1:0);$('#x-sous').textContent=f.nom+(f.sens>0?' haussier':' baissier')+((f.publie||f.depuis)?' · repérée le '+hTxt(f.publie||f.depuis):'');panneau();redessinerExo();});
   const sv=$('#x-suivant'); if(sv) sv.addEventListener('click',()=>{X.k++;question();});
-  const fi=$('#x-fin'); if(fi) fi.addEventListener('click',()=>{P.innerHTML=`<div class="score"><span>Séance terminée</span><b>${X.points} / ${X.total}</b></div><div class="verdict"><b>${X.points===X.total?'Sans faute !':X.points>=X.total*0.7?'Très bonne séance.':'Continue, l\'œil se travaille.'}</b><div>Les figures changent à chaque passage du détecteur, reviens dans quelques heures.</div></div><button class="btn-or" id="x-rejouer">Recommencer</button>`;$('#x-rejouer').addEventListener('click',demarrerExo);});
+  const fi=$('#x-fin'); if(fi) fi.addEventListener('click',()=>{P.innerHTML=`<div class="score"><span>Séance terminée</span><b>${X.points} / ${X.total}</b></div><div class="verdict"><b>${X.points===X.total?'Sans faute !':X.points>=X.total*0.7?'Très bonne séance.':'Continue, l\'œil se travaille.'}</b><div>Chaque séance pioche 10 figures au hasard parmi toutes celles repérées par le détecteur.</div></div><button class="btn-or" id="x-rejouer">Recommencer</button>`;$('#x-rejouer').addEventListener('click',demarrerExo);});
 }
 
 /* ── mise à jour ── */
 function hTxt(iso){const d=new Date(iso);return String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0')+' à '+d.getHours()+'h'+String(d.getMinutes()).padStart(2,'0');}
-function prochainTxt(){return D.prochain?'Prochain passage du détecteur vers '+new Date(D.prochain).getHours()+'h.':'';}
+function prochainTxt(){if(!D.prochain)return '';const d=new Date(D.prochain);return 'Prochain passage du détecteur vers '+d.getHours()+'h'+String(d.getMinutes()).padStart(2,'0')+'.';}
 function afficherMaj(){
   const n = D.figures.length;
   $('#maj').innerHTML = `<span>Dernier passage : <b>${D.maj?hTxt(D.maj):'—'}</b></span><span>${esc(prochainTxt())}</span><span><b>${n}</b> figure${n>1?'s':''} retenue${n>1?'s':''}${D.marches?' sur '+Number(D.marches)+' marchés':''}</span>`;

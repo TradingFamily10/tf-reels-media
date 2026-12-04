@@ -92,24 +92,101 @@ def scan():
             for k, im in enumerate(part):
                 s.paste(im, ((k % 2) * w, (k // 2) * h))
             s.save(os.path.join('apercus', f'planche_{g // 4}.png'))
+    import suivi
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    chemin = os.path.join(DOSSIER, 'detecteur.json')
+    en_ligne = [e['geo'] for e in json.load(open(chemin)).get('figures', []) if e.get('geo')] if os.path.exists(chemin) else []
+    index = suivi.charger_index(os.path.join(DOSSIER, 'archive'))
     print(f"{len(res)} candidates :")
     for i, f in enumerate(res):
-        print(f"  #{i}  {f['tk']} {f['ut']}  {f['nom_fig']} {'haussier' if f['sens'] == 1 else 'baissier'}  ({f['statut']}, note {f['note_fig']})")
+        d = detect.charger(f['sym'], f['ut'])
+        g = suivi.geo_depuis_figure(f, d, datetime.now(ZoneInfo('Europe/Paris')).isoformat())
+        etiquette = ' — DÉJÀ EN LIGNE (suivie automatiquement)' if suivi.meme_figure(g, en_ligne) else \
+            (' — déjà vue puis retirée (ne sera pas republiée)' if suivi.deja_archivee(g, index) else '')
+        print(f"  #{i}  {f['tk']} {f['ut']}  {f['nom_fig']} {'haussier' if f['sens'] == 1 else 'baissier'}  ({f['statut']}, note {f['note_fig']}){etiquette}")
     print('planches :', sorted(os.listdir('apercus')) if chemins else 'aucune')
 
 
+def prochain_passage(maintenant):
+    """Heure du prochain passage de la tâche planifiée (toutes les 4 h, à h:33 : 0h33, 4h33, 8h33…)."""
+    from datetime import timedelta
+    t = maintenant.replace(minute=33, second=0, microsecond=0)
+    t = t.replace(hour=(maintenant.hour // 4) * 4)
+    while t <= maintenant + timedelta(minutes=5):
+        t += timedelta(hours=4)
+    return t
+
+
 def publier(garder):
+    """Suivi des figures déjà en ligne + ajout des nouvelles gardées à l'œil + archive pour l'exercice."""
+    import suivi
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
+    detect.MODE_FIGURE = True
+    detect.ASSOUPLI = True
+    maintenant = datetime.now(ZoneInfo('Europe/Paris')).replace(second=0, microsecond=0)
+    iso = maintenant.isoformat()
     res = json.load(open('candidats.json'))
     idx = [] if garder in ('aucune', '', 'none') else [int(x) for x in garder.split(',')]
-    figs = [res[i] for i in idx]
-    figs.sort(key=lambda f: -f['note_fig'])
-    figs = figs[:MAX_FIGURES]
-    data = export.ecrire(figs, os.path.join(DOSSIER, 'detecteur.json'), len(univers.liquides()), HEURES)
+    chemin = os.path.join(DOSSIER, 'detecteur.json')
+    avant = json.load(open(chemin)) if os.path.exists(chemin) else {'figures': []}
+    arch_dir = os.path.join(DOSSIER, 'archive')
+    index = suivi.charger_index(arch_dir)
+    cache = {}
+
+    def charger(sym, ut):
+        if (sym, ut) not in cache:
+            cache[(sym, ut)] = detect.charger(sym, ut)
+        return cache[(sym, ut)]
+
+    # 1) figures déjà en ligne : on les garde tant qu'elles sont valides
+    gardees = []
+    for e in avant.get('figures', []):
+        g = e.get('geo')
+        if not g:
+            continue
+        d = charger(g['sym'], g['ut'])
+        if d is None:
+            print(f"  retirée : {g['tk']} {g['ut']} {g['nom']} (données absentes)")
+            continue
+        g2, raison = suivi.mettre_a_jour(g, d)
+        print(f"  {'gardée ' if g2 else 'retirée'} : {g['tk']} {g['ut']} {g['nom']} ({raison})")
+        if g2:
+            gardees.append(g2)
+    # 2) nouvelles figures retenues à l'œil
+    nouvelles = []
+    for i in idx:
+        f = res[i]
+        d = charger(f['sym'], f['ut'])
+        g = suivi.geo_depuis_figure(f, d, iso)
+        if suivi.meme_figure(g, gardees):
+            print(f"  #{i} déjà en ligne : {g['tk']} {g['ut']} {g['nom']}")
+            continue
+        if suivi.deja_archivee(g, index):
+            print(f"  #{i} déjà vue puis retirée, pas republiée : {g['tk']} {g['ut']} {g['nom']}")
+            continue
+        nouvelles.append(g)
+        suivi.archiver(g, d, arch_dir, index)
+        print(f"  #{i} nouvelle : {g['tk']} {g['ut']} {g['nom']} (archivée)")
+    tous = sorted(gardees + nouvelles, key=lambda g: -g['note'])[:MAX_FIGURES]
+    figures = []
+    for g in tous:
+        e = suivi.page_depuis_geo(g, charger(g['sym'], g['ut']))
+        e['geo'] = g
+        figures.append(e)
+    data = {'maj': iso, 'prochain': prochain_passage(maintenant).isoformat(),
+            'marches': len(univers.liquides()), 'figures': figures}
+    json.dump(data, open(chemin, 'w'), ensure_ascii=False, separators=(',', ':'))
+    # 3) archive : suite réelle des figures récentes, 300 maximum
+    nb = suivi.completer(arch_dir, index, charger)
+    index = suivi.elaguer(arch_dir, index)
     modele = open(os.path.join(ICI, 'page', 'detecteur_modele.html'), encoding='utf-8').read()
     logo = 'data:image/webp;base64,' + base64.b64encode(open(os.path.join(ICI, 'logo160.webp'), 'rb').read()).decode()
     page = modele.replace('/*DONNEES*/null', 'null').replace('/*LOGO*/', logo)
     open(os.path.join(DOSSIER, 'index.html'), 'w', encoding='utf-8').write(page)
-    print(f"publié : {len(data['figures'])} figure(s) — {', '.join(f['marche'] + ' ' + f['ut'] for f in data['figures']) or 'aucune'}")
+    print(f"publié : {len(figures)} figure(s) en ligne ({len(nouvelles)} nouvelle(s), {len(gardees)} gardée(s)) — "
+          f"{', '.join(e['marche'] + ' ' + e['ut'] for e in figures) or 'aucune'} ; archive : {len(index)} figure(s), {nb} suite(s) mise(s) à jour")
 
 
 if __name__ == '__main__':
