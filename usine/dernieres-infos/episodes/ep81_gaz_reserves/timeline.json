@@ -1,0 +1,3462 @@
+{
+ "fps": 30,
+ "duration": 83.474,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.318,
+   "w0": 0,
+   "w1": 14,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 4.378,
+   "end": 7.152,
+   "w0": 15,
+   "w1": 27,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 7.212,
+   "end": 11.754,
+   "w0": 28,
+   "w1": 43,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 11.814,
+   "end": 16.407,
+   "w0": 44,
+   "w1": 55,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 16.467,
+   "end": 18.488,
+   "w0": 56,
+   "w1": 62,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 18.548,
+   "end": 22.064,
+   "w0": 63,
+   "w1": 75,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 22.124,
+   "end": 26.104,
+   "w0": 76,
+   "w1": 87,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 26.164,
+   "end": 31.943,
+   "w0": 88,
+   "w1": 105,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 32.003,
+   "end": 36.169,
+   "w0": 106,
+   "w1": 115,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 36.229,
+   "end": 39.316,
+   "w0": 116,
+   "w1": 127,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 39.376,
+   "end": 45.533,
+   "w0": 128,
+   "w1": 145,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 45.593,
+   "end": 49.54,
+   "w0": 146,
+   "w1": 158,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 49.6,
+   "end": 53.977,
+   "w0": 159,
+   "w1": 171,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 54.037,
+   "end": 58.324,
+   "w0": 172,
+   "w1": 183,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 58.384,
+   "end": 62.156,
+   "w0": 184,
+   "w1": 195,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 62.216,
+   "end": 65.847,
+   "w0": 196,
+   "w1": 205,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_15.wav"
+  },
+  {
+   "i": 16,
+   "start": 65.907,
+   "end": 81.564,
+   "w0": 206,
+   "w1": 253,
+   "voice": "episodes/ep81_gaz_reserves/voice/beat_16.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "La",
+   "start": 0.0,
+   "end": 0.16,
+   "beat": 0
+  },
+  {
+   "w": "France",
+   "start": 0.16,
+   "end": 0.54,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.54,
+   "end": 0.86,
+   "beat": 0
+  },
+  {
+   "w": "vidé",
+   "start": 0.86,
+   "end": 1.06,
+   "beat": 0
+  },
+  {
+   "w": "un",
+   "start": 1.06,
+   "end": 1.44,
+   "beat": 0
+  },
+  {
+   "w": "cinquième",
+   "start": 1.44,
+   "end": 2.02,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 2.02,
+   "end": 2.26,
+   "beat": 0
+  },
+  {
+   "w": "ses",
+   "start": 2.26,
+   "end": 2.4,
+   "beat": 0
+  },
+  {
+   "w": "réserves",
+   "start": 2.4,
+   "end": 2.7,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 2.7,
+   "end": 2.82,
+   "beat": 0
+  },
+  {
+   "w": "gaz",
+   "start": 2.82,
+   "end": 3.1,
+   "beat": 0
+  },
+  {
+   "w": "en",
+   "start": 3.1,
+   "end": 3.5,
+   "beat": 0
+  },
+  {
+   "w": "un",
+   "start": 3.5,
+   "end": 3.78,
+   "beat": 0
+  },
+  {
+   "w": "seul",
+   "start": 3.78,
+   "end": 3.98,
+   "beat": 0
+  },
+  {
+   "w": "mois.",
+   "start": 3.98,
+   "end": 4.2,
+   "beat": 0
+  },
+  {
+   "w": "Et",
+   "start": 4.378,
+   "end": 4.498,
+   "beat": 1
+  },
+  {
+   "w": "ce",
+   "start": 4.498,
+   "end": 4.598,
+   "beat": 1
+  },
+  {
+   "w": "n'est",
+   "start": 4.618,
+   "end": 4.678,
+   "beat": 1
+  },
+  {
+   "w": "pas",
+   "start": 4.678,
+   "end": 4.798,
+   "beat": 1
+  },
+  {
+   "w": "le",
+   "start": 4.798,
+   "end": 4.878,
+   "beat": 1
+  },
+  {
+   "w": "pire :",
+   "start": 4.878,
+   "end": 5.218,
+   "beat": 1
+  },
+  {
+   "w": "un",
+   "start": 5.378,
+   "end": 5.498,
+   "beat": 1
+  },
+  {
+   "w": "rythme",
+   "start": 5.498,
+   "end": 5.918,
+   "beat": 1
+  },
+  {
+   "w": "jamais",
+   "start": 5.918,
+   "end": 6.238,
+   "beat": 1
+  },
+  {
+   "w": "vu",
+   "start": 6.238,
+   "end": 6.518,
+   "beat": 1
+  },
+  {
+   "w": "à",
+   "start": 6.518,
+   "end": 6.618,
+   "beat": 1
+  },
+  {
+   "w": "cette",
+   "start": 6.618,
+   "end": 6.758,
+   "beat": 1
+  },
+  {
+   "w": "saison.",
+   "start": 6.758,
+   "end": 7.078,
+   "beat": 1
+  },
+  {
+   "w": "Près",
+   "start": 7.212,
+   "end": 7.412,
+   "beat": 2
+  },
+  {
+   "w": "de",
+   "start": 7.412,
+   "end": 7.592,
+   "beat": 2
+  },
+  {
+   "w": "27",
+   "start": 7.592,
+   "end": 8.012,
+   "beat": 2
+  },
+  {
+   "w": "térawattheures",
+   "start": 8.012,
+   "end": 8.712,
+   "beat": 2
+  },
+  {
+   "w": "soutirés",
+   "start": 8.712,
+   "end": 9.152,
+   "beat": 2
+  },
+  {
+   "w": "en",
+   "start": 9.152,
+   "end": 9.232,
+   "beat": 2
+  },
+  {
+   "w": "novembre :",
+   "start": 9.232,
+   "end": 9.692,
+   "beat": 2
+  },
+  {
+   "w": "presque",
+   "start": 9.792,
+   "end": 10.012,
+   "beat": 2
+  },
+  {
+   "w": "deux",
+   "start": 10.012,
+   "end": 10.432,
+   "beat": 2
+  },
+  {
+   "w": "fois",
+   "start": 10.432,
+   "end": 10.632,
+   "beat": 2
+  },
+  {
+   "w": "plus",
+   "start": 10.632,
+   "end": 10.892,
+   "beat": 2
+  },
+  {
+   "w": "qu'il",
+   "start": 10.892,
+   "end": 11.092,
+   "beat": 2
+  },
+  {
+   "w": "y",
+   "start": 11.172,
+   "end": 11.252,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 11.252,
+   "end": 11.352,
+   "beat": 2
+  },
+  {
+   "w": "un",
+   "start": 11.352,
+   "end": 11.512,
+   "beat": 2
+  },
+  {
+   "w": "an.",
+   "start": 11.512,
+   "end": 11.672,
+   "beat": 2
+  },
+  {
+   "w": "Les",
+   "start": 11.814,
+   "end": 12.014,
+   "beat": 3
+  },
+  {
+   "w": "stocks",
+   "start": 12.014,
+   "end": 12.234,
+   "beat": 3
+  },
+  {
+   "w": "français",
+   "start": 12.234,
+   "end": 12.514,
+   "beat": 3
+  },
+  {
+   "w": "sont",
+   "start": 12.514,
+   "end": 12.754,
+   "beat": 3
+  },
+  {
+   "w": "tombés",
+   "start": 12.754,
+   "end": 13.094,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 13.094,
+   "end": 13.194,
+   "beat": 3
+  },
+  {
+   "w": "86 %",
+   "start": 13.194,
+   "end": 13.894,
+   "beat": 3
+  },
+  {
+   "w": "à",
+   "start": 13.894,
+   "end": 14.254,
+   "beat": 3
+  },
+  {
+   "w": "65 %",
+   "start": 14.254,
+   "end": 14.774,
+   "beat": 3
+  },
+  {
+   "w": "en",
+   "start": 15.174,
+   "end": 15.494,
+   "beat": 3
+  },
+  {
+   "w": "quatre",
+   "start": 15.494,
+   "end": 15.774,
+   "beat": 3
+  },
+  {
+   "w": "semaines.",
+   "start": 15.774,
+   "end": 16.154,
+   "beat": 3
+  },
+  {
+   "w": "Alors,",
+   "start": 16.467,
+   "end": 16.707,
+   "beat": 4
+  },
+  {
+   "w": "va-t-on",
+   "start": 16.707,
+   "end": 17.307,
+   "beat": 4
+  },
+  {
+   "w": "manquer",
+   "start": 17.307,
+   "end": 17.587,
+   "beat": 4
+  },
+  {
+   "w": "de",
+   "start": 17.587,
+   "end": 17.687,
+   "beat": 4
+  },
+  {
+   "w": "gaz",
+   "start": 17.687,
+   "end": 17.847,
+   "beat": 4
+  },
+  {
+   "w": "cet",
+   "start": 17.847,
+   "end": 18.047,
+   "beat": 4
+  },
+  {
+   "w": "hiver ?",
+   "start": 18.047,
+   "end": 18.327,
+   "beat": 4
+  },
+  {
+   "w": "Cette",
+   "start": 18.548,
+   "end": 18.868,
+   "beat": 5
+  },
+  {
+   "w": "alerte,",
+   "start": 18.868,
+   "end": 19.368,
+   "beat": 5
+  },
+  {
+   "w": "je",
+   "start": 19.468,
+   "end": 19.548,
+   "beat": 5
+  },
+  {
+   "w": "la",
+   "start": 19.548,
+   "end": 19.668,
+   "beat": 5
+  },
+  {
+   "w": "suis",
+   "start": 19.668,
+   "end": 19.868,
+   "beat": 5
+  },
+  {
+   "w": "de",
+   "start": 19.868,
+   "end": 20.008,
+   "beat": 5
+  },
+  {
+   "w": "près",
+   "start": 20.008,
+   "end": 20.248,
+   "beat": 5
+  },
+  {
+   "w": "sur",
+   "start": 20.248,
+   "end": 20.408,
+   "beat": 5
+  },
+  {
+   "w": "mon",
+   "start": 20.408,
+   "end": 20.528,
+   "beat": 5
+  },
+  {
+   "w": "Telegram.",
+   "start": 20.528,
+   "end": 21.268,
+   "beat": 5
+  },
+  {
+   "w": "Lien",
+   "start": 21.288,
+   "end": 21.508,
+   "beat": 5
+  },
+  {
+   "w": "en",
+   "start": 21.508,
+   "end": 21.788,
+   "beat": 5
+  },
+  {
+   "w": "bio.",
+   "start": 21.788,
+   "end": 21.928,
+   "beat": 5
+  },
+  {
+   "w": "Première",
+   "start": 22.124,
+   "end": 22.504,
+   "beat": 6
+  },
+  {
+   "w": "raison :",
+   "start": 22.504,
+   "end": 22.804,
+   "beat": 6
+  },
+  {
+   "w": "l'Europe",
+   "start": 23.164,
+   "end": 23.344,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 23.344,
+   "end": 23.484,
+   "beat": 6
+  },
+  {
+   "w": "démarré",
+   "start": 23.484,
+   "end": 23.864,
+   "beat": 6
+  },
+  {
+   "w": "l'hiver",
+   "start": 23.924,
+   "end": 24.104,
+   "beat": 6
+  },
+  {
+   "w": "avec",
+   "start": 24.104,
+   "end": 24.444,
+   "beat": 6
+  },
+  {
+   "w": "des",
+   "start": 24.444,
+   "end": 24.684,
+   "beat": 6
+  },
+  {
+   "w": "stocks",
+   "start": 24.684,
+   "end": 25.024,
+   "beat": 6
+  },
+  {
+   "w": "déjà",
+   "start": 25.024,
+   "end": 25.424,
+   "beat": 6
+  },
+  {
+   "w": "très",
+   "start": 25.424,
+   "end": 25.824,
+   "beat": 6
+  },
+  {
+   "w": "bas.",
+   "start": 25.824,
+   "end": 26.024,
+   "beat": 6
+  },
+  {
+   "w": "Deuxième",
+   "start": 26.164,
+   "end": 26.644,
+   "beat": 7
+  },
+  {
+   "w": "raison :",
+   "start": 26.644,
+   "end": 26.944,
+   "beat": 7
+  },
+  {
+   "w": "la",
+   "start": 27.264,
+   "end": 27.364,
+   "beat": 7
+  },
+  {
+   "w": "guerre",
+   "start": 27.364,
+   "end": 27.564,
+   "beat": 7
+  },
+  {
+   "w": "avec",
+   "start": 27.564,
+   "end": 27.764,
+   "beat": 7
+  },
+  {
+   "w": "l'Iran.",
+   "start": 27.944,
+   "end": 28.144,
+   "beat": 7
+  },
+  {
+   "w": "Le",
+   "start": 28.304,
+   "end": 28.444,
+   "beat": 7
+  },
+  {
+   "w": "gaz",
+   "start": 28.444,
+   "end": 28.644,
+   "beat": 7
+  },
+  {
+   "w": "liquéfié",
+   "start": 28.644,
+   "end": 29.244,
+   "beat": 7
+  },
+  {
+   "w": "d'Ormuz",
+   "start": 29.364,
+   "end": 29.744,
+   "beat": 7
+  },
+  {
+   "w": "se",
+   "start": 29.744,
+   "end": 30.064,
+   "beat": 7
+  },
+  {
+   "w": "fait",
+   "start": 30.064,
+   "end": 30.224,
+   "beat": 7
+  },
+  {
+   "w": "rare,",
+   "start": 30.224,
+   "end": 30.484,
+   "beat": 7
+  },
+  {
+   "w": "tout",
+   "start": 30.684,
+   "end": 30.804,
+   "beat": 7
+  },
+  {
+   "w": "le",
+   "start": 30.804,
+   "end": 30.884,
+   "beat": 7
+  },
+  {
+   "w": "monde",
+   "start": 30.884,
+   "end": 31.104,
+   "beat": 7
+  },
+  {
+   "w": "se",
+   "start": 31.104,
+   "end": 31.364,
+   "beat": 7
+  },
+  {
+   "w": "l'arrache.",
+   "start": 31.464,
+   "end": 31.784,
+   "beat": 7
+  },
+  {
+   "w": "L'Allemagne",
+   "start": 32.163,
+   "end": 32.543,
+   "beat": 8
+  },
+  {
+   "w": "n'est",
+   "start": 32.723,
+   "end": 32.803,
+   "beat": 8
+  },
+  {
+   "w": "plus",
+   "start": 32.803,
+   "end": 32.923,
+   "beat": 8
+  },
+  {
+   "w": "qu'à",
+   "start": 32.923,
+   "end": 33.023,
+   "beat": 8
+  },
+  {
+   "w": "51 %,",
+   "start": 33.103,
+   "end": 33.543,
+   "beat": 8
+  },
+  {
+   "w": "son",
+   "start": 33.983,
+   "end": 34.423,
+   "beat": 8
+  },
+  {
+   "w": "plus",
+   "start": 34.423,
+   "end": 34.743,
+   "beat": 8
+  },
+  {
+   "w": "bas",
+   "start": 34.743,
+   "end": 34.943,
+   "beat": 8
+  },
+  {
+   "w": "depuis",
+   "start": 34.943,
+   "end": 35.263,
+   "beat": 8
+  },
+  {
+   "w": "2011.",
+   "start": 35.263,
+   "end": 35.803,
+   "beat": 8
+  },
+  {
+   "w": "À",
+   "start": 36.229,
+   "end": 36.349,
+   "beat": 9
+  },
+  {
+   "w": "ce",
+   "start": 36.349,
+   "end": 36.509,
+   "beat": 9
+  },
+  {
+   "w": "rythme,",
+   "start": 36.509,
+   "end": 36.869,
+   "beat": 9
+  },
+  {
+   "w": "les",
+   "start": 37.049,
+   "end": 37.129,
+   "beat": 9
+  },
+  {
+   "w": "réserves",
+   "start": 37.129,
+   "end": 37.529,
+   "beat": 9
+  },
+  {
+   "w": "seraient",
+   "start": 37.529,
+   "end": 37.929,
+   "beat": 9
+  },
+  {
+   "w": "vides",
+   "start": 37.929,
+   "end": 38.149,
+   "beat": 9
+  },
+  {
+   "w": "avant",
+   "start": 38.149,
+   "end": 38.469,
+   "beat": 9
+  },
+  {
+   "w": "la",
+   "start": 38.469,
+   "end": 38.669,
+   "beat": 9
+  },
+  {
+   "w": "fin",
+   "start": 38.669,
+   "end": 38.849,
+   "beat": 9
+  },
+  {
+   "w": "de",
+   "start": 38.849,
+   "end": 38.969,
+   "beat": 9
+  },
+  {
+   "w": "l'hiver.",
+   "start": 38.969,
+   "end": 39.109,
+   "beat": 9
+  },
+  {
+   "w": "Pour",
+   "start": 39.376,
+   "end": 39.596,
+   "beat": 10
+  },
+  {
+   "w": "toi,",
+   "start": 39.596,
+   "end": 39.816,
+   "beat": 10
+  },
+  {
+   "w": "la",
+   "start": 40.056,
+   "end": 40.116,
+   "beat": 10
+  },
+  {
+   "w": "facture",
+   "start": 40.116,
+   "end": 40.496,
+   "beat": 10
+  },
+  {
+   "w": "suit",
+   "start": 40.496,
+   "end": 40.696,
+   "beat": 10
+  },
+  {
+   "w": "déjà :",
+   "start": 40.696,
+   "end": 41.056,
+   "beat": 10
+  },
+  {
+   "w": "le",
+   "start": 41.356,
+   "end": 41.436,
+   "beat": 10
+  },
+  {
+   "w": "prix",
+   "start": 41.436,
+   "end": 41.656,
+   "beat": 10
+  },
+  {
+   "w": "repère",
+   "start": 41.656,
+   "end": 41.996,
+   "beat": 10
+  },
+  {
+   "w": "du",
+   "start": 41.996,
+   "end": 42.116,
+   "beat": 10
+  },
+  {
+   "w": "gaz",
+   "start": 42.116,
+   "end": 42.356,
+   "beat": 10
+  },
+  {
+   "w": "atteint",
+   "start": 42.356,
+   "end": 42.896,
+   "beat": 10
+  },
+  {
+   "w": "206",
+   "start": 42.896,
+   "end": 43.556,
+   "beat": 10
+  },
+  {
+   "w": "euros",
+   "start": 43.556,
+   "end": 43.756,
+   "beat": 10
+  },
+  {
+   "w": "le",
+   "start": 43.756,
+   "end": 43.936,
+   "beat": 10
+  },
+  {
+   "w": "mégawattheure",
+   "start": 43.936,
+   "end": 44.376,
+   "beat": 10
+  },
+  {
+   "w": "en",
+   "start": 44.376,
+   "end": 44.836,
+   "beat": 10
+  },
+  {
+   "w": "décembre.",
+   "start": 44.836,
+   "end": 45.416,
+   "beat": 10
+  },
+  {
+   "w": "Quatrième",
+   "start": 45.593,
+   "end": 46.113,
+   "beat": 11
+  },
+  {
+   "w": "hausse",
+   "start": 46.113,
+   "end": 46.413,
+   "beat": 11
+  },
+  {
+   "w": "d'affilée :",
+   "start": 46.453,
+   "end": 46.873,
+   "beat": 11
+  },
+  {
+   "w": "environ",
+   "start": 47.013,
+   "end": 47.373,
+   "beat": 11
+  },
+  {
+   "w": "16",
+   "start": 47.373,
+   "end": 47.713,
+   "beat": 11
+  },
+  {
+   "w": "euros",
+   "start": 47.713,
+   "end": 47.933,
+   "beat": 11
+  },
+  {
+   "w": "de",
+   "start": 47.933,
+   "end": 48.073,
+   "beat": 11
+  },
+  {
+   "w": "plus",
+   "start": 48.073,
+   "end": 48.333,
+   "beat": 11
+  },
+  {
+   "w": "sur",
+   "start": 48.333,
+   "end": 48.653,
+   "beat": 11
+  },
+  {
+   "w": "la",
+   "start": 48.653,
+   "end": 48.773,
+   "beat": 11
+  },
+  {
+   "w": "facture",
+   "start": 48.773,
+   "end": 49.133,
+   "beat": 11
+  },
+  {
+   "w": "du",
+   "start": 49.133,
+   "end": 49.273,
+   "beat": 11
+  },
+  {
+   "w": "mois.",
+   "start": 49.273,
+   "end": 49.413,
+   "beat": 11
+  },
+  {
+   "w": "Paradoxe :",
+   "start": 49.6,
+   "end": 50.4,
+   "beat": 12
+  },
+  {
+   "w": "ce",
+   "start": 50.48,
+   "end": 50.54,
+   "beat": 12
+  },
+  {
+   "w": "vendredi,",
+   "start": 50.54,
+   "end": 51.06,
+   "beat": 12
+  },
+  {
+   "w": "le",
+   "start": 51.3,
+   "end": 51.4,
+   "beat": 12
+  },
+  {
+   "w": "gaz",
+   "start": 51.4,
+   "end": 51.6,
+   "beat": 12
+  },
+  {
+   "w": "recule",
+   "start": 51.6,
+   "end": 52.04,
+   "beat": 12
+  },
+  {
+   "w": "de",
+   "start": 52.04,
+   "end": 52.16,
+   "beat": 12
+  },
+  {
+   "w": "plus",
+   "start": 52.16,
+   "end": 52.34,
+   "beat": 12
+  },
+  {
+   "w": "de",
+   "start": 52.34,
+   "end": 52.48,
+   "beat": 12
+  },
+  {
+   "w": "4 %",
+   "start": 52.48,
+   "end": 52.78,
+   "beat": 12
+  },
+  {
+   "w": "sur",
+   "start": 53.24,
+   "end": 53.48,
+   "beat": 12
+  },
+  {
+   "w": "les",
+   "start": 53.48,
+   "end": 53.6,
+   "beat": 12
+  },
+  {
+   "w": "marchés.",
+   "start": 53.6,
+   "end": 53.94,
+   "beat": 12
+  },
+  {
+   "w": "Le",
+   "start": 54.037,
+   "end": 54.197,
+   "beat": 13
+  },
+  {
+   "w": "gaz",
+   "start": 54.197,
+   "end": 54.417,
+   "beat": 13
+  },
+  {
+   "w": "liquéfié",
+   "start": 54.417,
+   "end": 54.977,
+   "beat": 13
+  },
+  {
+   "w": "américain",
+   "start": 54.977,
+   "end": 55.637,
+   "beat": 13
+  },
+  {
+   "w": "afflue.",
+   "start": 55.817,
+   "end": 56.097,
+   "beat": 13
+  },
+  {
+   "w": "Mais",
+   "start": 56.257,
+   "end": 56.377,
+   "beat": 13
+  },
+  {
+   "w": "les",
+   "start": 56.377,
+   "end": 56.497,
+   "beat": 13
+  },
+  {
+   "w": "stocks,",
+   "start": 56.497,
+   "end": 56.817,
+   "beat": 13
+  },
+  {
+   "w": "eux,",
+   "start": 57.037,
+   "end": 57.137,
+   "beat": 13
+  },
+  {
+   "w": "continuent",
+   "start": 57.417,
+   "end": 57.817,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 57.817,
+   "end": 57.877,
+   "beat": 13
+  },
+  {
+   "w": "fondre.",
+   "start": 57.877,
+   "end": 58.297,
+   "beat": 13
+  },
+  {
+   "w": "Prochain",
+   "start": 58.384,
+   "end": 58.724,
+   "beat": 14
+  },
+  {
+   "w": "rendez-vous :",
+   "start": 58.724,
+   "end": 58.904,
+   "beat": 14
+  },
+  {
+   "w": "le",
+   "start": 59.484,
+   "end": 59.544,
+   "beat": 14
+  },
+  {
+   "w": "prix",
+   "start": 59.544,
+   "end": 59.744,
+   "beat": 14
+  },
+  {
+   "w": "repère",
+   "start": 59.744,
+   "end": 60.104,
+   "beat": 14
+  },
+  {
+   "w": "de",
+   "start": 60.104,
+   "end": 60.204,
+   "beat": 14
+  },
+  {
+   "w": "janvier,",
+   "start": 60.204,
+   "end": 60.644,
+   "beat": 14
+  },
+  {
+   "w": "attendu",
+   "start": 60.844,
+   "end": 61.184,
+   "beat": 14
+  },
+  {
+   "w": "dans",
+   "start": 61.184,
+   "end": 61.304,
+   "beat": 14
+  },
+  {
+   "w": "les",
+   "start": 61.304,
+   "end": 61.424,
+   "beat": 14
+  },
+  {
+   "w": "prochains",
+   "start": 61.424,
+   "end": 61.804,
+   "beat": 14
+  },
+  {
+   "w": "jours.",
+   "start": 61.804,
+   "end": 61.984,
+   "beat": 14
+  },
+  {
+   "w": "Alors,",
+   "start": 62.216,
+   "end": 62.476,
+   "beat": 15
+  },
+  {
+   "w": "simple",
+   "start": 62.716,
+   "end": 63.056,
+   "beat": 15
+  },
+  {
+   "w": "frayeur,",
+   "start": 63.056,
+   "end": 63.596,
+   "beat": 15
+  },
+  {
+   "w": "ou",
+   "start": 63.596,
+   "end": 63.876,
+   "beat": 15
+  },
+  {
+   "w": "hiver",
+   "start": 63.876,
+   "end": 64.296,
+   "beat": 15
+  },
+  {
+   "w": "sous",
+   "start": 64.296,
+   "end": 64.536,
+   "beat": 15
+  },
+  {
+   "w": "tension",
+   "start": 64.536,
+   "end": 64.876,
+   "beat": 15
+  },
+  {
+   "w": "pour",
+   "start": 64.876,
+   "end": 65.116,
+   "beat": 15
+  },
+  {
+   "w": "ton",
+   "start": 65.116,
+   "end": 65.236,
+   "beat": 15
+  },
+  {
+   "w": "chauffage ?",
+   "start": 65.236,
+   "end": 65.696,
+   "beat": 15
+  },
+  {
+   "w": "Ta",
+   "start": 65.907,
+   "end": 66.027,
+   "beat": 16
+  },
+  {
+   "w": "facture",
+   "start": 66.027,
+   "end": 66.427,
+   "beat": 16
+  },
+  {
+   "w": "se",
+   "start": 66.427,
+   "end": 66.587,
+   "beat": 16
+  },
+  {
+   "w": "joue",
+   "start": 66.587,
+   "end": 66.747,
+   "beat": 16
+  },
+  {
+   "w": "sur",
+   "start": 66.747,
+   "end": 66.927,
+   "beat": 16
+  },
+  {
+   "w": "les",
+   "start": 66.927,
+   "end": 67.047,
+   "beat": 16
+  },
+  {
+   "w": "marchés",
+   "start": 67.047,
+   "end": 67.467,
+   "beat": 16
+  },
+  {
+   "w": "bien",
+   "start": 67.467,
+   "end": 67.867,
+   "beat": 16
+  },
+  {
+   "w": "avant",
+   "start": 67.867,
+   "end": 68.087,
+   "beat": 16
+  },
+  {
+   "w": "d'arriver",
+   "start": 68.227,
+   "end": 68.447,
+   "beat": 16
+  },
+  {
+   "w": "chez",
+   "start": 68.447,
+   "end": 68.627,
+   "beat": 16
+  },
+  {
+   "w": "toi.",
+   "start": 68.627,
+   "end": 68.847,
+   "beat": 16
+  },
+  {
+   "w": "Sur",
+   "start": 69.087,
+   "end": 69.187,
+   "beat": 16
+  },
+  {
+   "w": "mon",
+   "start": 69.187,
+   "end": 69.327,
+   "beat": 16
+  },
+  {
+   "w": "canal",
+   "start": 69.327,
+   "end": 69.567,
+   "beat": 16
+  },
+  {
+   "w": "Telegram",
+   "start": 69.567,
+   "end": 70.427,
+   "beat": 16
+  },
+  {
+   "w": "gratuit,",
+   "start": 70.427,
+   "end": 70.427,
+   "beat": 16
+  },
+  {
+   "w": "je",
+   "start": 70.827,
+   "end": 70.947,
+   "beat": 16
+  },
+  {
+   "w": "te",
+   "start": 70.947,
+   "end": 71.067,
+   "beat": 16
+  },
+  {
+   "w": "l'explique",
+   "start": 71.127,
+   "end": 71.487,
+   "beat": 16
+  },
+  {
+   "w": "à",
+   "start": 71.487,
+   "end": 71.607,
+   "beat": 16
+  },
+  {
+   "w": "temps :",
+   "start": 71.607,
+   "end": 71.727,
+   "beat": 16
+  },
+  {
+   "w": "l'actu",
+   "start": 72.067,
+   "end": 72.347,
+   "beat": 16
+  },
+  {
+   "w": "géopolitique",
+   "start": 72.347,
+   "end": 73.187,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 73.187,
+   "end": 73.307,
+   "beat": 16
+  },
+  {
+   "w": "financière",
+   "start": 73.307,
+   "end": 73.907,
+   "beat": 16
+  },
+  {
+   "w": "décortiquée,",
+   "start": 73.907,
+   "end": 74.547,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 74.807,
+   "end": 74.907,
+   "beat": 16
+  },
+  {
+   "w": "analyses",
+   "start": 74.907,
+   "end": 75.247,
+   "beat": 16
+  },
+  {
+   "w": "d'actions",
+   "start": 75.447,
+   "end": 75.667,
+   "beat": 16
+  },
+  {
+   "w": "détaillées,",
+   "start": 75.667,
+   "end": 76.327,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 76.587,
+   "end": 76.667,
+   "beat": 16
+  },
+  {
+   "w": "opportunités",
+   "start": 76.667,
+   "end": 77.427,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 77.427,
+   "end": 77.707,
+   "beat": 16
+  },
+  {
+   "w": "temps",
+   "start": 77.707,
+   "end": 77.847,
+   "beat": 16
+  },
+  {
+   "w": "réel.",
+   "start": 77.847,
+   "end": 78.307,
+   "beat": 16
+  },
+  {
+   "w": "Plus",
+   "start": 78.427,
+   "end": 78.587,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 78.587,
+   "end": 78.747,
+   "beat": 16
+  },
+  {
+   "w": "22 000",
+   "start": 79.047,
+   "end": 79.227,
+   "beat": 16
+  },
+  {
+   "w": "personnes",
+   "start": 79.227,
+   "end": 79.547,
+   "beat": 16
+  },
+  {
+   "w": "y",
+   "start": 79.547,
+   "end": 79.747,
+   "beat": 16
+  },
+  {
+   "w": "sont",
+   "start": 79.747,
+   "end": 79.847,
+   "beat": 16
+  },
+  {
+   "w": "déjà.",
+   "start": 79.847,
+   "end": 80.147,
+   "beat": 16
+  },
+  {
+   "w": "Le",
+   "start": 80.427,
+   "end": 80.547,
+   "beat": 16
+  },
+  {
+   "w": "lien",
+   "start": 80.547,
+   "end": 80.827,
+   "beat": 16
+  },
+  {
+   "w": "est",
+   "start": 80.827,
+   "end": 81.127,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 81.127,
+   "end": 81.247,
+   "beat": 16
+  },
+  {
+   "w": "bio.",
+   "start": 81.247,
+   "end": 81.427,
+   "beat": 16
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "beat": 0,
+   "end": 1.06
+  },
+  {
+   "start": 1.06,
+   "lines": [
+    [
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "beat": 0,
+   "end": 2.26
+  },
+  {
+   "start": 2.26,
+   "lines": [
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     10
+    ]
+   ],
+   "beat": 0,
+   "end": 3.1
+  },
+  {
+   "start": 3.1,
+   "lines": [
+    [
+     11,
+     12
+    ],
+    [
+     13,
+     14
+    ]
+   ],
+   "beat": 0,
+   "end": 4.378
+  },
+  {
+   "start": 4.378,
+   "lines": [
+    [
+     15,
+     16
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "beat": 1,
+   "end": 4.798
+  },
+  {
+   "start": 4.798,
+   "lines": [
+    [
+     19,
+     20
+    ]
+   ],
+   "beat": 1,
+   "end": 5.378
+  },
+  {
+   "start": 5.378,
+   "lines": [
+    [
+     21,
+     22
+    ],
+    [
+     23,
+     24
+    ]
+   ],
+   "beat": 1,
+   "end": 6.518
+  },
+  {
+   "start": 6.518,
+   "lines": [
+    [
+     25,
+     26
+    ],
+    [
+     27
+    ]
+   ],
+   "beat": 1,
+   "end": 7.212
+  },
+  {
+   "start": 7.212,
+   "lines": [
+    [
+     28,
+     29,
+     30
+    ],
+    [
+     31
+    ]
+   ],
+   "beat": 2,
+   "end": 8.712
+  },
+  {
+   "start": 8.712,
+   "lines": [
+    [
+     32,
+     33
+    ],
+    [
+     34
+    ]
+   ],
+   "beat": 2,
+   "end": 9.792
+  },
+  {
+   "start": 9.792,
+   "lines": [
+    [
+     35
+    ],
+    [
+     36,
+     37
+    ]
+   ],
+   "beat": 2,
+   "end": 10.632
+  },
+  {
+   "start": 10.632,
+   "lines": [
+    [
+     38
+    ],
+    [
+     39,
+     40,
+     41
+    ]
+   ],
+   "beat": 2,
+   "end": 11.352
+  },
+  {
+   "start": 11.352,
+   "lines": [
+    [
+     42,
+     43
+    ]
+   ],
+   "beat": 2,
+   "end": 11.814
+  },
+  {
+   "start": 11.814,
+   "lines": [
+    [
+     44,
+     45
+    ],
+    [
+     46,
+     47
+    ]
+   ],
+   "beat": 3,
+   "end": 12.754
+  },
+  {
+   "start": 12.754,
+   "lines": [
+    [
+     48
+    ],
+    [
+     49,
+     50
+    ]
+   ],
+   "beat": 3,
+   "end": 13.894
+  },
+  {
+   "start": 13.894,
+   "lines": [
+    [
+     51,
+     52
+    ],
+    [
+     53,
+     54
+    ]
+   ],
+   "beat": 3,
+   "end": 15.774
+  },
+  {
+   "start": 15.774,
+   "lines": [
+    [
+     55
+    ]
+   ],
+   "beat": 3,
+   "end": 16.467
+  },
+  {
+   "start": 16.467,
+   "lines": [
+    [
+     56,
+     57
+    ],
+    [
+     58
+    ]
+   ],
+   "beat": 4,
+   "end": 17.587
+  },
+  {
+   "start": 17.587,
+   "lines": [
+    [
+     59,
+     60,
+     61
+    ],
+    [
+     62
+    ]
+   ],
+   "beat": 4,
+   "end": 18.548
+  },
+  {
+   "start": 18.548,
+   "lines": [
+    [
+     63,
+     64
+    ]
+   ],
+   "beat": 5,
+   "end": 19.468
+  },
+  {
+   "start": 19.468,
+   "lines": [
+    [
+     65,
+     66,
+     67
+    ]
+   ],
+   "beat": 5,
+   "end": 19.868
+  },
+  {
+   "start": 19.868,
+   "lines": [
+    [
+     68,
+     69,
+     70
+    ]
+   ],
+   "beat": 5,
+   "end": 20.408
+  },
+  {
+   "start": 20.408,
+   "lines": [
+    [
+     71,
+     72
+    ]
+   ],
+   "beat": 5,
+   "end": 21.288
+  },
+  {
+   "start": 21.288,
+   "lines": [
+    [
+     73,
+     74,
+     75
+    ]
+   ],
+   "beat": 5,
+   "end": 22.124
+  },
+  {
+   "start": 22.124,
+   "lines": [
+    [
+     76,
+     77
+    ]
+   ],
+   "beat": 6,
+   "end": 23.164
+  },
+  {
+   "start": 23.164,
+   "lines": [
+    [
+     78,
+     79
+    ],
+    [
+     80,
+     81
+    ]
+   ],
+   "beat": 6,
+   "end": 24.104
+  },
+  {
+   "start": 24.104,
+   "lines": [
+    [
+     82,
+     83
+    ],
+    [
+     84,
+     85
+    ]
+   ],
+   "beat": 6,
+   "end": 25.424
+  },
+  {
+   "start": 25.424,
+   "lines": [
+    [
+     86,
+     87
+    ]
+   ],
+   "beat": 6,
+   "end": 26.164
+  },
+  {
+   "start": 26.164,
+   "lines": [
+    [
+     88,
+     89
+    ]
+   ],
+   "beat": 7,
+   "end": 27.264
+  },
+  {
+   "start": 27.264,
+   "lines": [
+    [
+     90,
+     91
+    ],
+    [
+     92,
+     93
+    ]
+   ],
+   "beat": 7,
+   "end": 28.304
+  },
+  {
+   "start": 28.304,
+   "lines": [
+    [
+     94,
+     95,
+     96
+    ],
+    [
+     97
+    ]
+   ],
+   "beat": 7,
+   "end": 29.744
+  },
+  {
+   "start": 29.744,
+   "lines": [
+    [
+     98,
+     99,
+     100
+    ]
+   ],
+   "beat": 7,
+   "end": 30.684
+  },
+  {
+   "start": 30.684,
+   "lines": [
+    [
+     101,
+     102
+    ],
+    [
+     103,
+     104
+    ]
+   ],
+   "beat": 7,
+   "end": 31.464
+  },
+  {
+   "start": 31.464,
+   "lines": [
+    [
+     105
+    ]
+   ],
+   "beat": 7,
+   "end": 32.163
+  },
+  {
+   "start": 32.163,
+   "lines": [
+    [
+     106,
+     107
+    ]
+   ],
+   "beat": 8,
+   "end": 32.803
+  },
+  {
+   "start": 32.803,
+   "lines": [
+    [
+     108,
+     109
+    ],
+    [
+     110
+    ]
+   ],
+   "beat": 8,
+   "end": 33.983
+  },
+  {
+   "start": 33.983,
+   "lines": [
+    [
+     111,
+     112
+    ],
+    [
+     113,
+     114
+    ]
+   ],
+   "beat": 8,
+   "end": 35.263
+  },
+  {
+   "start": 35.263,
+   "lines": [
+    [
+     115
+    ]
+   ],
+   "beat": 8,
+   "end": 36.229
+  },
+  {
+   "start": 36.229,
+   "lines": [
+    [
+     116,
+     117,
+     118
+    ]
+   ],
+   "beat": 9,
+   "end": 37.049
+  },
+  {
+   "start": 37.049,
+   "lines": [
+    [
+     119,
+     120
+    ],
+    [
+     121
+    ]
+   ],
+   "beat": 9,
+   "end": 37.929
+  },
+  {
+   "start": 37.929,
+   "lines": [
+    [
+     122,
+     123
+    ],
+    [
+     124,
+     125
+    ]
+   ],
+   "beat": 9,
+   "end": 38.849
+  },
+  {
+   "start": 38.849,
+   "lines": [
+    [
+     126,
+     127
+    ]
+   ],
+   "beat": 9,
+   "end": 39.376
+  },
+  {
+   "start": 39.376,
+   "lines": [
+    [
+     128,
+     129
+    ]
+   ],
+   "beat": 10,
+   "end": 40.056
+  },
+  {
+   "start": 40.056,
+   "lines": [
+    [
+     130,
+     131
+    ],
+    [
+     132,
+     133
+    ]
+   ],
+   "beat": 10,
+   "end": 41.356
+  },
+  {
+   "start": 41.356,
+   "lines": [
+    [
+     134,
+     135
+    ],
+    [
+     136
+    ]
+   ],
+   "beat": 10,
+   "end": 41.996
+  },
+  {
+   "start": 41.996,
+   "lines": [
+    [
+     137,
+     138
+    ],
+    [
+     139,
+     140
+    ]
+   ],
+   "beat": 10,
+   "end": 43.556
+  },
+  {
+   "start": 43.556,
+   "lines": [
+    [
+     141,
+     142
+    ],
+    [
+     143
+    ]
+   ],
+   "beat": 10,
+   "end": 44.376
+  },
+  {
+   "start": 44.376,
+   "lines": [
+    [
+     144,
+     145
+    ]
+   ],
+   "beat": 10,
+   "end": 45.593
+  },
+  {
+   "start": 45.593,
+   "lines": [
+    [
+     146,
+     147
+    ]
+   ],
+   "beat": 11,
+   "end": 46.453
+  },
+  {
+   "start": 46.453,
+   "lines": [
+    [
+     148
+    ]
+   ],
+   "beat": 11,
+   "end": 47.013
+  },
+  {
+   "start": 47.013,
+   "lines": [
+    [
+     149
+    ],
+    [
+     150,
+     151
+    ]
+   ],
+   "beat": 11,
+   "end": 47.933
+  },
+  {
+   "start": 47.933,
+   "lines": [
+    [
+     152,
+     153,
+     154
+    ]
+   ],
+   "beat": 11,
+   "end": 48.653
+  },
+  {
+   "start": 48.653,
+   "lines": [
+    [
+     155,
+     156
+    ],
+    [
+     157,
+     158
+    ]
+   ],
+   "beat": 11,
+   "end": 49.6
+  },
+  {
+   "start": 49.6,
+   "lines": [
+    [
+     159
+    ]
+   ],
+   "beat": 12,
+   "end": 50.48
+  },
+  {
+   "start": 50.48,
+   "lines": [
+    [
+     160,
+     161
+    ]
+   ],
+   "beat": 12,
+   "end": 51.3
+  },
+  {
+   "start": 51.3,
+   "lines": [
+    [
+     162,
+     163,
+     164
+    ]
+   ],
+   "beat": 12,
+   "end": 52.04
+  },
+  {
+   "start": 52.04,
+   "lines": [
+    [
+     165,
+     166
+    ],
+    [
+     167,
+     168
+    ]
+   ],
+   "beat": 12,
+   "end": 53.24
+  },
+  {
+   "start": 53.24,
+   "lines": [
+    [
+     169,
+     170
+    ],
+    [
+     171
+    ]
+   ],
+   "beat": 12,
+   "end": 54.037
+  },
+  {
+   "start": 54.037,
+   "lines": [
+    [
+     172,
+     173,
+     174
+    ],
+    [
+     175
+    ]
+   ],
+   "beat": 13,
+   "end": 55.817
+  },
+  {
+   "start": 55.817,
+   "lines": [
+    [
+     176
+    ]
+   ],
+   "beat": 13,
+   "end": 56.257
+  },
+  {
+   "start": 56.257,
+   "lines": [
+    [
+     177,
+     178
+    ],
+    [
+     179
+    ]
+   ],
+   "beat": 13,
+   "end": 57.037
+  },
+  {
+   "start": 57.037,
+   "lines": [
+    [
+     180,
+     181
+    ],
+    [
+     182,
+     183
+    ]
+   ],
+   "beat": 13,
+   "end": 58.384
+  },
+  {
+   "start": 58.384,
+   "lines": [
+    [
+     184
+    ],
+    [
+     185
+    ]
+   ],
+   "beat": 14,
+   "end": 59.484
+  },
+  {
+   "start": 59.484,
+   "lines": [
+    [
+     186,
+     187
+    ],
+    [
+     188
+    ]
+   ],
+   "beat": 14,
+   "end": 60.104
+  },
+  {
+   "start": 60.104,
+   "lines": [
+    [
+     189,
+     190
+    ]
+   ],
+   "beat": 14,
+   "end": 60.844
+  },
+  {
+   "start": 60.844,
+   "lines": [
+    [
+     191,
+     192
+    ],
+    [
+     193,
+     194
+    ]
+   ],
+   "beat": 14,
+   "end": 61.804
+  },
+  {
+   "start": 61.804,
+   "lines": [
+    [
+     195
+    ]
+   ],
+   "beat": 14,
+   "end": 62.216
+  },
+  {
+   "start": 62.216,
+   "lines": [
+    [
+     196,
+     197
+    ],
+    [
+     198
+    ]
+   ],
+   "beat": 15,
+   "end": 63.596
+  },
+  {
+   "start": 63.596,
+   "lines": [
+    [
+     199,
+     200
+    ],
+    [
+     201,
+     202
+    ]
+   ],
+   "beat": 15,
+   "end": 64.876
+  },
+  {
+   "start": 64.876,
+   "lines": [
+    [
+     203,
+     204
+    ],
+    [
+     205
+    ]
+   ],
+   "beat": 15,
+   "end": 65.907
+  },
+  {
+   "start": 65.907,
+   "lines": [
+    [
+     206,
+     207
+    ],
+    [
+     208,
+     209
+    ]
+   ],
+   "beat": 16,
+   "end": 66.747
+  },
+  {
+   "start": 66.747,
+   "lines": [
+    [
+     210,
+     211
+    ],
+    [
+     212,
+     213
+    ]
+   ],
+   "beat": 16,
+   "end": 67.867
+  },
+  {
+   "start": 67.867,
+   "lines": [
+    [
+     214,
+     215
+    ],
+    [
+     216,
+     217
+    ]
+   ],
+   "beat": 16,
+   "end": 69.087
+  },
+  {
+   "start": 69.087,
+   "lines": [
+    [
+     218,
+     219,
+     220
+    ],
+    [
+     221
+    ]
+   ],
+   "beat": 16,
+   "end": 70.427
+  },
+  {
+   "start": 70.427,
+   "lines": [
+    [
+     222,
+     223
+    ],
+    [
+     224,
+     225
+    ]
+   ],
+   "beat": 16,
+   "end": 71.487
+  },
+  {
+   "start": 71.487,
+   "lines": [
+    [
+     226,
+     227
+    ]
+   ],
+   "beat": 16,
+   "end": 72.067
+  },
+  {
+   "start": 72.067,
+   "lines": [
+    [
+     228
+    ],
+    [
+     229
+    ]
+   ],
+   "beat": 16,
+   "end": 73.187
+  },
+  {
+   "start": 73.187,
+   "lines": [
+    [
+     230,
+     231
+    ],
+    [
+     232
+    ]
+   ],
+   "beat": 16,
+   "end": 74.807
+  },
+  {
+   "start": 74.807,
+   "lines": [
+    [
+     233,
+     234
+    ],
+    [
+     235
+    ]
+   ],
+   "beat": 16,
+   "end": 75.667
+  },
+  {
+   "start": 75.667,
+   "lines": [
+    [
+     236,
+     237
+    ]
+   ],
+   "beat": 16,
+   "end": 76.667
+  },
+  {
+   "start": 76.667,
+   "lines": [
+    [
+     238
+    ],
+    [
+     239,
+     240
+    ]
+   ],
+   "beat": 16,
+   "end": 77.847
+  },
+  {
+   "start": 77.847,
+   "lines": [
+    [
+     241
+    ]
+   ],
+   "beat": 16,
+   "end": 78.427
+  },
+  {
+   "start": 78.427,
+   "lines": [
+    [
+     242,
+     243,
+     244
+    ],
+    [
+     245
+    ]
+   ],
+   "beat": 16,
+   "end": 79.547
+  },
+  {
+   "start": 79.547,
+   "lines": [
+    [
+     246,
+     247,
+     248
+    ]
+   ],
+   "beat": 16,
+   "end": 80.427
+  },
+  {
+   "start": 80.427,
+   "lines": [
+    [
+     249,
+     250,
+     251
+    ]
+   ],
+   "beat": 16,
+   "end": 81.127
+  },
+  {
+   "start": 81.127,
+   "lines": [
+    [
+     252,
+     253
+    ]
+   ],
+   "beat": 16,
+   "end": 81.764
+  }
+ ],
+ "overlays": [
+  {
+   "type": "hook_bignum",
+   "value_to": 21,
+   "prefix": "−",
+   "suffix": " pts",
+   "unit": "STOCKS DE GAZ · FRANCE",
+   "label": "Novembre 2026 · de 86 % à 65 % de remplissage",
+   "logos": [],
+   "reveal_at_word": 13,
+   "count_dur": 1.0,
+   "start": 0.0,
+   "end": 4.378,
+   "reveal_t": 3.78
+  },
+  {
+   "type": "news",
+   "at_word": 7,
+   "left": "ÉNERGIE · FRANCE",
+   "right": "4 DÉC.",
+   "tag": "GAZ",
+   "headline": "Les réserves françaises de gaz s'épuisent à un rythme sans précédent",
+   "highlight": "rythme sans précédent",
+   "sub": "Le Grand Continent (données AGSI) · 4 déc. 2026 · L'EnerGeek (données GIE) · 3 déc. 2026",
+   "start": 5.498,
+   "end": 7.212
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "SOUTIRÉS · NOV. 2025",
+    "value_to": 14.1,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": " TWh",
+    "color": "cyan",
+    "desc": "Même période, un an plus tôt"
+   },
+   "b_at_word": 8,
+   "b": {
+    "kicker": "SOUTIRÉS · NOV. 2026",
+    "value_to": 26.6,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": " TWh",
+    "color": "red",
+    "desc": "L'EnerGeek (données GIE) · 3 déc. 2026 · Le Grand Continent (données AGSI) · 4 déc. 2026 : 27,1 TWh"
+   },
+   "start": 7.212,
+   "end": 11.814,
+   "b_t": 10.012
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "STOCKS DE GAZ · FRANCE",
+   "value_from": 86.4,
+   "value_to": 65.5,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "pill": "AU 1ER DÉCEMBRE 2026",
+   "desc": "L'EnerGeek (données GIE) · 3 déc. 2026 · Économie Matin · 3 déc. 2026",
+   "start": 11.814,
+   "end": 16.467,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "VA-T-ON MANQUER",
+    "DE GAZ CET HIVER ?"
+   ],
+   "at_word": 1,
+   "start": 16.707,
+   "end": 18.548
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_3435c02c_top.jpg",
+   "bio_at_word": 12,
+   "start": 18.548,
+   "end": 22.124,
+   "bio_t": 21.788
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "UE · 1ER DÉC. 2026",
+    "value_to": 64.5,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": " %",
+    "color": "red",
+    "desc": "Taux de remplissage"
+   },
+   "b_at_word": 8,
+   "b": {
+    "kicker": "MOYENNE 5 ANS",
+    "value_to": 83,
+    "decimals": 0,
+    "prefix": "≈ ",
+    "suffix": " %",
+    "color": "cyan",
+    "desc": "L'EnerGeek (données GIE) · 3 déc. 2026 · Le Grand Continent (données AGSI) · 4 déc. 2026 · Économie Matin · 3 déc. 2026"
+   },
+   "start": 22.124,
+   "end": 26.164,
+   "b_t": 24.684
+  },
+  {
+   "type": "news",
+   "at_word": 9,
+   "left": "GNL · GOLFE",
+   "right": "2 DÉC.",
+   "tag": "ORMUZ",
+   "headline": "Un méthanier touché dans le détroit d'Ormuz",
+   "highlight": "méthanier touché",
+   "sub": "UKMTO via QC Intelligence · 2 déc. 2026 · Le Grand Continent (données AGSI) · 4 déc. 2026",
+   "start": 29.364,
+   "end": 32.003
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "STOCKS DE GAZ · ALLEMAGNE",
+   "value_from": 0,
+   "value_to": 51,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "pill": "PLUS BAS DEPUIS 2011 (SÉRIE AGSI)",
+   "desc": "Le Grand Continent (données AGSI) · 4 déc. 2026 · L'EnerGeek (données GIE) · 3 déc. 2026",
+   "start": 32.003,
+   "end": 36.229
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "AU RYTHME DE NOVEMBRE",
+    "VIDES FIN FÉVRIER"
+   ],
+   "at_word": 6,
+   "start": 37.929,
+   "end": 39.376
+  },
+  {
+   "type": "source",
+   "text": "Le Grand Continent (données AGSI) · 4 déc. 2026 · calcul sur L'EnerGeek (données GIE) · 3 déc. 2026",
+   "start": 36.229,
+   "end": 39.376
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "PRIX REPÈRE GAZ · €/MWh TTC",
+   "value_from": 194.9,
+   "value_to": 206.26,
+   "decimals": 2,
+   "prefix": "",
+   "suffix": " €",
+   "color": "red",
+   "pill": "+5,8 % · RECORD",
+   "desc": "JeChange · déc. 2026 · AFP via Connaissance des Énergies · 9 nov. 2026 · Économie Matin · 3 déc. 2026",
+   "start": 39.376,
+   "end": 45.593
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "≈ +16 €",
+    "SUR LA FACTURE"
+   ],
+   "at_word": 4,
+   "start": 47.373,
+   "end": 49.6
+  },
+  {
+   "type": "source",
+   "text": "JeChange · déc. 2026 · Économie Matin · 3 déc. 2026 · foyer moyen en offre indexée",
+   "start": 45.593,
+   "end": 49.6
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "GAZ EUROPÉEN (TTF) · €/MWh",
+   "value_from": 81.7,
+   "value_to": 77.7,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": " €",
+   "color": "green",
+   "pill": "PLUS BAS DEPUIS DÉBUT OCTOBRE",
+   "desc": "TASS · 4 déc. 2026 · Newsquawk · 4 déc. 2026",
+   "start": 49.6,
+   "end": 54.037
+  },
+  {
+   "type": "source",
+   "text": "Investing.com · Finexus · 4 déc. 2026",
+   "start": 54.037,
+   "end": 58.384
+  },
+  {
+   "type": "date",
+   "text": "À SURVEILLER : PRIX REPÈRE DE JANVIER (CRE)",
+   "at_word": 0,
+   "start": 58.384,
+   "end": 62.216
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "SIMPLE FRAYEUR",
+    "OU HIVER TENDU ?"
+   ],
+   "at_word": 1,
+   "start": 62.716,
+   "end": 65.907
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Gaz : la France vide ses réserves à un rythme record",
+   "imgs": [
+    "tg_1eaa56f0.jpg",
+    "tg_3435c02c_top.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 38,
+   "bio_at_word": 47,
+   "button": "ACCÈS GRATUIT",
+   "start": 65.907,
+   "end": 81.674,
+   "subs_t": 79.047,
+   "bio_t": 81.247
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep81_gaz_reserves/broll/b0.mp4",
+   "start": 0.0,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 8,
+   "src": "episodes/ep81_gaz_reserves/broll/b0b.mp4",
+   "start": 2.36,
+   "end": 4.378,
+   "beat": 0
+  },
+  {
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep81_gaz_reserves/broll/b1.mp4",
+   "start": 4.378,
+   "end": 7.212,
+   "beat": 1
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep81_gaz_reserves/broll/b2.mp4",
+   "start": 7.212,
+   "end": 11.814,
+   "beat": 2
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep81_gaz_reserves/broll/b3.mp4",
+   "start": 11.814,
+   "end": 16.467,
+   "beat": 3
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep81_gaz_reserves/broll/b5.mp4",
+   "start": 16.467,
+   "end": 18.548,
+   "beat": 4
+  },
+  {
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep81_gaz_reserves/broll/b4.mp4",
+   "start": 18.548,
+   "end": 22.124,
+   "beat": 5
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep81_gaz_reserves/broll/b6.mp4",
+   "start": 22.124,
+   "end": 26.164,
+   "beat": 6
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep81_gaz_reserves/broll/b7.mp4",
+   "start": 26.164,
+   "end": 32.003,
+   "beat": 7
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep81_gaz_reserves/broll/b8.mp4",
+   "start": 32.003,
+   "end": 36.229,
+   "beat": 8
+  },
+  {
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep81_gaz_reserves/broll/b10.mp4",
+   "start": 36.229,
+   "end": 39.376,
+   "beat": 9
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep81_gaz_reserves/broll/b11.mp4",
+   "start": 39.376,
+   "end": 45.593,
+   "beat": 10
+  },
+  {
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep81_gaz_reserves/broll/b12.mp4",
+   "start": 45.593,
+   "end": 49.6,
+   "beat": 11
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep81_gaz_reserves/broll/b13.mp4",
+   "start": 49.6,
+   "end": 54.037,
+   "beat": 12
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep81_gaz_reserves/broll/b14.mp4",
+   "start": 54.037,
+   "end": 58.384,
+   "beat": 13
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep81_gaz_reserves/broll/b15.mp4",
+   "start": 58.384,
+   "end": 62.216,
+   "beat": 14
+  },
+  {
+   "clip": "b16.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep81_gaz_reserves/broll/b16.mp4",
+   "start": 62.216,
+   "end": 65.907,
+   "beat": 15
+  },
+  {
+   "blur_prev": true,
+   "start": 65.907,
+   "end": 83.474,
+   "beat": 16
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0.02,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 1.0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 2.31,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 3.73,
+   "k": "swish",
+   "g": 0.8
+  },
+  {
+   "t": 4.328,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 5.498,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 7.152,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 7.332,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 10.012,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 10.062,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 11.784,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 11.934,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 16.707,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 18.498,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 18.548,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 21.788,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 22.064,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 22.244,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 24.684,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 24.734,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 29.364,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 31.943,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 32.123,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 37.929,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 39.316,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 39.496,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 47.373,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 49.54,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 49.72,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 58.334,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 62.166,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 62.716,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 65.857,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 65.957,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 66.257,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 79.047,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 81.074,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 81.247,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 81.674,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   0.0,
+   4.428
+  ],
+  [
+   81.674,
+   84.474
+  ]
+ ],
+ "endcard": {
+  "start": 81.674,
+  "button": "ACCÈS GRATUIT",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "4 décembre 2026"
+}
