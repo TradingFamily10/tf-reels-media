@@ -1,0 +1,478 @@
+{
+ "id": "ep79_openai_nuit",
+ "date_label": "4 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Pendant que tu dors, les marchés bougent : tout au réveil sur Telegram",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://in.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5739242",
+  "https://uk.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5017825",
+  "https://www.aol.com/articles/asian-shares-rise-tech-rally-021848000.html",
+  "https://www.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-5065978",
+  "https://www.boursorama.com/bourse/actualites/wall-street-cloture-en-ordre-disperse-avant-l-emploi-americain-4c98462c6b16d0af5568cd19a5fb3cc9",
+  "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--4-december-2026-04122026",
+  "https://www.swissinfo.ch/eng/stocks-pare-gains,-nasdaq-futures-dip-on-openai:-markets-wrap/92485213"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Les contrats Nasdaq perdent 1,6 % cette nuit. Et pourtant, Wall Street avait fini dans le vert.",
+   "say": "Les contrats Nasdaq perdent plus d'un pour cent et demi cette nuit... Et pourtant, Wall Street avait fini dans le vert.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 4 DÉCEMBRE 2026 · AVANT L'OUVERTURE",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "NASDAQ −1,6 %",
+      "CETTE NUIT",
+      "LA TECH SE RETOURNE"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hier soir, AMD et Micron grimpaient même de plus de 5 %.",
+   "say": "Hier soir, A.M.D. et Micron grimpaient même de plus de cinq pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "CLÔTURE WALL STREET · JEU. 3/12",
+     "rows": [
+      {
+       "name": "Nasdaq",
+       "pct": "+0,34 %",
+       "at_word": 0,
+       "up": true
+      },
+      {
+       "name": "AMD",
+       "pct": "+7,1 %",
+       "at_word": 2,
+       "key": "AMD",
+       "up": true
+      },
+      {
+       "name": "Micron",
+       "pct": "+5,7 %",
+       "at_word": 4,
+       "key": "MU",
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Boursorama · 3 déc. 2026 · Saxo · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Puis, en pleine nuit, tout s'est retourné.",
+   "say": "Puis, en pleine nuit... tout s'est retourné.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "NASDAQ 100 · CETTE NUIT",
+     "value_from": 27657,
+     "value_to": 27216,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " PTS",
+     "color": "red",
+     "pill": "−1,6 % EN QUELQUES HEURES",
+     "desc": "Investing.com · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Après la clôture, Nvidia recule de près de 3 %. Anthropic aussi.",
+   "say": "Après la clôture, Nvidia recule de près de trois pour cent... Anthropic aussi.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "APRÈS LA CLÔTURE · JEU. 3/12",
+     "rows": [
+      {
+       "name": "Nvidia",
+       "pct": "≈ −3 %",
+       "at_word": 3,
+       "key": "NVDA"
+      },
+      {
+       "name": "Anthropic",
+       "pct": "−2,3 %",
+       "at_word": 9,
+       "key": "ANT"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Investing.com · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui a fait trembler toute la tech en une seule nuit ?",
+   "say": "Alors... qui a fait trembler toute la tech en une seule nuit ?",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI A FAIT",
+      "TREMBLER LA TECH ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce retournement, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce retournement, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Le coupable, c'est OpenAI, le créateur de ChatGPT.",
+   "say": "Le coupable... c'est OpenAI, le créateur de Tchatte G.P.T.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "ÉTATS-UNIS · INTELLIGENCE ARTIFICIELLE",
+     "right": "3 DÉC.",
+     "tag": "WSJ",
+     "headline": "OpenAI en retard sur ses objectifs de chiffre d'affaires du 4e trimestre",
+     "highlight": "en retard",
+     "sub": "Wall Street Journal via Investing.com · 4 déc. 2026 · Bloomberg · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Selon le Wall Street Journal, ses revenus plafonnent à 50 milliards de dollars par an.",
+   "say": "Selon le Wall Street Journal, ses revenus plafonnent à cinquante milliards de dollars par an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "REVENUS ANNUELS D'OPENAI",
+     "value_from": 0,
+     "value_to": 50,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " MD$",
+     "color": "gold",
+     "pill": "FIN NOV. · ≈ STABLE DEPUIS 2 MOIS",
+     "desc": "WSJ via Investing.com · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "C'est près de 20 % sous son propre objectif interne.",
+   "say": "C'est près de vingt pour cent sous son propre objectif interne.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "ÉCART À L'OBJECTIF",
+     "value_from": 0,
+     "value_to": 20,
+     "decimals": 0,
+     "prefix": "≈ −",
+     "suffix": " %",
+     "color": "red",
+     "pill": "SOUS L'OBJECTIF INTERNE",
+     "desc": "WSJ via Investing.com · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En cause : un dernier modèle boudé, et Anthropic qui lui prend des clients.",
+   "say": "En cause : un dernier modèle boudé... et Anthropic, qui lui prend des clients.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ANT",
+     "name": "Anthropic",
+     "sub": "Le rival qui gagne du terrain",
+     "pct": "+8,3 % jeudi",
+     "up": true,
+     "y": 380,
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "WSJ via Investing.com · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Or OpenAI s'est engagé sur environ 750 milliards de dollars de calcul d'ici 2030.",
+   "say": "Or OpenAI s'est engagé sur environ sept cent cinquante milliards de dollars de calcul d'ici deux mille trente.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CALCUL PROMIS D'ICI 2030",
+     "value_from": 0,
+     "value_to": 750,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "gold",
+     "pill": "≈ 15 FOIS SES REVENUS ANNUELS",
+     "desc": "WSJ via Investing.com · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Des milliards qui font tourner Nvidia, AMD, Oracle ou CoreWeave. Si les revenus calent, toute la chaîne tremble.",
+   "say": "Des milliards qui font tourner Nvidia, A.M.D., Oracle ou CoreWeave... Si les revenus calent, toute la chaîne tremble.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "QUI FOURNIT OPENAI",
+     "value_from": 0,
+     "value_to": 4,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " GÉANTS",
+     "color": "gold",
+     "pill": "TOUTE LA CHAÎNE DE L'I.A. EXPOSÉE",
+     "keys": [
+      "NVDA",
+      "AMD",
+      "ORCL",
+      "CRWV"
+     ],
+     "desc": "Nvidia · AMD · Oracle · CoreWeave"
+    }
+   ]
+  },
+  {
+   "text": "Et le dollar grimpe au plus haut depuis mars 2025 : pour toi, un plein plus cher.",
+   "say": "Et le dollar grimpe au plus haut depuis mars deux mille vingt-cinq... pour toi, un plein plus cher.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INDICE DOLLAR",
+     "value_from": 103.9,
+     "value_to": 105.11,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": "",
+     "color": "green",
+     "pill": "PLUS HAUT DEPUIS MARS 2025",
+     "desc": "Reuters · 4 déc. 2026 · Saxo · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : aujourd'hui à 14 h 30, l'emploi américain. 90 000 créations de postes attendues.",
+   "say": "Prochain test : aujourd'hui à quatorze heures trente, l'emploi américain... quatre-vingt-dix mille créations de postes attendues.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "EMPLOI US · 14 H 30",
+     "value_from": 0,
+     "value_to": 90000,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": "",
+     "color": "gold",
+     "pill": "NOVEMBRE · CHÔMAGE ATTENDU : 4,1 %",
+     "desc": "Consensus · Reuters · 4 déc. 2026 · Boursorama · 3 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Puis mercredi, la Fed, avec une hausse de taux quasi actée.",
+   "say": "Puis mercredi, la Fède... avec une hausse de taux quasi actée.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "AUJ. 14 H 30 : EMPLOI US · MER. 9/12 : FED",
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "CME FedWatch · Reuters · 4 déc. 2026 : hausse de 25 pb quasi actée, 10 % de chances pour 50 pb"
+    }
+   ]
+  },
+  {
+   "text": "Et toi : simple trou d'air, ou premier vrai doute sur l'I.A. ?",
+   "say": "Et toi... simple trou d'air, ou premier vrai doute sur l'I.A. ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TROU D'AIR",
+      "OU VRAI DOUTE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Pendant que tu dors, les marchés bougent. Sur mon Telegram gratuit, tout est prêt au réveil : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Pendant que tu dors, les marchés bougent. Sur mon Telegram gratuit, tout est prêt au réveil : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà... Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Nasdaq −1,6 % cette nuit : ce qui se passe",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 32,
+     "bio_at_word": 41,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
