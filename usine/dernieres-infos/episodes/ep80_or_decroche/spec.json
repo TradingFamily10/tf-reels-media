@@ -1,0 +1,472 @@
+{
+ "id": "ep80_or_decroche",
+ "date_label": "4 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "chip",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "Si tu veux comprendre avant les autres au lieu de subir",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://ancstockinvestments.com/blog/2026/12/04/gold-falls-before-payrolls-dollar-21-month-high/",
+  "https://ua.news/en/dovkolo-svitu/zoloto-podeshevshalo-na-2-25-do-3650-dolariv-za-untsiiu-anadolu-agency",
+  "https://www.kucoin.com/fr/news/flash/dollar-hits-21-month-high-amid-fed-tightening-expectations",
+  "https://www.goodreturns.in/news/gold-silver-rate-today-live-4-december-2026-comex-mcx-gold-price-silver-price-24k-22k-18k-gold-rates-1551391.html",
+  "https://www.leblogfinance.fr/le-prix-de-lor-efface-les-gains-de-2026-alors-que-les-paris-sur-une-hausse-de-la-fed-grimpent-a-70-largent-glisse/",
+  "https://www.moneyvox.fr/bourse/actualites/111558/le-cac-40-en-plein-doute-ce-vendredi-4-decembre"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Tout le monde regarde le bitcoin. Ce matin, l'or chute de 2,25 %.",
+   "say": "Tout le monde regarde le bitcoin... Ce matin, c'est l'or qui chute de plus de deux pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.45
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.38,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 4 DÉCEMBRE 2026 · MATIN",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'OR",
+      "DÉCROCHE"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "stock",
+     "key": "XAU",
+     "name": "Or (once)",
+     "sub": "≈ 3 650 $ · 6 h 53 (Paris)",
+     "pct": "−2,25 %",
+     "up": false,
+     "size": "big",
+     "y": 1520,
+     "at_word": 9
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : l'argent, lui, plonge de près de 5 %.",
+   "say": "Et ce n'est pas le pire... l'argent, lui, plonge de près de cinq pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "ARGENT · ONCE",
+     "value_from": 45.56,
+     "value_to": 43.3,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " $",
+     "color": "red",
+     "pill": "−4,96 % CE MATIN",
+     "desc": "Anadolu via ua.news · 4 déc. 2026 · ANC (cotations Swissquote) · 4 déc. 2026",
+     "logo": "XAG"
+    }
+   ]
+  },
+  {
+   "text": "L'once d'or retombe autour de 3 650 dollars.",
+   "say": "L'once d'or retombe autour de trois mille six cent cinquante dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.55
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "OR · ONCE",
+     "value_from": 3734,
+     "value_to": 3650,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " $",
+     "color": "red",
+     "pill": "≈ −84 $ EN QUELQUES HEURES",
+     "desc": "Anadolu via ua.news · 4 déc. 2026 · ANC (cotations Swissquote) · 4 déc. 2026",
+     "logo": "XAU"
+    }
+   ]
+  },
+  {
+   "text": "Pourtant, hier encore, l'or et l'argent grimpaient de plus de 3 %.",
+   "say": "Pourtant, hier encore, l'or et l'argent grimpaient de plus de trois pour cent.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "HIER · JEU. 3 DÉC.",
+     "rows": [
+      {
+       "name": "Or",
+       "pct": "> +3 %",
+       "at_word": 2,
+       "key": "XAU",
+       "up": true
+      },
+      {
+       "name": "Argent",
+       "pct": "+4,5 %",
+       "at_word": 5,
+       "key": "XAG",
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "ANC (cotations Swissquote) · 4 déc. 2026 · Anadolu via ua.news · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui a fait tomber la valeur refuge en une seule matinée ?",
+   "say": "Alors... qui a fait tomber la valeur refuge en une seule matinée ?",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.42
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI A FAIT",
+      "TOMBER L'OR ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce décrochage, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce décrochage, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier coupable : le dollar, au plus haut depuis 21 mois.",
+   "say": "Premier coupable... le dollar, au plus haut depuis vingt et un mois.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "MARCHÉS · DEVISES",
+     "right": "4 DÉC.",
+     "tag": "DOLLAR",
+     "headline": "L'or recule, le dollar au plus haut depuis 21 mois avant l'emploi américain",
+     "highlight": "plus haut depuis 21 mois",
+     "sub": "ANC (cotations Swissquote) · 4 déc. 2026 · KuCoin News · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Son indice touche 105, sa sixième semaine de hausse d'affilée.",
+   "say": "Son indice touche cent cinq... sa sixième semaine de hausse d'affilée.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INDICE DOLLAR",
+     "value_from": 104.08,
+     "value_to": 105.23,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": "",
+     "color": "green",
+     "pill": "PLUS HAUT DEPUIS MARS 2025",
+     "desc": "ANC (cotations Swissquote) · 4 déc. 2026 · KuCoin News · 4 déc. 2026 : +1,1 % sur la semaine"
+    }
+   ]
+  },
+  {
+   "text": "Or l'or se paie en dollars : quand le dollar monte, il coûte plus cher au reste du monde.",
+   "say": "Or, l'or se paie en dollars... quand le dollar monte, il coûte plus cher au reste du monde.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b8.mp4",
+      "ss": 1,
+      "cx": 0.6
+     },
+     {
+      "clip": "b8b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "source",
+     "text": "ANC (cotations Swissquote) · 4 déc. 2026 · Anadolu via ua.news · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Deuxième coupable : la Fed. Mercredi, une hausse de taux est attendue à plus de 90 %.",
+   "say": "Deuxième coupable : la Fède. Mercredi, une hausse de taux est attendue à plus de quatre-vingt-dix pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "FED · MER. 9 DÉC.",
+     "value_from": 0,
+     "value_to": 92.5,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "PROBABILITÉ D'UNE HAUSSE DE 0,25 POINT",
+     "desc": "CME FedWatch via Reuters · ANC (cotations Swissquote) · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et l'or ne rapporte aucun intérêt : quand les taux montent, il perd de son attrait.",
+   "say": "Et l'or ne rapporte aucun intérêt... quand les taux montent, il perd de son attrait.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "0 INTÉRÊT",
+      "TAUX EN HAUSSE"
+     ],
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "text": "Troisième coupable : les prises de bénéfices avant l'emploi américain.",
+   "say": "Troisième coupable : les prises de bénéfices... avant l'emploi américain.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "EMPLOIS US · OCTOBRE",
+      "value_to": 165000,
+      "prefix": "+",
+      "suffix": "",
+      "color": "cyan",
+      "desc": "Chiffre précédent"
+     },
+     "b_at_word": 6,
+     "b": {
+      "kicker": "NOVEMBRE · ATTENDU",
+      "value_to": 90000,
+      "prefix": "+",
+      "suffix": "",
+      "color": "red",
+      "desc": "Publication à 14 h 30"
+     }
+    },
+    {
+     "type": "source",
+     "text": "Consensus · ANC (cotations Swissquote) · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : depuis janvier, l'or a perdu plus de 15 %.",
+   "say": "Résultat : depuis janvier, l'or a perdu plus de quinze pour cent.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "XAU",
+     "name": "Or",
+     "sub": "Depuis le 1er janvier 2026",
+     "pct": "> −15 %",
+     "up": false,
+     "y": 420,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Anadolu via ua.news · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Il évolue un tiers sous son record de fin janvier : plus de 5 400 dollars.",
+   "say": "Il évolue un tiers sous son record de fin janvier... plus de cinq mille quatre cents dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "OR · DEPUIS LE RECORD",
+     "value_from": 5420,
+     "value_to": 3650,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " $",
+     "color": "red",
+     "pill": "≈ −33 % · RECORD DU 28 JANV. 2026",
+     "desc": "Le Blog Finance (record du 28 janv.) · Anadolu via ua.news · 4 déc. 2026 · calcul",
+     "logo": "XAU"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : l'emploi américain à 14 h 30. Puis la Fed, mercredi.",
+   "say": "Prochain test : l'emploi américain à quatorze heures trente... Puis la Fède, mercredi.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "AUJ. 14 H 30 : EMPLOI US · MER. 9/12 : FED",
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "ANC (cotations Swissquote) · 4 déc. 2026 · CME FedWatch via Reuters"
+    }
+   ]
+  },
+  {
+   "text": "Et toi : simple trou d'air, ou l'or a-t-il perdu son statut de refuge ?",
+   "say": "Et toi... simple trou d'air, ou l'or a-t-il perdu son statut de refuge ?",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TROU D'AIR",
+      "OU FIN DU REFUGE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà... Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "L'or −2 %, l'argent −5 % : ce qui se passe",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 32,
+     "bio_at_word": 41,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

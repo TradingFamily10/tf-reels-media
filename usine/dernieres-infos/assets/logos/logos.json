@@ -782,5 +782,19 @@
   "img": "QBTS.png",
   "tile": "#0B1B2B",
   "fit": "80%"
+ },
+ "XAU": {
+  "name": "Or",
+  "ticker": "XAU",
+  "img": "XAU.png",
+  "tile": "#121A24",
+  "fit": "92%"
+ },
+ "XAG": {
+  "name": "Argent",
+  "ticker": "XAG",
+  "img": "XAG.png",
+  "tile": "#121A24",
+  "fit": "92%"
  }
 }
