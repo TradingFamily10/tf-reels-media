@@ -1,0 +1,473 @@
+{
+ "id": "ep83_fed_emploi",
+ "date_label": "5 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "La prochaine secousse, tu veux la subir ou la voir venir ?",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://www.boursedirect.fr/fr/actualites/categorie/analyse-de-la-tendance-des-marches/le-cac-40-stoppe-sa-serie-l-ia-questionne-encore-zone-bourse-ed566b2b2d016fd544af48fa9f052aa21b7fda7f",
+  "https://finscans.com/news/2026/12/04/us-economy-sheds-6000-jobs-in-november-as-fed-rate-hike",
+  "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/",
+  "https://finance.yahoo.com/economy/policy/articles/us-jobs-shock-wont-stop-163419704.html",
+  "https://www.deseret.com/business/2026/12/04/employment-market-us-jobs-sector-losses-wages-inflation-interest-rates-federal-reserve/",
+  "https://www.boursorama.com/bourse/actualites/wall-street-recule-et-cloture-une-semaine-mouvementee-la-ou-elle-avait-commence-d6f295fc75efbb4b30627e4b98588bb7",
+  "https://www.investing.com/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear-5065978",
+  "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--4-december-2026-04122026",
+  "https://www.kucoin.com/fr/news/flash/dollar-hits-21-month-high-amid-fed-tightening-expectations"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "L'Amérique perd 6 000 emplois. Et la Fed va quand même monter ses taux.",
+   "say": "L'Amérique perd six mille emplois... Et la Fède va quand même monter ses taux.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.72,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "SAMEDI 5 DÉCEMBRE 2026 · LE DOSSIER DE LA SEMAINE",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "−6 000 EMPLOIS",
+      "ET LA FED",
+      "VA MONTER SES TAUX"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : 78 000 emplois effacés des deux mois précédents.",
+   "say": "Et ce n'est pas le pire... soixante-dix-huit mille emplois effacés des deux mois précédents.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "RÉVISIONS · SEPT. + OCT.",
+     "value_from": 0,
+     "value_to": 78000,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": "",
+     "color": "red",
+     "pill": "SEPTEMBRE : +3 000 SEULEMENT",
+     "desc": "24/7 Wall St. · 4 déc. 2026 · Yahoo Finance · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les économistes attendaient 90 000 créations en novembre. Résultat : 6 000 postes détruits.",
+   "say": "Les économistes attendaient quatre-vingt-dix mille créations en novembre... Résultat : six mille postes détruits.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "ATTENDUS · NOVEMBRE",
+      "value_to": 90000,
+      "decimals": 0,
+      "prefix": "+",
+      "suffix": "",
+      "color": "gold",
+      "desc": "consensus des économistes"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "RÉALITÉ",
+      "value_to": 6000,
+      "decimals": 0,
+      "prefix": "−",
+      "suffix": "",
+      "color": "red",
+      "desc": "AFP · Zonebourse (Bourse Direct) · 4 déc. 2026 · FinScans · 4 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Vendredi, Wall Street a encaissé : le Nasdaq a perdu 2,37 %.",
+   "say": "Vendredi, Wall Street a encaissé... le Nasdaq a perdu plus de deux pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "CLÔTURE · VEN. 4/12",
+     "rows": [
+      {
+       "name": "Nasdaq",
+       "pct": "−2,37 %",
+       "at_word": 6
+      },
+      {
+       "name": "S&P 500",
+       "pct": "−1,47 %",
+       "at_word": 7
+      },
+      {
+       "name": "CAC 40",
+       "pct": "−0,22 %",
+       "at_word": 9
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Boursorama (Reuters) · 4 déc. 2026 · AFP · Zonebourse (Bourse Direct) · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors pourquoi la Fed veut-elle serrer la vis maintenant ?",
+   "say": "Alors... pourquoi la Fède veut-elle serrer la vis maintenant ?",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI SERRER",
+      "LA VIS MAINTENANT ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "La décision de mercredi, je la décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "La décision de mercredi, je la décortique en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "La réponse tient en un chiffre : 3,8 %. L'inflation américaine en octobre.",
+   "say": "La réponse tient en un chiffre... près de quatre pour cent. L'inflation américaine en octobre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b6.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INFLATION US · OCTOBRE",
+     "value_from": 0,
+     "value_to": 3.8,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "red",
+     "pill": "OBJECTIF DE LA FED : 2 %",
+     "desc": "FinScans · 4 déc. 2026 · Deseret News · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Presque le double de l'objectif. Et les salaires, eux, ne montent que de 3 %.",
+   "say": "Presque le double de l'objectif... Et les salaires, eux, ne montent que de trois pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PRIX · SUR UN AN",
+      "value_to": 3.8,
+      "decimals": 1,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "red",
+      "desc": "inflation d'octobre"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "SALAIRES · SUR UN AN",
+      "value_to": 3,
+      "decimals": 0,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "24/7 Wall St. · 4 déc. 2026 · Deseret News · 4 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Les prix courent plus vite que les payes. Pour la Fed, c'est l'ennemi numéro un.",
+   "say": "Les prix courent plus vite que les payes... Pour la Fède, c'est l'ennemi numéro un.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LES PRIX DÉPASSENT",
+      "LES PAYES"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Conséquence : 94,6 % des investisseurs parient sur une hausse mercredi.",
+   "say": "Conséquence... plus de neuf investisseurs sur dix parient sur une hausse mercredi.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PROBA. HAUSSE FED · 9 DÉC.",
+     "value_from": 0,
+     "value_to": 94.6,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "+0,25 POINT ATTENDU",
+     "desc": "CME FedWatch via AFP · Zonebourse (Bourse Direct) · 4 déc. 2026 · FinScans · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Son taux directeur passerait au-dessus de 4 %.",
+   "say": "Son taux directeur passerait au-dessus de quatre pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "AUJOURD'HUI",
+      "value_to": 4,
+      "decimals": 2,
+      "prefix": "3,75 – ",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "fourchette des Fed funds"
+     },
+     "b_at_word": 6,
+     "b": {
+      "kicker": "APRÈS LE 9 DÉC. ?",
+      "value_to": 4.25,
+      "decimals": 2,
+      "prefix": "4 – ",
+      "suffix": " %",
+      "color": "red",
+      "desc": "FinScans · 4 déc. 2026 · Yahoo Finance · 4 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et ce ne serait pas une première : en juillet, l'emploi avait déjà reculé. La Fed avait monté ses taux en septembre.",
+   "say": "Et ce ne serait pas une première... en juillet, l'emploi avait déjà reculé. La Fède avait monté ses taux en septembre.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.68
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 8,
+     "left": "ÉTATS-UNIS · BANQUE CENTRALE",
+     "right": "16 SEPT.",
+     "tag": "PRÉCÉDENT",
+     "headline": "Malgré un recul de l'emploi en juillet, la Fed relève ses taux d'un quart de point en septembre",
+     "highlight": "relève ses taux",
+     "sub": "24/7 Wall St. · 4 déc. 2026 · Deseret News · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et pour toi, en France ? Le dollar a touché son plus haut depuis mars 2025.",
+   "say": "Et pour toi, en France ?... Le dollar a touché son plus haut depuis mars deux mille vingt-cinq.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DOLLAR AU PLUS HAUT",
+      "DEPUIS MARS 2025"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Reuters · Saxo · KuCoin News · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Un dollar plus fort, c'est un baril et des produits importés plus chers en euros.",
+   "say": "Un dollar plus fort, c'est un baril et des produits importés plus chers en euros.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.6
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": []
+  },
+  {
+   "text": "Mercredi 9 décembre, la Fed tranche. Et tous les marchés retiendront leur souffle.",
+   "say": "Mercredi neuf décembre, la Fède tranche... Et tous les marchés retiendront leur souffle.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MER. 9/12 : DÉCISION DE LA FED",
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Et toi : la Fed a raison de combattre les prix, ou elle va casser l'emploi ?",
+   "say": "Et toi... la Fède a raison de combattre les prix, ou elle va casser l'emploi ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COMBATTRE LES PRIX",
+      "OU CASSER L'EMPLOI ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "La prochaine secousse, tu veux la subir ou la voir venir ? Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "La prochaine secousse, tu veux la subir... ou la voir venir ? Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà... Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Fed : mon scénario pour mercredi",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 32,
+     "bio_at_word": 41,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
