@@ -796,5 +796,12 @@
   "img": "XAG.png",
   "tile": "#121A24",
   "fit": "92%"
+ },
+ "ARM": {
+  "name": "Arm",
+  "ticker": "ARM",
+  "img": "ARM.png",
+  "tile": "#0B1B26",
+  "fit": "88%"
  }
 }
