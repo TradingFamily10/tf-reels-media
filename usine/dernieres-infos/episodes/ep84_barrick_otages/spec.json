@@ -1,0 +1,479 @@
+{
+ "id": "ep84_barrick_otages",
+ "date_label": "5 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "22 000 personnes ont déjà une longueur d'avance. Il ne manque que toi.",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "supertonic3",
+  "sid": 6,
+  "speed": 1.16,
+  "note": "Hedra : 1 crédit restant, voix de secours"
+ },
+ "sources": [
+  "https://www.yahoo.com/news/articles/militants-attack-barricks-reko-diq-212800719.html",
+  "https://srnnews.com/militants-attack-barricks-reko-diq-project-in-pakistan-take-hostages/",
+  "https://www.malaymail.com/news/world/2026/12/05/pakistan-militants-seize-foreign-hostages-in-attack-on-canadian-run-mine/246025",
+  "https://en.dailypakistan.com.pk/30-Sep-2026/mining-giant-barrick-slows-9-billion-reko-diq-project-citing-balochistan-security-situation",
+  "https://riotimesonline.com/global-economy-briefing-december-5-2026",
+  "https://cryptoactu.com/lecture-marche-2026-12-05/"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Tout le monde regarde le bitcoin. Le vrai choc de la nuit vise une mine à 9 milliards.",
+   "say": "Tout le monde regarde le bitcoin... Le vrai choc de la nuit vise une mine à neuf milliards de dollars.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "SAMEDI 5 DÉCEMBRE 2026 · PAKISTAN",
+     "until_beat": 1
+    },
+    {
+     "type": "news",
+     "at_word": 7,
+     "left": "PAKISTAN · MINES",
+     "right": "5 DÉC.",
+     "tag": "ATTAQUE",
+     "headline": "Attaque armée contre la mine géante de Barrick : des otages étrangers",
+     "highlight": "des otages étrangers",
+     "sub": "Reuters · 5 déc. 2026 · AFP via Malay Mail · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : des étrangers ont été pris en otage sur le site.",
+   "say": "Et ce n'est pas le pire... des étrangers ont été pris en otage sur le site.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.68
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DES OTAGES",
+      "ÉTRANGERS"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Reuters · 5 déc. 2026 · AFP via Malay Mail · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La cible : Reko Diq, l'un des plus grands gisements de cuivre et d'or inexploités au monde.",
+   "say": "La cible... Réko Dik, l'un des plus grands gisements de cuivre et d'or inexploités au monde.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "REKO DIQ · COÛT DU PROJET",
+     "value_from": 0,
+     "value_to": 9,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " Md$",
+     "color": "gold",
+     "pill": "CUIVRE + OR · BALOUTCHISTAN",
+     "desc": "Daily Pakistan · 30 sept. 2026 · Reuters · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le site est détenu à 50 % par Barrick, un géant canadien de l'or.",
+   "say": "Le site est détenu à moitié par Barrik, un géant canadien de l'or.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.62
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "GOLD",
+     "name": "Barrick",
+     "sub": "Détient 50 % de Reko Diq",
+     "pct": "50 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Reuters · 5 déc. 2026 · AFP via Malay Mail · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sur 37 ans, la mine doit sortir 13 millions de tonnes de cuivre. Et près de 18 millions d'onces d'or.",
+   "say": "Sur trente-sept ans, la mine doit sortir treize millions de tonnes de cuivre... Et près de dix-huit millions d'onces d'or.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "CUIVRE · SUR 37 ANS",
+      "value_to": 13.1,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " Mt",
+      "color": "gold",
+      "desc": "millions de tonnes"
+     },
+     "b_at_word": 16,
+     "b": {
+      "kicker": "OR · SUR 37 ANS",
+      "value_to": 17.9,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " M oz",
+      "color": "gold",
+      "desc": "Daily Pakistan · 30 sept. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors pourquoi des séparatistes s'attaquent-ils à ce trésor ?",
+   "say": "Alors... pourquoi des séparatistes s'attaquent-ils à ce trésor ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI",
+      "CE TRÉSOR ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette crise, je la suis en temps réel sur mon Telegram. Lien en bio.",
+   "say": "Cette crise, je la suis en temps réel sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.62
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Le Baloutchistan est la province la plus pauvre du Pakistan. Les séparatistes y visent les mines et les chantiers.",
+   "say": "Le Baloutchistan est la province la plus pauvre du Pakistan... Les séparatistes y visent les mines et les chantiers.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b7.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b7b.mp4",
+      "ss": 1,
+      "cx": 0.42,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LA PROVINCE",
+      "LA PLUS PAUVRE"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "AFP via Malay Mail · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Islamabad accuse l'Armée de libération du Baloutchistan. Et pointe l'Inde, qui dément.",
+   "say": "Islamabad accuse l'Armée de libération du Baloutchistan... Et pointe l'Inde, qui dément.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.3
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "PAKISTAN · INDE",
+     "right": "5 DÉC.",
+     "tag": "REVENDICATION",
+     "headline": "Islamabad dénonce une « procuration indienne », New Delhi nie tout soutien aux séparatistes",
+     "highlight": "New Delhi nie",
+     "sub": "AFP via Malay Mail · 5 déc. 2026 · Reuters · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas un coup isolé : la semaine dernière, onze mineurs enlevés ont été tués dans la province.",
+   "say": "Et ce n'est pas un coup isolé... la semaine dernière, onze mineurs enlevés ont été tués dans la province.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "MINEURS TUÉS · KOHLU",
+     "value_from": 0,
+     "value_to": 11,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "red",
+     "pill": "LA SEMAINE DERNIÈRE",
+     "desc": "AFP via Malay Mail · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Barrick avait déjà ralenti le chantier, et repoussé son réexamen à mi-2027.",
+   "say": "Barrik avait déjà ralenti le chantier, et repoussé son réexamen à la mi-deux mille vingt-sept.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.2
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "GOLD",
+     "name": "Barrick",
+     "sub": "Réexamen de Reko Diq repoussé",
+     "pct": "MI-2027",
+     "up": false,
+     "y": 1460,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Reuters · 5 déc. 2026 · Daily Pakistan · 30 sept. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La première production, prévue fin 2028, pourrait glisser à 2029 ou plus tard.",
+   "say": "La première production, prévue fin deux mille vingt-huit, pourrait glisser à deux mille vingt-neuf, ou plus tard.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PRÉVU AU DÉPART",
+      "value_to": 2028,
+      "decimals": 0,
+      "prefix": "FIN ",
+      "suffix": "",
+      "color": "gold",
+      "desc": "première production"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "DÉSORMAIS",
+      "value_to": 2029,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " +",
+      "color": "red",
+      "desc": "Daily Pakistan · 30 sept. 2026 · AFP via Malay Mail · 5 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Pourquoi ça te concerne ? Le cuivre, c'est le métal des voitures électriques, des réseaux et de l'IA.",
+   "say": "Pourquoi ça te concerne ?... Le cuivre, c'est le métal des voitures électriques, des réseaux, et de l'I.A.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE MÉTAL",
+      "DE L'ÉLECTRIFICATION"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "L'action Barrick cédait moins de 1 % après la clôture. L'once d'or, elle, finissait à 3 784 dollars.",
+   "say": "L'action Barrik cédait moins d'un pour cent après la clôture... L'once d'or, elle, finissait à trois mille sept cent quatre-vingt-quatre dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.55
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "VEN. 4/12 · APRÈS LA CLÔTURE",
+     "rows": [
+      {
+       "name": "Barrick",
+       "pct": "< −1 %",
+       "at_word": 1,
+       "key": "GOLD"
+      },
+      {
+       "name": "Or (once)",
+       "pct": "+0,61 %",
+       "at_word": 9,
+       "key": "XAU",
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters · 5 déc. 2026 · The Rio Times · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : lundi, à la réouverture des marchés.",
+   "say": "Prochain rendez-vous : lundi, à la réouverture des marchés.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI : RÉOUVERTURE DES MARCHÉS",
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Et toi : une mine géante en zone de conflit, chance pour le pays ou bombe à retardement ?",
+   "say": "Et toi... une mine géante en zone de conflit, chance pour le pays, ou bombe à retardement ?",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CHANCE",
+      "OU BOMBE ?"
+     ],
+     "at_word": 9
+    }
+   ]
+  },
+  {
+   "text": "22 000 personnes ont déjà une longueur d'avance. Il ne manque que toi. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Le lien est en bio.",
+   "say": "Plus de vingt-deux mille personnes ont déjà une longueur d'avance... Il ne manque que toi. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Pakistan : ce que je surveille lundi",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 0,
+     "bio_at_word": 35,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

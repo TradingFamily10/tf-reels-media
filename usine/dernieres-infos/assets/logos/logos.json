@@ -803,5 +803,12 @@
   "img": "ARM.png",
   "tile": "#0B1B26",
   "fit": "88%"
+ },
+ "GOLD": {
+  "name": "Barrick",
+  "ticker": "B",
+  "img": "GOLD.png",
+  "tile": "#121A24",
+  "fit": "86%"
  }
 }
