@@ -1,4 +1,8 @@
 # Trading Family — musique du voyage 3D
 
-Musique de fond des ouvertures en 3D : « We Will Get It » (Eugenio Mininni), Mixkit, licence Stock Music Free License (usage commercial, sans attribution).
-Boucle sans coupure, AAC 112 kb/s. Servie par jsDelivr à partir de cette branche (paquet léger).
+Branche légère servie par jsDelivr (la branche voyage-3d est proche de la limite de 50 Mo du CDN).
+
+- `son/` : musiques de fond (Mixkit, Stock Music Free License : usage commercial, sans attribution).
+- `moteur-*.txt` : moteurs du voyage avec musique (base : moteurs de voyage-3d).
+
+Ne pas supprimer : les leçons en ligne pointent vers des commits de cette branche.
