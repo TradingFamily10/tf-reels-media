@@ -475,7 +475,7 @@ html.voyage::-webkit-scrollbar{display:none}
   /* Allumée par défaut. Le navigateur n'autorise le son qu'après un premier geste (toucher, clic, touche) :
      on l'allume dès que le voyage est prêt ; si le téléphone refuse, elle part au premier toucher.
      Si l'élève la coupe, on retient son choix (elle restera coupée aux prochaines ouvertures). */
-  var KEY = "tf_voyage_son", EVT = ["mousedown", "keydown", "touchend", "pointerup"];
+  var KEY = "tf_voyage_musique", EVT = ["mousedown", "keydown", "touchend", "pointerup"];
   function ls() { try { return W.localStorage; } catch (e) { return null; } }
   function btn() { return D.getElementById("snd"); }
   var auto = false;
