@@ -1,0 +1,383 @@
+{
+ "id": "ep87_microsoft_semaine",
+ "date_label": "6 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "chip",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Pendant que les marchés paniquent, sur mon Telegram on garde la tête froide",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/",
+  "https://thecompanychronicle.com/story/microsoft-worst-week-since-march-2020-8-7-percent-december-6-2026",
+  "https://pluang.com/en/news-feed/saham-microsoft-turun-320-miliar-dolar-dalam-sepekan",
+  "https://usnewsamerica.com/the-morning-briefing-sunday-december-6-2026/",
+  "https://nglobenews.com/en/article/us-stocks-close-dec4-ai-selloff-wipes-week-gains-2026-12-04",
+  "https://www.jechange.fr/banques/news/etf-world-9-entreprises-27-85-pourcent-indice-ia-concentration-epargne"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Le S&P 500 n'a pas bougé. Microsoft, lui, a perdu 320 milliards.",
+   "say": "Le S. and P. cinq cents n'a pas bougé... Microsoft, lui, a perdu trois cent vingt milliards.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.72,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "SEMAINE DU 30 NOV. AU 4 DÉC. 2026",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "−320 MILLIARDS $",
+      "EN UNE SEMAINE"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "MSFT",
+     "name": "Microsoft",
+     "sub": "Semaine du 30/11 au 4/12",
+     "pct": "−8,7 %",
+     "up": false,
+     "size": "big",
+     "y": 1520,
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Vendredi soir, l'action a clôturé à 450 dollars, contre 492 une semaine plus tôt.",
+   "say": "Vendredi soir, l'action a clôturé à quatre cent cinquante dollars... contre presque cinq cents une semaine plus tôt.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "MICROSOFT · VEN. 27/11",
+      "value_to": 492.85,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " $",
+      "color": "gold",
+      "desc": "clôture"
+     },
+     "b_at_word": 6,
+     "b": {
+      "kicker": "MICROSOFT · VEN. 4/12",
+      "value_to": 450.0,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "PIRE SEMAINE DEPUIS MARS 2020 · The Company Chronicle (cours de clôture) · 6 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi le géant de Windows décroche-t-il presque tout seul ?",
+   "say": "Alors... pourquoi le géant de Windows décroche-t-il presque tout seul ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI",
+      "MICROSOFT ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette chute, je la décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Cette chute, je la décortique en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier coupable : OpenAI. Microsoft en détient environ 27 %.",
+   "say": "Premier coupable... OpenAI. Microsoft en détient environ vingt-sept pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.42
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PART DE MICROSOFT DANS OPENAI",
+     "value_from": 0,
+     "value_to": 27,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "SELON MICROSOFT",
+     "desc": "The Motley Fool · 5 déc. 2026",
+     "logo": "MSFT"
+    }
+   ]
+  },
+  {
+   "text": "Or selon le Wall Street Journal, OpenAI a fini novembre à 50 milliards de dollars de revenus annualisés.",
+   "say": "Or selon le Wall Street Journal, OpenAI a fini novembre à cinquante milliards de dollars de revenus annualisés.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 5,
+     "left": "WALL STREET JOURNAL",
+     "right": "FIN NOV.",
+     "tag": "OPENAI",
+     "headline": "OpenAI termine novembre à environ 50 milliards de dollars de revenus annualisés",
+     "highlight": "50 milliards",
+     "sub": "The Motley Fool · 5 déc. 2026 · The Company Chronicle (cours de clôture) · 6 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "C'est près de 20 % sous son objectif interne. OpenAI conteste.",
+   "say": "C'est près de vingt pour cent sous son objectif interne... OpenAI conteste.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "OPENAI · ÉCART À L'OBJECTIF",
+     "value_from": 0,
+     "value_to": 20,
+     "decimals": 0,
+     "prefix": "≈ −",
+     "suffix": " %",
+     "color": "red",
+     "pill": "OPENAI CONTESTE",
+     "desc": "The Motley Fool · 5 déc. 2026 · Pluang / Motley Fool · 6 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le problème : OpenAI s'est engagée à acheter 250 milliards de dollars de services Azure à Microsoft.",
+   "say": "Le problème... OpenAI s'est engagée à acheter deux cent cinquante milliards de dollars de services Azure à Microsoft.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "ENGAGEMENT D'OPENAI SUR AZURE",
+     "value_from": 0,
+     "value_to": 250,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "gold",
+     "pill": "SERVICES CLOUD MICROSOFT",
+     "desc": "The Motley Fool · 5 déc. 2026 · Pluang / Motley Fool · 6 déc. 2026",
+     "logo": "MSFT"
+    }
+   ]
+  },
+  {
+   "text": "Deuxième coup : la panne géante de Microsoft 365 en novembre. Près de 500 millions de dollars de revenus perdus.",
+   "say": "Deuxième coup... la panne géante de Microsoft trois cent soixante-cinq en novembre. Près de cinq cents millions de dollars de revenus perdus.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PANNE MICROSOFT 365 · NOVEMBRE",
+     "value_from": 0,
+     "value_to": 500,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": " M$",
+     "color": "red",
+     "pill": "ESTIMATION CNBC",
+     "desc": "The Motley Fool · 5 déc. 2026 · Pluang / Motley Fool · 6 déc. 2026",
+     "logo": "MSFT"
+    }
+   ]
+  },
+  {
+   "text": "Et toi, ça te concerne : Microsoft pèse 4 % du MSCI World, l'indice des ETF Monde de nombreux PEA.",
+   "say": "Et toi, ça te concerne... Microsoft pèse quatre pour cent du M.S.C.I. World, l'indice des E.T.F. Monde de nombreux P.E.A.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "POIDS DE MICROSOFT · MSCI WORLD",
+     "value_from": 0,
+     "value_to": 4,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "3e PLUS GROSSE LIGNE DE L'INDICE",
+     "desc": "JeChange (données MSCI au 30/09/2026) · 27 oct. 2026",
+     "logo": "MSFT"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : dès dimanche soir, les contrats américains rouvrent. Puis mercredi 9 décembre, la Fed.",
+   "say": "Prochain test... dès dimanche soir, les contrats américains rouvrent. Puis mercredi neuf décembre, la Fed.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 9 DÉCEMBRE · DÉCISION DE LA FED",
+     "at_word": 10
+    },
+    {
+     "type": "stock",
+     "key": "MSFT",
+     "name": "Microsoft",
+     "sub": "À suivre à la réouverture",
+     "y": 1500,
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "US News America · 6 déc. 2026 · hausse de taux attendue (CME FedWatch)"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple trou d'air, ou fin de l'euphorie sur l'I.A. ?",
+   "say": "Alors... simple trou d'air, ou fin de l'euphorie sur l'I.A. ?",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TROU D'AIR",
+      "OU FIN DE L'EUPHORIE ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Pendant que les marchés paniquent, sur mon Telegram on garde la tête froide. L'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel, gratuitement. Plus de 22 000 personnes. Rejoins la famille, lien en bio.",
+   "say": "Pendant que les marchés paniquent, sur mon Telegram on garde la tête froide... L'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel, gratuitement. Plus de vingt-deux mille personnes. Rejoins la famille, lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Microsoft : ce que je regarde à la réouverture",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 31,
+     "bio_at_word": 38,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
