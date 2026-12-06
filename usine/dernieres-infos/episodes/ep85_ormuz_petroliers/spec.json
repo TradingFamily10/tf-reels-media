@@ -1,0 +1,484 @@
+{
+ "id": "ep85_ormuz_petroliers",
+ "date_label": "6 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Ce que je viens de te montrer, mes abonnés l'ont lu avant tout le monde",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://marine-oceans.com/actualites/cinq-petroliers-touches-en-tentant-de-traverser-le-detroit-dormuz-gardiens/",
+  "https://gsmglobalnews.com/article/d20261205-hormuzsat1.html",
+  "https://libnanews.com/ormuz-liran-dit-que-cinq-petroliers-ont-pris-feu-sans-confirmation-independante/",
+  "https://commoditynews.morgandowney.com/news/2026-12-05",
+  "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how",
+  "https://www.timesofisrael.com/liveblog-december-05-2026/",
+  "https://media.roole.fr/quotidien/au-volant/prix-des-carburants-voici-les-tarifs-en-france-ce-vendredi-4-decembre-2026"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "5 pétroliers en feu en une seule journée, à Ormuz.",
+   "say": "Cinq pétroliers en feu... en une seule journée, à Ormuz.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.27
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.6,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 5,
+     "prefix": "",
+     "suffix": "",
+     "unit": "PÉTROLIERS EN FEU · ORMUZ",
+     "label": "Samedi 5 décembre 2026 · selon les Gardiens de la révolution",
+     "logos": [
+      "TTE",
+      "SHEL",
+      "ARAMCO",
+      "XOM"
+     ],
+     "reveal_at_word": 7,
+     "count_dur": 0.8
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : la veille, un F-16 américain s'est abîmé près du détroit.",
+   "say": "Et ce n'est pas le pire... la veille, un F seize américain s'est abîmé près du détroit.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.45
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN F-16 AMÉRICAIN",
+      "TOMBÉ PRÈS D'ORMUZ"
+     ],
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "Al Jazeera · 5 déc. 2026 · Times of Israel / WSJ · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Samedi, les Gardiens de la révolution iraniens ont revendiqué ces explosions, à l'est d'Ormuz.",
+   "say": "Samedi, les Gardiens de la révolution iraniens ont revendiqué ces explosions, à l'est d'Ormuz.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.75
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "SAMEDI 5 DÉCEMBRE 2026 · DÉTROIT D'ORMUZ",
+     "until_beat": 2
+    },
+    {
+     "type": "news",
+     "at_word": 8,
+     "left": "IRAN · ORMUZ",
+     "right": "5 DÉC.",
+     "tag": "PÉTROLIERS",
+     "headline": "Les Gardiens annoncent cinq pétroliers « en infraction » en feu à l'est d'Ormuz",
+     "highlight": "cinq pétroliers",
+     "sub": "AFP via Marine & Océans · 5 déc. 2026 · AP via GSM · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Côté britannique, l'UKMTO confirme trois navires touchés, dont deux en feu près de Fujaïrah.",
+   "say": "Côté britannique, l'agence U.K.M.T.O. confirme trois navires touchés... dont deux en feu près de Foujaïra.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.56
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "UKMTO · NAVIRES TOUCHÉS",
+     "value_from": 0,
+     "value_to": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "red",
+     "pill": "DONT 2 EN FEU · FUJAÏRAH (ÉMIRATS)",
+     "desc": "AP via GSM · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Parmi eux, un pétrolier indien frappé au mouillage. Ses 33 marins sont sains et saufs.",
+   "say": "Parmi eux, un pétrolier indien frappé au mouillage... Ses trente-trois marins sont sains et saufs.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.6,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "33 MARINS",
+      "SAINS ET SAUFS"
+     ],
+     "at_word": 10
+    },
+    {
+     "type": "source",
+     "text": "Morgan Downey Commodity News · 5 déc. 2026 · AFP via Marine & Océans · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pourquoi ? Téhéran accuse ces navires de charger du pétrole par une route interdite.",
+   "say": "Pourquoi ?... Téhéran accuse ces navires de charger du pétrole par une route interdite.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UNE ROUTE",
+      "« INTERDITE »"
+     ],
+     "at_word": 11
+    },
+    {
+     "type": "source",
+     "text": "AFP via Marine & Océans · 5 déc. 2026 · AP via GSM · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui va payer la facture de ce bras de fer ?",
+   "say": "Alors... qui va payer la facture de ce bras de fer ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI VA PAYER",
+      "LA FACTURE ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Ormuz, je le suis heure par heure sur mon Telegram. Lien en bio.",
+   "say": "Ormuz, je le suis heure par heure sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.45
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Toi, à la pompe. Vendredi, le gazole coûtait déjà plus de 2 euros le litre en moyenne.",
+   "say": "Toi, à la pompe... Vendredi, le gazole coûtait déjà plus de deux euros le litre, en moyenne.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.6
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "GAZOLE · FRANCE",
+      "value_to": 2.048,
+      "decimals": 3,
+      "prefix": "",
+      "suffix": " €/L",
+      "color": "red",
+      "desc": "moyenne nationale ven. 4/12"
+     },
+     "b_at_word": 14,
+     "b": {
+      "kicker": "SP95-E10 · FRANCE",
+      "value_to": 1.913,
+      "decimals": 3,
+      "prefix": "",
+      "suffix": " €/L",
+      "color": "gold",
+      "desc": "Roole (données 7 h) · 4 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Avant la guerre, un cinquième des hydrocarbures du monde passait par ce détroit.",
+   "say": "Avant la guerre, un cinquième des hydrocarbures du monde passait par ce détroit.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.55
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "VIA ORMUZ AVANT GUERRE",
+     "value_from": 0,
+     "value_to": 20,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "DES HYDROCARBURES MONDIAUX",
+     "desc": "AFP via Marine & Océans · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et selon l'Iran, c'est déjà la troisième annonce de ce genre en une semaine.",
+   "say": "Et selon l'Iran, c'est déjà la troisième annonce de ce genre en une semaine.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "3e ANNONCE",
+      "EN UNE SEMAINE"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "AP via GSM · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et pourtant, vendredi, le Brent a reculé de 1,4 %, à 91,63 dollars le baril.",
+   "say": "Et pourtant, vendredi, le Brent a reculé... à plus de quatre-vingt-onze dollars le baril.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.55
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "BRENT · VEN. 4/12",
+     "value_from": 80,
+     "value_to": 91.63,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " $",
+     "color": "red",
+     "pill": "−1,4 % · AVANT LES EXPLOSIONS DE SAMEDI",
+     "keys": [
+      "TTE",
+      "SHEL",
+      "BP",
+      "XOM",
+      "CVX",
+      "ARAMCO"
+     ],
+     "desc": "Morgan Downey Commodity News · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le piège : ces explosions sont arrivées samedi, marchés fermés.",
+   "say": "Le piège... ces explosions sont arrivées samedi, marchés fermés.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "SAMEDI,",
+      "MARCHÉS FERMÉS"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Les banques, elles, voient encore un surplus de 3 millions de barils par jour en 2027.",
+   "say": "Les banques, elles, voient encore un surplus de trois millions de barils par jour en deux mille vingt-sept.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "SURPLUS ATTENDU 2027",
+     "value_from": 0,
+     "value_to": 3,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " M b/j",
+     "color": "gold",
+     "pill": "PRÉVISION MACQUARIE",
+     "desc": "Morgan Downey Commodity News · 5 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Verdict dans la nuit de dimanche à lundi, quand le pétrole rouvre. TotalEnergies et Shell seront scrutés.",
+   "say": "Verdict dans la nuit de dimanche à lundi, quand le pétrole rouvre... TotalEnergies et Shell seront scrutés.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "NUIT DE DIMANCHE À LUNDI : LE PÉTROLE ROUVRE",
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "TTE",
+     "name": "TotalEnergies",
+     "sub": "À suivre dès la réouverture",
+     "y": 1440,
+     "at_word": 12
+    },
+    {
+     "type": "stock",
+     "key": "SHEL",
+     "name": "Shell",
+     "sub": "À suivre dès la réouverture",
+     "y": 1620,
+     "at_word": 14
+    }
+   ]
+  },
+  {
+   "text": "Et toi : simple coup de pression de Téhéran, ou vraie menace pour ton plein ?",
+   "say": "Et toi... simple coup de pression de Téhéran, ou vraie menace pour ton plein ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUP DE PRESSION",
+      "OU VRAIE MENACE ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Ce que je viens de te montrer, mes abonnés l'ont lu avant tout le monde. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes. Le lien est en bio.",
+   "say": "Ce que je viens de te montrer, mes abonnés l'ont lu avant tout le monde... Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Ormuz : ce que je surveille à la réouverture",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 36,
+     "bio_at_word": 42,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

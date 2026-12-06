@@ -1,0 +1,3652 @@
+{
+ "fps": 30,
+ "duration": 85.349,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.126,
+   "w0": 0,
+   "w1": 9,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 3.186,
+   "end": 7.35,
+   "w0": 10,
+   "w1": 25,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 7.41,
+   "end": 12.535,
+   "w0": 26,
+   "w1": 39,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 12.595,
+   "end": 18.574,
+   "w0": 40,
+   "w1": 53,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 18.634,
+   "end": 23.434,
+   "w0": 54,
+   "w1": 68,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 23.494,
+   "end": 27.449,
+   "w0": 69,
+   "w1": 81,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 27.509,
+   "end": 30.041,
+   "w0": 82,
+   "w1": 92,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 30.101,
+   "end": 33.645,
+   "w0": 93,
+   "w1": 105,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 33.705,
+   "end": 38.662,
+   "w0": 106,
+   "w1": 122,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 38.722,
+   "end": 42.524,
+   "w0": 123,
+   "w1": 135,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 42.584,
+   "end": 46.434,
+   "w0": 136,
+   "w1": 149,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 46.494,
+   "end": 51.334,
+   "w0": 150,
+   "w1": 163,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 51.394,
+   "end": 54.972,
+   "w0": 164,
+   "w1": 172,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 55.032,
+   "end": 60.064,
+   "w0": 173,
+   "w1": 188,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 60.124,
+   "end": 65.565,
+   "w0": 189,
+   "w1": 205,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 65.625,
+   "end": 69.483,
+   "w0": 206,
+   "w1": 219,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_15.wav"
+  },
+  {
+   "i": 16,
+   "start": 69.543,
+   "end": 83.439,
+   "w0": 220,
+   "w1": 262,
+   "voice": "episodes/ep85_ormuz_petroliers/voice/beat_16.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "5",
+   "start": 0.0,
+   "end": 0.26,
+   "beat": 0
+  },
+  {
+   "w": "pétroliers",
+   "start": 0.26,
+   "end": 0.78,
+   "beat": 0
+  },
+  {
+   "w": "en",
+   "start": 0.78,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "feu",
+   "start": 0.92,
+   "end": 1.12,
+   "beat": 0
+  },
+  {
+   "w": "en",
+   "start": 1.12,
+   "end": 1.42,
+   "beat": 0
+  },
+  {
+   "w": "une",
+   "start": 1.42,
+   "end": 1.64,
+   "beat": 0
+  },
+  {
+   "w": "seule",
+   "start": 1.64,
+   "end": 1.86,
+   "beat": 0
+  },
+  {
+   "w": "journée,",
+   "start": 1.86,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "à",
+   "start": 2.28,
+   "end": 2.54,
+   "beat": 0
+  },
+  {
+   "w": "Ormuz.",
+   "start": 2.54,
+   "end": 2.96,
+   "beat": 0
+  },
+  {
+   "w": "Et",
+   "start": 3.186,
+   "end": 3.326,
+   "beat": 1
+  },
+  {
+   "w": "ce",
+   "start": 3.326,
+   "end": 3.446,
+   "beat": 1
+  },
+  {
+   "w": "n'est",
+   "start": 3.486,
+   "end": 3.566,
+   "beat": 1
+  },
+  {
+   "w": "pas",
+   "start": 3.566,
+   "end": 3.686,
+   "beat": 1
+  },
+  {
+   "w": "le",
+   "start": 3.686,
+   "end": 3.746,
+   "beat": 1
+  },
+  {
+   "w": "pire :",
+   "start": 3.746,
+   "end": 4.086,
+   "beat": 1
+  },
+  {
+   "w": "la",
+   "start": 4.266,
+   "end": 4.386,
+   "beat": 1
+  },
+  {
+   "w": "veille,",
+   "start": 4.386,
+   "end": 4.726,
+   "beat": 1
+  },
+  {
+   "w": "un",
+   "start": 4.926,
+   "end": 5.026,
+   "beat": 1
+  },
+  {
+   "w": "F-16",
+   "start": 5.026,
+   "end": 5.426,
+   "beat": 1
+  },
+  {
+   "w": "américain",
+   "start": 5.426,
+   "end": 6.026,
+   "beat": 1
+  },
+  {
+   "w": "s'est",
+   "start": 6.126,
+   "end": 6.186,
+   "beat": 1
+  },
+  {
+   "w": "abîmé",
+   "start": 6.186,
+   "end": 6.586,
+   "beat": 1
+  },
+  {
+   "w": "près",
+   "start": 6.586,
+   "end": 6.726,
+   "beat": 1
+  },
+  {
+   "w": "du",
+   "start": 6.726,
+   "end": 6.886,
+   "beat": 1
+  },
+  {
+   "w": "détroit.",
+   "start": 6.886,
+   "end": 7.266,
+   "beat": 1
+  },
+  {
+   "w": "Samedi,",
+   "start": 7.41,
+   "end": 7.91,
+   "beat": 2
+  },
+  {
+   "w": "les",
+   "start": 8.09,
+   "end": 8.17,
+   "beat": 2
+  },
+  {
+   "w": "Gardiens",
+   "start": 8.17,
+   "end": 8.59,
+   "beat": 2
+  },
+  {
+   "w": "de",
+   "start": 8.59,
+   "end": 8.69,
+   "beat": 2
+  },
+  {
+   "w": "la",
+   "start": 8.69,
+   "end": 8.79,
+   "beat": 2
+  },
+  {
+   "w": "révolution",
+   "start": 8.79,
+   "end": 9.27,
+   "beat": 2
+  },
+  {
+   "w": "iraniens",
+   "start": 9.27,
+   "end": 9.91,
+   "beat": 2
+  },
+  {
+   "w": "ont",
+   "start": 9.91,
+   "end": 10.07,
+   "beat": 2
+  },
+  {
+   "w": "revendiqué",
+   "start": 10.07,
+   "end": 10.61,
+   "beat": 2
+  },
+  {
+   "w": "ces",
+   "start": 10.61,
+   "end": 10.77,
+   "beat": 2
+  },
+  {
+   "w": "explosions,",
+   "start": 10.77,
+   "end": 11.29,
+   "beat": 2
+  },
+  {
+   "w": "à",
+   "start": 11.29,
+   "end": 11.67,
+   "beat": 2
+  },
+  {
+   "w": "l'est",
+   "start": 11.75,
+   "end": 11.85,
+   "beat": 2
+  },
+  {
+   "w": "d'Ormuz.",
+   "start": 12.03,
+   "end": 12.33,
+   "beat": 2
+  },
+  {
+   "w": "Côté",
+   "start": 12.595,
+   "end": 12.875,
+   "beat": 3
+  },
+  {
+   "w": "britannique,",
+   "start": 12.875,
+   "end": 13.415,
+   "beat": 3
+  },
+  {
+   "w": "l'UKMTO",
+   "start": 14.035,
+   "end": 14.955,
+   "beat": 3
+  },
+  {
+   "w": "confirme",
+   "start": 14.955,
+   "end": 15.695,
+   "beat": 3
+  },
+  {
+   "w": "trois",
+   "start": 15.695,
+   "end": 15.955,
+   "beat": 3
+  },
+  {
+   "w": "navires",
+   "start": 15.955,
+   "end": 16.275,
+   "beat": 3
+  },
+  {
+   "w": "touchés,",
+   "start": 16.275,
+   "end": 16.695,
+   "beat": 3
+  },
+  {
+   "w": "dont",
+   "start": 16.815,
+   "end": 16.975,
+   "beat": 3
+  },
+  {
+   "w": "deux",
+   "start": 16.975,
+   "end": 17.195,
+   "beat": 3
+  },
+  {
+   "w": "en",
+   "start": 17.195,
+   "end": 17.335,
+   "beat": 3
+  },
+  {
+   "w": "feu",
+   "start": 17.335,
+   "end": 17.555,
+   "beat": 3
+  },
+  {
+   "w": "près",
+   "start": 17.555,
+   "end": 17.775,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 17.775,
+   "end": 17.895,
+   "beat": 3
+  },
+  {
+   "w": "Fujaïrah.",
+   "start": 17.895,
+   "end": 18.535,
+   "beat": 3
+  },
+  {
+   "w": "Parmi",
+   "start": 18.634,
+   "end": 18.974,
+   "beat": 4
+  },
+  {
+   "w": "eux,",
+   "start": 18.974,
+   "end": 19.114,
+   "beat": 4
+  },
+  {
+   "w": "un",
+   "start": 19.314,
+   "end": 19.434,
+   "beat": 4
+  },
+  {
+   "w": "pétrolier",
+   "start": 19.434,
+   "end": 19.934,
+   "beat": 4
+  },
+  {
+   "w": "indien",
+   "start": 19.934,
+   "end": 20.354,
+   "beat": 4
+  },
+  {
+   "w": "frappé",
+   "start": 20.354,
+   "end": 20.754,
+   "beat": 4
+  },
+  {
+   "w": "au",
+   "start": 20.754,
+   "end": 20.834,
+   "beat": 4
+  },
+  {
+   "w": "mouillage.",
+   "start": 20.834,
+   "end": 21.294,
+   "beat": 4
+  },
+  {
+   "w": "Ses",
+   "start": 21.434,
+   "end": 21.634,
+   "beat": 4
+  },
+  {
+   "w": "33",
+   "start": 21.634,
+   "end": 22.014,
+   "beat": 4
+  },
+  {
+   "w": "marins",
+   "start": 22.014,
+   "end": 22.434,
+   "beat": 4
+  },
+  {
+   "w": "sont",
+   "start": 22.434,
+   "end": 22.614,
+   "beat": 4
+  },
+  {
+   "w": "sains",
+   "start": 22.614,
+   "end": 22.874,
+   "beat": 4
+  },
+  {
+   "w": "et",
+   "start": 22.874,
+   "end": 22.974,
+   "beat": 4
+  },
+  {
+   "w": "saufs.",
+   "start": 22.974,
+   "end": 23.394,
+   "beat": 4
+  },
+  {
+   "w": "Pourquoi ?",
+   "start": 23.494,
+   "end": 23.794,
+   "beat": 5
+  },
+  {
+   "w": "Téhéran",
+   "start": 23.794,
+   "end": 24.474,
+   "beat": 5
+  },
+  {
+   "w": "accuse",
+   "start": 24.474,
+   "end": 24.774,
+   "beat": 5
+  },
+  {
+   "w": "ces",
+   "start": 24.774,
+   "end": 25.034,
+   "beat": 5
+  },
+  {
+   "w": "navires",
+   "start": 25.034,
+   "end": 25.394,
+   "beat": 5
+  },
+  {
+   "w": "de",
+   "start": 25.394,
+   "end": 25.534,
+   "beat": 5
+  },
+  {
+   "w": "charger",
+   "start": 25.534,
+   "end": 25.814,
+   "beat": 5
+  },
+  {
+   "w": "du",
+   "start": 25.814,
+   "end": 26.034,
+   "beat": 5
+  },
+  {
+   "w": "pétrole",
+   "start": 26.034,
+   "end": 26.394,
+   "beat": 5
+  },
+  {
+   "w": "par",
+   "start": 26.394,
+   "end": 26.594,
+   "beat": 5
+  },
+  {
+   "w": "une",
+   "start": 26.594,
+   "end": 26.734,
+   "beat": 5
+  },
+  {
+   "w": "route",
+   "start": 26.734,
+   "end": 26.934,
+   "beat": 5
+  },
+  {
+   "w": "interdite.",
+   "start": 26.934,
+   "end": 27.414,
+   "beat": 5
+  },
+  {
+   "w": "Alors,",
+   "start": 27.509,
+   "end": 27.929,
+   "beat": 6
+  },
+  {
+   "w": "qui",
+   "start": 28.249,
+   "end": 28.409,
+   "beat": 6
+  },
+  {
+   "w": "va",
+   "start": 28.409,
+   "end": 28.529,
+   "beat": 6
+  },
+  {
+   "w": "payer",
+   "start": 28.529,
+   "end": 28.749,
+   "beat": 6
+  },
+  {
+   "w": "la",
+   "start": 28.749,
+   "end": 28.889,
+   "beat": 6
+  },
+  {
+   "w": "facture",
+   "start": 28.889,
+   "end": 29.229,
+   "beat": 6
+  },
+  {
+   "w": "de",
+   "start": 29.229,
+   "end": 29.329,
+   "beat": 6
+  },
+  {
+   "w": "ce",
+   "start": 29.329,
+   "end": 29.469,
+   "beat": 6
+  },
+  {
+   "w": "bras",
+   "start": 29.469,
+   "end": 29.609,
+   "beat": 6
+  },
+  {
+   "w": "de",
+   "start": 29.609,
+   "end": 29.709,
+   "beat": 6
+  },
+  {
+   "w": "fer ?",
+   "start": 29.709,
+   "end": 29.869,
+   "beat": 6
+  },
+  {
+   "w": "Ormuz,",
+   "start": 30.101,
+   "end": 30.581,
+   "beat": 7
+  },
+  {
+   "w": "je",
+   "start": 30.781,
+   "end": 30.881,
+   "beat": 7
+  },
+  {
+   "w": "le",
+   "start": 30.881,
+   "end": 31.001,
+   "beat": 7
+  },
+  {
+   "w": "suis",
+   "start": 31.001,
+   "end": 31.241,
+   "beat": 7
+  },
+  {
+   "w": "heure",
+   "start": 31.241,
+   "end": 31.481,
+   "beat": 7
+  },
+  {
+   "w": "par",
+   "start": 31.481,
+   "end": 31.701,
+   "beat": 7
+  },
+  {
+   "w": "heure",
+   "start": 31.701,
+   "end": 31.841,
+   "beat": 7
+  },
+  {
+   "w": "sur",
+   "start": 31.841,
+   "end": 32.061,
+   "beat": 7
+  },
+  {
+   "w": "mon",
+   "start": 32.061,
+   "end": 32.221,
+   "beat": 7
+  },
+  {
+   "w": "Telegram.",
+   "start": 32.221,
+   "end": 33.001,
+   "beat": 7
+  },
+  {
+   "w": "Lien",
+   "start": 33.061,
+   "end": 33.201,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 33.201,
+   "end": 33.301,
+   "beat": 7
+  },
+  {
+   "w": "bio.",
+   "start": 33.301,
+   "end": 33.501,
+   "beat": 7
+  },
+  {
+   "w": "Toi,",
+   "start": 33.705,
+   "end": 34.105,
+   "beat": 8
+  },
+  {
+   "w": "à",
+   "start": 34.105,
+   "end": 34.245,
+   "beat": 8
+  },
+  {
+   "w": "la",
+   "start": 34.245,
+   "end": 34.325,
+   "beat": 8
+  },
+  {
+   "w": "pompe.",
+   "start": 34.325,
+   "end": 34.725,
+   "beat": 8
+  },
+  {
+   "w": "Vendredi,",
+   "start": 34.905,
+   "end": 35.385,
+   "beat": 8
+  },
+  {
+   "w": "le",
+   "start": 35.625,
+   "end": 35.725,
+   "beat": 8
+  },
+  {
+   "w": "gazole",
+   "start": 35.725,
+   "end": 36.105,
+   "beat": 8
+  },
+  {
+   "w": "coûtait",
+   "start": 36.105,
+   "end": 36.425,
+   "beat": 8
+  },
+  {
+   "w": "déjà",
+   "start": 36.425,
+   "end": 36.605,
+   "beat": 8
+  },
+  {
+   "w": "plus",
+   "start": 36.605,
+   "end": 36.845,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 36.845,
+   "end": 37.005,
+   "beat": 8
+  },
+  {
+   "w": "2",
+   "start": 37.005,
+   "end": 37.445,
+   "beat": 8
+  },
+  {
+   "w": "euros",
+   "start": 37.445,
+   "end": 37.445,
+   "beat": 8
+  },
+  {
+   "w": "le",
+   "start": 37.445,
+   "end": 37.585,
+   "beat": 8
+  },
+  {
+   "w": "litre",
+   "start": 37.585,
+   "end": 37.965,
+   "beat": 8
+  },
+  {
+   "w": "en",
+   "start": 37.965,
+   "end": 38.105,
+   "beat": 8
+  },
+  {
+   "w": "moyenne.",
+   "start": 38.105,
+   "end": 38.545,
+   "beat": 8
+  },
+  {
+   "w": "Avant",
+   "start": 38.722,
+   "end": 38.922,
+   "beat": 9
+  },
+  {
+   "w": "la",
+   "start": 38.922,
+   "end": 39.102,
+   "beat": 9
+  },
+  {
+   "w": "guerre,",
+   "start": 39.102,
+   "end": 39.302,
+   "beat": 9
+  },
+  {
+   "w": "un",
+   "start": 39.542,
+   "end": 39.642,
+   "beat": 9
+  },
+  {
+   "w": "cinquième",
+   "start": 39.642,
+   "end": 40.142,
+   "beat": 9
+  },
+  {
+   "w": "des",
+   "start": 40.142,
+   "end": 40.282,
+   "beat": 9
+  },
+  {
+   "w": "hydrocarbures",
+   "start": 40.282,
+   "end": 40.982,
+   "beat": 9
+  },
+  {
+   "w": "du",
+   "start": 40.982,
+   "end": 41.122,
+   "beat": 9
+  },
+  {
+   "w": "monde",
+   "start": 41.122,
+   "end": 41.362,
+   "beat": 9
+  },
+  {
+   "w": "passait",
+   "start": 41.362,
+   "end": 41.742,
+   "beat": 9
+  },
+  {
+   "w": "par",
+   "start": 41.742,
+   "end": 41.902,
+   "beat": 9
+  },
+  {
+   "w": "ce",
+   "start": 41.902,
+   "end": 42.042,
+   "beat": 9
+  },
+  {
+   "w": "détroit.",
+   "start": 42.042,
+   "end": 42.442,
+   "beat": 9
+  },
+  {
+   "w": "Et",
+   "start": 42.584,
+   "end": 42.724,
+   "beat": 10
+  },
+  {
+   "w": "selon",
+   "start": 42.724,
+   "end": 42.924,
+   "beat": 10
+  },
+  {
+   "w": "l'Iran,",
+   "start": 43.104,
+   "end": 43.324,
+   "beat": 10
+  },
+  {
+   "w": "c'est",
+   "start": 43.624,
+   "end": 43.704,
+   "beat": 10
+  },
+  {
+   "w": "déjà",
+   "start": 43.704,
+   "end": 43.944,
+   "beat": 10
+  },
+  {
+   "w": "la",
+   "start": 43.944,
+   "end": 44.044,
+   "beat": 10
+  },
+  {
+   "w": "troisième",
+   "start": 44.044,
+   "end": 44.404,
+   "beat": 10
+  },
+  {
+   "w": "annonce",
+   "start": 44.404,
+   "end": 44.844,
+   "beat": 10
+  },
+  {
+   "w": "de",
+   "start": 44.844,
+   "end": 44.964,
+   "beat": 10
+  },
+  {
+   "w": "ce",
+   "start": 44.964,
+   "end": 45.124,
+   "beat": 10
+  },
+  {
+   "w": "genre",
+   "start": 45.124,
+   "end": 45.424,
+   "beat": 10
+  },
+  {
+   "w": "en",
+   "start": 45.424,
+   "end": 45.684,
+   "beat": 10
+  },
+  {
+   "w": "une",
+   "start": 45.684,
+   "end": 45.864,
+   "beat": 10
+  },
+  {
+   "w": "semaine.",
+   "start": 45.864,
+   "end": 46.164,
+   "beat": 10
+  },
+  {
+   "w": "Et",
+   "start": 46.494,
+   "end": 46.634,
+   "beat": 11
+  },
+  {
+   "w": "pourtant,",
+   "start": 46.634,
+   "end": 46.934,
+   "beat": 11
+  },
+  {
+   "w": "vendredi,",
+   "start": 47.174,
+   "end": 47.754,
+   "beat": 11
+  },
+  {
+   "w": "le",
+   "start": 48.054,
+   "end": 48.134,
+   "beat": 11
+  },
+  {
+   "w": "Brent",
+   "start": 48.134,
+   "end": 48.394,
+   "beat": 11
+  },
+  {
+   "w": "a",
+   "start": 48.394,
+   "end": 48.674,
+   "beat": 11
+  },
+  {
+   "w": "reculé",
+   "start": 48.674,
+   "end": 49.214,
+   "beat": 11
+  },
+  {
+   "w": "de",
+   "start": 49.554,
+   "end": 49.694,
+   "beat": 11
+  },
+  {
+   "w": "1,4 %,",
+   "start": 49.694,
+   "end": 49.694,
+   "beat": 11
+  },
+  {
+   "w": "à",
+   "start": 49.694,
+   "end": 49.694,
+   "beat": 11
+  },
+  {
+   "w": "91,63",
+   "start": 49.694,
+   "end": 50.154,
+   "beat": 11
+  },
+  {
+   "w": "dollars",
+   "start": 50.154,
+   "end": 50.594,
+   "beat": 11
+  },
+  {
+   "w": "le",
+   "start": 50.594,
+   "end": 50.834,
+   "beat": 11
+  },
+  {
+   "w": "baril.",
+   "start": 50.834,
+   "end": 51.194,
+   "beat": 11
+  },
+  {
+   "w": "Le",
+   "start": 51.394,
+   "end": 51.634,
+   "beat": 12
+  },
+  {
+   "w": "piège :",
+   "start": 51.634,
+   "end": 52.054,
+   "beat": 12
+  },
+  {
+   "w": "ces",
+   "start": 52.254,
+   "end": 52.394,
+   "beat": 12
+  },
+  {
+   "w": "explosions",
+   "start": 52.394,
+   "end": 52.914,
+   "beat": 12
+  },
+  {
+   "w": "sont",
+   "start": 52.914,
+   "end": 53.214,
+   "beat": 12
+  },
+  {
+   "w": "arrivées",
+   "start": 53.214,
+   "end": 53.634,
+   "beat": 12
+  },
+  {
+   "w": "samedi,",
+   "start": 53.634,
+   "end": 54.034,
+   "beat": 12
+  },
+  {
+   "w": "marchés",
+   "start": 54.254,
+   "end": 54.494,
+   "beat": 12
+  },
+  {
+   "w": "fermés.",
+   "start": 54.494,
+   "end": 54.934,
+   "beat": 12
+  },
+  {
+   "w": "Les",
+   "start": 55.032,
+   "end": 55.212,
+   "beat": 13
+  },
+  {
+   "w": "banques,",
+   "start": 55.212,
+   "end": 55.612,
+   "beat": 13
+  },
+  {
+   "w": "elles,",
+   "start": 55.612,
+   "end": 55.812,
+   "beat": 13
+  },
+  {
+   "w": "voient",
+   "start": 56.172,
+   "end": 56.392,
+   "beat": 13
+  },
+  {
+   "w": "encore",
+   "start": 56.392,
+   "end": 56.632,
+   "beat": 13
+  },
+  {
+   "w": "un",
+   "start": 56.632,
+   "end": 56.832,
+   "beat": 13
+  },
+  {
+   "w": "surplus",
+   "start": 56.832,
+   "end": 56.992,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 56.992,
+   "end": 57.352,
+   "beat": 13
+  },
+  {
+   "w": "3",
+   "start": 57.352,
+   "end": 57.612,
+   "beat": 13
+  },
+  {
+   "w": "millions",
+   "start": 57.612,
+   "end": 57.892,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 57.892,
+   "end": 58.092,
+   "beat": 13
+  },
+  {
+   "w": "barils",
+   "start": 58.092,
+   "end": 58.392,
+   "beat": 13
+  },
+  {
+   "w": "par",
+   "start": 58.392,
+   "end": 58.552,
+   "beat": 13
+  },
+  {
+   "w": "jour",
+   "start": 58.552,
+   "end": 58.852,
+   "beat": 13
+  },
+  {
+   "w": "en",
+   "start": 58.852,
+   "end": 59.132,
+   "beat": 13
+  },
+  {
+   "w": "2027.",
+   "start": 59.132,
+   "end": 59.792,
+   "beat": 13
+  },
+  {
+   "w": "Verdict",
+   "start": 60.124,
+   "end": 60.664,
+   "beat": 14
+  },
+  {
+   "w": "dans",
+   "start": 60.664,
+   "end": 60.884,
+   "beat": 14
+  },
+  {
+   "w": "la",
+   "start": 60.884,
+   "end": 61.004,
+   "beat": 14
+  },
+  {
+   "w": "nuit",
+   "start": 61.004,
+   "end": 61.184,
+   "beat": 14
+  },
+  {
+   "w": "de",
+   "start": 61.184,
+   "end": 61.344,
+   "beat": 14
+  },
+  {
+   "w": "dimanche",
+   "start": 61.344,
+   "end": 61.724,
+   "beat": 14
+  },
+  {
+   "w": "à",
+   "start": 61.724,
+   "end": 61.844,
+   "beat": 14
+  },
+  {
+   "w": "lundi,",
+   "start": 61.844,
+   "end": 62.164,
+   "beat": 14
+  },
+  {
+   "w": "quand",
+   "start": 62.284,
+   "end": 62.364,
+   "beat": 14
+  },
+  {
+   "w": "le",
+   "start": 62.364,
+   "end": 62.464,
+   "beat": 14
+  },
+  {
+   "w": "pétrole",
+   "start": 62.464,
+   "end": 62.824,
+   "beat": 14
+  },
+  {
+   "w": "rouvre.",
+   "start": 62.824,
+   "end": 63.244,
+   "beat": 14
+  },
+  {
+   "w": "TotalEnergies",
+   "start": 63.604,
+   "end": 64.204,
+   "beat": 14
+  },
+  {
+   "w": "et",
+   "start": 64.204,
+   "end": 64.324,
+   "beat": 14
+  },
+  {
+   "w": "Shell",
+   "start": 64.324,
+   "end": 64.684,
+   "beat": 14
+  },
+  {
+   "w": "seront",
+   "start": 64.684,
+   "end": 64.964,
+   "beat": 14
+  },
+  {
+   "w": "scrutés.",
+   "start": 64.964,
+   "end": 65.484,
+   "beat": 14
+  },
+  {
+   "w": "Et",
+   "start": 65.625,
+   "end": 65.785,
+   "beat": 15
+  },
+  {
+   "w": "toi :",
+   "start": 65.785,
+   "end": 65.945,
+   "beat": 15
+  },
+  {
+   "w": "simple",
+   "start": 66.145,
+   "end": 66.505,
+   "beat": 15
+  },
+  {
+   "w": "coup",
+   "start": 66.505,
+   "end": 66.725,
+   "beat": 15
+  },
+  {
+   "w": "de",
+   "start": 66.725,
+   "end": 66.845,
+   "beat": 15
+  },
+  {
+   "w": "pression",
+   "start": 66.845,
+   "end": 67.225,
+   "beat": 15
+  },
+  {
+   "w": "de",
+   "start": 67.225,
+   "end": 67.345,
+   "beat": 15
+  },
+  {
+   "w": "Téhéran,",
+   "start": 67.345,
+   "end": 67.805,
+   "beat": 15
+  },
+  {
+   "w": "ou",
+   "start": 67.805,
+   "end": 68.145,
+   "beat": 15
+  },
+  {
+   "w": "vraie",
+   "start": 68.145,
+   "end": 68.445,
+   "beat": 15
+  },
+  {
+   "w": "menace",
+   "start": 68.445,
+   "end": 68.785,
+   "beat": 15
+  },
+  {
+   "w": "pour",
+   "start": 68.785,
+   "end": 68.965,
+   "beat": 15
+  },
+  {
+   "w": "ton",
+   "start": 68.965,
+   "end": 69.125,
+   "beat": 15
+  },
+  {
+   "w": "plein ?",
+   "start": 69.125,
+   "end": 69.365,
+   "beat": 15
+  },
+  {
+   "w": "Ce",
+   "start": 69.543,
+   "end": 69.723,
+   "beat": 16
+  },
+  {
+   "w": "que",
+   "start": 69.723,
+   "end": 69.863,
+   "beat": 16
+  },
+  {
+   "w": "je",
+   "start": 69.863,
+   "end": 69.983,
+   "beat": 16
+  },
+  {
+   "w": "viens",
+   "start": 69.983,
+   "end": 70.163,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 70.163,
+   "end": 70.283,
+   "beat": 16
+  },
+  {
+   "w": "te",
+   "start": 70.283,
+   "end": 70.383,
+   "beat": 16
+  },
+  {
+   "w": "montrer,",
+   "start": 70.383,
+   "end": 70.663,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 70.983,
+   "end": 71.083,
+   "beat": 16
+  },
+  {
+   "w": "abonnés",
+   "start": 71.083,
+   "end": 71.503,
+   "beat": 16
+  },
+  {
+   "w": "l'ont",
+   "start": 71.623,
+   "end": 71.683,
+   "beat": 16
+  },
+  {
+   "w": "lu",
+   "start": 71.683,
+   "end": 71.883,
+   "beat": 16
+  },
+  {
+   "w": "avant",
+   "start": 71.883,
+   "end": 72.143,
+   "beat": 16
+  },
+  {
+   "w": "tout",
+   "start": 72.143,
+   "end": 72.423,
+   "beat": 16
+  },
+  {
+   "w": "le",
+   "start": 72.423,
+   "end": 72.503,
+   "beat": 16
+  },
+  {
+   "w": "monde.",
+   "start": 72.503,
+   "end": 72.743,
+   "beat": 16
+  },
+  {
+   "w": "Sur",
+   "start": 73.003,
+   "end": 73.163,
+   "beat": 16
+  },
+  {
+   "w": "mon",
+   "start": 73.163,
+   "end": 73.343,
+   "beat": 16
+  },
+  {
+   "w": "Telegram",
+   "start": 73.343,
+   "end": 73.843,
+   "beat": 16
+  },
+  {
+   "w": "gratuit :",
+   "start": 73.843,
+   "end": 74.103,
+   "beat": 16
+  },
+  {
+   "w": "l'actu",
+   "start": 74.583,
+   "end": 74.863,
+   "beat": 16
+  },
+  {
+   "w": "géopolitique",
+   "start": 74.863,
+   "end": 75.663,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 75.663,
+   "end": 75.763,
+   "beat": 16
+  },
+  {
+   "w": "financière",
+   "start": 75.763,
+   "end": 76.363,
+   "beat": 16
+  },
+  {
+   "w": "décortiquée,",
+   "start": 76.363,
+   "end": 77.043,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 77.283,
+   "end": 77.403,
+   "beat": 16
+  },
+  {
+   "w": "analyses",
+   "start": 77.403,
+   "end": 77.743,
+   "beat": 16
+  },
+  {
+   "w": "d'actions",
+   "start": 77.963,
+   "end": 78.183,
+   "beat": 16
+  },
+  {
+   "w": "détaillées",
+   "start": 78.183,
+   "end": 78.863,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 78.863,
+   "end": 79.083,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 79.083,
+   "end": 79.203,
+   "beat": 16
+  },
+  {
+   "w": "opportunités",
+   "start": 79.203,
+   "end": 79.963,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 79.963,
+   "end": 80.203,
+   "beat": 16
+  },
+  {
+   "w": "temps",
+   "start": 80.203,
+   "end": 80.363,
+   "beat": 16
+  },
+  {
+   "w": "réel.",
+   "start": 80.363,
+   "end": 80.823,
+   "beat": 16
+  },
+  {
+   "w": "Plus",
+   "start": 80.983,
+   "end": 81.143,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 81.143,
+   "end": 81.323,
+   "beat": 16
+  },
+  {
+   "w": "22 000",
+   "start": 81.603,
+   "end": 81.783,
+   "beat": 16
+  },
+  {
+   "w": "personnes.",
+   "start": 81.783,
+   "end": 82.143,
+   "beat": 16
+  },
+  {
+   "w": "Le",
+   "start": 82.563,
+   "end": 82.663,
+   "beat": 16
+  },
+  {
+   "w": "lien",
+   "start": 82.663,
+   "end": 82.863,
+   "beat": 16
+  },
+  {
+   "w": "est",
+   "start": 82.863,
+   "end": 83.023,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 83.023,
+   "end": 83.123,
+   "beat": 16
+  },
+  {
+   "w": "bio.",
+   "start": 83.123,
+   "end": 83.303,
+   "beat": 16
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "beat": 0,
+   "end": 1.12
+  },
+  {
+   "start": 1.12,
+   "lines": [
+    [
+     4,
+     5,
+     6
+    ],
+    [
+     7
+    ]
+   ],
+   "beat": 0,
+   "end": 2.28
+  },
+  {
+   "start": 2.28,
+   "lines": [
+    [
+     8,
+     9
+    ]
+   ],
+   "beat": 0,
+   "end": 3.186
+  },
+  {
+   "start": 3.186,
+   "lines": [
+    [
+     10,
+     11
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "beat": 1,
+   "end": 3.686
+  },
+  {
+   "start": 3.686,
+   "lines": [
+    [
+     14,
+     15
+    ]
+   ],
+   "beat": 1,
+   "end": 4.266
+  },
+  {
+   "start": 4.266,
+   "lines": [
+    [
+     16,
+     17
+    ]
+   ],
+   "beat": 1,
+   "end": 4.926
+  },
+  {
+   "start": 4.926,
+   "lines": [
+    [
+     18,
+     19
+    ],
+    [
+     20,
+     21
+    ]
+   ],
+   "beat": 1,
+   "end": 6.186
+  },
+  {
+   "start": 6.186,
+   "lines": [
+    [
+     22,
+     23
+    ],
+    [
+     24,
+     25
+    ]
+   ],
+   "beat": 1,
+   "end": 7.41
+  },
+  {
+   "start": 7.41,
+   "lines": [
+    [
+     26,
+     27
+    ],
+    [
+     28
+    ]
+   ],
+   "beat": 2,
+   "end": 8.59
+  },
+  {
+   "start": 8.59,
+   "lines": [
+    [
+     29,
+     30,
+     31
+    ],
+    [
+     32
+    ]
+   ],
+   "beat": 2,
+   "end": 9.91
+  },
+  {
+   "start": 9.91,
+   "lines": [
+    [
+     33
+    ],
+    [
+     34,
+     35
+    ]
+   ],
+   "beat": 2,
+   "end": 10.77
+  },
+  {
+   "start": 10.77,
+   "lines": [
+    [
+     36
+    ],
+    [
+     37,
+     38
+    ]
+   ],
+   "beat": 2,
+   "end": 12.03
+  },
+  {
+   "start": 12.03,
+   "lines": [
+    [
+     39
+    ]
+   ],
+   "beat": 2,
+   "end": 12.595
+  },
+  {
+   "start": 12.595,
+   "lines": [
+    [
+     40,
+     41
+    ]
+   ],
+   "beat": 3,
+   "end": 14.035
+  },
+  {
+   "start": 14.035,
+   "lines": [
+    [
+     42
+    ],
+    [
+     43,
+     44
+    ]
+   ],
+   "beat": 3,
+   "end": 15.955
+  },
+  {
+   "start": 15.955,
+   "lines": [
+    [
+     45,
+     46
+    ]
+   ],
+   "beat": 3,
+   "end": 16.815
+  },
+  {
+   "start": 16.815,
+   "lines": [
+    [
+     47,
+     48
+    ],
+    [
+     49,
+     50
+    ]
+   ],
+   "beat": 3,
+   "end": 17.555
+  },
+  {
+   "start": 17.555,
+   "lines": [
+    [
+     51,
+     52
+    ],
+    [
+     53
+    ]
+   ],
+   "beat": 3,
+   "end": 18.634
+  },
+  {
+   "start": 18.634,
+   "lines": [
+    [
+     54,
+     55
+    ]
+   ],
+   "beat": 4,
+   "end": 19.314
+  },
+  {
+   "start": 19.314,
+   "lines": [
+    [
+     56,
+     57
+    ],
+    [
+     58,
+     59
+    ]
+   ],
+   "beat": 4,
+   "end": 20.754
+  },
+  {
+   "start": 20.754,
+   "lines": [
+    [
+     60,
+     61
+    ]
+   ],
+   "beat": 4,
+   "end": 21.434
+  },
+  {
+   "start": 21.434,
+   "lines": [
+    [
+     62,
+     63
+    ],
+    [
+     64,
+     65
+    ]
+   ],
+   "beat": 4,
+   "end": 22.614
+  },
+  {
+   "start": 22.614,
+   "lines": [
+    [
+     66,
+     67
+    ],
+    [
+     68
+    ]
+   ],
+   "beat": 4,
+   "end": 23.494
+  },
+  {
+   "start": 23.494,
+   "lines": [
+    [
+     69
+    ]
+   ],
+   "beat": 5,
+   "end": 23.794
+  },
+  {
+   "start": 23.794,
+   "lines": [
+    [
+     70,
+     71
+    ],
+    [
+     72,
+     73
+    ]
+   ],
+   "beat": 5,
+   "end": 25.394
+  },
+  {
+   "start": 25.394,
+   "lines": [
+    [
+     74,
+     75
+    ],
+    [
+     76,
+     77
+    ]
+   ],
+   "beat": 5,
+   "end": 26.394
+  },
+  {
+   "start": 26.394,
+   "lines": [
+    [
+     78,
+     79,
+     80
+    ],
+    [
+     81
+    ]
+   ],
+   "beat": 5,
+   "end": 27.509
+  },
+  {
+   "start": 27.509,
+   "lines": [
+    [
+     82,
+     83
+    ],
+    [
+     84,
+     85
+    ]
+   ],
+   "beat": 6,
+   "end": 28.749
+  },
+  {
+   "start": 28.749,
+   "lines": [
+    [
+     86,
+     87,
+     88
+    ]
+   ],
+   "beat": 6,
+   "end": 29.329
+  },
+  {
+   "start": 29.329,
+   "lines": [
+    [
+     89,
+     90
+    ],
+    [
+     91,
+     92
+    ]
+   ],
+   "beat": 6,
+   "end": 30.101
+  },
+  {
+   "start": 30.101,
+   "lines": [
+    [
+     93,
+     94
+    ],
+    [
+     95,
+     96
+    ]
+   ],
+   "beat": 7,
+   "end": 31.241
+  },
+  {
+   "start": 31.241,
+   "lines": [
+    [
+     97
+    ],
+    [
+     98,
+     99
+    ]
+   ],
+   "beat": 7,
+   "end": 31.841
+  },
+  {
+   "start": 31.841,
+   "lines": [
+    [
+     100,
+     101
+    ],
+    [
+     102
+    ]
+   ],
+   "beat": 7,
+   "end": 33.061
+  },
+  {
+   "start": 33.061,
+   "lines": [
+    [
+     103,
+     104,
+     105
+    ]
+   ],
+   "beat": 7,
+   "end": 33.705
+  },
+  {
+   "start": 33.705,
+   "lines": [
+    [
+     106,
+     107
+    ],
+    [
+     108,
+     109
+    ]
+   ],
+   "beat": 8,
+   "end": 34.905
+  },
+  {
+   "start": 34.905,
+   "lines": [
+    [
+     110
+    ],
+    [
+     111,
+     112
+    ]
+   ],
+   "beat": 8,
+   "end": 36.105
+  },
+  {
+   "start": 36.105,
+   "lines": [
+    [
+     113
+    ],
+    [
+     114,
+     115
+    ]
+   ],
+   "beat": 8,
+   "end": 36.845
+  },
+  {
+   "start": 36.845,
+   "lines": [
+    [
+     116,
+     117,
+     118
+    ]
+   ],
+   "beat": 8,
+   "end": 37.445
+  },
+  {
+   "start": 37.445,
+   "lines": [
+    [
+     119,
+     120
+    ],
+    [
+     121,
+     122
+    ]
+   ],
+   "beat": 8,
+   "end": 38.722
+  },
+  {
+   "start": 38.722,
+   "lines": [
+    [
+     123,
+     124
+    ],
+    [
+     125
+    ]
+   ],
+   "beat": 9,
+   "end": 39.542
+  },
+  {
+   "start": 39.542,
+   "lines": [
+    [
+     126,
+     127
+    ]
+   ],
+   "beat": 9,
+   "end": 40.142
+  },
+  {
+   "start": 40.142,
+   "lines": [
+    [
+     128,
+     129
+    ],
+    [
+     130,
+     131
+    ]
+   ],
+   "beat": 9,
+   "end": 41.362
+  },
+  {
+   "start": 41.362,
+   "lines": [
+    [
+     132,
+     133
+    ],
+    [
+     134,
+     135
+    ]
+   ],
+   "beat": 9,
+   "end": 42.584
+  },
+  {
+   "start": 42.584,
+   "lines": [
+    [
+     136,
+     137
+    ],
+    [
+     138
+    ]
+   ],
+   "beat": 10,
+   "end": 43.624
+  },
+  {
+   "start": 43.624,
+   "lines": [
+    [
+     139,
+     140
+    ],
+    [
+     141,
+     142
+    ]
+   ],
+   "beat": 10,
+   "end": 44.404
+  },
+  {
+   "start": 44.404,
+   "lines": [
+    [
+     143,
+     144
+    ],
+    [
+     145,
+     146
+    ]
+   ],
+   "beat": 10,
+   "end": 45.424
+  },
+  {
+   "start": 45.424,
+   "lines": [
+    [
+     147,
+     148
+    ],
+    [
+     149
+    ]
+   ],
+   "beat": 10,
+   "end": 46.494
+  },
+  {
+   "start": 46.494,
+   "lines": [
+    [
+     150,
+     151
+    ]
+   ],
+   "beat": 11,
+   "end": 47.174
+  },
+  {
+   "start": 47.174,
+   "lines": [
+    [
+     152
+    ],
+    [
+     153,
+     154,
+     155
+    ]
+   ],
+   "beat": 11,
+   "end": 48.674
+  },
+  {
+   "start": 48.674,
+   "lines": [
+    [
+     156
+    ],
+    [
+     157,
+     158
+    ]
+   ],
+   "beat": 11,
+   "end": 49.694
+  },
+  {
+   "start": 49.694,
+   "lines": [
+    [
+     159,
+     160
+    ],
+    [
+     161
+    ]
+   ],
+   "beat": 11,
+   "end": 50.594
+  },
+  {
+   "start": 50.594,
+   "lines": [
+    [
+     162,
+     163
+    ]
+   ],
+   "beat": 11,
+   "end": 51.394
+  },
+  {
+   "start": 51.394,
+   "lines": [
+    [
+     164,
+     165
+    ]
+   ],
+   "beat": 12,
+   "end": 52.254
+  },
+  {
+   "start": 52.254,
+   "lines": [
+    [
+     166,
+     167
+    ],
+    [
+     168
+    ]
+   ],
+   "beat": 12,
+   "end": 53.214
+  },
+  {
+   "start": 53.214,
+   "lines": [
+    [
+     169,
+     170
+    ]
+   ],
+   "beat": 12,
+   "end": 54.254
+  },
+  {
+   "start": 54.254,
+   "lines": [
+    [
+     171,
+     172
+    ]
+   ],
+   "beat": 12,
+   "end": 55.032
+  },
+  {
+   "start": 55.032,
+   "lines": [
+    [
+     173,
+     174
+    ]
+   ],
+   "beat": 13,
+   "end": 55.612
+  },
+  {
+   "start": 55.612,
+   "lines": [
+    [
+     175
+    ],
+    [
+     176,
+     177
+    ]
+   ],
+   "beat": 13,
+   "end": 56.632
+  },
+  {
+   "start": 56.632,
+   "lines": [
+    [
+     178,
+     179
+    ],
+    [
+     180,
+     181
+    ]
+   ],
+   "beat": 13,
+   "end": 57.612
+  },
+  {
+   "start": 57.612,
+   "lines": [
+    [
+     182
+    ],
+    [
+     183,
+     184
+    ]
+   ],
+   "beat": 13,
+   "end": 58.392
+  },
+  {
+   "start": 58.392,
+   "lines": [
+    [
+     185,
+     186
+    ],
+    [
+     187,
+     188
+    ]
+   ],
+   "beat": 13,
+   "end": 60.124
+  },
+  {
+   "start": 60.124,
+   "lines": [
+    [
+     189
+    ],
+    [
+     190,
+     191,
+     192
+    ]
+   ],
+   "beat": 14,
+   "end": 61.184
+  },
+  {
+   "start": 61.184,
+   "lines": [
+    [
+     193,
+     194
+    ],
+    [
+     195,
+     196
+    ]
+   ],
+   "beat": 14,
+   "end": 62.284
+  },
+  {
+   "start": 62.284,
+   "lines": [
+    [
+     197,
+     198
+    ],
+    [
+     199,
+     200
+    ]
+   ],
+   "beat": 14,
+   "end": 63.604
+  },
+  {
+   "start": 63.604,
+   "lines": [
+    [
+     201
+    ],
+    [
+     202,
+     203
+    ]
+   ],
+   "beat": 14,
+   "end": 64.684
+  },
+  {
+   "start": 64.684,
+   "lines": [
+    [
+     204,
+     205
+    ]
+   ],
+   "beat": 14,
+   "end": 65.625
+  },
+  {
+   "start": 65.625,
+   "lines": [
+    [
+     206,
+     207
+    ]
+   ],
+   "beat": 15,
+   "end": 66.145
+  },
+  {
+   "start": 66.145,
+   "lines": [
+    [
+     208,
+     209
+    ],
+    [
+     210,
+     211
+    ]
+   ],
+   "beat": 15,
+   "end": 67.225
+  },
+  {
+   "start": 67.225,
+   "lines": [
+    [
+     212,
+     213
+    ]
+   ],
+   "beat": 15,
+   "end": 67.805
+  },
+  {
+   "start": 67.805,
+   "lines": [
+    [
+     214,
+     215
+    ],
+    [
+     216
+    ]
+   ],
+   "beat": 15,
+   "end": 68.785
+  },
+  {
+   "start": 68.785,
+   "lines": [
+    [
+     217,
+     218
+    ],
+    [
+     219
+    ]
+   ],
+   "beat": 15,
+   "end": 69.543
+  },
+  {
+   "start": 69.543,
+   "lines": [
+    [
+     220,
+     221
+    ],
+    [
+     222,
+     223
+    ]
+   ],
+   "beat": 16,
+   "end": 70.163
+  },
+  {
+   "start": 70.163,
+   "lines": [
+    [
+     224,
+     225
+    ],
+    [
+     226
+    ]
+   ],
+   "beat": 16,
+   "end": 70.983
+  },
+  {
+   "start": 70.983,
+   "lines": [
+    [
+     227,
+     228
+    ],
+    [
+     229,
+     230
+    ]
+   ],
+   "beat": 16,
+   "end": 71.883
+  },
+  {
+   "start": 71.883,
+   "lines": [
+    [
+     231,
+     232
+    ],
+    [
+     233,
+     234
+    ]
+   ],
+   "beat": 16,
+   "end": 73.003
+  },
+  {
+   "start": 73.003,
+   "lines": [
+    [
+     235,
+     236,
+     237
+    ],
+    [
+     238
+    ]
+   ],
+   "beat": 16,
+   "end": 74.583
+  },
+  {
+   "start": 74.583,
+   "lines": [
+    [
+     239
+    ],
+    [
+     240
+    ]
+   ],
+   "beat": 16,
+   "end": 75.663
+  },
+  {
+   "start": 75.663,
+   "lines": [
+    [
+     241,
+     242
+    ],
+    [
+     243
+    ]
+   ],
+   "beat": 16,
+   "end": 77.283
+  },
+  {
+   "start": 77.283,
+   "lines": [
+    [
+     244,
+     245
+    ],
+    [
+     246
+    ]
+   ],
+   "beat": 16,
+   "end": 78.183
+  },
+  {
+   "start": 78.183,
+   "lines": [
+    [
+     247,
+     248
+    ]
+   ],
+   "beat": 16,
+   "end": 79.083
+  },
+  {
+   "start": 79.083,
+   "lines": [
+    [
+     249,
+     250
+    ],
+    [
+     251,
+     252
+    ]
+   ],
+   "beat": 16,
+   "end": 80.363
+  },
+  {
+   "start": 80.363,
+   "lines": [
+    [
+     253
+    ]
+   ],
+   "beat": 16,
+   "end": 80.983
+  },
+  {
+   "start": 80.983,
+   "lines": [
+    [
+     254,
+     255,
+     256
+    ],
+    [
+     257
+    ]
+   ],
+   "beat": 16,
+   "end": 82.563
+  },
+  {
+   "start": 82.563,
+   "lines": [
+    [
+     258,
+     259,
+     260
+    ]
+   ],
+   "beat": 16,
+   "end": 83.023
+  },
+  {
+   "start": 83.023,
+   "lines": [
+    [
+     261,
+     262
+    ]
+   ],
+   "beat": 16,
+   "end": 83.639
+  }
+ ],
+ "overlays": [
+  {
+   "type": "hook_bignum",
+   "value_to": 5,
+   "prefix": "",
+   "suffix": "",
+   "unit": "PÉTROLIERS EN FEU · ORMUZ",
+   "label": "Samedi 5 décembre 2026 · selon les Gardiens de la révolution",
+   "logos": [
+    "TTE",
+    "SHEL",
+    "ARAMCO",
+    "XOM"
+   ],
+   "reveal_at_word": 7,
+   "count_dur": 0.8,
+   "start": 0.0,
+   "end": 3.186,
+   "reveal_t": 1.86
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "UN F-16 AMÉRICAIN",
+    "TOMBÉ PRÈS D'ORMUZ"
+   ],
+   "at_word": 9,
+   "start": 5.026,
+   "end": 7.41
+  },
+  {
+   "type": "source",
+   "text": "Al Jazeera · 5 déc. 2026 · Times of Israel / WSJ · 5 déc. 2026",
+   "start": 3.186,
+   "end": 7.41
+  },
+  {
+   "type": "date",
+   "text": "SAMEDI 5 DÉCEMBRE 2026 · DÉTROIT D'ORMUZ",
+   "until_beat": 2,
+   "start": 7.41,
+   "end": 23.494
+  },
+  {
+   "type": "news",
+   "at_word": 8,
+   "left": "IRAN · ORMUZ",
+   "right": "5 DÉC.",
+   "tag": "PÉTROLIERS",
+   "headline": "Les Gardiens annoncent cinq pétroliers « en infraction » en feu à l'est d'Ormuz",
+   "highlight": "cinq pétroliers",
+   "sub": "AFP via Marine & Océans · 5 déc. 2026 · AP via GSM · 5 déc. 2026",
+   "start": 10.07,
+   "end": 12.595
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "UKMTO · NAVIRES TOUCHÉS",
+   "value_from": 0,
+   "value_to": 3,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": "",
+   "color": "red",
+   "pill": "DONT 2 EN FEU · FUJAÏRAH (ÉMIRATS)",
+   "desc": "AP via GSM · 5 déc. 2026",
+   "start": 12.595,
+   "end": 18.634
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "33 MARINS",
+    "SAINS ET SAUFS"
+   ],
+   "at_word": 10,
+   "start": 22.014,
+   "end": 23.494
+  },
+  {
+   "type": "source",
+   "text": "Morgan Downey Commodity News · 5 déc. 2026 · AFP via Marine & Océans · 5 déc. 2026",
+   "start": 18.634,
+   "end": 23.494
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "UNE ROUTE",
+    "« INTERDITE »"
+   ],
+   "at_word": 11,
+   "start": 26.734,
+   "end": 27.509
+  },
+  {
+   "type": "source",
+   "text": "AFP via Marine & Océans · 5 déc. 2026 · AP via GSM · 5 déc. 2026",
+   "start": 23.494,
+   "end": 27.509
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "QUI VA PAYER",
+    "LA FACTURE ?"
+   ],
+   "at_word": 3,
+   "start": 28.529,
+   "end": 30.101
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_3435c02c_top.jpg",
+   "bio_at_word": 12,
+   "start": 30.101,
+   "end": 33.705,
+   "bio_t": 33.301
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "GAZOLE · FRANCE",
+    "value_to": 2.048,
+    "decimals": 3,
+    "prefix": "",
+    "suffix": " €/L",
+    "color": "red",
+    "desc": "moyenne nationale ven. 4/12"
+   },
+   "b_at_word": 14,
+   "b": {
+    "kicker": "SP95-E10 · FRANCE",
+    "value_to": 1.913,
+    "decimals": 3,
+    "prefix": "",
+    "suffix": " €/L",
+    "color": "gold",
+    "desc": "Roole (données 7 h) · 4 déc. 2026"
+   },
+   "start": 33.705,
+   "end": 38.722,
+   "b_t": 37.585
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "VIA ORMUZ AVANT GUERRE",
+   "value_from": 0,
+   "value_to": 20,
+   "decimals": 0,
+   "prefix": "≈ ",
+   "suffix": " %",
+   "color": "gold",
+   "pill": "DES HYDROCARBURES MONDIAUX",
+   "desc": "AFP via Marine & Océans · 5 déc. 2026",
+   "start": 38.722,
+   "end": 42.584,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "3e ANNONCE",
+    "EN UNE SEMAINE"
+   ],
+   "at_word": 6,
+   "start": 44.044,
+   "end": 46.494
+  },
+  {
+   "type": "source",
+   "text": "AP via GSM · 5 déc. 2026",
+   "start": 42.584,
+   "end": 46.494
+  },
+  {
+   "type": "screen_logos",
+   "kicker": "BRENT · VEN. 4/12",
+   "value_from": 80,
+   "value_to": 91.63,
+   "decimals": 2,
+   "prefix": "",
+   "suffix": " $",
+   "color": "red",
+   "pill": "−1,4 % · AVANT LES EXPLOSIONS DE SAMEDI",
+   "keys": [
+    "TTE",
+    "SHEL",
+    "BP",
+    "XOM",
+    "CVX",
+    "ARAMCO"
+   ],
+   "desc": "Morgan Downey Commodity News · 5 déc. 2026",
+   "start": 46.494,
+   "end": 51.394
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "SAMEDI,",
+    "MARCHÉS FERMÉS"
+   ],
+   "at_word": 6,
+   "start": 53.634,
+   "end": 55.032
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "SURPLUS ATTENDU 2027",
+   "value_from": 0,
+   "value_to": 3,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " M b/j",
+   "color": "gold",
+   "pill": "PRÉVISION MACQUARIE",
+   "desc": "Morgan Downey Commodity News · 5 déc. 2026",
+   "start": 55.032,
+   "end": 60.124
+  },
+  {
+   "type": "date",
+   "text": "NUIT DE DIMANCHE À LUNDI : LE PÉTROLE ROUVRE",
+   "at_word": 0,
+   "start": 60.124,
+   "end": 65.625
+  },
+  {
+   "type": "stock",
+   "key": "TTE",
+   "name": "TotalEnergies",
+   "sub": "À suivre dès la réouverture",
+   "y": 1440,
+   "at_word": 12,
+   "start": 63.604,
+   "end": 65.625
+  },
+  {
+   "type": "stock",
+   "key": "SHEL",
+   "name": "Shell",
+   "sub": "À suivre dès la réouverture",
+   "y": 1620,
+   "at_word": 14,
+   "start": 64.324,
+   "end": 65.625
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "COUP DE PRESSION",
+    "OU VRAIE MENACE ?"
+   ],
+   "at_word": 3,
+   "start": 66.505,
+   "end": 69.543
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Ormuz : ce que je surveille à la réouverture",
+   "imgs": [
+    "tg_3435c02c_top.jpg",
+    "tg_1eaa56f0.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 36,
+   "bio_at_word": 42,
+   "button": "ENTRE DANS LE CANAL",
+   "start": 69.543,
+   "end": 83.549,
+   "subs_t": 81.603,
+   "bio_t": 83.123
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.27,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b0.mp4",
+   "start": 0.0,
+   "end": 1.82,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.6,
+   "at_word": 7,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b0b.mp4",
+   "start": 1.82,
+   "end": 3.186,
+   "beat": 0
+  },
+  {
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.45,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b1.mp4",
+   "start": 3.186,
+   "end": 7.41,
+   "beat": 1
+  },
+  {
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.75,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b2.mp4",
+   "start": 7.41,
+   "end": 12.595,
+   "beat": 2
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.56
+   },
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.56,
+   "blur": true,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b3.mp4",
+   "start": 12.595,
+   "end": 18.634,
+   "beat": 3
+  },
+  {
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b4.mp4",
+   "start": 18.634,
+   "end": 21.974,
+   "beat": 4
+  },
+  {
+   "clip": "b4b.mp4",
+   "ss": 1,
+   "cx": 0.6,
+   "at_word": 10,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b4b.mp4",
+   "start": 21.974,
+   "end": 23.494,
+   "beat": 4
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.55,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b5.mp4",
+   "start": 23.494,
+   "end": 27.509,
+   "beat": 5
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b6.mp4",
+   "start": 27.509,
+   "end": 30.101,
+   "beat": 6
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.45,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b7.mp4",
+   "start": 30.101,
+   "end": 33.705,
+   "beat": 7
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.6,
+   "blur": true,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b8.mp4",
+   "start": 33.705,
+   "end": 38.722,
+   "beat": 8
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.55,
+   "blur": true,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b9.mp4",
+   "start": 38.722,
+   "end": 42.584,
+   "beat": 9
+  },
+  {
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b10.mp4",
+   "start": 42.584,
+   "end": 44.004,
+   "beat": 10
+  },
+  {
+   "clip": "b10b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 6,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b10b.mp4",
+   "start": 44.004,
+   "end": 46.494,
+   "beat": 10
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.55,
+   "blur": true,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b11.mp4",
+   "start": 46.494,
+   "end": 51.394,
+   "beat": 11
+  },
+  {
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b12.mp4",
+   "start": 51.394,
+   "end": 55.032,
+   "beat": 12
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b13.mp4",
+   "start": 55.032,
+   "end": 60.124,
+   "beat": 13
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b14.mp4",
+   "start": 60.124,
+   "end": 65.625,
+   "beat": 14
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep85_ormuz_petroliers/broll/b15.mp4",
+   "start": 65.625,
+   "end": 69.543,
+   "beat": 15
+  },
+  {
+   "blur_prev": true,
+   "start": 69.543,
+   "end": 85.349,
+   "beat": 16
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0.02,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 0.15,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 0.22,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 0.29,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 0.36,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 0.8,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 1.77,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 1.81,
+   "k": "swish",
+   "g": 0.8
+  },
+  {
+   "t": 3.136,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 5.026,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 7.36,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 10.07,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 12.535,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 12.715,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 21.924,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 22.014,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 23.444,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 26.734,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 27.459,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 28.529,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 30.051,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 30.101,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 33.301,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 33.645,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 33.825,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 37.585,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 37.635,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 38.692,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 38.842,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 43.954,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 44.044,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 46.444,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 46.594,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 46.794,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 46.884,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 46.974,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 47.064,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 47.154,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 47.244,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 53.634,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 54.972,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 55.152,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 63.604,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 64.324,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 65.575,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 66.505,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 69.493,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 69.593,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 69.893,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 81.603,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 82.949,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 83.123,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 83.549,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   0.0,
+   3.2359999999999998
+  ],
+  [
+   83.549,
+   86.349
+  ]
+ ],
+ "endcard": {
+  "start": 83.549,
+  "button": "ENTRE DANS LE CANAL",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "6 décembre 2026"
+}
