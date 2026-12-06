@@ -1198,5 +1198,19 @@
    "youtube"
   ],
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-06",
+  "slot": "13:05",
+  "id": "ep86_prime_activite",
+  "topic": "Prime d'activité / RSA : décret n° 2026-1129 du 2 déc. 2026 publié au JO du 5 déc. (Légifrance) : la contribution de l'employeur à la mutuelle, la prévoyance et la retraite supplémentaire comptera dans les revenus pris en compte pour la prime d'activité et le RSA, pour les ressources perçues à compter du 1er janv. 2027 (Légifrance, JeChange 6/12, MCE TV 6/12, France Épargne 6/12) ; jusqu'à ≈ 40 centimes de prime en moins par euro (40,15 c, JeChange, MCE TV, France Épargne), ≈ 16 c dans la tranche du bonus 738-1 726 € (JeChange, MCE TV) ; exemple 40 €/mois de part patronale -> −16,06 €/mois, ≈ 193 €/an (JeChange, France Épargne) ; plus de 4,5 M de foyers allocataires (Cnaf via France Épargne 4,58 M T2 2026, LaBanque.org 4,52 M) ; aucun chiffre officiel de foyers touchés ni d'économie (JeChange, France Épargne) ; épargnés : indépendants, salariés dispensés de mutuelle collective (JeChange) ; 1re déclaration trimestrielle concernée en mars 2027, trimestre complet dès mai (JeChange, MCE TV). Aucune société citée, aucun logo d'action ; aucune photo de personnalité. Sujets écartés car déjà pris aujourd'hui sur le compte Metricool : pensions/retraités (Trading Family Info), Smic (Média Finance France), bitcoin/Strategy (Crypto Family, TFamily Média), TSMC, Stellantis, Lagarde, Livret A, donations, emploi US, Ormuz (ce compte 06:55). Voix Hedra 28 crédits.",
+  "hook_type": "question",
+  "hook_formula": "question directe",
+  "cta_angle": "Les règles changent sans bruit : je te les traduis avant qu'elles touchent ton compte",
+  "title": "Prime d'activité : pourquoi ta mutuelle d'entreprise va la faire baisser",
+  "caption": "Jusqu'à 40 centimes de prime d'activité en moins pour chaque euro de mutuelle payé par ton employeur, dès janvier 2027. […] #primedactivite #rsa #mutuelle #pouvoirdachat #investfamily",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/c85b1e2d6794009fcdd97c6ce96df362c64c4f5b/2026-12-06_ep86_prime_activite.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-5310974642222446956",
+  "tiktok": "metricool"
  }
 ]
