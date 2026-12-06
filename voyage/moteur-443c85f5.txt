@@ -427,7 +427,7 @@ html.voyage::-webkit-scrollbar{display:none}
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.149.0/three.min.js" integrity="sha512-6p9lGA4Cm89KiwN1CixiOVQU2H9e13LeYoN6/Hj/qoUhtrMW5vNiqQz9Z96Z7/I8u89ghL6SPBz9na5HFVzF3g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-<script>var TF_MUSIC="https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@6420d26aedc654ff0dd1c0a19c943bca82f46f22/voyage/son/fond.mp4";</script>
+<script>var TF_MUSIC="https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@78326368cdfd6ab15e7887d8c0303206c476efcb/son/fond.mp4";</script>
 <script>/* Musique de fond du voyage : un morceau en boucle continue, rien d'autre (aucun bruitage).
    Lu par un lecteur audio classique (et non par le moteur audio du navigateur) : sur iPhone il joue même
    en mode silencieux, démarre sans tout télécharger et ne charge pas la mémoire du téléphone.
