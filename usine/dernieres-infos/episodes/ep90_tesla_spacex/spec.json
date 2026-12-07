@@ -1,0 +1,460 @@
+{
+ "id": "ep90_tesla_spacex",
+ "date_label": "7 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "le jour où",
+ "cta_angle": "L'annonce est tombée à 12 h 46 : sur mon Telegram, tu l'avais dans la minute",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm",
+  "https://wiseek.ai/ticker/tsla/tesla-says-spacex-combination-talks-terminated-special-committee-dissolved-000162828026077532/",
+  "https://blog.perivis.com/2026/12/07/tesla-ends-spacex-business-combination-talks-and-dissolves-special-committee/",
+  "https://www.boursorama.com/bourse/actualites/tesla-et-spacex-ne-sont-pas-encore-parvenus-a-un-accord-sur-leur-mega-fusion-5f6a04e016bd75cf7b1a52853a4fdba6",
+  "https://www.presse-citron.net/une-fusion-tesla-spacex-bouclee-avant-noel-tout-ce-quon-sait-sur-le-deal-du-siecle/",
+  "https://www.forbes.com/sites/maryroeloffs/2026/12/04/elon-musk-loses-37-billion-friday-as-tesla-and-spacex-shares-slide/",
+  "https://financefeeds.com/tesla-tsla-stock-410-monday-spacex-lock-up-tuesday-fed-hike-week-bull-425-bear-400/",
+  "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Le jour où la fusion Tesla-SpaceX à 3 500 milliards est tombée à l'eau.",
+   "say": "Le jour où la fusion Tesla-SpaceX, à trois mille cinq cents milliards de dollars... est tombée à l'eau.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.42
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.6,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 7 DÉCEMBRE 2026"
+    },
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "8-K · SEC",
+     "right": "7 DÉC. 2026",
+     "tag": "TESLA",
+     "headline": "Tesla et SpaceX mettent fin à leurs discussions de fusion",
+     "highlight": "mettent fin",
+     "sub": "SEC · 8-K Tesla · 7 déc. 2026 · Wiseek · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "C'est officiel : ce lundi, Tesla l'a écrit noir sur blanc au gendarme de la Bourse américaine.",
+   "say": "C'est officiel... ce lundi, Tesla l'a écrit noir sur blanc au gendarme de la Bourse américaine.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "TSLA",
+     "name": "Tesla",
+     "sub": "Document déposé à la SEC ce lundi",
+     "size": "big",
+     "y": 1480,
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "SEC · 8-K Tesla · 7 déc. 2026 · Perivis · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La raison : les deux camps n'ont pas réussi à s'entendre sur le prix.",
+   "say": "La raison... les deux camps n'ont pas réussi à s'entendre sur le prix.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.45
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DÉSACCORD",
+      "SUR LE PRIX"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "SEC · 8-K Tesla · 7 déc. 2026 · Wiseek · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le projet : réunir SpaceX, valorisée environ 1 900 milliards de dollars, et Tesla, environ 1 700 milliards.",
+   "say": "Le projet... réunir SpaceX, valorisée environ mille neuf cents milliards de dollars, et Tesla, environ mille sept cents milliards.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "SPACEX · VALORISATION",
+      "value_to": 1900,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "Environ, selon Presse-citron"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "TESLA · VALORISATION",
+      "value_to": 1700,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "Presse-citron · 4 déc. 2026 · Boursorama (Reuters) · 4 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Les discussions étaient officielles depuis octobre, avec un objectif : un accord avant Noël.",
+   "say": "Les discussions étaient officielles depuis octobre... avec un objectif : un accord avant Noël.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "LA MÉGA-FUSION PRÉVUE · ENVIRON",
+     "value_from": 0,
+     "value_to": 3500,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "gold",
+     "pill": "OBJECTIF : UN ACCORD AVANT NOËL",
+     "keys": [
+      "TSLA",
+      "SPCX"
+     ],
+     "desc": "Boursorama (Reuters) · 4 déc. 2026 · Presse-citron · 4 déc. 2026 · Forbes · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi tout s'arrête maintenant ?",
+   "say": "Alors... pourquoi tout s'arrête maintenant ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI TOUT",
+      "S'ARRÊTE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce feuilleton, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce feuilleton, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.62
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que les actionnaires de SpaceX avaient peur d'être dilués.",
+   "say": "Parce que les actionnaires de SpaceX avaient peur d'être dilués.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.62
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "SPCX",
+     "name": "SpaceX",
+     "sub": "Crainte de dilution chez ses actionnaires",
+     "y": 1480,
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "Presse-citron · 4 déc. 2026 · Forbes · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et vendredi, l'action SpaceX a fini à 132 dollars, sous son prix d'introduction de 135 dollars.",
+   "say": "Et vendredi, l'action SpaceX a fini à cent trente-deux dollars... sous son prix d'introduction, à cent trente-cinq.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PRIX D'INTRODUCTION",
+      "value_to": 135,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " $",
+      "color": "gold",
+      "desc": "Introduction en Bourse de SpaceX"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "CLÔTURE DU 4 DÉC.",
+      "value_to": 132,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "FinanceFeeds · 7 déc. 2026 · Forbes · 4 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le même jour, Elon Musk a perdu plus de 36 milliards de dollars en une seule séance.",
+   "say": "Le même jour, Elon Musk a perdu plus de trente-six milliards de dollars, en une seule séance.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "FORTUNE DE MUSK · VENDREDI",
+     "value_from": 0,
+     "value_to": 36,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": " Md$",
+     "color": "red",
+     "pill": "TESLA −3 % · SPACEX −5 %",
+     "desc": "Forbes · 4 déc. 2026",
+     "logo": "TSLA"
+    }
+   ]
+  },
+  {
+   "text": "Tesla, lui, avait pris près de 14 % depuis la confirmation des discussions.",
+   "say": "Tesla, lui, avait pris près de quatorze pour cent depuis la confirmation des discussions.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "DEPUIS LA CONFIRMATION DES DISCUSSIONS",
+     "rows": [
+      {
+       "name": "Tesla",
+       "pct": "+14 %",
+       "at_word": 6,
+       "key": "TSLA",
+       "up": true
+      },
+      {
+       "name": "SpaceX",
+       "pct": "−6 %",
+       "at_word": 9,
+       "key": "SPCX",
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Boursorama (Reuters) · 4 déc. 2026 · Presse-citron · 4 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et la semaine est chargée : demain, des actions SpaceX bloquées depuis l'introduction peuvent être vendues. Mercredi, la Fed.",
+   "say": "Et la semaine est chargée... demain, des actions SpaceX bloquées depuis l'introduction peuvent être vendues. Mercredi, la Fed.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.55
+     },
+     {
+      "screen": true,
+      "under": {
+       "clip": "b13b.mp4",
+       "ss": 1,
+       "cx": 0.5
+      },
+      "at_word": 15
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "À SURVEILLER CETTE SEMAINE",
+     "rows": [
+      {
+       "name": "Mardi 8 déc. · fin du blocage SpaceX",
+       "pct": "J+1",
+       "at_word": 5,
+       "key": "SPCX",
+       "up": false
+      },
+      {
+       "name": "Mercredi 9 déc. · décision de la Fed",
+       "pct": "J+2",
+       "at_word": 15,
+       "key": "TSLA",
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "FinanceFeeds · 7 déc. 2026 · Yahoo Finance · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et pour toi ? Tesla fait partie du S&P 500 et du Nasdaq : via un ETF, ton épargne y est peut-être exposée.",
+   "say": "Et pour toi ? Tesla fait partie du S&P cinq cents et du Nasdaq... via un E.T.F., ton épargne y est peut-être exposée.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.6
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.4,
+      "at_word": 14
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TON ETF",
+      "EST CONCERNÉ"
+     ],
+     "at_word": 14
+    }
+   ]
+  },
+  {
+   "text": "Alors, coup dur pour Tesla, ou simple partie remise pour Elon Musk ?",
+   "say": "Alors... coup dur pour Tesla, ou simple partie remise pour Elon Musk ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUP DUR",
+      "OU PARTIE REMISE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette annonce est tombée à midi quarante-six, heure de Paris. Sur mon Telegram, tu l'avais dans la minute : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes, gratuitement. Rejoins la famille, lien en bio.",
+   "say": "Cette annonce est tombée à midi quarante-six, heure de Paris. Sur mon Telegram, tu l'avais dans la minute... l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes, gratuitement. Rejoins la famille, lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Tesla-SpaceX : la fusion est enterrée, mon analyse",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 35,
+     "bio_at_word": 43,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
