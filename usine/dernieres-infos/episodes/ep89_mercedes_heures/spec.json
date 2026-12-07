@@ -1,0 +1,468 @@
+{
+ "id": "ep89_mercedes_heures",
+ "date_label": "7 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Si tu veux comprendre avant les autres au lieu de subir",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.auto-infos.fr/article/mercedes-benz-les-salaries-acceptent-de-travailler-davantage-pour-preserver-leurs-usines.294710",
+  "https://www.politiquematin.fr/mercedes-benz-semaine-35-heures-allemagne-derogation-2026",
+  "https://www.upside24.com/articles/mercedes-benz-passe-a-37-5-heures-payees-35",
+  "https://en.spaziocrypto.com/macroeconomics/mercedes-7-billion-germany-plants-deal-extra-hours/",
+  "https://particle.news/story/mercedesbenz-keeps-all-german-plants-in-deal-that-extends-workweek",
+  "https://www.boursorama.com/bourse/actualites/les-valeurs-a-suivre-a-paris-et-en-europe-actualise-267028a89849abaeda4f14ff8c29ce1b",
+  "https://stocknow.ai/en/breaking-news/f3q3hooqc39p7ry77n6b3itr/newsquawk-daily-european-equity-opening-news-7th-december-2026"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "2 h 30 de travail en plus chaque semaine. Sans un euro de plus.",
+   "say": "Deux heures trente de travail en plus, chaque semaine... Sans un euro de plus.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.55
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.35,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 2,
+     "prefix": "+",
+     "suffix": " H 30",
+     "unit": "DE TRAVAIL PAR SEMAINE · SANS HAUSSE DE SALAIRE",
+     "label": "Accord Mercedes-Benz · samedi 5 décembre 2026",
+     "logos": [
+      "MBG"
+     ],
+     "reveal_at_word": 9,
+     "count_dur": 0.7
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas une start-up. C'est Mercedes, en Allemagne.",
+   "say": "Et ce n'est pas une start-up... C'est Mercedes, en Allemagne.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MBG",
+     "name": "Mercedes-Benz",
+     "sub": "Accord avec le syndicat IG Metall",
+     "size": "big",
+     "y": 1480,
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Auto Infos · 7 déc. 2026 · Politique Matin · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Samedi, ses salariés ont accepté de passer de 35 à 37,5 heures par semaine.",
+   "say": "Samedi, ses salariés ont accepté de passer de trente-cinq à trente-sept heures et demie par semaine.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "AVANT · HEURES / SEMAINE",
+      "value_to": 35,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " h",
+      "color": "gold",
+      "desc": "Usines Mercedes en Allemagne"
+     },
+     "b_at_word": 10,
+     "b": {
+      "kicker": "APRÈS · MÊME SALAIRE",
+      "value_to": 37.5,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " h",
+      "color": "red",
+      "desc": "Auto Infos · 7 déc. 2026 · Upside24 · 6 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Résultat : chaque heure travaillée est payée environ 6,7 % de moins.",
+   "say": "Résultat... chaque heure travaillée est payée environ sept pour cent de moins.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "SALAIRE PAR HEURE TRAVAILLÉE",
+     "value_from": 0,
+     "value_to": 6.7,
+     "decimals": 1,
+     "prefix": "−",
+     "suffix": " %",
+     "color": "red",
+     "pill": "2,5 H DE PLUS · 0 € DE PLUS",
+     "desc": "Auto Infos · 7 déc. 2026 · Upside24 · 6 déc. 2026 · SpazioCrypto · 6 déc. 2026",
+     "logo": "MBG"
+    }
+   ]
+  },
+  {
+   "text": "Pire encore : une prime saute dès le 1er janvier, une autre baisse en 2027.",
+   "say": "Pire encore... une prime saute dès le premier janvier, une autre baisse en deux mille vingt-sept.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "ACCORD DU 5 DÉC.",
+     "right": "PRIMES",
+     "tag": "MERCEDES",
+     "headline": "Prime T-ZUG B supprimée au 1er janvier, prime T-ZUG A réduite à partir de 2027",
+     "highlight": "supprimée",
+     "sub": "Auto Infos · 7 déc. 2026 · SpazioCrypto · 6 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi des milliers de salariés disent-ils oui ?",
+   "say": "Alors... pourquoi des milliers de salariés disent-ils oui ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI",
+      "ILS DISENT OUI ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce genre de dossier, je le décrypte en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce genre de dossier, je le décrypte en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce qu'en novembre, Mercedes avait gelé ses investissements et évoqué la fermeture de deux usines.",
+   "say": "Parce qu'en novembre, Mercedes avait gelé ses investissements... et évoqué la fermeture de deux usines.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b7.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b7b.mp4",
+      "ss": 1,
+      "cx": 0.35,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 5,
+     "left": "MI-NOVEMBRE",
+     "right": "ALLEMAGNE",
+     "tag": "MERCEDES",
+     "headline": "Mercedes gèle ses investissements en Allemagne et évoque la fermeture possible de deux usines",
+     "highlight": "deux usines",
+     "sub": "Auto Infos · 7 déc. 2026 · Upside24 · 6 déc. 2026 (ZDF) · Politique Matin · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En échange, Mercedes promet plus de 7 milliards d'euros d'investissements, et garde toutes ses usines jusqu'à fin 2031.",
+   "say": "En échange, Mercedes promet plus de sept milliards d'euros d'investissements... et garde toutes ses usines jusqu'à fin deux mille trente et un.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.55
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INVESTISSEMENTS PROMIS",
+     "value_from": 0,
+     "value_to": 7,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " Md€",
+     "color": "gold",
+     "pill": "TOUS LES SITES GARDÉS JUSQU'À FIN 2031",
+     "desc": "Auto Infos · 7 déc. 2026 · Upside24 · 6 déc. 2026 · SpazioCrypto · 6 déc. 2026",
+     "logo": "MBG"
+    }
+   ]
+  },
+  {
+   "text": "Le vrai coupable, c'est la Chine : les ventes de Mercedes y ont chuté de 31 % au troisième trimestre.",
+   "say": "Le vrai coupable, c'est la Chine... les ventes de Mercedes y ont chuté de trente et un pour cent au troisième trimestre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.75
+     },
+     {
+      "screen": true,
+      "under": {
+       "clip": "b11.mp4",
+       "ss": 1,
+       "cx": 0.5
+      },
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "MERCEDES · VENTES AU 3e TRIMESTRE 2026",
+     "rows": [
+      {
+       "name": "Ventes en Chine",
+       "pct": "−31 %",
+       "at_word": 14,
+       "key": "MBG",
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Auto Infos · 7 déc. 2026 · Politique Matin · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et en Allemagne, une heure d'usine peut coûter jusqu'à 5 fois plus qu'en Europe de l'Est.",
+   "say": "Et en Allemagne, une heure d'usine peut coûter jusqu'à cinq fois plus qu'en Europe de l'Est.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.75
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "COÛT D'UNE HEURE D'USINE",
+     "value_from": 1,
+     "value_to": 5,
+     "decimals": 0,
+     "prefix": "x",
+     "suffix": "",
+     "color": "red",
+     "pill": "JUSQU'À 5 FOIS · SELON LA DIRECTION",
+     "desc": "Auto Infos · 7 déc. 2026 · Politique Matin · 7 déc. 2026",
+     "logo": "MBG"
+    }
+   ]
+  },
+  {
+   "text": "En Bourse, Mercedes remonte d'environ 1 % ce lundi, vers 37,90 euros.",
+   "say": "En Bourse, Mercedes remonte d'environ un pour cent ce lundi... vers trente-huit euros.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.4
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "FRANCFORT · LUNDI 7 DÉC. MATIN",
+     "rows": [
+      {
+       "name": "Mercedes-Benz",
+       "pct": "+1,1 %",
+       "at_word": 5,
+       "key": "MBG",
+       "up": true
+      },
+      {
+       "name": "Action Mercedes",
+       "pct": "37,90 €",
+       "at_word": 9,
+       "key": "MBG",
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Boursorama (Reuters) · 7 déc. 2026 · clôture ven. 37,48 € (Upside24 · 6 déc. 2026)"
+    }
+   ]
+  },
+  {
+   "text": "Et chez nous ? En France, la durée légale reste de 35 heures.",
+   "say": "Et chez nous ? En France, la durée légale reste de trente-cinq heures.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.45,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "EN FRANCE",
+      "TOUJOURS 35 H"
+     ],
+     "at_word": 4
+    }
+   ]
+  },
+  {
+   "text": "Prochaine étape : l'accord doit encore être validé.",
+   "say": "Prochaine étape... l'accord doit encore être validé.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MBG",
+     "name": "Mercedes-Benz",
+     "sub": "Accord à valider",
+     "y": 1500,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Auto Infos · 7 déc. 2026 · Newsquawk · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, sacrifice qui sauve les usines, ou début de la fin des 35 heures en Europe ?",
+   "say": "Alors... sacrifice qui sauve les usines, ou début de la fin des trente-cinq heures en Europe ?",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "SACRIFICE UTILE",
+      "OU FIN DES 35 H ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon Telegram : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel, gratuitement. Plus de 22 000 personnes. Accès gratuit, lien en bio.",
+   "say": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon Telegram... l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel, gratuitement. Plus de vingt-deux mille personnes. Accès gratuit, lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Mercedes, 37,5 h : ce que ça annonce pour l'Europe",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 32,
+     "bio_at_word": 38,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
