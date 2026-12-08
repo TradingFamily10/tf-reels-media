@@ -1,0 +1,480 @@
+{
+ "id": "ep91_tesla_krach",
+ "date_label": "8 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "logowall",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Les marchés ne préviennent jamais. Mon Telegram, si.",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "supertonic3",
+  "sid": 6,
+  "speed": 1.16,
+  "note": "Hedra : 1 crédit restant, voix de secours"
+ },
+ "sources": [
+  "https://www.boursorama.com/bourse/actualites/wall-street-termine-dans-le-rouge-la-pression-sur-la-tech-ne-faiblit-pas-cd4905ee01c81cde2a399275b7e0019b",
+  "https://www.boursorama.com/bourse/actualites/wall-street-cloture-en-baisse-nvidia-pese-une-nouvelle-fois-sur-la-tech-2a29f86fc23c45155b94126a0f64ea19",
+  "https://www.fool.com/investing/2026/12/07/tesla-lost-usd170-billion-in-value-as-spacex-deal-collapsed-and-analysts-cut-price-targets-by-up-to-21-should-you-sell/",
+  "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/12/07/wall-street-closes-lower-as-dow-sp-500-and-nasdaq-decline",
+  "https://www.swissinfo.ch/eng/asian-stocks-drop-on-ai-trade-woes,-bitcoin-slides:-markets-wrap/92503536",
+  "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-poursuivent-leur-baisse-sous-l-effet-des-inquietudes-liees-a-l-ia-le-petrole-et-le-dollar-australien-reculent-177229b87d6da31a08cad294932e78fb"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Pas de mauvais chiffres. Et pourtant, Tesla perd plus de 10 % en une séance.",
+   "say": "Pas de mauvais chiffres... Et pourtant, Tèssla, perd plus de dix pour cent, en une seule séance.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b0.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 7 DÉCEMBRE 2026 · CLÔTURE DE WALL STREET",
+     "until_beat": 0
+    },
+    {
+     "type": "screen_logos",
+     "kicker": "TESLA · VALEUR EFFACÉE",
+     "value_from": 0,
+     "value_to": 150,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": " MD$",
+     "color": "red",
+     "pill": "−10,4 % EN UNE SÉANCE",
+     "keys": [
+      "TSLA",
+      "SPCX",
+      "NVDA",
+      "NDAQ"
+     ],
+     "desc": "Boursorama (AFP) · 7 déc. 2026 · Motley Fool · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Plus de 150 milliards de dollars de valeur, effacés lundi. Et ce n'est pas le pire.",
+   "say": "Plus de cent cinquante milliards de dollars de valeur... effacés lundi. Et ce n'est pas le pire.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "TSLA",
+     "name": "Tesla",
+     "sub": "Clôture lun. 7/12 · 368,08 $",
+     "pct": "−10,4 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Boursorama (AFP) · 7 déc. 2026 · Motley Fool · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En deux semaines, elle avait bondi de 23 %. Plus de la moitié s'est envolée en une journée.",
+   "say": "En deux semaines, elle avait bondi de vingt-trois pour cent... Plus de la moitié s'est envolée, en une journée.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.62
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "DU 20 NOV. AU 3 DÉC.",
+      "value_to": 23,
+      "decimals": 0,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "Tesla, hausse en deux semaines"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "LUNDI 7 DÉC.",
+      "value_to": 10.4,
+      "decimals": 1,
+      "prefix": "−",
+      "suffix": " %",
+      "color": "red",
+      "desc": "Motley Fool · 7 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le coupable tient en une ligne, déposée lundi au gendarme de la Bourse américaine.",
+   "say": "Le coupable tient en une ligne... déposée lundi au gendarme de la Bourse américaine.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.65
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 5,
+     "left": "8-K · SEC",
+     "right": "7 DÉC. 2026",
+     "tag": "TESLA",
+     "headline": "Tesla et SpaceX mettent fin à leurs discussions de fusion",
+     "highlight": "mettent fin",
+     "sub": "SEC · 8-K Tesla · 7 déc. 2026 · Boursorama (Reuters) · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La fusion avec SpaceX est abandonnée, faute d'accord sur le prix.",
+   "say": "La fusion avec SpaceX est abandonnée... faute d'accord sur le prix.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.48
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "FUSION",
+      "ABANDONNÉE"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "stock",
+     "key": "SPCX",
+     "name": "SpaceX",
+     "sub": "Désaccord sur la valorisation",
+     "y": 1480,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "Boursorama (Reuters) · 7 déc. 2026 · Motley Fool · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi un simple projet annulé fait-il aussi mal ?",
+   "say": "Alors... pourquoi un simple projet annulé fait-il aussi mal ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.45
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI",
+      "AUSSI MAL ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce genre de secousse, je la décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce genre de secousse, je la décortique en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce qu'une partie de la hausse misait sur ce mariage. Sans lui, l'action vaut plus de 200 fois ses bénéfices.",
+   "say": "Parce qu'une partie de la hausse misait sur ce mariage. Sans lui... l'action vaut plus de deux cents fois ses bénéfices.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "TESLA · COURS / BÉNÉFICES",
+     "value_from": 0,
+     "value_to": 200,
+     "decimals": 0,
+     "prefix": "> ",
+     "suffix": "x",
+     "color": "gold",
+     "pill": "BÉNÉFICE AJUSTÉ SUR 4 TRIMESTRES",
+     "desc": "Motley Fool · 7 déc. 2026",
+     "logo": "TSLA",
+     "at_word": 10
+    }
+   ]
+  },
+  {
+   "text": "Résultat : deux analystes baissent déjà leur objectif, à 375 et 380 dollars.",
+   "say": "Résultat... deux analystes baissent déjà leur objectif, à trois cent soixante-quinze, et trois cent quatre-vingts dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.62
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "BAIRD · OBJECTIF",
+      "value_to": 375,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "Avant : 475 $"
+     },
+     "b_at_word": 10,
+     "b": {
+      "kicker": "JPMORGAN · OBJECTIF",
+      "value_to": 380,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "Avant : 430 $ · Motley Fool · 7 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et Tesla n'a pas chuté seule : Nvidia perd encore près de 6 %, le Nasdaq recule de 1,5 %.",
+   "say": "Et Tèssla n'a pas chuté seule... Nvidia perd encore près de six pour cent, et le Nasdaq, près d'un pour cent et demi.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · LUNDI 7 DÉCEMBRE",
+     "rows": [
+      {
+       "name": "Tesla",
+       "pct": "−10,4 %",
+       "at_word": 1,
+       "key": "TSLA",
+       "up": false
+      },
+      {
+       "name": "Nvidia",
+       "pct": "−5,7 %",
+       "at_word": 6,
+       "key": "NVDA",
+       "up": false
+      },
+      {
+       "name": "Nasdaq",
+       "pct": "−1,49 %",
+       "at_word": 13,
+       "key": "NDAQ",
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Boursorama (Reuters) · 7 déc. 2026 · NBC Palm Springs · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Nvidia reconnaît des failles dans ses contrôles internes, et repousse son rapport trimestriel.",
+   "say": "Nvidia reconnaît des failles dans ses contrôles internes... et repousse son rapport trimestriel.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "NVIDIA",
+     "right": "7 DÉC. 2026",
+     "tag": "ALERTE",
+     "headline": "Nvidia repousse son rapport trimestriel et admet des faiblesses dans ses contrôles internes",
+     "highlight": "faiblesses",
+     "sub": "Boursorama (Reuters) · 7 déc. 2026 · Boursorama (AFP) · 7 déc. 2026"
+    },
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "Clôture lun. 7/12 · 130,87 $",
+     "pct": "−5,7 %",
+     "up": false,
+     "y": 1480,
+     "at_word": 9
+    }
+   ]
+  },
+  {
+   "text": "Et pour toi ? Si tu as un ETF monde ou Nasdaq, Tesla et Nvidia sont dedans.",
+   "say": "Et pour toi ? Si tu as un E.T.F. sur le monde, ou sur le Nasdaq... Tèssla et Nvidia sont dedans.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.55
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.6,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TON ETF",
+      "EST DEDANS"
+     ],
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Mercredi soir, la Fède devrait relever ses taux. Jeudi, le patron de Nvidia retourne devant les élus américains.",
+   "say": "Mercredi soir, la Fède devrait relever ses taux. Jeudi, le patron de Nvidia retourne devant les élus américains.",
+   "bg": {
+    "shots": [
+     {
+      "screen": true,
+      "under": {
+       "clip": "b14.mp4",
+       "ss": 1,
+       "cx": 0.5
+      }
+     },
+     {
+      "screen": true,
+      "under": {
+       "clip": "b14b.mp4",
+       "ss": 1,
+       "cx": 0.5
+      },
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "À SURVEILLER CETTE SEMAINE",
+     "rows": [
+      {
+       "name": "Mer. 9 déc. · décision de la Fed",
+       "pct": "J+1",
+       "at_word": 0,
+       "key": "NDAQ",
+       "up": false
+      },
+      {
+       "name": "Jeu. 10 déc. · Nvidia devant le Congrès",
+       "pct": "J+2",
+       "at_word": 8,
+       "key": "NVDA",
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Boursorama (Reuters) · 7 déc. 2026 · Bloomberg (swissinfo) · 8 déc. 2026 · Boursorama (Reuters) · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Simple coup de froid sur la tech, ou début d'une vraie correction ?",
+   "say": "Simple coup de froid sur la tech... ou début d'une vraie correction ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUP DE FROID",
+      "OU CORRECTION ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Les marchés ne préviennent jamais. Mon Telegram, si : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà, gratuitement. Entre dans le canal, lien en bio.",
+   "say": "Les marchés ne préviennent jamais. Mon Telegram, si... l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà, gratuitement. Entre dans le canal, lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Tesla −10 % : ce que le marché sanctionne vraiment",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 25,
+     "bio_at_word": 37,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
