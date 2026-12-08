@@ -810,5 +810,12 @@
   "img": "GOLD.png",
   "tile": "#121A24",
   "fit": "86%"
+ },
+ "BNP": {
+  "name": "BNP Paribas",
+  "ticker": "BNP",
+  "img": "BNP.png",
+  "tile": "#00915A",
+  "fit": "92%"
  }
 }
