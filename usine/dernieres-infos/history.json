@@ -1283,5 +1283,19 @@
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-7092919660221608643",
   "tiktok": "metricool",
   "voice": "supertonic (Hedra : 1 crédit)"
+ },
+ {
+  "date": "2026-12-08",
+  "slot": "14:55",
+  "id": "ep93_iata_kerosene",
+  "topic": "IATA, prévisions publiées mar. 8/12 à Genève : bénéfice net mondial des compagnies 13,9 Md$ en 2027 (−36 %), 21,6 Md$ en 2026, 45 Md$ en 2025 (AFP/Boursorama, Reuters/Boursorama, Reuters/FMT, The National) ; 2,70 $ par passager (AFP ; 13,9 Md$ / 5,1 Md passagers) ; facture carburant record 438 Md$ en 2027, +18 % (Reuters, AFP, The National) ; marge nette 1,1 % vs 1,8 % (AFP, The National) ; ≈ 50 % des hausses de coûts répercutées sur les billets (Reuters x2) ; Ryanair/O'Leary prévient : billets plus chers, moins de vols (Reuters x2) ; faillites Spirit (mai), Plus Ultra (nov.) (AFP) ; > 18 000 avions en commande ≈ 30 % de la flotte (Reuters x2). Logos RYAAY (ajouté), AIR, BA, AAL ; captures tg_38e4f34b + tg_3435c02c_top + tg_1eaa56f0 ; aucune photo de personnalité. Sujets écartés car déjà pris aujourd'hui sur le compte Metricool : Tesla, CAC/banques/Fed, Nasdaq, semi-conducteurs/Nvidia, bitcoin, Thyssenkrupp, retraites, budget/impôts, SpaceX lock-up, Brent, Dassault, Vinci, Airbus livraisons, Sopra, Lululemon, déficit commercial, Pentagone. Voix de secours Supertonic sid 6 x1,16 (Hedra : 1 crédit). Beat Brent 102 $ retiré pour tenir 82 s.",
+  "hook_type": "bignum",
+  "hook_formula": "chiffre choc",
+  "cta_angle": "La prochaine secousse, tu veux la subir ou la voir venir ?",
+  "title": "Compagnies aériennes : bénéfices −36 %, voici pourquoi ton billet est concerné",
+  "caption": "Les compagnies aériennes ne gagneraient plus que 2,70 $ par passager en 2027. ✈️\nSelon l'IATA ce mardi, leurs bénéfices fondraient de 36 % l'an prochain, à 13,9 milliards de dollars, avec une facture de carburant record de 438 milliards. D'habitude, environ la moitié des hausses de coûts finit sur le prix des billets.\nTrou d'air, ou fin des billets pas chers ?\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\nContenu éducatif, pas un conseil en investissement.\n#aerien #kerosene #billetsdavion #bourse #investfamily",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/86ffe4fe98629ad1f75fef5cc7fef2f0a75be5a0/2026-12-08_ep93_iata_kerosene.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-5578251715391043218",
+  "tiktok": "metricool"
  }
 ]

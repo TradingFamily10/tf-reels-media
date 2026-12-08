@@ -817,5 +817,12 @@
   "img": "BNP.png",
   "tile": "#00915A",
   "fit": "92%"
+ },
+ "RYAAY": {
+  "name": "Ryanair",
+  "ticker": "RYAAY",
+  "img": "RYAAY.png",
+  "tile": "#073590",
+  "fit": "100%"
  }
 }

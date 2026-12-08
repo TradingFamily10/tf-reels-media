@@ -1,0 +1,3510 @@
+{
+ "fps": 30,
+ "duration": 81.863,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.629,
+   "w0": 0,
+   "w1": 13,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 5.689,
+   "end": 11.032,
+   "w0": 14,
+   "w1": 28,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 11.092,
+   "end": 11.878,
+   "w0": 29,
+   "w1": 34,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 11.938,
+   "end": 17.226,
+   "w0": 35,
+   "w1": 47,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 17.286,
+   "end": 20.418,
+   "w0": 48,
+   "w1": 54,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 20.478,
+   "end": 22.267,
+   "w0": 55,
+   "w1": 61,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 22.327,
+   "end": 28.735,
+   "w0": 62,
+   "w1": 76,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 28.795,
+   "end": 33.708,
+   "w0": 77,
+   "w1": 93,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 33.768,
+   "end": 34.84,
+   "w0": 94,
+   "w1": 99,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 34.9,
+   "end": 37.71,
+   "w0": 100,
+   "w1": 112,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 37.77,
+   "end": 39.413,
+   "w0": 113,
+   "w1": 119,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 39.473,
+   "end": 44.461,
+   "w0": 120,
+   "w1": 137,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 44.521,
+   "end": 48.511,
+   "w0": 138,
+   "w1": 150,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 48.571,
+   "end": 52.321,
+   "w0": 151,
+   "w1": 164,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 52.381,
+   "end": 57.232,
+   "w0": 165,
+   "w1": 178,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 57.292,
+   "end": 62.198,
+   "w0": 179,
+   "w1": 194,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_15.wav"
+  },
+  {
+   "i": 16,
+   "start": 62.258,
+   "end": 64.939,
+   "w0": 195,
+   "w1": 205,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_16.wav"
+  },
+  {
+   "i": 17,
+   "start": 64.999,
+   "end": 79.953,
+   "w0": 206,
+   "w1": 248,
+   "voice": "episodes/ep93_iata_kerosene/voice/beat_17.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "2,70",
+   "start": 0.0,
+   "end": 0.62,
+   "beat": 0
+  },
+  {
+   "w": "dollars.",
+   "start": 0.62,
+   "end": 0.9,
+   "beat": 0
+  },
+  {
+   "w": "C'est",
+   "start": 1.32,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "le",
+   "start": 1.4,
+   "end": 1.5,
+   "beat": 0
+  },
+  {
+   "w": "bénéfice",
+   "start": 1.5,
+   "end": 2.14,
+   "beat": 0
+  },
+  {
+   "w": "par",
+   "start": 2.14,
+   "end": 2.34,
+   "beat": 0
+  },
+  {
+   "w": "passager",
+   "start": 2.34,
+   "end": 2.82,
+   "beat": 0
+  },
+  {
+   "w": "prévu",
+   "start": 2.82,
+   "end": 3.36,
+   "beat": 0
+  },
+  {
+   "w": "pour",
+   "start": 3.36,
+   "end": 3.54,
+   "beat": 0
+  },
+  {
+   "w": "les",
+   "start": 3.54,
+   "end": 3.66,
+   "beat": 0
+  },
+  {
+   "w": "compagnies",
+   "start": 3.66,
+   "end": 4.16,
+   "beat": 0
+  },
+  {
+   "w": "aériennes",
+   "start": 4.16,
+   "end": 4.6,
+   "beat": 0
+  },
+  {
+   "w": "en",
+   "start": 4.6,
+   "end": 4.74,
+   "beat": 0
+  },
+  {
+   "w": "2027.",
+   "start": 4.74,
+   "end": 5.34,
+   "beat": 0
+  },
+  {
+   "w": "C'est",
+   "start": 5.809,
+   "end": 5.849,
+   "beat": 1
+  },
+  {
+   "w": "la",
+   "start": 5.849,
+   "end": 5.929,
+   "beat": 1
+  },
+  {
+   "w": "prévision",
+   "start": 5.929,
+   "end": 6.389,
+   "beat": 1
+  },
+  {
+   "w": "choc",
+   "start": 6.389,
+   "end": 6.669,
+   "beat": 1
+  },
+  {
+   "w": "publiée",
+   "start": 6.669,
+   "end": 7.169,
+   "beat": 1
+  },
+  {
+   "w": "ce",
+   "start": 7.169,
+   "end": 7.329,
+   "beat": 1
+  },
+  {
+   "w": "mardi",
+   "start": 7.329,
+   "end": 7.629,
+   "beat": 1
+  },
+  {
+   "w": "à",
+   "start": 7.629,
+   "end": 7.809,
+   "beat": 1
+  },
+  {
+   "w": "Genève",
+   "start": 7.809,
+   "end": 8.229,
+   "beat": 1
+  },
+  {
+   "w": "par",
+   "start": 8.229,
+   "end": 8.489,
+   "beat": 1
+  },
+  {
+   "w": "l'IATA,",
+   "start": 8.629,
+   "end": 9.189,
+   "beat": 1
+  },
+  {
+   "w": "qui",
+   "start": 9.189,
+   "end": 9.349,
+   "beat": 1
+  },
+  {
+   "w": "réunit",
+   "start": 9.349,
+   "end": 9.729,
+   "beat": 1
+  },
+  {
+   "w": "386",
+   "start": 9.729,
+   "end": 10.389,
+   "beat": 1
+  },
+  {
+   "w": "compagnies.",
+   "start": 10.389,
+   "end": 11.009,
+   "beat": 1
+  },
+  {
+   "w": "Et",
+   "start": 11.092,
+   "end": 11.212,
+   "beat": 2
+  },
+  {
+   "w": "ce",
+   "start": 11.212,
+   "end": 11.272,
+   "beat": 2
+  },
+  {
+   "w": "n'est",
+   "start": 11.312,
+   "end": 11.372,
+   "beat": 2
+  },
+  {
+   "w": "pas",
+   "start": 11.372,
+   "end": 11.472,
+   "beat": 2
+  },
+  {
+   "w": "le",
+   "start": 11.472,
+   "end": 11.552,
+   "beat": 2
+  },
+  {
+   "w": "pire.",
+   "start": 11.552,
+   "end": 11.792,
+   "beat": 2
+  },
+  {
+   "w": "L'an",
+   "start": 12.078,
+   "end": 12.138,
+   "beat": 3
+  },
+  {
+   "w": "prochain,",
+   "start": 12.138,
+   "end": 12.498,
+   "beat": 3
+  },
+  {
+   "w": "leurs",
+   "start": 12.718,
+   "end": 12.818,
+   "beat": 3
+  },
+  {
+   "w": "bénéfices",
+   "start": 12.818,
+   "end": 13.478,
+   "beat": 3
+  },
+  {
+   "w": "vont",
+   "start": 13.478,
+   "end": 13.698,
+   "beat": 3
+  },
+  {
+   "w": "fondre",
+   "start": 13.698,
+   "end": 14.078,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 14.078,
+   "end": 14.218,
+   "beat": 3
+  },
+  {
+   "w": "36 %,",
+   "start": 14.218,
+   "end": 14.678,
+   "beat": 3
+  },
+  {
+   "w": "à",
+   "start": 14.678,
+   "end": 15.002,
+   "beat": 3
+  },
+  {
+   "w": "13,9",
+   "start": 15.002,
+   "end": 16.298,
+   "beat": 3
+  },
+  {
+   "w": "milliards",
+   "start": 16.298,
+   "end": 16.638,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 16.638,
+   "end": 16.858,
+   "beat": 3
+  },
+  {
+   "w": "dollars.",
+   "start": 16.858,
+   "end": 17.058,
+   "beat": 3
+  },
+  {
+   "w": "En",
+   "start": 17.286,
+   "end": 17.426,
+   "beat": 4
+  },
+  {
+   "w": "2025,",
+   "start": 17.426,
+   "end": 18.166,
+   "beat": 4
+  },
+  {
+   "w": "ils",
+   "start": 18.386,
+   "end": 18.466,
+   "beat": 4
+  },
+  {
+   "w": "dépassaient",
+   "start": 18.466,
+   "end": 18.946,
+   "beat": 4
+  },
+  {
+   "w": "encore",
+   "start": 18.946,
+   "end": 19.126,
+   "beat": 4
+  },
+  {
+   "w": "45",
+   "start": 19.126,
+   "end": 19.806,
+   "beat": 4
+  },
+  {
+   "w": "milliards.",
+   "start": 19.806,
+   "end": 20.126,
+   "beat": 4
+  },
+  {
+   "w": "Le",
+   "start": 20.478,
+   "end": 20.618,
+   "beat": 5
+  },
+  {
+   "w": "coupable",
+   "start": 20.618,
+   "end": 20.998,
+   "beat": 5
+  },
+  {
+   "w": "a",
+   "start": 20.998,
+   "end": 21.118,
+   "beat": 5
+  },
+  {
+   "w": "un",
+   "start": 21.118,
+   "end": 21.238,
+   "beat": 5
+  },
+  {
+   "w": "nom :",
+   "start": 21.238,
+   "end": 21.398,
+   "beat": 5
+  },
+  {
+   "w": "le",
+   "start": 21.598,
+   "end": 21.638,
+   "beat": 5
+  },
+  {
+   "w": "kérosène.",
+   "start": 21.638,
+   "end": 22.138,
+   "beat": 5
+  },
+  {
+   "w": "En",
+   "start": 22.327,
+   "end": 22.467,
+   "beat": 6
+  },
+  {
+   "w": "2027,",
+   "start": 22.467,
+   "end": 23.247,
+   "beat": 6
+  },
+  {
+   "w": "la",
+   "start": 23.487,
+   "end": 23.567,
+   "beat": 6
+  },
+  {
+   "w": "facture",
+   "start": 23.567,
+   "end": 24.007,
+   "beat": 6
+  },
+  {
+   "w": "de",
+   "start": 24.007,
+   "end": 24.147,
+   "beat": 6
+  },
+  {
+   "w": "carburant",
+   "start": 24.147,
+   "end": 24.727,
+   "beat": 6
+  },
+  {
+   "w": "du",
+   "start": 24.727,
+   "end": 24.847,
+   "beat": 6
+  },
+  {
+   "w": "secteur",
+   "start": 24.847,
+   "end": 25.327,
+   "beat": 6
+  },
+  {
+   "w": "atteindra",
+   "start": 25.327,
+   "end": 25.807,
+   "beat": 6
+  },
+  {
+   "w": "un",
+   "start": 25.807,
+   "end": 25.967,
+   "beat": 6
+  },
+  {
+   "w": "record :",
+   "start": 25.967,
+   "end": 26.287,
+   "beat": 6
+  },
+  {
+   "w": "438",
+   "start": 26.287,
+   "end": 27.507,
+   "beat": 6
+  },
+  {
+   "w": "milliards",
+   "start": 27.507,
+   "end": 28.047,
+   "beat": 6
+  },
+  {
+   "w": "de",
+   "start": 28.047,
+   "end": 28.327,
+   "beat": 6
+  },
+  {
+   "w": "dollars.",
+   "start": 28.327,
+   "end": 28.567,
+   "beat": 6
+  },
+  {
+   "w": "Depuis",
+   "start": 28.795,
+   "end": 29.135,
+   "beat": 7
+  },
+  {
+   "w": "mars,",
+   "start": 29.135,
+   "end": 29.375,
+   "beat": 7
+  },
+  {
+   "w": "la",
+   "start": 29.555,
+   "end": 29.655,
+   "beat": 7
+  },
+  {
+   "w": "guerre",
+   "start": 29.655,
+   "end": 29.835,
+   "beat": 7
+  },
+  {
+   "w": "au",
+   "start": 29.835,
+   "end": 29.995,
+   "beat": 7
+  },
+  {
+   "w": "Moyen-Orient",
+   "start": 30.335,
+   "end": 30.735,
+   "beat": 7
+  },
+  {
+   "w": "et",
+   "start": 30.735,
+   "end": 30.815,
+   "beat": 7
+  },
+  {
+   "w": "la",
+   "start": 30.815,
+   "end": 30.915,
+   "beat": 7
+  },
+  {
+   "w": "fermeture",
+   "start": 30.915,
+   "end": 31.415,
+   "beat": 7
+  },
+  {
+   "w": "du",
+   "start": 31.415,
+   "end": 31.535,
+   "beat": 7
+  },
+  {
+   "w": "détroit",
+   "start": 31.535,
+   "end": 31.875,
+   "beat": 7
+  },
+  {
+   "w": "d'Ormuz",
+   "start": 31.955,
+   "end": 32.355,
+   "beat": 7
+  },
+  {
+   "w": "ont",
+   "start": 32.355,
+   "end": 32.575,
+   "beat": 7
+  },
+  {
+   "w": "fait",
+   "start": 32.575,
+   "end": 32.755,
+   "beat": 7
+  },
+  {
+   "w": "flamber",
+   "start": 32.755,
+   "end": 33.195,
+   "beat": 7
+  },
+  {
+   "w": "son",
+   "start": 33.195,
+   "end": 33.355,
+   "beat": 7
+  },
+  {
+   "w": "prix.",
+   "start": 33.355,
+   "end": 33.615,
+   "beat": 7
+  },
+  {
+   "w": "Alors,",
+   "start": 33.768,
+   "end": 33.948,
+   "beat": 8
+  },
+  {
+   "w": "qui",
+   "start": 33.948,
+   "end": 34.168,
+   "beat": 8
+  },
+  {
+   "w": "va",
+   "start": 34.168,
+   "end": 34.268,
+   "beat": 8
+  },
+  {
+   "w": "payer",
+   "start": 34.268,
+   "end": 34.428,
+   "beat": 8
+  },
+  {
+   "w": "la",
+   "start": 34.428,
+   "end": 34.568,
+   "beat": 8
+  },
+  {
+   "w": "note ?",
+   "start": 34.568,
+   "end": 34.688,
+   "beat": 8
+  },
+  {
+   "w": "Cette",
+   "start": 34.9,
+   "end": 35.08,
+   "beat": 9
+  },
+  {
+   "w": "crise,",
+   "start": 35.08,
+   "end": 35.32,
+   "beat": 9
+  },
+  {
+   "w": "je",
+   "start": 35.4,
+   "end": 35.48,
+   "beat": 9
+  },
+  {
+   "w": "la",
+   "start": 35.48,
+   "end": 35.58,
+   "beat": 9
+  },
+  {
+   "w": "suis",
+   "start": 35.58,
+   "end": 35.74,
+   "beat": 9
+  },
+  {
+   "w": "en",
+   "start": 35.74,
+   "end": 35.84,
+   "beat": 9
+  },
+  {
+   "w": "direct",
+   "start": 35.84,
+   "end": 36.06,
+   "beat": 9
+  },
+  {
+   "w": "sur",
+   "start": 36.06,
+   "end": 36.32,
+   "beat": 9
+  },
+  {
+   "w": "mon",
+   "start": 36.32,
+   "end": 36.44,
+   "beat": 9
+  },
+  {
+   "w": "Telegram.",
+   "start": 36.44,
+   "end": 37.12,
+   "beat": 9
+  },
+  {
+   "w": "Lien",
+   "start": 37.14,
+   "end": 37.3,
+   "beat": 9
+  },
+  {
+   "w": "en",
+   "start": 37.3,
+   "end": 37.4,
+   "beat": 9
+  },
+  {
+   "w": "bio.",
+   "start": 37.4,
+   "end": 37.58,
+   "beat": 9
+  },
+  {
+   "w": "En",
+   "start": 37.77,
+   "end": 37.89,
+   "beat": 10
+  },
+  {
+   "w": "partie,",
+   "start": 37.89,
+   "end": 38.23,
+   "beat": 10
+  },
+  {
+   "w": "c'est",
+   "start": 38.57,
+   "end": 38.63,
+   "beat": 10
+  },
+  {
+   "w": "toi",
+   "start": 38.63,
+   "end": 38.75,
+   "beat": 10
+  },
+  {
+   "w": "qui",
+   "start": 38.75,
+   "end": 38.89,
+   "beat": 10
+  },
+  {
+   "w": "vas",
+   "start": 38.89,
+   "end": 39.03,
+   "beat": 10
+  },
+  {
+   "w": "payer.",
+   "start": 39.03,
+   "end": 39.27,
+   "beat": 10
+  },
+  {
+   "w": "D'habitude,",
+   "start": 39.573,
+   "end": 39.853,
+   "beat": 11
+  },
+  {
+   "w": "les",
+   "start": 40.273,
+   "end": 40.373,
+   "beat": 11
+  },
+  {
+   "w": "compagnies",
+   "start": 40.373,
+   "end": 40.893,
+   "beat": 11
+  },
+  {
+   "w": "font",
+   "start": 40.893,
+   "end": 41.013,
+   "beat": 11
+  },
+  {
+   "w": "payer",
+   "start": 41.013,
+   "end": 41.253,
+   "beat": 11
+  },
+  {
+   "w": "environ",
+   "start": 41.253,
+   "end": 41.693,
+   "beat": 11
+  },
+  {
+   "w": "la",
+   "start": 41.693,
+   "end": 41.853,
+   "beat": 11
+  },
+  {
+   "w": "moitié",
+   "start": 41.853,
+   "end": 42.193,
+   "beat": 11
+  },
+  {
+   "w": "de",
+   "start": 42.193,
+   "end": 42.353,
+   "beat": 11
+  },
+  {
+   "w": "leurs",
+   "start": 42.353,
+   "end": 42.473,
+   "beat": 11
+  },
+  {
+   "w": "hausses",
+   "start": 42.473,
+   "end": 42.833,
+   "beat": 11
+  },
+  {
+   "w": "de",
+   "start": 42.833,
+   "end": 42.933,
+   "beat": 11
+  },
+  {
+   "w": "coûts",
+   "start": 42.933,
+   "end": 43.333,
+   "beat": 11
+  },
+  {
+   "w": "sur",
+   "start": 43.333,
+   "end": 43.533,
+   "beat": 11
+  },
+  {
+   "w": "le",
+   "start": 43.533,
+   "end": 43.673,
+   "beat": 11
+  },
+  {
+   "w": "prix",
+   "start": 43.673,
+   "end": 43.893,
+   "beat": 11
+  },
+  {
+   "w": "des",
+   "start": 43.893,
+   "end": 44.033,
+   "beat": 11
+  },
+  {
+   "w": "billets.",
+   "start": 44.033,
+   "end": 44.393,
+   "beat": 11
+  },
+  {
+   "w": "Ryanair",
+   "start": 44.521,
+   "end": 45.101,
+   "beat": 12
+  },
+  {
+   "w": "a",
+   "start": 45.101,
+   "end": 45.241,
+   "beat": 12
+  },
+  {
+   "w": "déjà",
+   "start": 45.241,
+   "end": 45.481,
+   "beat": 12
+  },
+  {
+   "w": "prévenu :",
+   "start": 45.481,
+   "end": 46.121,
+   "beat": 12
+  },
+  {
+   "w": "moins",
+   "start": 46.281,
+   "end": 46.481,
+   "beat": 12
+  },
+  {
+   "w": "de",
+   "start": 46.481,
+   "end": 46.561,
+   "beat": 12
+  },
+  {
+   "w": "vols,",
+   "start": 46.561,
+   "end": 46.781,
+   "beat": 12
+  },
+  {
+   "w": "et",
+   "start": 46.781,
+   "end": 47.101,
+   "beat": 12
+  },
+  {
+   "w": "des",
+   "start": 47.101,
+   "end": 47.241,
+   "beat": 12
+  },
+  {
+   "w": "billets",
+   "start": 47.241,
+   "end": 47.581,
+   "beat": 12
+  },
+  {
+   "w": "qui",
+   "start": 47.581,
+   "end": 47.741,
+   "beat": 12
+  },
+  {
+   "w": "pourraient",
+   "start": 47.741,
+   "end": 48.081,
+   "beat": 12
+  },
+  {
+   "w": "monter.",
+   "start": 48.081,
+   "end": 48.321,
+   "beat": 12
+  },
+  {
+   "w": "Parce",
+   "start": 48.571,
+   "end": 48.711,
+   "beat": 13
+  },
+  {
+   "w": "qu'avec",
+   "start": 48.851,
+   "end": 49.071,
+   "beat": 13
+  },
+  {
+   "w": "une",
+   "start": 49.071,
+   "end": 49.171,
+   "beat": 13
+  },
+  {
+   "w": "marge",
+   "start": 49.171,
+   "end": 49.631,
+   "beat": 13
+  },
+  {
+   "w": "nette",
+   "start": 49.171,
+   "end": 49.631,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 49.631,
+   "end": 49.731,
+   "beat": 13
+  },
+  {
+   "w": "1,1 %,",
+   "start": 49.971,
+   "end": 50.531,
+   "beat": 13
+  },
+  {
+   "w": "le",
+   "start": 50.531,
+   "end": 50.711,
+   "beat": 13
+  },
+  {
+   "w": "secteur",
+   "start": 50.711,
+   "end": 51.131,
+   "beat": 13
+  },
+  {
+   "w": "n'a",
+   "start": 51.131,
+   "end": 51.191,
+   "beat": 13
+  },
+  {
+   "w": "presque",
+   "start": 51.271,
+   "end": 51.431,
+   "beat": 13
+  },
+  {
+   "w": "plus",
+   "start": 51.431,
+   "end": 51.751,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 51.751,
+   "end": 51.911,
+   "beat": 13
+  },
+  {
+   "w": "coussin.",
+   "start": 51.911,
+   "end": 52.231,
+   "beat": 13
+  },
+  {
+   "w": "Et",
+   "start": 52.381,
+   "end": 52.501,
+   "beat": 14
+  },
+  {
+   "w": "les",
+   "start": 52.501,
+   "end": 52.601,
+   "beat": 14
+  },
+  {
+   "w": "faillites",
+   "start": 52.601,
+   "end": 53.121,
+   "beat": 14
+  },
+  {
+   "w": "ont",
+   "start": 53.121,
+   "end": 53.341,
+   "beat": 14
+  },
+  {
+   "w": "commencé :",
+   "start": 53.561,
+   "end": 54.121,
+   "beat": 14
+  },
+  {
+   "w": "une",
+   "start": 54.121,
+   "end": 54.461,
+   "beat": 14
+  },
+  {
+   "w": "compagnie",
+   "start": 54.461,
+   "end": 54.941,
+   "beat": 14
+  },
+  {
+   "w": "américaine",
+   "start": 54.941,
+   "end": 55.501,
+   "beat": 14
+  },
+  {
+   "w": "en",
+   "start": 55.501,
+   "end": 55.621,
+   "beat": 14
+  },
+  {
+   "w": "mai,",
+   "start": 55.621,
+   "end": 55.801,
+   "beat": 14
+  },
+  {
+   "w": "une",
+   "start": 56.041,
+   "end": 56.141,
+   "beat": 14
+  },
+  {
+   "w": "espagnole",
+   "start": 56.141,
+   "end": 56.721,
+   "beat": 14
+  },
+  {
+   "w": "en",
+   "start": 56.721,
+   "end": 56.801,
+   "beat": 14
+  },
+  {
+   "w": "novembre.",
+   "start": 56.801,
+   "end": 57.201,
+   "beat": 14
+  },
+  {
+   "w": "Même",
+   "start": 57.292,
+   "end": 57.472,
+   "beat": 15
+  },
+  {
+   "w": "Airbus",
+   "start": 57.472,
+   "end": 57.812,
+   "beat": 15
+  },
+  {
+   "w": "et",
+   "start": 57.812,
+   "end": 58.052,
+   "beat": 15
+  },
+  {
+   "w": "Boeing",
+   "start": 58.052,
+   "end": 58.332,
+   "beat": 15
+  },
+  {
+   "w": "sont",
+   "start": 58.332,
+   "end": 58.632,
+   "beat": 15
+  },
+  {
+   "w": "à",
+   "start": 58.632,
+   "end": 58.812,
+   "beat": 15
+  },
+  {
+   "w": "la",
+   "start": 58.812,
+   "end": 58.892,
+   "beat": 15
+  },
+  {
+   "w": "peine :",
+   "start": 58.892,
+   "end": 59.172,
+   "beat": 15
+  },
+  {
+   "w": "plus",
+   "start": 59.392,
+   "end": 59.532,
+   "beat": 15
+  },
+  {
+   "w": "de",
+   "start": 59.532,
+   "end": 59.712,
+   "beat": 15
+  },
+  {
+   "w": "18 000",
+   "start": 59.952,
+   "end": 60.332,
+   "beat": 15
+  },
+  {
+   "w": "avions",
+   "start": 60.332,
+   "end": 60.752,
+   "beat": 15
+  },
+  {
+   "w": "attendent",
+   "start": 60.752,
+   "end": 61.132,
+   "beat": 15
+  },
+  {
+   "w": "encore",
+   "start": 61.132,
+   "end": 61.392,
+   "beat": 15
+  },
+  {
+   "w": "d'être",
+   "start": 61.572,
+   "end": 61.692,
+   "beat": 15
+  },
+  {
+   "w": "livrés.",
+   "start": 61.692,
+   "end": 62.132,
+   "beat": 15
+  },
+  {
+   "w": "Alors,",
+   "start": 62.258,
+   "end": 62.458,
+   "beat": 16
+  },
+  {
+   "w": "simple",
+   "start": 62.598,
+   "end": 62.878,
+   "beat": 16
+  },
+  {
+   "w": "trou",
+   "start": 62.878,
+   "end": 63.118,
+   "beat": 16
+  },
+  {
+   "w": "d'air…",
+   "start": 63.278,
+   "end": 63.418,
+   "beat": 16
+  },
+  {
+   "w": "ou",
+   "start": 63.418,
+   "end": 63.678,
+   "beat": 16
+  },
+  {
+   "w": "la",
+   "start": 63.678,
+   "end": 63.818,
+   "beat": 16
+  },
+  {
+   "w": "fin",
+   "start": 63.818,
+   "end": 63.978,
+   "beat": 16
+  },
+  {
+   "w": "des",
+   "start": 63.978,
+   "end": 64.118,
+   "beat": 16
+  },
+  {
+   "w": "billets",
+   "start": 64.118,
+   "end": 64.398,
+   "beat": 16
+  },
+  {
+   "w": "pas",
+   "start": 64.398,
+   "end": 64.538,
+   "beat": 16
+  },
+  {
+   "w": "chers ?",
+   "start": 64.538,
+   "end": 64.858,
+   "beat": 16
+  },
+  {
+   "w": "La",
+   "start": 64.999,
+   "end": 65.139,
+   "beat": 17
+  },
+  {
+   "w": "prochaine",
+   "start": 65.139,
+   "end": 65.439,
+   "beat": 17
+  },
+  {
+   "w": "secousse,",
+   "start": 65.439,
+   "end": 66.179,
+   "beat": 17
+  },
+  {
+   "w": "tu",
+   "start": 66.319,
+   "end": 66.419,
+   "beat": 17
+  },
+  {
+   "w": "veux",
+   "start": 66.419,
+   "end": 66.559,
+   "beat": 17
+  },
+  {
+   "w": "la",
+   "start": 66.559,
+   "end": 66.679,
+   "beat": 17
+  },
+  {
+   "w": "subir",
+   "start": 66.679,
+   "end": 66.959,
+   "beat": 17
+  },
+  {
+   "w": "ou",
+   "start": 66.959,
+   "end": 67.339,
+   "beat": 17
+  },
+  {
+   "w": "la",
+   "start": 67.339,
+   "end": 67.419,
+   "beat": 17
+  },
+  {
+   "w": "voir",
+   "start": 67.419,
+   "end": 67.599,
+   "beat": 17
+  },
+  {
+   "w": "venir ?",
+   "start": 67.599,
+   "end": 67.959,
+   "beat": 17
+  },
+  {
+   "w": "Sur",
+   "start": 68.139,
+   "end": 68.199,
+   "beat": 17
+  },
+  {
+   "w": "mon",
+   "start": 68.199,
+   "end": 68.379,
+   "beat": 17
+  },
+  {
+   "w": "canal",
+   "start": 68.379,
+   "end": 68.719,
+   "beat": 17
+  },
+  {
+   "w": "Telegram",
+   "start": 68.719,
+   "end": 69.319,
+   "beat": 17
+  },
+  {
+   "w": "gratuit :",
+   "start": 69.319,
+   "end": 69.719,
+   "beat": 17
+  },
+  {
+   "w": "l'actu",
+   "start": 70.019,
+   "end": 70.319,
+   "beat": 17
+  },
+  {
+   "w": "géopolitique",
+   "start": 70.319,
+   "end": 71.219,
+   "beat": 17
+  },
+  {
+   "w": "et",
+   "start": 71.219,
+   "end": 71.279,
+   "beat": 17
+  },
+  {
+   "w": "financière",
+   "start": 71.279,
+   "end": 71.759,
+   "beat": 17
+  },
+  {
+   "w": "décortiquée,",
+   "start": 71.759,
+   "end": 72.379,
+   "beat": 17
+  },
+  {
+   "w": "mes",
+   "start": 72.379,
+   "end": 72.579,
+   "beat": 17
+  },
+  {
+   "w": "analyses",
+   "start": 72.579,
+   "end": 73.239,
+   "beat": 17
+  },
+  {
+   "w": "d'actions",
+   "start": 73.319,
+   "end": 73.559,
+   "beat": 17
+  },
+  {
+   "w": "détaillées",
+   "start": 73.559,
+   "end": 74.179,
+   "beat": 17
+  },
+  {
+   "w": "et",
+   "start": 74.179,
+   "end": 74.279,
+   "beat": 17
+  },
+  {
+   "w": "mes",
+   "start": 74.279,
+   "end": 74.419,
+   "beat": 17
+  },
+  {
+   "w": "opportunités",
+   "start": 74.419,
+   "end": 75.139,
+   "beat": 17
+  },
+  {
+   "w": "en",
+   "start": 75.139,
+   "end": 75.399,
+   "beat": 17
+  },
+  {
+   "w": "temps",
+   "start": 75.399,
+   "end": 75.579,
+   "beat": 17
+  },
+  {
+   "w": "réel.",
+   "start": 75.579,
+   "end": 76.239,
+   "beat": 17
+  },
+  {
+   "w": "Plus",
+   "start": 76.319,
+   "end": 76.439,
+   "beat": 17
+  },
+  {
+   "w": "de",
+   "start": 76.439,
+   "end": 76.639,
+   "beat": 17
+  },
+  {
+   "w": "22 000",
+   "start": 76.959,
+   "end": 77.179,
+   "beat": 17
+  },
+  {
+   "w": "personnes",
+   "start": 77.179,
+   "end": 77.619,
+   "beat": 17
+  },
+  {
+   "w": "y",
+   "start": 77.619,
+   "end": 77.859,
+   "beat": 17
+  },
+  {
+   "w": "sont",
+   "start": 77.859,
+   "end": 77.979,
+   "beat": 17
+  },
+  {
+   "w": "déjà.",
+   "start": 77.979,
+   "end": 78.259,
+   "beat": 17
+  },
+  {
+   "w": "Accès",
+   "start": 78.419,
+   "end": 78.719,
+   "beat": 17
+  },
+  {
+   "w": "gratuit,",
+   "start": 78.719,
+   "end": 79.039,
+   "beat": 17
+  },
+  {
+   "w": "lien",
+   "start": 79.359,
+   "end": 79.479,
+   "beat": 17
+  },
+  {
+   "w": "en",
+   "start": 79.479,
+   "end": 79.639,
+   "beat": 17
+  },
+  {
+   "w": "bio.",
+   "start": 79.639,
+   "end": 79.799,
+   "beat": 17
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1
+    ]
+   ],
+   "beat": 0,
+   "end": 1.32
+  },
+  {
+   "start": 1.32,
+   "lines": [
+    [
+     2,
+     3
+    ],
+    [
+     4
+    ]
+   ],
+   "beat": 0,
+   "end": 2.14
+  },
+  {
+   "start": 2.14,
+   "lines": [
+    [
+     5,
+     6
+    ],
+    [
+     7
+    ]
+   ],
+   "beat": 0,
+   "end": 3.36
+  },
+  {
+   "start": 3.36,
+   "lines": [
+    [
+     8,
+     9
+    ],
+    [
+     10
+    ]
+   ],
+   "beat": 0,
+   "end": 4.16
+  },
+  {
+   "start": 4.16,
+   "lines": [
+    [
+     11
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "beat": 0,
+   "end": 5.809
+  },
+  {
+   "start": 5.809,
+   "lines": [
+    [
+     14,
+     15
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "beat": 1,
+   "end": 6.669
+  },
+  {
+   "start": 6.669,
+   "lines": [
+    [
+     18
+    ],
+    [
+     19,
+     20
+    ]
+   ],
+   "beat": 1,
+   "end": 7.629
+  },
+  {
+   "start": 7.629,
+   "lines": [
+    [
+     21,
+     22
+    ],
+    [
+     23,
+     24
+    ]
+   ],
+   "beat": 1,
+   "end": 9.189
+  },
+  {
+   "start": 9.189,
+   "lines": [
+    [
+     25,
+     26,
+     27
+    ],
+    [
+     28
+    ]
+   ],
+   "beat": 1,
+   "end": 11.092
+  },
+  {
+   "start": 11.092,
+   "lines": [
+    [
+     29,
+     30
+    ],
+    [
+     31,
+     32
+    ]
+   ],
+   "beat": 2,
+   "end": 11.472
+  },
+  {
+   "start": 11.472,
+   "lines": [
+    [
+     33,
+     34
+    ]
+   ],
+   "beat": 2,
+   "end": 12.078
+  },
+  {
+   "start": 12.078,
+   "lines": [
+    [
+     35,
+     36
+    ]
+   ],
+   "beat": 3,
+   "end": 12.718
+  },
+  {
+   "start": 12.718,
+   "lines": [
+    [
+     37
+    ],
+    [
+     38,
+     39
+    ]
+   ],
+   "beat": 3,
+   "end": 13.698
+  },
+  {
+   "start": 13.698,
+   "lines": [
+    [
+     40
+    ],
+    [
+     41,
+     42
+    ]
+   ],
+   "beat": 3,
+   "end": 14.678
+  },
+  {
+   "start": 14.678,
+   "lines": [
+    [
+     43,
+     44
+    ],
+    [
+     45
+    ]
+   ],
+   "beat": 3,
+   "end": 16.638
+  },
+  {
+   "start": 16.638,
+   "lines": [
+    [
+     46,
+     47
+    ]
+   ],
+   "beat": 3,
+   "end": 17.286
+  },
+  {
+   "start": 17.286,
+   "lines": [
+    [
+     48,
+     49
+    ]
+   ],
+   "beat": 4,
+   "end": 18.386
+  },
+  {
+   "start": 18.386,
+   "lines": [
+    [
+     50,
+     51
+    ],
+    [
+     52
+    ]
+   ],
+   "beat": 4,
+   "end": 19.126
+  },
+  {
+   "start": 19.126,
+   "lines": [
+    [
+     53,
+     54
+    ]
+   ],
+   "beat": 4,
+   "end": 20.478
+  },
+  {
+   "start": 20.478,
+   "lines": [
+    [
+     55,
+     56,
+     57
+    ]
+   ],
+   "beat": 5,
+   "end": 21.118
+  },
+  {
+   "start": 21.118,
+   "lines": [
+    [
+     58,
+     59
+    ]
+   ],
+   "beat": 5,
+   "end": 21.598
+  },
+  {
+   "start": 21.598,
+   "lines": [
+    [
+     60,
+     61
+    ]
+   ],
+   "beat": 5,
+   "end": 22.327
+  },
+  {
+   "start": 22.327,
+   "lines": [
+    [
+     62,
+     63
+    ]
+   ],
+   "beat": 6,
+   "end": 23.487
+  },
+  {
+   "start": 23.487,
+   "lines": [
+    [
+     64,
+     65
+    ],
+    [
+     66,
+     67
+    ]
+   ],
+   "beat": 6,
+   "end": 24.727
+  },
+  {
+   "start": 24.727,
+   "lines": [
+    [
+     68,
+     69
+    ],
+    [
+     70
+    ]
+   ],
+   "beat": 6,
+   "end": 25.807
+  },
+  {
+   "start": 25.807,
+   "lines": [
+    [
+     71,
+     72
+    ]
+   ],
+   "beat": 6,
+   "end": 26.287
+  },
+  {
+   "start": 26.287,
+   "lines": [
+    [
+     73,
+     74
+    ],
+    [
+     75,
+     76
+    ]
+   ],
+   "beat": 6,
+   "end": 28.795
+  },
+  {
+   "start": 28.795,
+   "lines": [
+    [
+     77,
+     78
+    ]
+   ],
+   "beat": 7,
+   "end": 29.555
+  },
+  {
+   "start": 29.555,
+   "lines": [
+    [
+     79,
+     80,
+     81
+    ],
+    [
+     82
+    ]
+   ],
+   "beat": 7,
+   "end": 30.735
+  },
+  {
+   "start": 30.735,
+   "lines": [
+    [
+     83,
+     84
+    ],
+    [
+     85
+    ]
+   ],
+   "beat": 7,
+   "end": 31.415
+  },
+  {
+   "start": 31.415,
+   "lines": [
+    [
+     86,
+     87
+    ],
+    [
+     88,
+     89
+    ]
+   ],
+   "beat": 7,
+   "end": 32.575
+  },
+  {
+   "start": 32.575,
+   "lines": [
+    [
+     90,
+     91
+    ],
+    [
+     92,
+     93
+    ]
+   ],
+   "beat": 7,
+   "end": 33.768
+  },
+  {
+   "start": 33.768,
+   "lines": [
+    [
+     94,
+     95
+    ],
+    [
+     96,
+     97
+    ]
+   ],
+   "beat": 8,
+   "end": 34.428
+  },
+  {
+   "start": 34.428,
+   "lines": [
+    [
+     98,
+     99
+    ]
+   ],
+   "beat": 8,
+   "end": 34.9
+  },
+  {
+   "start": 34.9,
+   "lines": [
+    [
+     100,
+     101
+    ]
+   ],
+   "beat": 9,
+   "end": 35.4
+  },
+  {
+   "start": 35.4,
+   "lines": [
+    [
+     102,
+     103,
+     104
+    ]
+   ],
+   "beat": 9,
+   "end": 35.74
+  },
+  {
+   "start": 35.74,
+   "lines": [
+    [
+     105,
+     106,
+     107
+    ]
+   ],
+   "beat": 9,
+   "end": 36.32
+  },
+  {
+   "start": 36.32,
+   "lines": [
+    [
+     108,
+     109
+    ]
+   ],
+   "beat": 9,
+   "end": 37.14
+  },
+  {
+   "start": 37.14,
+   "lines": [
+    [
+     110,
+     111,
+     112
+    ]
+   ],
+   "beat": 9,
+   "end": 37.77
+  },
+  {
+   "start": 37.77,
+   "lines": [
+    [
+     113,
+     114
+    ]
+   ],
+   "beat": 10,
+   "end": 38.57
+  },
+  {
+   "start": 38.57,
+   "lines": [
+    [
+     115,
+     116
+    ],
+    [
+     117,
+     118
+    ]
+   ],
+   "beat": 10,
+   "end": 39.03
+  },
+  {
+   "start": 39.03,
+   "lines": [
+    [
+     119
+    ]
+   ],
+   "beat": 10,
+   "end": 39.573
+  },
+  {
+   "start": 39.573,
+   "lines": [
+    [
+     120
+    ],
+    [
+     121,
+     122
+    ]
+   ],
+   "beat": 11,
+   "end": 40.893
+  },
+  {
+   "start": 40.893,
+   "lines": [
+    [
+     123,
+     124
+    ],
+    [
+     125
+    ]
+   ],
+   "beat": 11,
+   "end": 41.693
+  },
+  {
+   "start": 41.693,
+   "lines": [
+    [
+     126,
+     127
+    ],
+    [
+     128,
+     129
+    ]
+   ],
+   "beat": 11,
+   "end": 42.473
+  },
+  {
+   "start": 42.473,
+   "lines": [
+    [
+     130
+    ],
+    [
+     131,
+     132
+    ]
+   ],
+   "beat": 11,
+   "end": 43.333
+  },
+  {
+   "start": 43.333,
+   "lines": [
+    [
+     133,
+     134,
+     135
+    ]
+   ],
+   "beat": 11,
+   "end": 43.893
+  },
+  {
+   "start": 43.893,
+   "lines": [
+    [
+     136,
+     137
+    ]
+   ],
+   "beat": 11,
+   "end": 44.521
+  },
+  {
+   "start": 44.521,
+   "lines": [
+    [
+     138,
+     139
+    ],
+    [
+     140,
+     141
+    ]
+   ],
+   "beat": 12,
+   "end": 46.281
+  },
+  {
+   "start": 46.281,
+   "lines": [
+    [
+     142
+    ],
+    [
+     143,
+     144
+    ]
+   ],
+   "beat": 12,
+   "end": 46.781
+  },
+  {
+   "start": 46.781,
+   "lines": [
+    [
+     145,
+     146
+    ],
+    [
+     147
+    ]
+   ],
+   "beat": 12,
+   "end": 47.581
+  },
+  {
+   "start": 47.581,
+   "lines": [
+    [
+     148,
+     149
+    ],
+    [
+     150
+    ]
+   ],
+   "beat": 12,
+   "end": 48.571
+  },
+  {
+   "start": 48.571,
+   "lines": [
+    [
+     151,
+     152
+    ],
+    [
+     153,
+     154
+    ]
+   ],
+   "beat": 13,
+   "end": 49.171
+  },
+  {
+   "start": 49.171,
+   "lines": [
+    [
+     155,
+     156
+    ],
+    [
+     157
+    ]
+   ],
+   "beat": 13,
+   "end": 50.531
+  },
+  {
+   "start": 50.531,
+   "lines": [
+    [
+     158,
+     159
+    ],
+    [
+     160,
+     161
+    ]
+   ],
+   "beat": 13,
+   "end": 51.431
+  },
+  {
+   "start": 51.431,
+   "lines": [
+    [
+     162,
+     163
+    ],
+    [
+     164
+    ]
+   ],
+   "beat": 13,
+   "end": 52.381
+  },
+  {
+   "start": 52.381,
+   "lines": [
+    [
+     165,
+     166
+    ],
+    [
+     167,
+     168
+    ]
+   ],
+   "beat": 14,
+   "end": 53.561
+  },
+  {
+   "start": 53.561,
+   "lines": [
+    [
+     169
+    ]
+   ],
+   "beat": 14,
+   "end": 54.121
+  },
+  {
+   "start": 54.121,
+   "lines": [
+    [
+     170,
+     171
+    ],
+    [
+     172
+    ]
+   ],
+   "beat": 14,
+   "end": 55.501
+  },
+  {
+   "start": 55.501,
+   "lines": [
+    [
+     173,
+     174
+    ]
+   ],
+   "beat": 14,
+   "end": 56.041
+  },
+  {
+   "start": 56.041,
+   "lines": [
+    [
+     175,
+     176
+    ],
+    [
+     177,
+     178
+    ]
+   ],
+   "beat": 14,
+   "end": 57.292
+  },
+  {
+   "start": 57.292,
+   "lines": [
+    [
+     179,
+     180
+    ],
+    [
+     181,
+     182
+    ]
+   ],
+   "beat": 15,
+   "end": 58.332
+  },
+  {
+   "start": 58.332,
+   "lines": [
+    [
+     183,
+     184,
+     185
+    ],
+    [
+     186
+    ]
+   ],
+   "beat": 15,
+   "end": 59.392
+  },
+  {
+   "start": 59.392,
+   "lines": [
+    [
+     187,
+     188
+    ],
+    [
+     189,
+     190
+    ]
+   ],
+   "beat": 15,
+   "end": 60.752
+  },
+  {
+   "start": 60.752,
+   "lines": [
+    [
+     191
+    ],
+    [
+     192,
+     193
+    ]
+   ],
+   "beat": 15,
+   "end": 61.692
+  },
+  {
+   "start": 61.692,
+   "lines": [
+    [
+     194
+    ]
+   ],
+   "beat": 15,
+   "end": 62.258
+  },
+  {
+   "start": 62.258,
+   "lines": [
+    [
+     195,
+     196
+    ],
+    [
+     197,
+     198
+    ]
+   ],
+   "beat": 16,
+   "end": 63.418
+  },
+  {
+   "start": 63.418,
+   "lines": [
+    [
+     199,
+     200,
+     201
+    ]
+   ],
+   "beat": 16,
+   "end": 63.978
+  },
+  {
+   "start": 63.978,
+   "lines": [
+    [
+     202,
+     203
+    ],
+    [
+     204,
+     205
+    ]
+   ],
+   "beat": 16,
+   "end": 64.999
+  },
+  {
+   "start": 64.999,
+   "lines": [
+    [
+     206,
+     207
+    ],
+    [
+     208
+    ]
+   ],
+   "beat": 17,
+   "end": 66.319
+  },
+  {
+   "start": 66.319,
+   "lines": [
+    [
+     209,
+     210
+    ],
+    [
+     211,
+     212
+    ]
+   ],
+   "beat": 17,
+   "end": 66.959
+  },
+  {
+   "start": 66.959,
+   "lines": [
+    [
+     213,
+     214,
+     215
+    ],
+    [
+     216
+    ]
+   ],
+   "beat": 17,
+   "end": 68.139
+  },
+  {
+   "start": 68.139,
+   "lines": [
+    [
+     217,
+     218,
+     219
+    ],
+    [
+     220
+    ]
+   ],
+   "beat": 17,
+   "end": 69.319
+  },
+  {
+   "start": 69.319,
+   "lines": [
+    [
+     221
+    ]
+   ],
+   "beat": 17,
+   "end": 70.019
+  },
+  {
+   "start": 70.019,
+   "lines": [
+    [
+     222
+    ],
+    [
+     223
+    ]
+   ],
+   "beat": 17,
+   "end": 71.219
+  },
+  {
+   "start": 71.219,
+   "lines": [
+    [
+     224,
+     225
+    ],
+    [
+     226
+    ]
+   ],
+   "beat": 17,
+   "end": 72.379
+  },
+  {
+   "start": 72.379,
+   "lines": [
+    [
+     227,
+     228
+    ],
+    [
+     229
+    ]
+   ],
+   "beat": 17,
+   "end": 73.559
+  },
+  {
+   "start": 73.559,
+   "lines": [
+    [
+     230,
+     231
+    ]
+   ],
+   "beat": 17,
+   "end": 74.279
+  },
+  {
+   "start": 74.279,
+   "lines": [
+    [
+     232,
+     233
+    ],
+    [
+     234,
+     235
+    ]
+   ],
+   "beat": 17,
+   "end": 75.579
+  },
+  {
+   "start": 75.579,
+   "lines": [
+    [
+     236
+    ]
+   ],
+   "beat": 17,
+   "end": 76.319
+  },
+  {
+   "start": 76.319,
+   "lines": [
+    [
+     237,
+     238,
+     239
+    ],
+    [
+     240
+    ]
+   ],
+   "beat": 17,
+   "end": 77.619
+  },
+  {
+   "start": 77.619,
+   "lines": [
+    [
+     241,
+     242,
+     243
+    ]
+   ],
+   "beat": 17,
+   "end": 78.419
+  },
+  {
+   "start": 78.419,
+   "lines": [
+    [
+     244,
+     245
+    ]
+   ],
+   "beat": 17,
+   "end": 79.359
+  },
+  {
+   "start": 79.359,
+   "lines": [
+    [
+     246,
+     247,
+     248
+    ]
+   ],
+   "beat": 17,
+   "end": 80.153
+  }
+ ],
+ "overlays": [
+  {
+   "type": "date",
+   "text": "MARDI 8 DÉCEMBRE 2026",
+   "until_beat": 0,
+   "start": 0.0,
+   "end": 5.689
+  },
+  {
+   "type": "hook_bignum",
+   "value_to": 2,
+   "prefix": "",
+   "suffix": ",70 $",
+   "unit": "DE BÉNÉFICE PAR PASSAGER",
+   "label": "Prévision IATA pour 2027 · publiée ce mardi",
+   "logos": [
+    "RYAAY",
+    "AIR",
+    "BA",
+    "AAL"
+   ],
+   "reveal_at_word": 10,
+   "count_dur": 0.9,
+   "start": 0.0,
+   "end": 5.689,
+   "reveal_t": 3.66
+  },
+  {
+   "type": "news",
+   "at_word": 0,
+   "left": "IATA · GENÈVE",
+   "right": "8 DÉC. 2026",
+   "tag": "AÉRIEN",
+   "headline": "Les bénéfices des compagnies aériennes mondiales s'effondrent à cause du kérosène",
+   "highlight": "s'effondrent",
+   "sub": "Reuters (Boursorama) · 8 déc. 2026 · AFP (Boursorama) · 8 déc. 2026",
+   "start": 5.809,
+   "end": 11.092
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "ET CE N'EST",
+    "PAS LE PIRE"
+   ],
+   "at_word": 0,
+   "start": 11.092,
+   "end": 11.938
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "BÉNÉFICES 2027 · EN MD$",
+   "value_from": 21.6,
+   "value_to": 13.9,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": "",
+   "color": "red",
+   "pill": "−36 % EN UN AN",
+   "desc": "Prévision IATA · AFP (Boursorama) · 8 déc. 2026 · The National · 8 déc. 2026",
+   "start": 11.938,
+   "end": 17.286
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "BÉNÉFICES 2025 · EN MD$",
+    "value_to": 45,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "color": "gold",
+    "desc": "Reuters (Boursorama) · 8 déc. 2026 · Reuters (FMT) · 8 déc. 2026"
+   },
+   "b_at_word": 0,
+   "b": {
+    "kicker": "PRÉVISION 2027 · EN MD$",
+    "value_to": 13.9,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": "",
+    "color": "red",
+    "desc": "−69 % en deux ans"
+   },
+   "start": 17.286,
+   "end": 20.478,
+   "b_t": 17.286,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "LE COUPABLE :",
+    "LE KÉROSÈNE"
+   ],
+   "at_word": 6,
+   "start": 21.638,
+   "end": 22.327
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "CARBURANT 2027 · EN MD$",
+   "value_from": 300,
+   "value_to": 438,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": "",
+   "color": "red",
+   "pill": "RECORD HISTORIQUE · +18 % EN UN AN",
+   "desc": "Prévision IATA · Reuters (Boursorama) · 8 déc. 2026 · The National · 8 déc. 2026",
+   "start": 22.327,
+   "end": 28.795
+  },
+  {
+   "type": "source",
+   "text": "AFP (Boursorama) · 8 déc. 2026 · Reuters (Boursorama) · 8 déc. 2026",
+   "start": 28.795,
+   "end": 33.768
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "QUI VA PAYER",
+    "LA NOTE ?"
+   ],
+   "at_word": 1,
+   "start": 33.948,
+   "end": 34.9
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_1eaa56f0.jpg",
+   "bio_at_word": 12,
+   "start": 34.9,
+   "end": 37.77,
+   "bio_t": 37.4
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "EN PARTIE :",
+    "C'EST TOI"
+   ],
+   "at_word": 3,
+   "start": 38.63,
+   "end": 39.473
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "HAUSSE DES COÛTS RÉPERCUTÉE",
+   "value_from": 0,
+   "value_to": 50,
+   "decimals": 0,
+   "prefix": "≈ ",
+   "suffix": " %",
+   "color": "red",
+   "pill": "SUR LE PRIX DE TON BILLET",
+   "desc": "Moyenne historique selon l'IATA · Reuters (Boursorama) · 8 déc. 2026 · Reuters (FMT) · 8 déc. 2026",
+   "start": 39.473,
+   "end": 44.521
+  },
+  {
+   "type": "stock",
+   "key": "RYAAY",
+   "name": "Ryanair",
+   "sub": "Michael O'Leary a déjà prévenu",
+   "y": 1480,
+   "at_word": 0,
+   "start": 44.521,
+   "end": 48.571
+  },
+  {
+   "type": "source",
+   "text": "Reuters (Boursorama) · 8 déc. 2026 · Reuters (FMT) · 8 déc. 2026",
+   "start": 44.521,
+   "end": 48.571
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "MARGE NETTE 2026",
+    "value_to": 1.8,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": " %",
+    "color": "gold",
+    "desc": "Prévision IATA"
+   },
+   "b_at_word": 3,
+   "b": {
+    "kicker": "MARGE NETTE 2027",
+    "value_to": 1.1,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": " %",
+    "color": "red",
+    "desc": "AFP (Boursorama) · 8 déc. 2026 · The National · 8 déc. 2026"
+   },
+   "start": 48.571,
+   "end": 52.381,
+   "b_t": 49.171
+  },
+  {
+   "type": "news",
+   "at_word": 0,
+   "left": "IATA",
+   "right": "8 DÉC. 2026",
+   "tag": "FAILLITES",
+   "headline": "« Une menace pour la survie de compagnies, mais aussi de liaisons »",
+   "highlight": "menace pour la survie",
+   "sub": "Marie Owens Thomsen, économiste en chef · AFP (Boursorama) · 8 déc. 2026",
+   "start": 52.381,
+   "end": 57.292
+  },
+  {
+   "type": "screen_logos",
+   "kicker": "AVIONS EN ATTENTE DE LIVRAISON",
+   "value_from": 0,
+   "value_to": 18000,
+   "decimals": 0,
+   "prefix": "+ de ",
+   "suffix": "",
+   "color": "gold",
+   "pill": "≈ 30 % DE LA FLOTTE EN SERVICE",
+   "keys": [
+    "AIR",
+    "BA"
+   ],
+   "desc": "Reuters (Boursorama) · 8 déc. 2026 · Reuters (FMT) · 8 déc. 2026",
+   "start": 57.292,
+   "end": 62.258
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "TROU D'AIR, OU FIN",
+    "DES BILLETS PAS CHERS ?"
+   ],
+   "at_word": 1,
+   "start": 62.598,
+   "end": 64.999
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Kérosène record : ce que ça change pour tes billets d'avion",
+   "imgs": [
+    "tg_38e4f34b.jpg",
+    "tg_3435c02c_top.jpg",
+    "tg_1eaa56f0.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 33,
+   "bio_at_word": 42,
+   "button": "ACCÈS GRATUIT",
+   "start": 64.999,
+   "end": 80.063,
+   "subs_t": 76.959,
+   "bio_t": 79.639
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 0,
+   "cx": 0.3,
+   "src": "episodes/ep93_iata_kerosene/broll/b0.mp4",
+   "start": 0.0,
+   "end": 3.62,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 10,
+   "src": "episodes/ep93_iata_kerosene/broll/b0b.mp4",
+   "start": 3.62,
+   "end": 5.689,
+   "beat": 0
+  },
+  {
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep93_iata_kerosene/broll/b1.mp4",
+   "start": 5.689,
+   "end": 11.092,
+   "beat": 1
+  },
+  {
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.72,
+   "src": "episodes/ep93_iata_kerosene/broll/b2.mp4",
+   "start": 11.092,
+   "end": 11.938,
+   "beat": 2
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep93_iata_kerosene/broll/b3.mp4",
+   "start": 11.938,
+   "end": 17.286,
+   "beat": 3
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep93_iata_kerosene/broll/b4.mp4",
+   "start": 17.286,
+   "end": 20.478,
+   "beat": 4
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.4,
+   "src": "episodes/ep93_iata_kerosene/broll/b5.mp4",
+   "start": 20.478,
+   "end": 21.598,
+   "beat": 5
+  },
+  {
+   "clip": "b5b.mp4",
+   "ss": 1,
+   "cx": 0.42,
+   "at_word": 6,
+   "src": "episodes/ep93_iata_kerosene/broll/b5b.mp4",
+   "start": 21.598,
+   "end": 22.327,
+   "beat": 5
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.6,
+   "blur": true,
+   "src": "episodes/ep93_iata_kerosene/broll/b6.mp4",
+   "start": 22.327,
+   "end": 28.795,
+   "beat": 6
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.62,
+   "src": "episodes/ep93_iata_kerosene/broll/b7.mp4",
+   "start": 28.795,
+   "end": 33.768,
+   "beat": 7
+  },
+  {
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep93_iata_kerosene/broll/b8.mp4",
+   "start": 33.768,
+   "end": 34.9,
+   "beat": 8
+  },
+  {
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep93_iata_kerosene/broll/b9.mp4",
+   "start": 34.9,
+   "end": 37.77,
+   "beat": 9
+  },
+  {
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep93_iata_kerosene/broll/b10.mp4",
+   "start": 37.77,
+   "end": 39.473,
+   "beat": 10
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.55,
+   "blur": true,
+   "src": "episodes/ep93_iata_kerosene/broll/b11.mp4",
+   "start": 39.473,
+   "end": 44.521,
+   "beat": 11
+  },
+  {
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.3,
+   "src": "episodes/ep93_iata_kerosene/broll/b12.mp4",
+   "start": 44.521,
+   "end": 48.571,
+   "beat": 12
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep93_iata_kerosene/broll/b13.mp4",
+   "start": 48.571,
+   "end": 52.381,
+   "beat": 13
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep93_iata_kerosene/broll/b14.mp4",
+   "start": 52.381,
+   "end": 57.292,
+   "beat": 14
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep93_iata_kerosene/broll/b15.mp4",
+   "start": 57.292,
+   "end": 62.258,
+   "beat": 15
+  },
+  {
+   "clip": "b17.mp4",
+   "ss": 1,
+   "cx": 0.6,
+   "src": "episodes/ep93_iata_kerosene/broll/b17.mp4",
+   "start": 62.258,
+   "end": 64.999,
+   "beat": 16
+  },
+  {
+   "blur_prev": true,
+   "start": 64.999,
+   "end": 81.863,
+   "beat": 17
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0.02,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 0.15,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 0.22,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 0.29,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 0.36,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 0.9,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 3.57,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 3.61,
+   "k": "swish",
+   "g": 0.8
+  },
+  {
+   "t": 5.639,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 5.809,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 11.042,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 11.092,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 11.878,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 12.058,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 17.256,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 17.286,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 17.336,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 17.406,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 21.548,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 21.638,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 22.267,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 22.447,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 33.718,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 33.948,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 34.85,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 34.9,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 37.4,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 37.72,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 38.63,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 39.413,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 39.593,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 44.521,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 48.511,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 48.691,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 49.171,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 49.221,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 52.381,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 57.242,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 57.392,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 57.592,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 57.682,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 62.598,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 64.949,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 65.049,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 65.349,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 76.959,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 79.463,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 79.639,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 80.063,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   0.0,
+   5.739
+  ],
+  [
+   80.063,
+   82.863
+  ]
+ ],
+ "endcard": {
+  "start": 80.063,
+  "button": "ACCÈS GRATUIT",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "8 décembre 2026"
+}

@@ -1,0 +1,477 @@
+{
+ "id": "ep93_iata_kerosene",
+ "date_label": "8 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "La prochaine secousse, tu veux la subir ou la voir venir ?",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "supertonic",
+  "voice": "sid 6",
+  "speed": 1.16,
+  "note": "Hedra : 1 crédit restant"
+ },
+ "sources": [
+  "https://www.boursorama.com/bourse/actualites/les-benefices-des-compagnies-aeriennes-mondiales-s-effondrent-en-raison-des-couts-record-du-kerosene-selon-l-iata-0b9e2228c9d6db51c86c79e3d6f7fd9a",
+  "https://www.boursorama.com/actualite-economique/actualites/toujours-plus-de-passagers-dans-les-avions-mais-un-benefice-minimal-en-2027-1fa2ca95179a7011234648de5454baf6",
+  "https://thenationalnews.com/business/2026/12/08/airline-profits-to-drop-by-more-than-a-third-as-fuel-bill-hits-record",
+  "https://www.freemalaysiatoday.com/category/business/2026/12/08/global-airline-profits-tumble-on-record-jet-fuel-costs-says-iata"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "2,70 dollars. C'est le bénéfice par passager prévu pour les compagnies aériennes en 2027.",
+   "say": "Moins de trois dollars... C'est le bénéfice par passager prévu pour les compagnies aériennes en deux mille vingt-sept.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 0,
+      "cx": 0.3
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 8 DÉCEMBRE 2026",
+     "until_beat": 0
+    },
+    {
+     "type": "hook_bignum",
+     "value_to": 2,
+     "prefix": "",
+     "suffix": ",70 $",
+     "unit": "DE BÉNÉFICE PAR PASSAGER",
+     "label": "Prévision IATA pour 2027 · publiée ce mardi",
+     "logos": [
+      "RYAAY",
+      "AIR",
+      "BA",
+      "AAL"
+     ],
+     "reveal_at_word": 10,
+     "count_dur": 0.9
+    }
+   ]
+  },
+  {
+   "text": "C'est la prévision choc publiée ce mardi à Genève par l'IATA, qui réunit 386 compagnies.",
+   "say": "C'est la prévision choc publiée ce mardi à Genève, par l'I.A.T.A., qui réunit près de quatre cents compagnies.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "IATA · GENÈVE",
+     "right": "8 DÉC. 2026",
+     "tag": "AÉRIEN",
+     "headline": "Les bénéfices des compagnies aériennes mondiales s'effondrent à cause du kérosène",
+     "highlight": "s'effondrent",
+     "sub": "Reuters (Boursorama) · 8 déc. 2026 · AFP (Boursorama) · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire.",
+   "say": "Et ce n'est pas le pire.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.72
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ET CE N'EST",
+      "PAS LE PIRE"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "L'an prochain, leurs bénéfices vont fondre de 36 %, à 13,9 milliards de dollars.",
+   "say": "L'an prochain, leurs bénéfices vont fondre de trente-six pour cent... à près de quatorze milliards de dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "BÉNÉFICES 2027 · EN MD$",
+     "value_from": 21.6,
+     "value_to": 13.9,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": "",
+     "color": "red",
+     "pill": "−36 % EN UN AN",
+     "desc": "Prévision IATA · AFP (Boursorama) · 8 déc. 2026 · The National · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En 2025, ils dépassaient encore 45 milliards.",
+   "say": "En deux mille vingt-cinq, ils dépassaient encore quarante-cinq milliards.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "BÉNÉFICES 2025 · EN MD$",
+      "value_to": 45,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "color": "gold",
+      "desc": "Reuters (Boursorama) · 8 déc. 2026 · Reuters (FMT) · 8 déc. 2026"
+     },
+     "b_at_word": 0,
+     "b": {
+      "kicker": "PRÉVISION 2027 · EN MD$",
+      "value_to": 13.9,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": "",
+      "color": "red",
+      "desc": "−69 % en deux ans"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le coupable a un nom : le kérosène.",
+   "say": "Le coupable a un nom... le kérosène.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.4
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.42,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE COUPABLE :",
+      "LE KÉROSÈNE"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "En 2027, la facture de carburant du secteur atteindra un record : 438 milliards de dollars.",
+   "say": "En deux mille vingt-sept, la facture de carburant du secteur atteindra un record... quatre cent trente-huit milliards de dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b6.mp4",
+     "ss": 1,
+     "cx": 0.6
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CARBURANT 2027 · EN MD$",
+     "value_from": 300,
+     "value_to": 438,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "red",
+     "pill": "RECORD HISTORIQUE · +18 % EN UN AN",
+     "desc": "Prévision IATA · Reuters (Boursorama) · 8 déc. 2026 · The National · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Depuis mars, la guerre au Moyen-Orient et la fermeture du détroit d'Ormuz ont fait flamber son prix.",
+   "say": "Depuis mars, la guerre au Moyen-Orient et la fermeture du détroit d'Ormuz ont fait flamber son prix.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.62
+   },
+   "overlays": [
+    {
+     "type": "source",
+     "text": "AFP (Boursorama) · 8 déc. 2026 · Reuters (Boursorama) · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui va payer la note ?",
+   "say": "Alors... qui va payer la note ?",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI VA PAYER",
+      "LA NOTE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette crise, je la suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Cette crise, je la suis en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "En partie, c'est toi qui vas payer.",
+   "say": "En partie... c'est toi qui vas payer.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "EN PARTIE :",
+      "C'EST TOI"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "D'habitude, les compagnies font payer environ la moitié de leurs hausses de coûts sur le prix des billets.",
+   "say": "D'habitude, les compagnies font payer environ la moitié de leurs hausses de coûts, sur le prix des billets.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.55
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "HAUSSE DES COÛTS RÉPERCUTÉE",
+     "value_from": 0,
+     "value_to": 50,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " %",
+     "color": "red",
+     "pill": "SUR LE PRIX DE TON BILLET",
+     "desc": "Moyenne historique selon l'IATA · Reuters (Boursorama) · 8 déc. 2026 · Reuters (FMT) · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ryanair a déjà prévenu : moins de vols, et des billets qui pourraient monter.",
+   "say": "Raïanère a déjà prévenu... moins de vols, et des billets qui pourraient monter.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.3
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "RYAAY",
+     "name": "Ryanair",
+     "sub": "Michael O'Leary a déjà prévenu",
+     "y": 1480,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Reuters (Boursorama) · 8 déc. 2026 · Reuters (FMT) · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Parce qu'avec une marge nette de 1,1 %, le secteur n'a presque plus de coussin.",
+   "say": "Parce qu'avec une marge nette d'à peine un pour cent, le secteur n'a presque plus de coussin.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "MARGE NETTE 2026",
+      "value_to": 1.8,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "Prévision IATA"
+     },
+     "b_at_word": 3,
+     "b": {
+      "kicker": "MARGE NETTE 2027",
+      "value_to": 1.1,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "AFP (Boursorama) · 8 déc. 2026 · The National · 8 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et les faillites ont commencé : une compagnie américaine en mai, une espagnole en novembre.",
+   "say": "Et les fayites... ont déjà commencé... une compagnie américaine en mai, une espagnole en novembre.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "IATA",
+     "right": "8 DÉC. 2026",
+     "tag": "FAILLITES",
+     "headline": "« Une menace pour la survie de compagnies, mais aussi de liaisons »",
+     "highlight": "menace pour la survie",
+     "sub": "Marie Owens Thomsen, économiste en chef · AFP (Boursorama) · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Même Airbus et Boeing sont à la peine : plus de 18 000 avions attendent encore d'être livrés.",
+   "say": "Même Airbus et Boeing sont à la peine... plus de dix-huit mille avions attendent encore d'être livrés.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b15.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "AVIONS EN ATTENTE DE LIVRAISON",
+     "value_from": 0,
+     "value_to": 18000,
+     "decimals": 0,
+     "prefix": "+ de ",
+     "suffix": "",
+     "color": "gold",
+     "pill": "≈ 30 % DE LA FLOTTE EN SERVICE",
+     "keys": [
+      "AIR",
+      "BA"
+     ],
+     "desc": "Reuters (Boursorama) · 8 déc. 2026 · Reuters (FMT) · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple trou d'air… ou la fin des billets pas chers ?",
+   "say": "Alors... simple trou d'air... ou la fin des billets pas chers ?",
+   "bg": {
+    "clip": "b17.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TROU D'AIR, OU FIN",
+      "DES BILLETS PAS CHERS ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "La prochaine secousse, tu veux la subir ou la voir venir ? Sur mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Accès gratuit, lien en bio.",
+   "say": "La prochaine secousse... tu veux la subir, ou la voir venir ? Sur mon canal Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Accès gratuit, lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Kérosène record : ce que ça change pour tes billets d'avion",
+     "imgs": [
+      "tg_38e4f34b.jpg",
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 33,
+     "bio_at_word": 42,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
