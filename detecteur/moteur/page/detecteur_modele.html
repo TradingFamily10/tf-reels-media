@@ -418,14 +418,29 @@ const ecrire = (k,v) => { try{ localStorage.setItem(k, v); }catch(_){} };
 const cl = v => v < 0 ? 0 : v > 1 ? 1 : v;
 const ease = v => { v = cl(v); return v < .5 ? 4*v*v*v : 1 - Math.pow(-2*v+2, 3)/2; };
 const sortie = v => 1 - Math.pow(1 - cl(v), 3);
-/* plein écran : dans la leçon systeme.io, la page vit dans un cadre de même origine ; c'est ce cadre qu'on agrandit */
-const cadreHote = (() => { try{ return window.frameElement || null; }catch(_){ return null; } })();
-const docFS = cadreHote ? cadreHote.ownerDocument : document;
-const cibleFS = cadreHote || document.documentElement;
-const fsPossible = () => !!(docFS.fullscreenEnabled || docFS.webkitFullscreenEnabled);
-const fsActif = () => !!(docFS.fullscreenElement || docFS.webkitFullscreenElement);
-function fsEntrer(){ const f = cibleFS.requestFullscreen || cibleFS.webkitRequestFullscreen; if(!f) return; try{ const p = f.call(cibleFS); if(p && p.catch) p.catch(() => {}); }catch(_){} }
-function fsSortir(){ const f = docFS.exitFullscreen || docFS.webkitExitFullscreen; if(!f) return; try{ const p = f.call(docFS); if(p && p.catch) p.catch(() => {}); }catch(_){} }
+/* plein écran : dans la leçon systeme.io, l'outil vit dans un cadre, lui-même dans le cadre de l'école.
+   On agrandit l'élément le plus proche qui en a le droit ; les cadres intérieurs sont étirés pour remplir l'écran. */
+const CHAINE = (() => { const c = []; try{ let w = window; while(w !== w.parent && w.frameElement){ c.push(w.frameElement); w = w.parent; } }catch(_){} return c; })();
+const fsOK = d => !!(d && (d.fullscreenEnabled || d.webkitFullscreenEnabled));
+function choisirPlan(){
+  if(fsOK(document)) return {el: document.documentElement, d: document, etirer: []};
+  for(let k=0;k<CHAINE.length;k++){ const d = CHAINE[k].ownerDocument; if(fsOK(d)) return {el: CHAINE[k], d, etirer: CHAINE.slice(0, k)}; }
+  return null;
+}
+const PLAN = choisirPlan();
+const fsPossible = () => !!PLAN;
+const fsActif = () => !!(PLAN && (PLAN.d.fullscreenElement || PLAN.d.webkitFullscreenElement));
+let anciens = null;
+function etirer(oui){
+  if(!PLAN || !PLAN.etirer.length) return;
+  if(oui && !anciens){ anciens = PLAN.etirer.map(f => f.getAttribute('style')); PLAN.etirer.forEach(f => f.setAttribute('style', (f.getAttribute('style') || '') + ';position:fixed!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;z-index:2147483000!important')); }
+  if(!oui && anciens){ PLAN.etirer.forEach((f,k) => { if(anciens[k] === null) f.removeAttribute('style'); else f.setAttribute('style', anciens[k]); }); anciens = null; }
+}
+function fsEntrer(){
+  if(!PLAN) return; const f = PLAN.el.requestFullscreen || PLAN.el.webkitRequestFullscreen; if(!f) return;
+  try{ const p = f.call(PLAN.el); etirer(true); if(p && p.then) p.then(() => etirer(true), () => etirer(false)); }catch(_){ etirer(false); }
+}
+function fsSortir(){ if(!PLAN) return; const f = PLAN.d.exitFullscreen || PLAN.d.webkitExitFullscreen; if(!f) return; try{ const p = f.call(PLAN.d); if(p && p.catch) p.catch(() => {}); }catch(_){} }
 
 /* ── le graphique du générique : un triangle symétrique après une hausse, puis la cassure ── */
 const U = i => 100 - (i-9)*0.329, L = i => 74 + (i-15)*0.357;
@@ -664,8 +679,8 @@ function majEcran(){
   btEcran.setAttribute('aria-label', dedans ? 'Quitter le plein écran' : 'Plein écran');
 }
 btEcran.addEventListener('click', () => { if(fsActif()) fsSortir(); else fsEntrer(); });
-docFS.addEventListener('fullscreenchange', majEcran);
-docFS.addEventListener('webkitfullscreenchange', majEcran);
+function changeFS(){ if(!fsActif()) etirer(false); majEcran(); }
+if(PLAN){ PLAN.d.addEventListener('fullscreenchange', changeFS); PLAN.d.addEventListener('webkitfullscreenchange', changeFS); }
 $g('gen-entrer').addEventListener('click', entrer);
 btSon.addEventListener('click', () => { son = !son; ecrire('tf-gen-son', son ? '1' : '0'); majSon(); });
 passer.addEventListener('click', e => { e.stopPropagation(); ouvrir(true); });
