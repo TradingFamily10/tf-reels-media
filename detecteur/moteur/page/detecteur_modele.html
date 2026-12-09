@@ -775,6 +775,7 @@ function entrer(){
       souffle(0.55, 0.03, 0, 400, 1700); verrou(0.55); carillon(0.62, 0.026);
     }
     cancelAnimationFrame(raf); raf = requestAnimationFrame(boucle);
+    const m = mode; setTimeout(() => { if(phase === 'film' && mode === m) ouvrir(false); }, (DUREE[m] + 1.2)*1000); // filet si l'animation est mise en pause par le navigateur
   }, debut*1000);
 }
 function majEcran(){
