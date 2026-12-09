@@ -404,7 +404,8 @@ else fetch(SOURCE+'?t='+Date.now()).then(r=>r.json()).then(demarrer).catch(()=>d
 </script>
 <script>
 /* ── Générique d'entrée Haute Précision ── */
-{
+(function(){
+'use strict';
 const $g = id => document.getElementById(id);
 const ov = $g('gen'), cv = $g('gen-cv'), g = cv.getContext('2d');
 const OUTIL = ov.dataset.outil || 'detecteur';
@@ -806,7 +807,7 @@ window.addEventListener('resize', placer);
 try{ let w = window; while(w !== w.parent){ w = w.parent; w.addEventListener('scroll', placer, {passive: true}); w.addEventListener('resize', placer); } }catch(_){}
 window.TFGenerique = {rejouer};
 majSon(); rejouer(null);
-}
+})();
 </script>
 
 </body>
