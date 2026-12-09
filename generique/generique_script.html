@@ -1,0 +1,406 @@
+<script>
+/* ── Générique d'entrée Haute Précision ── */
+{
+const $g = id => document.getElementById(id);
+const ov = $g('gen'), cv = $g('gen-cv'), g = cv.getContext('2d');
+const OUTIL = ov.dataset.outil || 'detecteur';
+const porte = $g('gen-porte'), titre = $g('gen-titre'), passer = $g('gen-passer'), btSon = $g('gen-son'), btEcran = $g('gen-ecran');
+const tImg = titre.querySelector('img'), tH = titre.querySelector('h2'), tP = titre.querySelector('p'), tTrait = $g('gen-trait');
+const logoPage = document.getElementById('logo');
+const logoDeja = document.querySelector('.gen-logo[src]');
+const logoSrc = logoDeja ? logoDeja.src : logoPage && logoPage.getAttribute('src') ? logoPage.src : '';
+document.querySelectorAll('.gen-logo').forEach(i => { if(!i.getAttribute('src') && logoSrc) i.src = logoSrc; });
+const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const lire = (k,d) => { try{ const v = localStorage.getItem(k); return v === null ? d : v; }catch(_){ return d; } };
+const ecrire = (k,v) => { try{ localStorage.setItem(k, v); }catch(_){} };
+const cl = v => v < 0 ? 0 : v > 1 ? 1 : v;
+const ease = v => { v = cl(v); return v < .5 ? 4*v*v*v : 1 - Math.pow(-2*v+2, 3)/2; };
+const sortie = v => 1 - Math.pow(1 - cl(v), 3);
+/* plein écran : dans la leçon systeme.io, l'outil vit dans un cadre, lui-même dans le cadre de l'école.
+   On agrandit l'élément le plus proche qui en a le droit ; les cadres intérieurs sont étirés pour remplir l'écran. */
+const CHAINE = (() => { const c = []; try{ let w = window; while(w !== w.parent && w.frameElement){ c.push(w.frameElement); w = w.parent; } }catch(_){} return c; })();
+const fsOK = d => !!(d && (d.fullscreenEnabled || d.webkitFullscreenEnabled));
+function choisirPlan(){
+  if(fsOK(document)) return {el: document.documentElement, d: document, etirer: []};
+  for(let k=0;k<CHAINE.length;k++){ const d = CHAINE[k].ownerDocument; if(fsOK(d)) return {el: CHAINE[k], d, etirer: CHAINE.slice(0, k)}; }
+  return null;
+}
+const PLAN = choisirPlan();
+const fsPossible = () => !!PLAN;
+const fsActif = () => !!(PLAN && (PLAN.d.fullscreenElement || PLAN.d.webkitFullscreenElement));
+let anciens = null;
+function etirer(oui){
+  if(!PLAN || !PLAN.etirer.length) return;
+  if(oui && !anciens){ anciens = PLAN.etirer.map(f => f.getAttribute('style')); PLAN.etirer.forEach(f => f.setAttribute('style', (f.getAttribute('style') || '') + ';position:fixed!important;inset:0!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;margin:0!important;border:0!important;border-radius:0!important;z-index:2147483000!important')); }
+  if(!oui && anciens){ PLAN.etirer.forEach((f,k) => { if(anciens[k] === null) f.removeAttribute('style'); else f.setAttribute('style', anciens[k]); }); anciens = null; }
+}
+function fsEntrer(){
+  if(!PLAN) return; const f = PLAN.el.requestFullscreen || PLAN.el.webkitRequestFullscreen; if(!f) return;
+  try{ const p = f.call(PLAN.el); etirer(true); if(p && p.then) p.then(() => etirer(true), () => etirer(false)); }catch(_){ etirer(false); }
+}
+function fsSortir(){ if(!PLAN) return; const f = PLAN.d.exitFullscreen || PLAN.d.webkitExitFullscreen; if(!f) return; try{ const p = f.call(PLAN.d); if(p && p.catch) p.catch(() => {}); }catch(_){} }
+
+/* ── les scènes : une par outil (la version flash est commune) ── */
+function hasard(seed){ let s = seed; return () => { s = (s*16807) % 2147483647; return (s-1)/2147483646; }; }
+function chemin(PIV, n){ const p = []; for(let k=0;k<PIV.length-1;k++){ const [a,va] = PIV[k], [b,vb] = PIV[k+1]; for(let i=a;i<b;i++){ const u = (i-a)/(b-a); p[i] = va + (vb-va)*(0.5-0.5*Math.cos(Math.PI*u)); } } p[n] = PIV[PIV.length-1][1]; return p; }
+const SCENES = {};
+let S = null, TOUCHE_T = [];
+
+/* Le Détecteur : un triangle symétrique après une hausse, le scan, le viseur, la cassure */
+SCENES.detecteur = () => {
+  const U = i => 100 - (i-9)*0.329, L = i => 74 + (i-15)*0.357;
+  const PIV = [[0,69,0],[9,U(9),1],[15,L(15),-1],[22,U(22),1],[28,L(28),-1],[34,U(34),1],[39,L(39),-1],[45,90.6,0],[49,88.3,0],[57,106,0]];
+  const TOUCHES = PIV.filter(p => p[2]);
+  const B = (() => {
+    const r = hasard(7), path = chemin(PIV, 57), out = []; let prev = 67.5;
+    for(let i=0;i<=57;i++){
+      let c = path[i] + (r()-0.5)*1.6, piv = PIV.find(p => p[0]===i && p[2]);
+      const dans = i > 9 && i < 45;
+      if(piv) c = piv[1] - piv[2]*1.1;
+      if(dans) c = Math.min(U(i)-0.5, Math.max(L(i)+0.5, c));
+      let h = Math.max(prev,c) + r()*0.9, l = Math.min(prev,c) - r()*0.9;
+      if(dans || piv){ h = Math.min(h, U(i)-0.15); l = Math.max(l, L(i)+0.15); }
+      if(piv && piv[2] > 0) h = piv[1];
+      if(piv && piv[2] < 0) l = piv[1];
+      out.push([prev, h, l, c]); prev = c;
+    }
+    return out;
+  })();
+  const lock = 3.4;
+  return {B, VMIN: 64, VMAX: 109,
+    sons(F){
+      const xs = F.X(5), xe = F.X(47);
+      TOUCHE_T = TOUCHES.map(p => 1.62 + (F.X(p[0]) - xs)/(xe - xs)*0.8);
+      nappe(5.2, 0.05, 0); souffle(1.5, 0.035, 0.05, 220, 900); souffle(0.85, 0.03, 1.6, 500, 2600);
+      TOUCHE_T.forEach((tp,k) => bip(1480 + k*110, 0.06, 0.028, tp, 'sine'));
+      verrou(lock); souffle(0.45, 0.035, 3.45, 700, 3000); carillon(4.0, 0.034);
+    },
+    dessiner(t, F, dim){
+      for(let i=0;i<=44;i++){ const ti = 0.1 + i*0.034; if(t > ti) bougie(F, i, sortie((t-ti)/0.16)); }
+      const fl = t > lock ? Math.exp(-(t-lock)*3.2) : 0;
+      if(t > 2.35){
+        g.globalAlpha = dim * (0.06 + 0.2*fl) * cl((t-2.35)/0.3);
+        g.fillStyle = '#f5c33b'; g.beginPath(); g.moveTo(F.X(9), F.Y(U(9))); g.lineTo(F.X(45), F.Y(U(45))); g.lineTo(F.X(45), F.Y(L(45))); g.lineTo(F.X(15), F.Y(L(15))); g.closePath(); g.fill();
+        g.globalAlpha = dim;
+      }
+      [[9,U,2.3],[15,L,2.4]].forEach(([a,f,ts]) => {
+        const k = ease((t-ts)/0.45); if(k <= 0) return; const b = a + (47-a)*k;
+        g.strokeStyle = '#f5c33b'; g.lineWidth = 2.4; g.lineCap = 'round'; g.shadowColor = 'rgba(245,195,59,.55)'; g.shadowBlur = 8;
+        g.beginPath(); g.moveTo(F.X(a), F.Y(f(a))); g.lineTo(F.X(b), F.Y(f(b))); g.stroke(); g.shadowBlur = 0;
+      });
+      const s0 = 1.62, s1 = 2.42;
+      if(t > s0 && t < s1 + 0.25){
+        const x = F.X(5) + (F.X(47)-F.X(5))*cl((t-s0)/(s1-s0)), a = t > s1 ? 1-(t-s1)/0.25 : 1;
+        const gr = g.createLinearGradient(x-120, 0, x+2, 0); gr.addColorStop(0, 'rgba(245,195,59,0)'); gr.addColorStop(1, `rgba(245,195,59,${0.16*a})`);
+        g.fillStyle = gr; g.fillRect(x-120, F.y0-14, 122, F.ch+28);
+        g.strokeStyle = `rgba(255,220,120,${0.95*a})`; g.lineWidth = 1.5; g.shadowColor = '#f5c33b'; g.shadowBlur = 14;
+        g.beginPath(); g.moveTo(x, F.y0-14); g.lineTo(x, F.y0+F.ch+14); g.stroke(); g.shadowBlur = 0;
+      }
+      TOUCHES.forEach((p,k) => { if(TOUCHE_T[k] != null && t >= TOUCHE_T[k]) point(F.X(p[0]), F.Y(p[1]), t - TOUCHE_T[k]); });
+      for(let i=45;i<B.length;i++){ const ti = 3.45 + (i-45)*0.03; if(t > ti) bougie(F, i, sortie((t-ti)/0.12)); }
+      if(t > 3.55) pastille('Cassure', F.X(45), F.Y(B[45][1]) - 16, cl((t-3.55)/0.2) * (t > 3.85 ? 1-(t-3.85)/0.3 : 1));
+      const cx = (F.X(9)+F.X(45))/2 + F.pas, cy = F.Y((U(27)+L(27))/2), rf = Math.max(34, (F.X(45)-F.X(9))*0.36);
+      cible(t, 2.75, lock, cx, cy, rf, fl, 60);
+      if(t > lock + 0.05) pastille('Triangle symétrique', cx, Wc < 600 ? F.Y(L(27)) + 34 : F.Y(U(27)) - 22, cl((t-lock-0.05)/0.25) * (t > 3.85 ? 1-(t-3.85)/0.3 : 1));
+    }};
+};
+
+/* Analyseur IA : l'IA lit la structure, trace la zone de polarité et Fibonacci, et verrouille la convergence */
+SCENES.analyseur = () => {
+  const PIV = [[0,62,0],[6,75.5,0],[9,73.2,0],[12,83.4,1],[15,72,-1],[19,84.6,0],[21,81.7,-1],[30,100,1],[35,90.5,0],[37,93,0],[41,82.5,-1],[44,89,0],[46,87.2,0],[54,104,0]];
+  const ZH = 83.6, ZB = 80.5, LO = 72, HI = 100, fib = r => HI - (HI-LO)*r;
+  const B = (() => {
+    const r = hasard(11), path = chemin(PIV, 54), out = []; let prev = 61.5;
+    const plancher = i => i >= 31 && i <= 40 ? 83.5 : i >= 42 && i <= 47 ? 83.4 : i >= 22 && i <= 29 ? 84.2 : i === 19 || i === 20 ? 82.4 : -1e9;
+    const plafond = i => i >= 13 && i <= 17 ? 82.6 : i < 12 ? 82.8 : 1e9;
+    for(let i=0;i<=54;i++){
+      const piv = PIV.find(p => p[0]===i && p[2]);
+      let c = path[i] + (r()-0.5)*1.4;
+      if(piv) c = piv[1] - piv[2]*1.2;
+      c = Math.max(plancher(i)+0.4, Math.min(plafond(i)-0.4, c));
+      let h = Math.max(prev,c) + r()*0.8, l = Math.min(prev,c) - r()*0.8;
+      h = Math.min(h, plafond(i)); l = Math.max(l, plancher(i));
+      if(piv && piv[2] > 0) h = piv[1];
+      if(piv && piv[2] < 0) l = piv[1];
+      out.push([prev, h, l, c]); prev = c;
+    }
+    return out;
+  })();
+  const NOEUDS = [[0,-1],[12,1],[15,-1],[30,1],[41,-1]];
+  const lock = 3.45, LIGNES = [[1.55,'Lecture de la structure…'],[2.35,'Zone de polarité repérée'],[2.65,'Retracement de Fibonacci : 61,8 %'],[3.45,'Convergence trouvée']];
+  return {B, VMIN: 58, VMAX: 106,
+    sons(F){
+      TOUCHE_T = NOEUDS.map((n,k) => 1.6 + k*0.17);
+      nappe(5.2, 0.05, 0); souffle(1.5, 0.035, 0.05, 220, 900);
+      TOUCHE_T.forEach((tp,k) => bip(1200 + k*160, 0.05, 0.026, tp, 'sine'));
+      souffle(0.4, 0.03, 2.35, 300, 1400); [0,1,2].forEach(k => bip(880 + k*220, 0.05, 0.022, 2.68 + k*0.12, 'triangle'));
+      verrou(lock); souffle(0.45, 0.035, 3.5, 700, 3000); carillon(4.0, 0.034);
+    },
+    dessiner(t, F, dim){
+      for(let i=0;i<=41;i++){ const ti = 0.1 + i*0.036; if(t > ti) bougie(F, i, sortie((t-ti)/0.16)); }
+      // la structure lue par l'IA : points reliés, sommets et creux
+      const P = NOEUDS.map(([i,s]) => [F.X(i), F.Y(s > 0 ? B[i][1] : B[i][2])]);
+      const fade = t > 3.0 ? 1 - 0.7*cl((t-3.0)/0.4) : 1;
+      g.save(); g.globalAlpha *= fade;
+      for(let k=1;k<P.length;k++){
+        const t1 = TOUCHE_T[k-1], t2 = TOUCHE_T[k]; if(t1 == null || t < t1) break;
+        const u = cl((t-t1)/(t2-t1)), x = P[k-1][0] + (P[k][0]-P[k-1][0])*u, y = P[k-1][1] + (P[k][1]-P[k-1][1])*u;
+        g.strokeStyle = 'rgba(255,220,120,.55)'; g.lineWidth = 1.2; g.setLineDash([4,4]);
+        g.beginPath(); g.moveTo(P[k-1][0], P[k-1][1]); g.lineTo(x, y); g.stroke(); g.setLineDash([]);
+      }
+      P.forEach(([x,y],k) => { if(TOUCHE_T[k] != null && t >= TOUCHE_T[k]) point(x, y, t - TOUCHE_T[k]); });
+      g.restore();
+      // zone de polarité
+      if(t > 2.3){
+        const k = ease((t-2.3)/0.45), xa = F.X(9.5), xb = xa + (F.X(49) - xa)*k, fl = t > lock ? Math.exp(-(t-lock)*3.2) : 0;
+        g.fillStyle = `rgba(245,195,59,${0.11 + 0.12*fl})`; g.fillRect(xa, F.Y(ZH), xb-xa, F.Y(ZB)-F.Y(ZH));
+        g.strokeStyle = 'rgba(245,195,59,.6)'; g.lineWidth = 1;
+        g.beginPath(); g.moveTo(xa, F.Y(ZH)+0.5); g.lineTo(xb, F.Y(ZH)+0.5); g.moveTo(xa, F.Y(ZB)-0.5); g.lineTo(xb, F.Y(ZB)-0.5); g.stroke();
+        pastille('Zone de polarité', F.X(24), F.Y(ZB) + 22, cl((t-2.45)/0.25) * (t > 3.85 ? 1-(t-3.85)/0.3 : 1));
+      }
+      // Fibonacci du creux au sommet
+      if(t > 2.6){
+        const k = ease((t-2.6)/0.4), xa = F.X(15), xb = xa + (F.X(49) - xa)*k;
+        g.strokeStyle = 'rgba(255,255,255,.18)'; g.setLineDash([2,4]); g.beginPath(); g.moveTo(F.X(15), F.Y(LO)); g.lineTo(F.X(30), F.Y(HI)); g.stroke();
+        [[0.382,'38,2 %',.4],[0.5,'50 %',.4],[0.618,'61,8 %',1]].forEach(([r,txt,a],j) => {
+          const y = F.Y(fib(r)) + 0.5, aa = a*cl((t-2.6-j*0.08)/0.25);
+          g.strokeStyle = `rgba(245,195,59,${0.85*aa})`; g.lineWidth = r === 0.618 ? 1.6 : 1; g.setLineDash(r === 0.618 ? [] : [6,5]);
+          g.beginPath(); g.moveTo(xa, y); g.lineTo(xb, y); g.stroke();
+          g.setLineDash([]); g.font = `${r === 0.618 ? 600 : 500} 12px Inter, sans-serif`; g.textAlign = 'left'; g.fillStyle = `rgba(245,195,59,${aa})`;
+          if(k > 0.95) g.fillText(txt, F.X(49) + 6, y + 4);
+        });
+        g.setLineDash([]);
+      }
+      // le viseur sur la convergence, puis le rebond
+      const fl = t > lock ? Math.exp(-(t-lock)*3.2) : 0, cx = F.X(41), cy = F.Y((B[41][2] + fib(0.618))/2), rf = Math.max(26, F.pas*3.4);
+      cible(t, 2.95, lock, cx, cy, rf, fl, 50);
+      for(let i=42;i<B.length;i++){ const ti = 3.5 + (i-42)*0.032; if(t > ti) bougie(F, i, sortie((t-ti)/0.12)); }
+      if(t > lock + 0.05) pastille('Convergence', cx, cy + rf + 26, cl((t-lock-0.05)/0.25) * (t > 3.85 ? 1-(t-3.85)/0.3 : 1));
+      // la ligne de lecture, tapée comme par l'IA
+      let ligne = null; LIGNES.forEach(L => { if(t >= L[0]) ligne = L; });
+      if(ligne){
+        const n = Math.floor((t - ligne[0])*48), txt = ligne[1].slice(0, n), a = t > 3.85 ? 1 - cl((t-3.85)/0.3) : 1, y = F.y0 + F.ch + 34;
+        g.save(); g.globalAlpha *= a; g.fillStyle = '#f5c33b'; g.beginPath(); g.arc(F.x0 + 5, y - 5, 3.5 + Math.sin(t*12), 0, Math.PI*2); g.fill();
+        g.font = '500 14px Inter, sans-serif'; g.textAlign = 'left'; g.fillStyle = '#d9d0bc'; g.fillText(txt + (n < ligne[1].length || Math.floor(t*3) % 2 ? '▍' : ''), F.x0 + 18, y);
+        g.restore();
+      }
+    }};
+};
+S = (SCENES[OUTIL] || SCENES.detecteur)();
+const B = S.B, N = B.length + 3, VMIN = S.VMIN, VMAX = S.VMAX;
+let Wc = 0, Hc = 0, dpr = 1;
+function taille(){
+  const W = cv.clientWidth, H = cv.clientHeight, d = Math.min(window.devicePixelRatio || 1, 2);
+  if(W !== Wc || H !== Hc || d !== dpr){ Wc = W; Hc = H; dpr = d; cv.width = Math.round(W*d); cv.height = Math.round(H*d); }
+  g.setTransform(dpr,0,0,dpr,0,0);
+}
+/* partie de l'outil vraiment visible à l'écran (le cadre de la leçon peut dépasser de l'écran) */
+let ZONE = null;
+function zoneVisible(){
+  let haut = 0, bas = innerHeight, dec = 0;
+  try{ let w = window; while(w !== w.parent && w.frameElement){ dec += w.frameElement.getBoundingClientRect().top + (w.frameElement.clientTop || 0); haut = Math.max(haut, -dec); bas = Math.min(bas, w.parent.innerHeight - dec); w = w.parent; } }catch(_){}
+  return bas - haut < 320 ? [0, innerHeight] : [haut, bas];
+}
+function placer(){
+  if(phase === 'fini') return;
+  ZONE = zoneVisible(); const h = Math.round(ZONE[0]), b = Math.round(innerHeight - ZONE[1]);
+  porte.style.padding = titre.style.padding = `${h + 24}px 24px ${b + 24}px`;
+  passer.style.bottom = `${b + 16}px`;
+}
+function cadre(){
+  const zt = ZONE ? ZONE[0] : 0, Hv = ZONE ? ZONE[1] - ZONE[0] : Hc;
+  const cw = Math.min(Wc*0.88, 1120), ch = Math.min(Hv*0.5, cw*(Wc < 600 ? 0.92 : 0.56));
+  const x0 = (Wc-cw)/2, y0 = zt + (Hv-ch)/2 - Hv*0.02;
+  return {x0, y0, cw, ch, X: i => x0 + (i+0.5)*cw/N, Y: v => y0 + (VMAX-v)/(VMAX-VMIN)*ch, pas: cw/N};
+}
+function bougie(F, i, k){
+  const [o,h,l,c] = B[i], up = c >= o, x = F.X(i), w = Math.max(1.5, F.pas*0.62);
+  const kk = cl(k), lo = o + (c-o)*kk, hh = o + (h-o)*kk, ll = o + (l-o)*kk;
+  g.strokeStyle = up ? '#b8902a' : '#6e6e6e'; g.lineWidth = 1;
+  g.beginPath(); g.moveTo(x, F.Y(Math.max(hh,o,lo))); g.lineTo(x, F.Y(Math.min(ll,o,lo))); g.stroke();
+  g.fillStyle = up ? '#f5c33b' : '#4a4a4a';
+  const yt = F.Y(Math.max(o,lo)), yb = F.Y(Math.min(o,lo));
+  g.fillRect(x - w/2, yt, w, Math.max(1, yb-yt));
+}
+function grille(F, a){
+  g.strokeStyle = `rgba(255,255,255,${0.055*a})`; g.lineWidth = 1;
+  for(let k=0;k<=4;k++){ const y = Math.round(F.y0 + F.ch*k/4) + 0.5; g.beginPath(); g.moveTo(F.x0, y); g.lineTo(F.x0+F.cw, y); g.stroke(); }
+}
+function pastille(txt, x, y, a){
+  g.save(); g.globalAlpha *= a; g.font = '600 13px Inter, sans-serif'; g.textAlign = 'center';
+  const tw = g.measureText(txt).width; g.fillStyle = 'rgba(8,8,8,.88)';
+  g.beginPath(); g.roundRect ? g.roundRect(x-tw/2-9, y-15, tw+18, 22, 11) : g.rect(x-tw/2-9, y-15, tw+18, 22); g.fill();
+  g.strokeStyle = 'rgba(245,195,59,.45)'; g.lineWidth = 1; g.stroke();
+  g.fillStyle = '#f5c33b'; g.fillText(txt, x, y); g.restore();
+}
+function viseur(x, y, r, rot, a, flash){
+  g.save(); g.translate(x, y); g.rotate(rot); const base = g.globalAlpha * a; g.globalAlpha = base;
+  g.strokeStyle = '#f5c33b'; g.lineWidth = 1.6; g.shadowColor = 'rgba(245,195,59,.8)'; g.shadowBlur = 10 + flash*24;
+  g.beginPath(); g.arc(0, 0, r, 0, Math.PI*2); g.stroke();
+  g.lineWidth = 2.2;
+  for(let k=0;k<4;k++){ g.rotate(Math.PI/2); g.beginPath(); g.moveTo(r+7, 0); g.lineTo(r-9, 0); g.stroke(); }
+  g.lineWidth = 1; g.globalAlpha = base*0.45; g.beginPath(); g.arc(0, 0, r*0.72, -0.5, 0.5); g.stroke(); g.beginPath(); g.arc(0, 0, r*0.72, Math.PI-0.5, Math.PI+0.5); g.stroke();
+  g.restore();
+}
+
+function point(x, y, u){
+  if(u < 0.6){ g.strokeStyle = `rgba(245,195,59,${0.7*(1-u/0.6)})`; g.lineWidth = 1.5; g.beginPath(); g.arc(x, y, 5 + u*40, 0, Math.PI*2); g.stroke(); }
+  const sc = u < 0.18 ? 0.4 + 0.69*sortie(u/0.18) : 1;
+  g.fillStyle = '#f5c33b'; g.strokeStyle = '#0a0a0a'; g.lineWidth = 1.5; g.beginPath(); g.arc(x, y, 4.8*sc, 0, Math.PI*2); g.fill(); g.stroke();
+}
+function cible(t, ta, lock, cx, cy, rf, fl, onde){
+  if(t <= ta || t >= 4.4) return;
+  const k = ease((t-ta)/(lock-ta)), r = rf*(2.6 - 1.6*k), rot = (1-k)*2.2, a = cl((t-ta)/0.2) * (t > 4.0 ? 1-(t-4.0)/0.4 : 1);
+  viseur(Wc/2 + (cx-Wc/2)*k, Hc/2 + (cy-Hc/2)*k, r, rot, a, fl);
+  if(fl > 0.02){ g.strokeStyle = `rgba(245,195,59,${0.6*fl})`; g.lineWidth = 1; g.beginPath(); g.arc(cx, cy, rf + (1-fl)*onde, 0, Math.PI*2); g.stroke(); }
+}
+
+/* ── son (tout est synthétisé, aucun fichier) ── */
+let son = lire('tf-gen-son', '1') === '1', AC = null, maitre = null, bruit = null;
+const SOURCES = [];
+function couper(){ SOURCES.splice(0).forEach(x => { try{ x.stop(); }catch(_){} }); }
+function majSon(){
+  btSon.setAttribute('aria-pressed', String(son));
+  btSon.innerHTML = (son
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>Son activé'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6M21 9l-5 6"/></svg>Son coupé');
+  if(maitre) maitre.gain.value = son ? 0.9 : 0;
+}
+function audio(){
+  if(AC){ try{ AC.resume(); }catch(_){} maitre.gain.cancelScheduledValues(AC.currentTime); maitre.gain.setValueAtTime(son ? 0.9 : 0, AC.currentTime); return; }
+  try{
+    AC = new (window.AudioContext || window.webkitAudioContext)();
+    maitre = AC.createGain(); maitre.gain.value = son ? 0.9 : 0; maitre.connect(AC.destination);
+    bruit = AC.createBuffer(1, AC.sampleRate*2, AC.sampleRate); const d = bruit.getChannelData(0); for(let i=0;i<d.length;i++) d[i] = Math.random()*2-1;
+  }catch(_){ AC = null; }
+}
+function env(gn, t, a, vol, dur){ gn.gain.setValueAtTime(0.0001, t); gn.gain.exponentialRampToValueAtTime(vol, t+a); gn.gain.exponentialRampToValueAtTime(0.0001, t+dur); }
+function bip(f, dur, vol, at, type){
+  if(!AC) return; const t = AC.currentTime + at, o = AC.createOscillator(), gn = AC.createGain();
+  o.type = type || 'sine'; o.frequency.setValueAtTime(f, t); env(gn, t, 0.006, vol, dur); o.connect(gn); gn.connect(maitre); o.start(t); o.stop(t+dur+0.05); SOURCES.push(o);
+}
+function souffle(dur, vol, at, f0, f1){
+  if(!AC) return; const t = AC.currentTime + at, s = AC.createBufferSource(), f = AC.createBiquadFilter(), gn = AC.createGain();
+  s.buffer = bruit; f.type = 'bandpass'; f.Q.value = 1.4; f.frequency.setValueAtTime(f0, t); f.frequency.exponentialRampToValueAtTime(f1, t+dur);
+  env(gn, t, dur*0.45, vol, dur); s.connect(f); f.connect(gn); gn.connect(maitre); s.start(t); s.stop(t+dur+0.05); SOURCES.push(s);
+}
+function nappe(dur, vol, at){ [55, 82.41, 110].forEach((f,k) => { if(!AC) return; const t = AC.currentTime + at, o = AC.createOscillator(), gn = AC.createGain(); o.frequency.value = f; env(gn, t, dur*0.35, vol/(k+1), dur); o.connect(gn); gn.connect(maitre); o.start(t); o.stop(t+dur+0.05); SOURCES.push(o); }); }
+function verrou(at){ bip(1320, 0.07, 0.06, at, 'triangle'); bip(1980, 0.1, 0.045, at+0.055, 'triangle'); souffle(0.07, 0.05, at, 2400, 5200); }
+function carillon(at, vol){ [523.25, 659.25, 783.99, 1046.5, 1567.98].forEach((f,k) => bip(f, 1.8 - k*0.15, (vol||0.032)/(1+k*0.25), at + k*0.035)); }
+
+/* ── déroulé ── */
+let mode = null, t0 = 0, fin = 0, raf = 0, phase = 'porte', vuDejà = 0;
+const DUREE = {long: 5.15, flash: 1.3};
+function dessinerPorte(now){
+  taille(); g.clearRect(0,0,Wc,Hc); const F = cadre();
+  g.globalAlpha = 0.11; for(let i=0;i<B.length;i++) bougie(F, i, 1); g.globalAlpha = 1;
+  const p = (now/1000 % 4.6) / 4.6, x = F.x0 + F.cw*p, fade = Math.sin(Math.PI*p);
+  const gr = g.createLinearGradient(x-90, 0, x+30, 0); gr.addColorStop(0, 'rgba(245,195,59,0)'); gr.addColorStop(0.75, `rgba(245,195,59,${0.07*fade})`); gr.addColorStop(1, 'rgba(245,195,59,0)');
+  g.fillStyle = gr; g.fillRect(x-90, F.y0-10, 120, F.ch+20);
+  const gl = g.createLinearGradient(0, F.y0-10, 0, F.y0+F.ch+10); gl.addColorStop(0, 'rgba(245,195,59,0)'); gl.addColorStop(0.5, `rgba(255,220,120,${0.22*fade})`); gl.addColorStop(1, 'rgba(245,195,59,0)');
+  g.fillStyle = gl; g.fillRect(x, F.y0-10, 1, F.ch+20);
+}
+function dessinerLong(t){
+  taille(); g.clearRect(0,0,Wc,Hc); const F = cadre();
+  const dim = 1 - 0.84*ease((t-3.95)/0.45), zoom = 1 + 0.04*ease((t-3.95)/0.9);
+  g.save(); g.translate(Wc/2, Hc/2); g.scale(zoom, zoom); g.translate(-Wc/2, -Hc/2); g.globalAlpha = dim;
+  grille(F, cl((t-0.05)/0.5));
+  S.dessiner(t, F, dim);
+  g.restore(); g.globalAlpha = 1;
+  // titre
+  const a1 = sortie((t-3.95)/0.4), a2 = sortie((t-4.08)/0.42), a3 = ease((t-4.25)/0.45), a4 = sortie((t-4.35)/0.4);
+  tImg.style.opacity = a1; tImg.style.transform = `scale(${0.82 + 0.18*a1})`;
+  tH.style.opacity = a2; tH.style.transform = `translateY(${16*(1-a2)}px)`;
+  tTrait.style.transform = `scaleX(${a3})`;
+  tP.style.opacity = a4;
+  const halo = cl((t-4.0)/0.5);
+  if(halo > 0){ const r = Math.max(Wc,Hc)*0.45, gr = g.createRadialGradient(Wc/2, Hc/2, 0, Wc/2, Hc/2, r); gr.addColorStop(0, `rgba(245,195,59,${0.10*halo})`); gr.addColorStop(1, 'rgba(245,195,59,0)'); g.fillStyle = gr; g.fillRect(0,0,Wc,Hc); }
+}
+function dessinerFlash(t){
+  taille(); g.clearRect(0,0,Wc,Hc);
+  const rc = tImg.getBoundingClientRect(), oc = ov.getBoundingClientRect();
+  const cx = rc.left - oc.left + rc.width/2, cy = rc.top - oc.top + rc.height/2, R = rc.width/2 + 12;
+  const lock = 0.55, k = ease(t/lock), fl = t > lock ? Math.exp(-(t-lock)*4) : 0;
+  const halo = sortie(t/0.5), r0 = Math.max(Wc,Hc)*0.4, gr = g.createRadialGradient(cx, cy, 0, cx, cy, r0);
+  gr.addColorStop(0, `rgba(245,195,59,${0.11*halo})`); gr.addColorStop(1, 'rgba(245,195,59,0)'); g.fillStyle = gr; g.fillRect(0,0,Wc,Hc);
+  viseur(cx, cy, R*(2.4 - 1.4*k), (1-k)*2, cl(t/0.15) * (t > 0.95 ? 1 - (t-0.95)/0.3 : 1), fl);
+  if(fl > 0.02){ g.strokeStyle = `rgba(245,195,59,${0.6*fl})`; g.lineWidth = 1; g.beginPath(); g.arc(cx, cy, R + (1-fl)*70, 0, Math.PI*2); g.stroke(); }
+  const a1 = sortie((t-0.12)/0.4), a2 = sortie((t-0.3)/0.4), a3 = ease((t-0.45)/0.4), a4 = sortie((t-0.5)/0.4);
+  tImg.style.opacity = a1; tImg.style.transform = `scale(${0.85 + 0.15*a1})`;
+  tH.style.opacity = a2; tH.style.transform = `translateY(${12*(1-a2)}px)`;
+  tTrait.style.transform = `scaleX(${a3})`; tP.style.opacity = a4;
+}
+function boucle(now){
+  if(phase === 'porte'){ if(reduit) return; dessinerPorte(now); raf = requestAnimationFrame(boucle); return; }
+  if(phase !== 'film') return;
+  const t = (performance.now() - t0)/1000;
+  if(mode === 'long') dessinerLong(t); else dessinerFlash(t);
+  if(t >= DUREE[mode]) return ouvrir(false);
+  raf = requestAnimationFrame(boucle);
+}
+function ouvrir(vite){
+  if(phase === 'ouvre' || phase === 'fini') return;
+  phase = 'ouvre'; cancelAnimationFrame(raf); passer.hidden = true;
+  if(vite && AC && maitre){ maitre.gain.cancelScheduledValues(AC.currentTime); maitre.gain.setTargetAtTime(0, AC.currentTime, 0.05); setTimeout(couper, 250); }
+  ov.classList.toggle('vite', !!vite);
+  if(vite){ tImg.style.opacity = tH.style.opacity = tP.style.opacity = 1; tImg.style.transform = tH.style.transform = 'none'; tTrait.style.transform = 'scaleX(1)'; }
+  requestAnimationFrame(() => ov.classList.add('ouvre'));
+  setTimeout(terminer, vite ? 380 : 640);
+}
+function terminer(){
+  phase = 'fini'; ov.hidden = true; document.body.classList.remove('gen-actif');
+  majEcran(); window.dispatchEvent(new Event('resize'));
+}
+function entrer(){
+  if(phase !== 'porte') return;
+  // plein écran : uniquement possible pendant un clic
+  fsEntrer();
+  audio();
+  vuDejà = +lire('tf-gen-' + OUTIL, '0') || 0;
+  if(!mode) mode = vuDejà > 0 ? 'flash' : 'long';
+  ecrire('tf-gen-' + OUTIL, String(vuDejà + 1));
+  porte.classList.add('part');
+  if(reduit){ phase = 'film'; setTimeout(() => ouvrir(false), 250); return; }
+  const debut = mode === 'long' ? 0.3 : 0.18;
+  setTimeout(() => {
+    phase = 'film'; placer(); passer.hidden = false; t0 = performance.now();
+    if(mode === 'long'){
+      taille(); S.sons(cadre());
+    } else {
+      souffle(0.55, 0.03, 0, 400, 1700); verrou(0.55); carillon(0.62, 0.026);
+    }
+    cancelAnimationFrame(raf); raf = requestAnimationFrame(boucle);
+  }, debut*1000);
+}
+function majEcran(){
+  if(!fsPossible() || phase !== 'fini'){ btEcran.hidden = true; return; }
+  const dedans = fsActif();
+  btEcran.hidden = false;
+  btEcran.innerHTML = dedans
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg><span>Quitter le plein écran</span>'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Plein écran</span>';
+  btEcran.setAttribute('aria-label', dedans ? 'Quitter le plein écran' : 'Plein écran');
+}
+btEcran.addEventListener('click', () => { if(fsActif()) fsSortir(); else fsEntrer(); });
+function changeFS(){ if(!fsActif()) etirer(false); majEcran(); }
+if(PLAN){ PLAN.d.addEventListener('fullscreenchange', changeFS); PLAN.d.addEventListener('webkitfullscreenchange', changeFS); }
+$g('gen-entrer').addEventListener('click', entrer);
+btSon.addEventListener('click', () => { son = !son; ecrire('tf-gen-son', son ? '1' : '0'); majSon(); });
+passer.addEventListener('click', e => { e.stopPropagation(); ouvrir(true); });
+ov.addEventListener('click', e => { if(phase === 'film' && !porte.contains(e.target)) ouvrir(true); });
+document.addEventListener('keydown', e => { if(e.key === 'Escape' && phase === 'film') ouvrir(true); });
+
+/* rejouer (sert à l'aperçu ; mode forcé 'long' ou 'flash', sinon selon les visites) */
+function rejouer(m){
+  cancelAnimationFrame(raf); couper(); mode = m || null; phase = 'porte';
+  ov.hidden = false; ov.classList.remove('ouvre', 'vite'); porte.classList.remove('part'); passer.hidden = true; btEcran.hidden = true;
+  tImg.style.opacity = tH.style.opacity = tP.style.opacity = 0; tTrait.style.transform = 'scaleX(0)';
+  document.body.classList.add('gen-actif'); placer(); raf = requestAnimationFrame(boucle);
+  setTimeout(() => { try{ $g('gen-entrer').focus({preventScroll:true}); }catch(_){} }, 50);
+}
+window.addEventListener('resize', placer);
+try{ let w = window; while(w !== w.parent){ w = w.parent; w.addEventListener('scroll', placer, {passive: true}); w.addEventListener('resize', placer); } }catch(_){}
+window.TFGenerique = {rejouer};
+majSon(); rejouer(null);
+}
+</script>

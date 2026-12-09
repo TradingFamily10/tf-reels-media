@@ -411,7 +411,8 @@ const OUTIL = ov.dataset.outil || 'detecteur';
 const porte = $g('gen-porte'), titre = $g('gen-titre'), passer = $g('gen-passer'), btSon = $g('gen-son'), btEcran = $g('gen-ecran');
 const tImg = titre.querySelector('img'), tH = titre.querySelector('h2'), tP = titre.querySelector('p'), tTrait = $g('gen-trait');
 const logoPage = document.getElementById('logo');
-const logoSrc = logoPage && logoPage.getAttribute('src') ? logoPage.src : '';
+const logoDeja = document.querySelector('.gen-logo[src]');
+const logoSrc = logoDeja ? logoDeja.src : logoPage && logoPage.getAttribute('src') ? logoPage.src : '';
 document.querySelectorAll('.gen-logo').forEach(i => { if(!i.getAttribute('src') && logoSrc) i.src = logoSrc; });
 const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const lire = (k,d) => { try{ const v = localStorage.getItem(k); return v === null ? d : v; }catch(_){ return d; } };
@@ -597,9 +598,23 @@ function taille(){
   if(W !== Wc || H !== Hc || d !== dpr){ Wc = W; Hc = H; dpr = d; cv.width = Math.round(W*d); cv.height = Math.round(H*d); }
   g.setTransform(dpr,0,0,dpr,0,0);
 }
+/* partie de l'outil vraiment visible à l'écran (le cadre de la leçon peut dépasser de l'écran) */
+let ZONE = null;
+function zoneVisible(){
+  let haut = 0, bas = innerHeight, dec = 0;
+  try{ let w = window; while(w !== w.parent && w.frameElement){ dec += w.frameElement.getBoundingClientRect().top + (w.frameElement.clientTop || 0); haut = Math.max(haut, -dec); bas = Math.min(bas, w.parent.innerHeight - dec); w = w.parent; } }catch(_){}
+  return bas - haut < 320 ? [0, innerHeight] : [haut, bas];
+}
+function placer(){
+  if(phase === 'fini') return;
+  ZONE = zoneVisible(); const h = Math.round(ZONE[0]), b = Math.round(innerHeight - ZONE[1]);
+  porte.style.padding = titre.style.padding = `${h + 24}px 24px ${b + 24}px`;
+  passer.style.bottom = `${b + 16}px`;
+}
 function cadre(){
-  const cw = Math.min(Wc*0.88, 1120), ch = Math.min(Hc*0.5, cw*(Wc < 600 ? 0.92 : 0.56));
-  const x0 = (Wc-cw)/2, y0 = (Hc-ch)/2 - Hc*0.02;
+  const zt = ZONE ? ZONE[0] : 0, Hv = ZONE ? ZONE[1] - ZONE[0] : Hc;
+  const cw = Math.min(Wc*0.88, 1120), ch = Math.min(Hv*0.5, cw*(Wc < 600 ? 0.92 : 0.56));
+  const x0 = (Wc-cw)/2, y0 = zt + (Hv-ch)/2 - Hv*0.02;
   return {x0, y0, cw, ch, X: i => x0 + (i+0.5)*cw/N, Y: v => y0 + (VMAX-v)/(VMAX-VMIN)*ch, pas: cw/N};
 }
 function bougie(F, i, k){
@@ -752,7 +767,7 @@ function entrer(){
   if(reduit){ phase = 'film'; setTimeout(() => ouvrir(false), 250); return; }
   const debut = mode === 'long' ? 0.3 : 0.18;
   setTimeout(() => {
-    phase = 'film'; passer.hidden = false; t0 = performance.now();
+    phase = 'film'; placer(); passer.hidden = false; t0 = performance.now();
     if(mode === 'long'){
       taille(); S.sons(cadre());
     } else {
@@ -784,9 +799,11 @@ function rejouer(m){
   cancelAnimationFrame(raf); couper(); mode = m || null; phase = 'porte';
   ov.hidden = false; ov.classList.remove('ouvre', 'vite'); porte.classList.remove('part'); passer.hidden = true; btEcran.hidden = true;
   tImg.style.opacity = tH.style.opacity = tP.style.opacity = 0; tTrait.style.transform = 'scaleX(0)';
-  document.body.classList.add('gen-actif'); raf = requestAnimationFrame(boucle);
+  document.body.classList.add('gen-actif'); placer(); raf = requestAnimationFrame(boucle);
   setTimeout(() => { try{ $g('gen-entrer').focus({preventScroll:true}); }catch(_){} }, 50);
 }
+window.addEventListener('resize', placer);
+try{ let w = window; while(w !== w.parent){ w = w.parent; w.addEventListener('scroll', placer, {passive: true}); w.addEventListener('resize', placer); } }catch(_){}
 window.TFGenerique = {rejouer};
 majSon(); rejouer(null);
 }
