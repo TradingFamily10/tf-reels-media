@@ -1,0 +1,3477 @@
+{
+ "fps": 30,
+ "duration": 76.723,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.078,
+   "w0": 0,
+   "w1": 10,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 4.138,
+   "end": 6.928,
+   "w0": 11,
+   "w1": 19,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 6.988,
+   "end": 11.302,
+   "w0": 20,
+   "w1": 32,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 11.362,
+   "end": 14.591,
+   "w0": 33,
+   "w1": 46,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 14.651,
+   "end": 18.021,
+   "w0": 47,
+   "w1": 55,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 18.081,
+   "end": 22.454,
+   "w0": 56,
+   "w1": 72,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 22.514,
+   "end": 24.038,
+   "w0": 73,
+   "w1": 78,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 24.098,
+   "end": 27.73,
+   "w0": 79,
+   "w1": 91,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 27.79,
+   "end": 33.349,
+   "w0": 92,
+   "w1": 108,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 33.409,
+   "end": 35.846,
+   "w0": 109,
+   "w1": 116,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 35.906,
+   "end": 39.381,
+   "w0": 117,
+   "w1": 130,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 39.441,
+   "end": 42.913,
+   "w0": 131,
+   "w1": 144,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 42.973,
+   "end": 47.742,
+   "w0": 145,
+   "w1": 162,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 47.802,
+   "end": 52.11,
+   "w0": 163,
+   "w1": 175,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 52.17,
+   "end": 57.081,
+   "w0": 176,
+   "w1": 188,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 57.141,
+   "end": 60.691,
+   "w0": 189,
+   "w1": 200,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_15.wav"
+  },
+  {
+   "i": 16,
+   "start": 60.751,
+   "end": 74.813,
+   "w0": 201,
+   "w1": 245,
+   "voice": "episodes/ep95_croissance_lescure/voice/beat_16.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "1 %",
+   "start": 0.0,
+   "end": 0.58,
+   "beat": 0
+  },
+  {
+   "w": "promis,",
+   "start": 0.58,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "0,2 %",
+   "start": 1.0,
+   "end": 2.08,
+   "beat": 0
+  },
+  {
+   "w": "annoncé",
+   "start": 2.08,
+   "end": 2.42,
+   "beat": 0
+  },
+  {
+   "w": "ce",
+   "start": 2.42,
+   "end": 2.54,
+   "beat": 0
+  },
+  {
+   "w": "matin :",
+   "start": 2.54,
+   "end": 2.8,
+   "beat": 0
+  },
+  {
+   "w": "qui",
+   "start": 3.0,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "va",
+   "start": 3.08,
+   "end": 3.2,
+   "beat": 0
+  },
+  {
+   "w": "payer",
+   "start": 3.2,
+   "end": 3.4,
+   "beat": 0
+  },
+  {
+   "w": "la",
+   "start": 3.4,
+   "end": 3.54,
+   "beat": 0
+  },
+  {
+   "w": "différence ?",
+   "start": 3.54,
+   "end": 3.78,
+   "beat": 0
+  },
+  {
+   "w": "Ce",
+   "start": 4.138,
+   "end": 4.478,
+   "beat": 1
+  },
+  {
+   "w": "matin,",
+   "start": 4.478,
+   "end": 4.698,
+   "beat": 1
+  },
+  {
+   "w": "Bercy",
+   "start": 4.858,
+   "end": 5.138,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 5.138,
+   "end": 5.238,
+   "beat": 1
+  },
+  {
+   "w": "encore",
+   "start": 5.238,
+   "end": 5.538,
+   "beat": 1
+  },
+  {
+   "w": "raboté",
+   "start": 5.538,
+   "end": 5.978,
+   "beat": 1
+  },
+  {
+   "w": "la",
+   "start": 5.978,
+   "end": 6.058,
+   "beat": 1
+  },
+  {
+   "w": "croissance",
+   "start": 6.058,
+   "end": 6.398,
+   "beat": 1
+  },
+  {
+   "w": "française.",
+   "start": 6.398,
+   "end": 6.758,
+   "beat": 1
+  },
+  {
+   "w": "Pour",
+   "start": 6.988,
+   "end": 7.088,
+   "beat": 2
+  },
+  {
+   "w": "2026,",
+   "start": 7.088,
+   "end": 7.728,
+   "beat": 2
+  },
+  {
+   "w": "l'État",
+   "start": 8.108,
+   "end": 8.248,
+   "beat": 2
+  },
+  {
+   "w": "visait",
+   "start": 8.248,
+   "end": 8.588,
+   "beat": 2
+  },
+  {
+   "w": "1 %",
+   "start": 8.588,
+   "end": 8.788,
+   "beat": 2
+  },
+  {
+   "w": "de",
+   "start": 9.048,
+   "end": 9.208,
+   "beat": 2
+  },
+  {
+   "w": "croissance.",
+   "start": 9.208,
+   "end": 9.668,
+   "beat": 2
+  },
+  {
+   "w": "Aujourd'hui,",
+   "start": 9.848,
+   "end": 10.028,
+   "beat": 2
+  },
+  {
+   "w": "c'est",
+   "start": 10.588,
+   "end": 10.648,
+   "beat": 2
+  },
+  {
+   "w": "0,2 %.",
+   "start": 10.648,
+   "end": 10.768,
+   "beat": 2
+  },
+  {
+   "w": "Cinq",
+   "start": 10.768,
+   "end": 10.848,
+   "beat": 2
+  },
+  {
+   "w": "fois",
+   "start": 10.848,
+   "end": 11.028,
+   "beat": 2
+  },
+  {
+   "w": "moins.",
+   "start": 11.028,
+   "end": 11.208,
+   "beat": 2
+  },
+  {
+   "w": "Et",
+   "start": 11.362,
+   "end": 11.482,
+   "beat": 3
+  },
+  {
+   "w": "pour",
+   "start": 11.482,
+   "end": 11.602,
+   "beat": 3
+  },
+  {
+   "w": "2027,",
+   "start": 11.602,
+   "end": 12.222,
+   "beat": 3
+  },
+  {
+   "w": "la",
+   "start": 12.222,
+   "end": 12.253,
+   "beat": 3
+  },
+  {
+   "w": "prévision",
+   "start": 12.253,
+   "end": 12.395,
+   "beat": 3
+  },
+  {
+   "w": "est",
+   "start": 12.395,
+   "end": 12.442,
+   "beat": 3
+  },
+  {
+   "w": "coupée",
+   "start": 12.442,
+   "end": 12.702,
+   "beat": 3
+  },
+  {
+   "w": "en",
+   "start": 12.702,
+   "end": 12.822,
+   "beat": 3
+  },
+  {
+   "w": "deux :",
+   "start": 12.822,
+   "end": 13.002,
+   "beat": 3
+  },
+  {
+   "w": "0,5 %",
+   "start": 13.002,
+   "end": 13.347,
+   "beat": 3
+  },
+  {
+   "w": "au",
+   "start": 13.347,
+   "end": 13.486,
+   "beat": 3
+  },
+  {
+   "w": "lieu",
+   "start": 13.486,
+   "end": 13.762,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 13.762,
+   "end": 13.902,
+   "beat": 3
+  },
+  {
+   "w": "1 %.",
+   "start": 13.902,
+   "end": 14.562,
+   "beat": 3
+  },
+  {
+   "w": "Problème :",
+   "start": 14.651,
+   "end": 14.991,
+   "beat": 4
+  },
+  {
+   "w": "tout",
+   "start": 15.271,
+   "end": 15.391,
+   "beat": 4
+  },
+  {
+   "w": "le",
+   "start": 15.391,
+   "end": 15.531,
+   "beat": 4
+  },
+  {
+   "w": "budget",
+   "start": 15.531,
+   "end": 15.791,
+   "beat": 4
+  },
+  {
+   "w": "2027",
+   "start": 15.791,
+   "end": 16.411,
+   "beat": 4
+  },
+  {
+   "w": "repose",
+   "start": 16.411,
+   "end": 17.031,
+   "beat": 4
+  },
+  {
+   "w": "sur",
+   "start": 17.031,
+   "end": 17.231,
+   "beat": 4
+  },
+  {
+   "w": "ce",
+   "start": 17.231,
+   "end": 17.371,
+   "beat": 4
+  },
+  {
+   "w": "1 %.",
+   "start": 17.371,
+   "end": 17.811,
+   "beat": 4
+  },
+  {
+   "w": "Et",
+   "start": 18.081,
+   "end": 18.201,
+   "beat": 5
+  },
+  {
+   "w": "ce",
+   "start": 18.201,
+   "end": 18.321,
+   "beat": 5
+  },
+  {
+   "w": "n'est",
+   "start": 18.361,
+   "end": 18.461,
+   "beat": 5
+  },
+  {
+   "w": "pas",
+   "start": 18.461,
+   "end": 18.541,
+   "beat": 5
+  },
+  {
+   "w": "le",
+   "start": 18.541,
+   "end": 18.661,
+   "beat": 5
+  },
+  {
+   "w": "pire :",
+   "start": 18.661,
+   "end": 19.001,
+   "beat": 5
+  },
+  {
+   "w": "deux",
+   "start": 19.161,
+   "end": 19.341,
+   "beat": 5
+  },
+  {
+   "w": "trimestres",
+   "start": 19.341,
+   "end": 19.781,
+   "beat": 5
+  },
+  {
+   "w": "de",
+   "start": 19.781,
+   "end": 19.901,
+   "beat": 5
+  },
+  {
+   "w": "recul",
+   "start": 19.901,
+   "end": 20.261,
+   "beat": 5
+  },
+  {
+   "w": "d'affilée.",
+   "start": 20.381,
+   "end": 20.741,
+   "beat": 5
+  },
+  {
+   "w": "La",
+   "start": 20.901,
+   "end": 20.981,
+   "beat": 5
+  },
+  {
+   "w": "France",
+   "start": 20.981,
+   "end": 21.241,
+   "beat": 5
+  },
+  {
+   "w": "est",
+   "start": 21.241,
+   "end": 21.421,
+   "beat": 5
+  },
+  {
+   "w": "en",
+   "start": 21.421,
+   "end": 21.501,
+   "beat": 5
+  },
+  {
+   "w": "récession",
+   "start": 21.501,
+   "end": 21.921,
+   "beat": 5
+  },
+  {
+   "w": "technique.",
+   "start": 21.921,
+   "end": 22.261,
+   "beat": 5
+  },
+  {
+   "w": "Alors…",
+   "start": 22.514,
+   "end": 22.834,
+   "beat": 6
+  },
+  {
+   "w": "qui",
+   "start": 23.154,
+   "end": 23.254,
+   "beat": 6
+  },
+  {
+   "w": "va",
+   "start": 23.254,
+   "end": 23.394,
+   "beat": 6
+  },
+  {
+   "w": "boucher",
+   "start": 23.394,
+   "end": 23.694,
+   "beat": 6
+  },
+  {
+   "w": "le",
+   "start": 23.694,
+   "end": 23.754,
+   "beat": 6
+  },
+  {
+   "w": "trou ?",
+   "start": 23.754,
+   "end": 23.934,
+   "beat": 6
+  },
+  {
+   "w": "Ce",
+   "start": 24.098,
+   "end": 24.298,
+   "beat": 7
+  },
+  {
+   "w": "budget,",
+   "start": 24.298,
+   "end": 24.578,
+   "beat": 7
+  },
+  {
+   "w": "je",
+   "start": 24.838,
+   "end": 25.018,
+   "beat": 7
+  },
+  {
+   "w": "le",
+   "start": 25.018,
+   "end": 25.138,
+   "beat": 7
+  },
+  {
+   "w": "décortique",
+   "start": 25.138,
+   "end": 25.598,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 25.598,
+   "end": 25.818,
+   "beat": 7
+  },
+  {
+   "w": "direct",
+   "start": 25.818,
+   "end": 26.138,
+   "beat": 7
+  },
+  {
+   "w": "sur",
+   "start": 26.138,
+   "end": 26.478,
+   "beat": 7
+  },
+  {
+   "w": "mon",
+   "start": 26.478,
+   "end": 26.598,
+   "beat": 7
+  },
+  {
+   "w": "Telegram.",
+   "start": 26.598,
+   "end": 27.218,
+   "beat": 7
+  },
+  {
+   "w": "Lien",
+   "start": 27.258,
+   "end": 27.438,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 27.438,
+   "end": 27.578,
+   "beat": 7
+  },
+  {
+   "w": "bio.",
+   "start": 27.578,
+   "end": 27.698,
+   "beat": 7
+  },
+  {
+   "w": "Moins",
+   "start": 27.79,
+   "end": 28.07,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 28.07,
+   "end": 28.09,
+   "beat": 8
+  },
+  {
+   "w": "croissance,",
+   "start": 28.09,
+   "end": 28.61,
+   "beat": 8
+  },
+  {
+   "w": "c'est",
+   "start": 28.93,
+   "end": 29.01,
+   "beat": 8
+  },
+  {
+   "w": "moins",
+   "start": 29.01,
+   "end": 29.19,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 29.19,
+   "end": 29.31,
+   "beat": 8
+  },
+  {
+   "w": "recettes",
+   "start": 29.31,
+   "end": 29.55,
+   "beat": 8
+  },
+  {
+   "w": "pour",
+   "start": 29.55,
+   "end": 29.71,
+   "beat": 8
+  },
+  {
+   "w": "l'État.",
+   "start": 29.81,
+   "end": 30.05,
+   "beat": 8
+  },
+  {
+   "w": "Mais",
+   "start": 30.23,
+   "end": 30.33,
+   "beat": 8
+  },
+  {
+   "w": "l'objectif",
+   "start": 30.37,
+   "end": 30.87,
+   "beat": 8
+  },
+  {
+   "w": "reste",
+   "start": 30.87,
+   "end": 31.17,
+   "beat": 8
+  },
+  {
+   "w": "5 %",
+   "start": 31.17,
+   "end": 31.53,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 31.83,
+   "end": 31.97,
+   "beat": 8
+  },
+  {
+   "w": "déficit",
+   "start": 31.97,
+   "end": 32.43,
+   "beat": 8
+  },
+  {
+   "w": "en",
+   "start": 32.43,
+   "end": 32.51,
+   "beat": 8
+  },
+  {
+   "w": "2027.",
+   "start": 32.51,
+   "end": 33.09,
+   "beat": 8
+  },
+  {
+   "w": "Le",
+   "start": 33.409,
+   "end": 33.549,
+   "beat": 9
+  },
+  {
+   "w": "ministre",
+   "start": 33.549,
+   "end": 33.829,
+   "beat": 9
+  },
+  {
+   "w": "le",
+   "start": 33.829,
+   "end": 34.089,
+   "beat": 9
+  },
+  {
+   "w": "jure :",
+   "start": 34.089,
+   "end": 34.449,
+   "beat": 9
+  },
+  {
+   "w": "cette",
+   "start": 34.629,
+   "end": 34.769,
+   "beat": 9
+  },
+  {
+   "w": "cible",
+   "start": 34.769,
+   "end": 35.049,
+   "beat": 9
+  },
+  {
+   "w": "est",
+   "start": 35.049,
+   "end": 35.149,
+   "beat": 9
+  },
+  {
+   "w": "« intangible ».",
+   "start": 35.149,
+   "end": 35.749,
+   "beat": 9
+  },
+  {
+   "w": "Pour",
+   "start": 35.906,
+   "end": 36.026,
+   "beat": 10
+  },
+  {
+   "w": "la",
+   "start": 36.026,
+   "end": 36.146,
+   "beat": 10
+  },
+  {
+   "w": "tenir,",
+   "start": 36.146,
+   "end": 36.426,
+   "beat": 10
+  },
+  {
+   "w": "il",
+   "start": 36.726,
+   "end": 36.806,
+   "beat": 10
+  },
+  {
+   "w": "faut",
+   "start": 36.806,
+   "end": 36.946,
+   "beat": 10
+  },
+  {
+   "w": "trouver",
+   "start": 36.946,
+   "end": 37.246,
+   "beat": 10
+  },
+  {
+   "w": "3",
+   "start": 37.246,
+   "end": 37.526,
+   "beat": 10
+  },
+  {
+   "w": "à",
+   "start": 37.526,
+   "end": 37.646,
+   "beat": 10
+  },
+  {
+   "w": "4",
+   "start": 37.646,
+   "end": 37.886,
+   "beat": 10
+  },
+  {
+   "w": "milliards",
+   "start": 37.886,
+   "end": 38.166,
+   "beat": 10
+  },
+  {
+   "w": "d'euros",
+   "start": 38.366,
+   "end": 38.466,
+   "beat": 10
+  },
+  {
+   "w": "d'efforts",
+   "start": 38.606,
+   "end": 38.866,
+   "beat": 10
+  },
+  {
+   "w": "en",
+   "start": 38.866,
+   "end": 38.966,
+   "beat": 10
+  },
+  {
+   "w": "plus.",
+   "start": 38.966,
+   "end": 39.166,
+   "beat": 10
+  },
+  {
+   "w": "Et",
+   "start": 39.441,
+   "end": 39.561,
+   "beat": 11
+  },
+  {
+   "w": "cet",
+   "start": 39.561,
+   "end": 39.721,
+   "beat": 11
+  },
+  {
+   "w": "après-midi",
+   "start": 39.721,
+   "end": 39.901,
+   "beat": 11
+  },
+  {
+   "w": "à",
+   "start": 40.461,
+   "end": 40.541,
+   "beat": 11
+  },
+  {
+   "w": "16",
+   "start": 40.541,
+   "end": 40.814,
+   "beat": 11
+  },
+  {
+   "w": "h",
+   "start": 40.814,
+   "end": 40.951,
+   "beat": 11
+  },
+  {
+   "w": "30,",
+   "start": 40.951,
+   "end": 41.361,
+   "beat": 11
+  },
+  {
+   "w": "le",
+   "start": 41.361,
+   "end": 41.461,
+   "beat": 11
+  },
+  {
+   "w": "Sénat",
+   "start": 41.461,
+   "end": 41.761,
+   "beat": 11
+  },
+  {
+   "w": "vote",
+   "start": 41.761,
+   "end": 42.021,
+   "beat": 11
+  },
+  {
+   "w": "le",
+   "start": 42.021,
+   "end": 42.161,
+   "beat": 11
+  },
+  {
+   "w": "budget",
+   "start": 42.161,
+   "end": 42.401,
+   "beat": 11
+  },
+  {
+   "w": "de",
+   "start": 42.401,
+   "end": 42.541,
+   "beat": 11
+  },
+  {
+   "w": "l'État.",
+   "start": 42.641,
+   "end": 42.801,
+   "beat": 11
+  },
+  {
+   "w": "Pour",
+   "start": 42.973,
+   "end": 43.113,
+   "beat": 12
+  },
+  {
+   "w": "toi,",
+   "start": 43.113,
+   "end": 43.333,
+   "beat": 12
+  },
+  {
+   "w": "le",
+   "start": 43.653,
+   "end": 43.733,
+   "beat": 12
+  },
+  {
+   "w": "risque",
+   "start": 43.733,
+   "end": 43.953,
+   "beat": 12
+  },
+  {
+   "w": "est",
+   "start": 43.953,
+   "end": 44.093,
+   "beat": 12
+  },
+  {
+   "w": "clair :",
+   "start": 44.093,
+   "end": 44.333,
+   "beat": 12
+  },
+  {
+   "w": "moins",
+   "start": 44.533,
+   "end": 44.693,
+   "beat": 12
+  },
+  {
+   "w": "de",
+   "start": 44.693,
+   "end": 44.873,
+   "beat": 12
+  },
+  {
+   "w": "recettes,",
+   "start": 44.873,
+   "end": 45.313,
+   "beat": 12
+  },
+  {
+   "w": "c'est",
+   "start": 45.593,
+   "end": 45.633,
+   "beat": 12
+  },
+  {
+   "w": "des",
+   "start": 45.633,
+   "end": 45.773,
+   "beat": 12
+  },
+  {
+   "w": "aides",
+   "start": 45.773,
+   "end": 45.993,
+   "beat": 12
+  },
+  {
+   "w": "rabotées…",
+   "start": 45.993,
+   "end": 46.493,
+   "beat": 12
+  },
+  {
+   "w": "ou",
+   "start": 46.493,
+   "end": 46.753,
+   "beat": 12
+  },
+  {
+   "w": "des",
+   "start": 46.753,
+   "end": 46.913,
+   "beat": 12
+  },
+  {
+   "w": "impôts",
+   "start": 46.913,
+   "end": 47.293,
+   "beat": 12
+  },
+  {
+   "w": "en",
+   "start": 47.293,
+   "end": 47.353,
+   "beat": 12
+  },
+  {
+   "w": "plus.",
+   "start": 47.353,
+   "end": 47.553,
+   "beat": 12
+  },
+  {
+   "w": "Le",
+   "start": 47.802,
+   "end": 48.042,
+   "beat": 13
+  },
+  {
+   "w": "chômage",
+   "start": 48.042,
+   "end": 48.522,
+   "beat": 13
+  },
+  {
+   "w": "est",
+   "start": 48.522,
+   "end": 48.762,
+   "beat": 13
+  },
+  {
+   "w": "déjà",
+   "start": 48.762,
+   "end": 49.002,
+   "beat": 13
+  },
+  {
+   "w": "à",
+   "start": 49.002,
+   "end": 49.102,
+   "beat": 13
+  },
+  {
+   "w": "8,2 % :",
+   "start": 49.382,
+   "end": 50.002,
+   "beat": 13
+  },
+  {
+   "w": "150 000",
+   "start": 50.002,
+   "end": 50.442,
+   "beat": 13
+  },
+  {
+   "w": "chômeurs",
+   "start": 50.822,
+   "end": 51.162,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 51.162,
+   "end": 51.282,
+   "beat": 13
+  },
+  {
+   "w": "plus",
+   "start": 51.282,
+   "end": 51.502,
+   "beat": 13
+  },
+  {
+   "w": "en",
+   "start": 51.502,
+   "end": 51.682,
+   "beat": 13
+  },
+  {
+   "w": "un",
+   "start": 51.682,
+   "end": 51.882,
+   "beat": 13
+  },
+  {
+   "w": "an.",
+   "start": 51.882,
+   "end": 52.022,
+   "beat": 13
+  },
+  {
+   "w": "Et",
+   "start": 52.17,
+   "end": 52.29,
+   "beat": 14
+  },
+  {
+   "w": "la",
+   "start": 52.29,
+   "end": 52.39,
+   "beat": 14
+  },
+  {
+   "w": "France",
+   "start": 52.39,
+   "end": 52.75,
+   "beat": 14
+  },
+  {
+   "w": "emprunte",
+   "start": 52.75,
+   "end": 53.27,
+   "beat": 14
+  },
+  {
+   "w": "à",
+   "start": 53.27,
+   "end": 53.35,
+   "beat": 14
+  },
+  {
+   "w": "4,47 %",
+   "start": 53.35,
+   "end": 54.53,
+   "beat": 14
+  },
+  {
+   "w": "sur",
+   "start": 54.53,
+   "end": 54.81,
+   "beat": 14
+  },
+  {
+   "w": "dix",
+   "start": 54.81,
+   "end": 55.05,
+   "beat": 14
+  },
+  {
+   "w": "ans,",
+   "start": 55.05,
+   "end": 55.19,
+   "beat": 14
+  },
+  {
+   "w": "contre",
+   "start": 55.29,
+   "end": 55.49,
+   "beat": 14
+  },
+  {
+   "w": "3,18 %",
+   "start": 55.49,
+   "end": 56.33,
+   "beat": 14
+  },
+  {
+   "w": "pour",
+   "start": 56.33,
+   "end": 56.53,
+   "beat": 14
+  },
+  {
+   "w": "l'Allemagne.",
+   "start": 56.65,
+   "end": 56.99,
+   "beat": 14
+  },
+  {
+   "w": "Alors,",
+   "start": 57.141,
+   "end": 57.381,
+   "beat": 15
+  },
+  {
+   "w": "simple",
+   "start": 57.641,
+   "end": 57.961,
+   "beat": 15
+  },
+  {
+   "w": "trou",
+   "start": 57.961,
+   "end": 58.201,
+   "beat": 15
+  },
+  {
+   "w": "d'air…",
+   "start": 58.341,
+   "end": 58.481,
+   "beat": 15
+  },
+  {
+   "w": "ou",
+   "start": 58.481,
+   "end": 58.741,
+   "beat": 15
+  },
+  {
+   "w": "début",
+   "start": 58.741,
+   "end": 59.001,
+   "beat": 15
+  },
+  {
+   "w": "d'une",
+   "start": 59.121,
+   "end": 59.221,
+   "beat": 15
+  },
+  {
+   "w": "vraie",
+   "start": 59.221,
+   "end": 59.561,
+   "beat": 15
+  },
+  {
+   "w": "crise",
+   "start": 59.561,
+   "end": 59.781,
+   "beat": 15
+  },
+  {
+   "w": "pour",
+   "start": 59.781,
+   "end": 59.981,
+   "beat": 15
+  },
+  {
+   "w": "ton",
+   "start": 59.981,
+   "end": 60.061,
+   "beat": 15
+  },
+  {
+   "w": "porte-monnaie ?",
+   "start": 60.301,
+   "end": 60.661,
+   "beat": 15
+  },
+  {
+   "w": "Les",
+   "start": 60.751,
+   "end": 60.891,
+   "beat": 16
+  },
+  {
+   "w": "chiffres",
+   "start": 60.891,
+   "end": 61.171,
+   "beat": 16
+  },
+  {
+   "w": "officiels",
+   "start": 61.171,
+   "end": 61.631,
+   "beat": 16
+  },
+  {
+   "w": "arrivent",
+   "start": 61.631,
+   "end": 61.971,
+   "beat": 16
+  },
+  {
+   "w": "toujours",
+   "start": 61.971,
+   "end": 62.211,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 62.211,
+   "end": 62.431,
+   "beat": 16
+  },
+  {
+   "w": "retard.",
+   "start": 62.431,
+   "end": 62.711,
+   "beat": 16
+  },
+  {
+   "w": "Sur",
+   "start": 63.011,
+   "end": 63.091,
+   "beat": 16
+  },
+  {
+   "w": "mon",
+   "start": 63.091,
+   "end": 63.211,
+   "beat": 16
+  },
+  {
+   "w": "canal",
+   "start": 63.211,
+   "end": 63.471,
+   "beat": 16
+  },
+  {
+   "w": "Telegram",
+   "start": 63.471,
+   "end": 64.011,
+   "beat": 16
+  },
+  {
+   "w": "gratuit,",
+   "start": 64.011,
+   "end": 64.211,
+   "beat": 16
+  },
+  {
+   "w": "tu",
+   "start": 64.571,
+   "end": 64.671,
+   "beat": 16
+  },
+  {
+   "w": "les",
+   "start": 64.671,
+   "end": 64.831,
+   "beat": 16
+  },
+  {
+   "w": "as",
+   "start": 64.831,
+   "end": 64.971,
+   "beat": 16
+  },
+  {
+   "w": "le",
+   "start": 64.971,
+   "end": 65.071,
+   "beat": 16
+  },
+  {
+   "w": "jour",
+   "start": 65.071,
+   "end": 65.311,
+   "beat": 16
+  },
+  {
+   "w": "même :",
+   "start": 65.311,
+   "end": 65.551,
+   "beat": 16
+  },
+  {
+   "w": "l'actu",
+   "start": 65.871,
+   "end": 66.091,
+   "beat": 16
+  },
+  {
+   "w": "géopolitique",
+   "start": 66.091,
+   "end": 66.751,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 66.751,
+   "end": 66.791,
+   "beat": 16
+  },
+  {
+   "w": "financière",
+   "start": 66.791,
+   "end": 67.311,
+   "beat": 16
+  },
+  {
+   "w": "décortiquée,",
+   "start": 67.311,
+   "end": 67.991,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 68.191,
+   "end": 68.271,
+   "beat": 16
+  },
+  {
+   "w": "analyses",
+   "start": 68.271,
+   "end": 68.591,
+   "beat": 16
+  },
+  {
+   "w": "d'actions",
+   "start": 68.731,
+   "end": 68.931,
+   "beat": 16
+  },
+  {
+   "w": "détaillées",
+   "start": 68.931,
+   "end": 69.591,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 69.591,
+   "end": 69.791,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 69.791,
+   "end": 69.911,
+   "beat": 16
+  },
+  {
+   "w": "opportunités",
+   "start": 69.911,
+   "end": 70.631,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 70.631,
+   "end": 70.771,
+   "beat": 16
+  },
+  {
+   "w": "temps",
+   "start": 70.771,
+   "end": 70.971,
+   "beat": 16
+  },
+  {
+   "w": "réel.",
+   "start": 70.971,
+   "end": 71.331,
+   "beat": 16
+  },
+  {
+   "w": "Plus",
+   "start": 71.451,
+   "end": 71.591,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 71.591,
+   "end": 71.731,
+   "beat": 16
+  },
+  {
+   "w": "22 000",
+   "start": 72.051,
+   "end": 72.211,
+   "beat": 16
+  },
+  {
+   "w": "personnes",
+   "start": 72.211,
+   "end": 72.531,
+   "beat": 16
+  },
+  {
+   "w": "y",
+   "start": 72.531,
+   "end": 72.731,
+   "beat": 16
+  },
+  {
+   "w": "sont",
+   "start": 72.731,
+   "end": 72.831,
+   "beat": 16
+  },
+  {
+   "w": "déjà.",
+   "start": 72.831,
+   "end": 73.131,
+   "beat": 16
+  },
+  {
+   "w": "Accès",
+   "start": 73.331,
+   "end": 73.631,
+   "beat": 16
+  },
+  {
+   "w": "gratuit,",
+   "start": 73.631,
+   "end": 73.891,
+   "beat": 16
+  },
+  {
+   "w": "lien",
+   "start": 74.231,
+   "end": 74.391,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 74.391,
+   "end": 74.491,
+   "beat": 16
+  },
+  {
+   "w": "bio.",
+   "start": 74.491,
+   "end": 74.671,
+   "beat": 16
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1
+    ]
+   ],
+   "beat": 0,
+   "end": 1.0
+  },
+  {
+   "start": 1.0,
+   "lines": [
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ]
+   ],
+   "beat": 0,
+   "end": 3.0
+  },
+  {
+   "start": 3.0,
+   "lines": [
+    [
+     6,
+     7,
+     8
+    ]
+   ],
+   "beat": 0,
+   "end": 3.4
+  },
+  {
+   "start": 3.4,
+   "lines": [
+    [
+     9,
+     10
+    ]
+   ],
+   "beat": 0,
+   "end": 4.138
+  },
+  {
+   "start": 4.138,
+   "lines": [
+    [
+     11,
+     12
+    ]
+   ],
+   "beat": 1,
+   "end": 4.858
+  },
+  {
+   "start": 4.858,
+   "lines": [
+    [
+     13,
+     14
+    ],
+    [
+     15,
+     16
+    ]
+   ],
+   "beat": 1,
+   "end": 5.978
+  },
+  {
+   "start": 5.978,
+   "lines": [
+    [
+     17,
+     18
+    ],
+    [
+     19
+    ]
+   ],
+   "beat": 1,
+   "end": 6.988
+  },
+  {
+   "start": 6.988,
+   "lines": [
+    [
+     20,
+     21
+    ]
+   ],
+   "beat": 2,
+   "end": 8.108
+  },
+  {
+   "start": 8.108,
+   "lines": [
+    [
+     22
+    ],
+    [
+     23,
+     24
+    ]
+   ],
+   "beat": 2,
+   "end": 9.048
+  },
+  {
+   "start": 9.048,
+   "lines": [
+    [
+     25,
+     26
+    ]
+   ],
+   "beat": 2,
+   "end": 9.848
+  },
+  {
+   "start": 9.848,
+   "lines": [
+    [
+     27
+    ],
+    [
+     28,
+     29
+    ]
+   ],
+   "beat": 2,
+   "end": 10.768
+  },
+  {
+   "start": 10.768,
+   "lines": [
+    [
+     30,
+     31
+    ],
+    [
+     32
+    ]
+   ],
+   "beat": 2,
+   "end": 11.362
+  },
+  {
+   "start": 11.362,
+   "lines": [
+    [
+     33,
+     34,
+     35
+    ]
+   ],
+   "beat": 3,
+   "end": 12.222
+  },
+  {
+   "start": 12.222,
+   "lines": [
+    [
+     36,
+     37
+    ],
+    [
+     38,
+     39
+    ]
+   ],
+   "beat": 3,
+   "end": 12.702
+  },
+  {
+   "start": 12.702,
+   "lines": [
+    [
+     40,
+     41
+    ]
+   ],
+   "beat": 3,
+   "end": 13.002
+  },
+  {
+   "start": 13.002,
+   "lines": [
+    [
+     42,
+     43,
+     44
+    ]
+   ],
+   "beat": 3,
+   "end": 13.762
+  },
+  {
+   "start": 13.762,
+   "lines": [
+    [
+     45,
+     46
+    ]
+   ],
+   "beat": 3,
+   "end": 14.651
+  },
+  {
+   "start": 14.651,
+   "lines": [
+    [
+     47
+    ]
+   ],
+   "beat": 4,
+   "end": 15.271
+  },
+  {
+   "start": 15.271,
+   "lines": [
+    [
+     48,
+     49
+    ],
+    [
+     50,
+     51
+    ]
+   ],
+   "beat": 4,
+   "end": 16.411
+  },
+  {
+   "start": 16.411,
+   "lines": [
+    [
+     52,
+     53
+    ],
+    [
+     54,
+     55
+    ]
+   ],
+   "beat": 4,
+   "end": 18.081
+  },
+  {
+   "start": 18.081,
+   "lines": [
+    [
+     56,
+     57
+    ],
+    [
+     58,
+     59
+    ]
+   ],
+   "beat": 5,
+   "end": 18.541
+  },
+  {
+   "start": 18.541,
+   "lines": [
+    [
+     60,
+     61
+    ]
+   ],
+   "beat": 5,
+   "end": 19.161
+  },
+  {
+   "start": 19.161,
+   "lines": [
+    [
+     62,
+     63
+    ],
+    [
+     64,
+     65
+    ]
+   ],
+   "beat": 5,
+   "end": 20.381
+  },
+  {
+   "start": 20.381,
+   "lines": [
+    [
+     66
+    ]
+   ],
+   "beat": 5,
+   "end": 20.901
+  },
+  {
+   "start": 20.901,
+   "lines": [
+    [
+     67,
+     68,
+     69
+    ]
+   ],
+   "beat": 5,
+   "end": 21.421
+  },
+  {
+   "start": 21.421,
+   "lines": [
+    [
+     70,
+     71
+    ],
+    [
+     72
+    ]
+   ],
+   "beat": 5,
+   "end": 22.514
+  },
+  {
+   "start": 22.514,
+   "lines": [
+    [
+     73
+    ]
+   ],
+   "beat": 6,
+   "end": 23.154
+  },
+  {
+   "start": 23.154,
+   "lines": [
+    [
+     74,
+     75
+    ],
+    [
+     76
+    ]
+   ],
+   "beat": 6,
+   "end": 23.694
+  },
+  {
+   "start": 23.694,
+   "lines": [
+    [
+     77,
+     78
+    ]
+   ],
+   "beat": 6,
+   "end": 24.098
+  },
+  {
+   "start": 24.098,
+   "lines": [
+    [
+     79,
+     80
+    ]
+   ],
+   "beat": 7,
+   "end": 24.838
+  },
+  {
+   "start": 24.838,
+   "lines": [
+    [
+     81,
+     82
+    ],
+    [
+     83
+    ]
+   ],
+   "beat": 7,
+   "end": 25.598
+  },
+  {
+   "start": 25.598,
+   "lines": [
+    [
+     84,
+     85,
+     86
+    ]
+   ],
+   "beat": 7,
+   "end": 26.478
+  },
+  {
+   "start": 26.478,
+   "lines": [
+    [
+     87,
+     88
+    ]
+   ],
+   "beat": 7,
+   "end": 27.258
+  },
+  {
+   "start": 27.258,
+   "lines": [
+    [
+     89,
+     90,
+     91
+    ]
+   ],
+   "beat": 7,
+   "end": 27.79
+  },
+  {
+   "start": 27.79,
+   "lines": [
+    [
+     92,
+     93
+    ],
+    [
+     94
+    ]
+   ],
+   "beat": 8,
+   "end": 28.93
+  },
+  {
+   "start": 28.93,
+   "lines": [
+    [
+     95,
+     96
+    ],
+    [
+     97,
+     98
+    ]
+   ],
+   "beat": 8,
+   "end": 29.55
+  },
+  {
+   "start": 29.55,
+   "lines": [
+    [
+     99,
+     100
+    ]
+   ],
+   "beat": 8,
+   "end": 30.23
+  },
+  {
+   "start": 30.23,
+   "lines": [
+    [
+     101,
+     102
+    ],
+    [
+     103
+    ]
+   ],
+   "beat": 8,
+   "end": 31.17
+  },
+  {
+   "start": 31.17,
+   "lines": [
+    [
+     104,
+     105
+    ],
+    [
+     106
+    ]
+   ],
+   "beat": 8,
+   "end": 32.43
+  },
+  {
+   "start": 32.43,
+   "lines": [
+    [
+     107,
+     108
+    ]
+   ],
+   "beat": 8,
+   "end": 33.409
+  },
+  {
+   "start": 33.409,
+   "lines": [
+    [
+     109,
+     110
+    ],
+    [
+     111,
+     112
+    ]
+   ],
+   "beat": 9,
+   "end": 34.629
+  },
+  {
+   "start": 34.629,
+   "lines": [
+    [
+     113
+    ],
+    [
+     114,
+     115
+    ]
+   ],
+   "beat": 9,
+   "end": 35.149
+  },
+  {
+   "start": 35.149,
+   "lines": [
+    [
+     116
+    ]
+   ],
+   "beat": 9,
+   "end": 35.906
+  },
+  {
+   "start": 35.906,
+   "lines": [
+    [
+     117,
+     118
+    ],
+    [
+     119
+    ]
+   ],
+   "beat": 10,
+   "end": 36.726
+  },
+  {
+   "start": 36.726,
+   "lines": [
+    [
+     120,
+     121
+    ],
+    [
+     122,
+     123
+    ]
+   ],
+   "beat": 10,
+   "end": 37.526
+  },
+  {
+   "start": 37.526,
+   "lines": [
+    [
+     124,
+     125,
+     126
+    ],
+    [
+     127
+    ]
+   ],
+   "beat": 10,
+   "end": 38.606
+  },
+  {
+   "start": 38.606,
+   "lines": [
+    [
+     128
+    ],
+    [
+     129,
+     130
+    ]
+   ],
+   "beat": 10,
+   "end": 39.441
+  },
+  {
+   "start": 39.441,
+   "lines": [
+    [
+     131,
+     132
+    ],
+    [
+     133
+    ]
+   ],
+   "beat": 11,
+   "end": 40.461
+  },
+  {
+   "start": 40.461,
+   "lines": [
+    [
+     134,
+     135,
+     136,
+     137
+    ]
+   ],
+   "beat": 11,
+   "end": 41.361
+  },
+  {
+   "start": 41.361,
+   "lines": [
+    [
+     138,
+     139,
+     140
+    ]
+   ],
+   "beat": 11,
+   "end": 42.021
+  },
+  {
+   "start": 42.021,
+   "lines": [
+    [
+     141,
+     142
+    ],
+    [
+     143,
+     144
+    ]
+   ],
+   "beat": 11,
+   "end": 42.973
+  },
+  {
+   "start": 42.973,
+   "lines": [
+    [
+     145,
+     146
+    ]
+   ],
+   "beat": 12,
+   "end": 43.653
+  },
+  {
+   "start": 43.653,
+   "lines": [
+    [
+     147,
+     148
+    ],
+    [
+     149,
+     150
+    ]
+   ],
+   "beat": 12,
+   "end": 44.533
+  },
+  {
+   "start": 44.533,
+   "lines": [
+    [
+     151,
+     152
+    ],
+    [
+     153
+    ]
+   ],
+   "beat": 12,
+   "end": 45.593
+  },
+  {
+   "start": 45.593,
+   "lines": [
+    [
+     154,
+     155
+    ],
+    [
+     156,
+     157
+    ]
+   ],
+   "beat": 12,
+   "end": 46.493
+  },
+  {
+   "start": 46.493,
+   "lines": [
+    [
+     158,
+     159,
+     160
+    ]
+   ],
+   "beat": 12,
+   "end": 47.293
+  },
+  {
+   "start": 47.293,
+   "lines": [
+    [
+     161,
+     162
+    ]
+   ],
+   "beat": 12,
+   "end": 47.802
+  },
+  {
+   "start": 47.802,
+   "lines": [
+    [
+     163,
+     164
+    ],
+    [
+     165,
+     166
+    ]
+   ],
+   "beat": 13,
+   "end": 49.002
+  },
+  {
+   "start": 49.002,
+   "lines": [
+    [
+     167,
+     168
+    ]
+   ],
+   "beat": 13,
+   "end": 50.002
+  },
+  {
+   "start": 50.002,
+   "lines": [
+    [
+     169
+    ],
+    [
+     170,
+     171
+    ]
+   ],
+   "beat": 13,
+   "end": 51.282
+  },
+  {
+   "start": 51.282,
+   "lines": [
+    [
+     172,
+     173
+    ],
+    [
+     174,
+     175
+    ]
+   ],
+   "beat": 13,
+   "end": 52.17
+  },
+  {
+   "start": 52.17,
+   "lines": [
+    [
+     176,
+     177,
+     178
+    ],
+    [
+     179
+    ]
+   ],
+   "beat": 14,
+   "end": 53.27
+  },
+  {
+   "start": 53.27,
+   "lines": [
+    [
+     180,
+     181
+    ],
+    [
+     182,
+     183
+    ]
+   ],
+   "beat": 14,
+   "end": 55.05
+  },
+  {
+   "start": 55.05,
+   "lines": [
+    [
+     184,
+     185
+    ],
+    [
+     186
+    ]
+   ],
+   "beat": 14,
+   "end": 56.33
+  },
+  {
+   "start": 56.33,
+   "lines": [
+    [
+     187,
+     188
+    ]
+   ],
+   "beat": 14,
+   "end": 57.141
+  },
+  {
+   "start": 57.141,
+   "lines": [
+    [
+     189,
+     190
+    ],
+    [
+     191,
+     192
+    ]
+   ],
+   "beat": 15,
+   "end": 58.481
+  },
+  {
+   "start": 58.481,
+   "lines": [
+    [
+     193,
+     194
+    ],
+    [
+     195,
+     196
+    ]
+   ],
+   "beat": 15,
+   "end": 59.561
+  },
+  {
+   "start": 59.561,
+   "lines": [
+    [
+     197
+    ],
+    [
+     198,
+     199
+    ]
+   ],
+   "beat": 15,
+   "end": 60.301
+  },
+  {
+   "start": 60.301,
+   "lines": [
+    [
+     200
+    ]
+   ],
+   "beat": 15,
+   "end": 60.751
+  },
+  {
+   "start": 60.751,
+   "lines": [
+    [
+     201,
+     202
+    ],
+    [
+     203
+    ]
+   ],
+   "beat": 16,
+   "end": 61.631
+  },
+  {
+   "start": 61.631,
+   "lines": [
+    [
+     204,
+     205
+    ]
+   ],
+   "beat": 16,
+   "end": 62.211
+  },
+  {
+   "start": 62.211,
+   "lines": [
+    [
+     206,
+     207
+    ]
+   ],
+   "beat": 16,
+   "end": 63.011
+  },
+  {
+   "start": 63.011,
+   "lines": [
+    [
+     208,
+     209,
+     210
+    ],
+    [
+     211
+    ]
+   ],
+   "beat": 16,
+   "end": 64.011
+  },
+  {
+   "start": 64.011,
+   "lines": [
+    [
+     212
+    ],
+    [
+     213,
+     214,
+     215
+    ]
+   ],
+   "beat": 16,
+   "end": 64.971
+  },
+  {
+   "start": 64.971,
+   "lines": [
+    [
+     216,
+     217
+    ],
+    [
+     218
+    ]
+   ],
+   "beat": 16,
+   "end": 65.871
+  },
+  {
+   "start": 65.871,
+   "lines": [
+    [
+     219
+    ],
+    [
+     220
+    ]
+   ],
+   "beat": 16,
+   "end": 66.751
+  },
+  {
+   "start": 66.751,
+   "lines": [
+    [
+     221,
+     222
+    ],
+    [
+     223
+    ]
+   ],
+   "beat": 16,
+   "end": 68.191
+  },
+  {
+   "start": 68.191,
+   "lines": [
+    [
+     224,
+     225
+    ],
+    [
+     226
+    ]
+   ],
+   "beat": 16,
+   "end": 68.931
+  },
+  {
+   "start": 68.931,
+   "lines": [
+    [
+     227,
+     228
+    ]
+   ],
+   "beat": 16,
+   "end": 69.791
+  },
+  {
+   "start": 69.791,
+   "lines": [
+    [
+     229,
+     230
+    ],
+    [
+     231,
+     232
+    ]
+   ],
+   "beat": 16,
+   "end": 70.971
+  },
+  {
+   "start": 70.971,
+   "lines": [
+    [
+     233
+    ]
+   ],
+   "beat": 16,
+   "end": 71.451
+  },
+  {
+   "start": 71.451,
+   "lines": [
+    [
+     234,
+     235,
+     236
+    ],
+    [
+     237
+    ]
+   ],
+   "beat": 16,
+   "end": 72.531
+  },
+  {
+   "start": 72.531,
+   "lines": [
+    [
+     238,
+     239,
+     240
+    ]
+   ],
+   "beat": 16,
+   "end": 73.331
+  },
+  {
+   "start": 73.331,
+   "lines": [
+    [
+     241,
+     242
+    ]
+   ],
+   "beat": 16,
+   "end": 74.231
+  },
+  {
+   "start": 74.231,
+   "lines": [
+    [
+     243,
+     244,
+     245
+    ]
+   ],
+   "beat": 16,
+   "end": 75.013
+  }
+ ],
+ "overlays": [
+  {
+   "type": "date",
+   "text": "MERCREDI 9 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+   "until_beat": 1,
+   "start": 0.0,
+   "end": 6.988
+  },
+  {
+   "type": "news",
+   "at_word": 0,
+   "left": "MINISTÈRE DE L'ÉCONOMIE",
+   "right": "9 DÉC. 2026",
+   "tag": "CROISSANCE",
+   "headline": "Le gouvernement abaisse sa prévision de croissance : 0,2 % en 2026, 0,5 % en 2027",
+   "highlight": "0,2 % en 2026",
+   "sub": "Reuters (Boursorama) · 9 déc. 2026 · Politique Matin · 9 déc. 2026",
+   "start": 0.0,
+   "end": 4.138
+  },
+  {
+   "type": "source",
+   "text": "France Inter via Politique Matin · 9 déc. 2026 · BFM Business · 9 déc. 2026",
+   "start": 4.138,
+   "end": 6.988
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "PRÉVISION 2026 · AU DÉPART",
+    "value_to": 1,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " %",
+    "color": "gold",
+    "desc": "puis 0,7 % en juillet, 0,5 % en septembre"
+   },
+   "b_at_word": 7,
+   "b": {
+    "kicker": "PRÉVISION 2026 · CE MATIN",
+    "value_to": 0.2,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": " %",
+    "color": "red",
+    "desc": "Reuters (Boursorama) · 9 déc. 2026 · Politique Matin · 9 déc. 2026"
+   },
+   "start": 6.988,
+   "end": 11.362,
+   "b_t": 9.848
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "CROISSANCE PRÉVUE EN 2027",
+   "value_from": 1,
+   "value_to": 0.5,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "pill": "DIVISÉE PAR DEUX",
+   "desc": "Reuters (Boursorama) · 9 déc. 2026 · Politique Matin · 9 déc. 2026 · BFM Business · 9 déc. 2026",
+   "start": 11.362,
+   "end": 14.651,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "TOUT LE BUDGET",
+    "REPOSE SUR 1 %"
+   ],
+   "at_word": 3,
+   "start": 15.531,
+   "end": 18.081
+  },
+  {
+   "type": "source",
+   "text": "Politique Matin · 9 déc. 2026",
+   "start": 14.651,
+   "end": 18.081
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "RÉCESSION",
+    "TECHNIQUE"
+   ],
+   "at_word": 15,
+   "start": 21.501,
+   "end": 22.514
+  },
+  {
+   "type": "source",
+   "text": "PIB T3 : −0,1 % · Reuters (Boursorama) · 9 déc. 2026 · Centaure Investissements · 9 déc. 2026",
+   "start": 18.081,
+   "end": 22.514
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "QUI VA",
+    "BOUCHER LE TROU ?"
+   ],
+   "at_word": 1,
+   "start": 23.154,
+   "end": 24.098
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_3435c02c_top.jpg",
+   "bio_at_word": 12,
+   "start": 24.098,
+   "end": 27.79,
+   "bio_t": 27.578
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "DÉFICIT 2026",
+    "value_to": 5.4,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": " %",
+    "color": "red",
+    "desc": "du PIB · jugé « acquis »"
+   },
+   "b_at_word": 10,
+   "b": {
+    "kicker": "OBJECTIF 2027",
+    "value_to": 5,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " %",
+    "color": "gold",
+    "desc": "du PIB · Reuters (Boursorama) · 9 déc. 2026 · Politique Matin · 9 déc. 2026"
+   },
+   "start": 27.79,
+   "end": 33.409,
+   "b_t": 30.37
+  },
+  {
+   "type": "news",
+   "at_word": 0,
+   "left": "ROLAND LESCURE",
+   "right": "9 DÉC. 2026",
+   "tag": "CITATION",
+   "headline": "« Cette cible-là, elle est intangible malgré un environnement macroéconomique dégradé »",
+   "highlight": "intangible",
+   "sub": "Reuters (Boursorama) · 9 déc. 2026",
+   "start": 33.409,
+   "end": 35.906
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "EFFORTS À TROUVER",
+   "value_from": 0,
+   "value_to": 4,
+   "decimals": 0,
+   "prefix": "3 à ",
+   "suffix": " Md€",
+   "color": "red",
+   "pill": "POUR TENIR 5 % DE DÉFICIT EN 2027",
+   "desc": "Reuters (Boursorama) · 9 déc. 2026",
+   "start": 35.906,
+   "end": 39.441
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "16 H 30 :",
+    "LE SÉNAT VOTE"
+   ],
+   "at_word": 2,
+   "start": 39.721,
+   "end": 42.973
+  },
+  {
+   "type": "source",
+   "text": "Politique Matin · 9 déc. 2026 · 49.3 sur la Sécu mardi : AFP (Boursorama) · 9 déc. 2026",
+   "start": 39.441,
+   "end": 42.973
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "TES AIDES",
+    "OU TES IMPÔTS ?"
+   ],
+   "at_word": 11,
+   "start": 45.773,
+   "end": 47.802
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "CHÔMAGE · T3 2026",
+   "value_from": 7.8,
+   "value_to": 8.2,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "pill": "+150 000 CHÔMEURS EN UN AN",
+   "desc": "Insee · 10 nov. 2026 (Mediaterranee) · Centaure Investissements · 9 déc. 2026",
+   "start": 47.802,
+   "end": 52.17
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "TAUX À 10 ANS · FRANCE",
+    "value_to": 4.47,
+    "decimals": 2,
+    "prefix": "",
+    "suffix": " %",
+    "color": "red",
+    "desc": "OAT"
+   },
+   "b_at_word": 12,
+   "b": {
+    "kicker": "TAUX À 10 ANS · ALLEMAGNE",
+    "value_to": 3.18,
+    "decimals": 2,
+    "prefix": "",
+    "suffix": " %",
+    "color": "gold",
+    "desc": "Bund · AFP (Boursorama) · 9 déc. 2026 · Centaure Investissements · 9 déc. 2026"
+   },
+   "start": 52.17,
+   "end": 57.141,
+   "b_t": 56.65,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "TROU D'AIR,",
+    "OU VRAIE CRISE ?"
+   ],
+   "at_word": 1,
+   "start": 57.641,
+   "end": 60.751
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Croissance divisée par cinq : ce que ça change pour toi",
+   "imgs": [
+    "tg_3435c02c_top.jpg",
+    "tg_1eaa56f0.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 35,
+   "bio_at_word": 44,
+   "button": "ACCÈS GRATUIT",
+   "start": 60.751,
+   "end": 74.923,
+   "subs_t": 72.051,
+   "bio_t": 74.491
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep95_croissance_lescure/broll/b0.mp4",
+   "start": 0.0,
+   "end": 2.96,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.45,
+   "at_word": 6,
+   "src": "episodes/ep95_croissance_lescure/broll/b0b.mp4",
+   "start": 2.96,
+   "end": 4.138,
+   "beat": 0
+  },
+  {
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep95_croissance_lescure/broll/b1.mp4",
+   "start": 4.138,
+   "end": 5.498,
+   "beat": 1
+  },
+  {
+   "clip": "b1b.mp4",
+   "ss": 1,
+   "cx": 0.3,
+   "at_word": 5,
+   "src": "episodes/ep95_croissance_lescure/broll/b1b.mp4",
+   "start": 5.498,
+   "end": 6.988,
+   "beat": 1
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep95_croissance_lescure/broll/b2.mp4",
+   "start": 6.988,
+   "end": 11.362,
+   "beat": 2
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep95_croissance_lescure/broll/b3.mp4",
+   "start": 11.362,
+   "end": 14.651,
+   "beat": 3
+  },
+  {
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep95_croissance_lescure/broll/b4.mp4",
+   "start": 14.651,
+   "end": 18.081,
+   "beat": 4
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep95_croissance_lescure/broll/b5.mp4",
+   "start": 18.081,
+   "end": 20.941,
+   "beat": 5
+  },
+  {
+   "clip": "b5b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 12,
+   "src": "episodes/ep95_croissance_lescure/broll/b5b.mp4",
+   "start": 20.941,
+   "end": 22.514,
+   "beat": 5
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep95_croissance_lescure/broll/b6.mp4",
+   "start": 22.514,
+   "end": 24.098,
+   "beat": 6
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep95_croissance_lescure/broll/b7.mp4",
+   "start": 24.098,
+   "end": 27.79,
+   "beat": 7
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep95_croissance_lescure/broll/b8.mp4",
+   "start": 27.79,
+   "end": 33.409,
+   "beat": 8
+  },
+  {
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.42,
+   "src": "episodes/ep95_croissance_lescure/broll/b9.mp4",
+   "start": 33.409,
+   "end": 35.906,
+   "beat": 9
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep95_croissance_lescure/broll/b10.mp4",
+   "start": 35.906,
+   "end": 39.441,
+   "beat": 10
+  },
+  {
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep95_croissance_lescure/broll/b11.mp4",
+   "start": 39.441,
+   "end": 41.421,
+   "beat": 11
+  },
+  {
+   "clip": "b11b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 8,
+   "src": "episodes/ep95_croissance_lescure/broll/b11b.mp4",
+   "start": 41.421,
+   "end": 42.973,
+   "beat": 11
+  },
+  {
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep95_croissance_lescure/broll/b12.mp4",
+   "start": 42.973,
+   "end": 45.733,
+   "beat": 12
+  },
+  {
+   "clip": "b12b.mp4",
+   "ss": 1,
+   "cx": 0.55,
+   "at_word": 11,
+   "src": "episodes/ep95_croissance_lescure/broll/b12b.mp4",
+   "start": 45.733,
+   "end": 47.802,
+   "beat": 12
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep95_croissance_lescure/broll/b13.mp4",
+   "start": 47.802,
+   "end": 52.17,
+   "beat": 13
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.72
+   },
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.72,
+   "blur": true,
+   "src": "episodes/ep95_croissance_lescure/broll/b14.mp4",
+   "start": 52.17,
+   "end": 57.141,
+   "beat": 14
+  },
+  {
+   "clip": "b16.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep95_croissance_lescure/broll/b16.mp4",
+   "start": 57.141,
+   "end": 60.751,
+   "beat": 15
+  },
+  {
+   "blur_prev": true,
+   "start": 60.751,
+   "end": 76.723,
+   "beat": 16
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 2.91,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 4.088,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 5.448,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 6.928,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 7.108,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 9.848,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 9.898,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 11.332,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 11.482,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 15.531,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 18.031,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 20.891,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 21.501,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 22.464,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 23.154,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 24.048,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 24.098,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 27.578,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 27.73,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 27.91,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 30.37,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 30.42,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 33.409,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 35.846,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 36.026,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 39.721,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 41.371,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 42.923,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 45.683,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 45.773,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 47.742,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 47.922,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 52.14,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 52.29,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 56.65,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 56.7,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 57.641,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 60.701,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 60.801,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 61.101,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 72.051,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 74.323,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 74.491,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 74.923,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   74.923,
+   77.723
+  ]
+ ],
+ "endcard": {
+  "start": 74.923,
+  "button": "ACCÈS GRATUIT",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "9 décembre 2026"
+}
