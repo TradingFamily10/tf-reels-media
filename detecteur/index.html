@@ -25,6 +25,60 @@ button:focus-visible,select:focus-visible{outline:2px solid var(--or);outline-of
 </style>
 </head>
 <body>
+<style>
+/* GÉNÉRIQUE D'ENTRÉE HAUTE PRÉCISION — module autonome (tout est préfixé gen-).
+   Porte : logo + nom de l'outil + bouton Entrer (le clic lance le plein écran et autorise le son).
+   1re visite : générique complet (~5,5 s). Visites suivantes : flash (~2 s). Passer / Échap à tout moment. */
+.gen{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(120% 90% at 50% 45%,#121008 0%,#070707 55%,#030303 100%);color:#f2f2f2;overflow:hidden;clip-path:inset(0 0 0 0);transition:clip-path .6s cubic-bezier(.75,0,.2,1)}
+.gen.ouvre{clip-path:inset(50% 0 50% 0)}
+.gen.vite{transition-duration:.35s}
+.gen canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gen-porte{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;transition:opacity .35s,transform .35s}
+.gen-porte.part{opacity:0;transform:scale(.97);pointer-events:none}
+.gen-porte img{width:clamp(76px,11vw,108px);height:auto;filter:drop-shadow(0 0 28px rgba(245,195,59,.28))}
+.gen-porte h1{font:800 clamp(36px,6vw,58px)/1.05 Montserrat,Inter,sans-serif;margin:8px 0 0;letter-spacing:-.01em;color:#f2f2f2}
+.gen-porte p{margin:0;color:#a9a9a9;font:400 16px/1.5 Inter,sans-serif;max-width:36ch}
+.gen-entrer{margin-top:16px;position:relative;overflow:hidden;background:linear-gradient(180deg,#ffd862,#f5c33b 55%,#d6a42a);color:#111;border:0;border-radius:999px;padding:0 40px;min-height:52px;font:700 17px Inter,sans-serif;cursor:pointer;box-shadow:0 0 0 1px rgba(255,216,98,.45),0 10px 34px rgba(245,195,59,.22);transition:transform .15s}
+.gen-entrer:hover{transform:translateY(-1px)}
+.gen-entrer:focus-visible,.gen-son:focus-visible,.gen-passer:focus-visible,.gen-ecran:focus-visible{outline:2px solid #f5c33b;outline-offset:3px}
+.gen-entrer::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.6) 50%,transparent 65%);transform:translateX(-130%);animation:gen-reflet 3.4s ease-in-out 1.2s infinite}
+@keyframes gen-reflet{0%,62%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.gen-son{background:none;border:0;color:#8f8f8f;font:500 14px Inter,sans-serif;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;cursor:pointer}
+.gen-son:hover{color:#d8d8d8}
+.gen-son svg{width:18px;height:18px;flex:none}
+.gen-titre{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;pointer-events:none}
+.gen-titre img{width:clamp(68px,9vw,96px);height:auto;opacity:0}
+.gen-titre h2{font:800 clamp(42px,7.6vw,86px)/1 Montserrat,Inter,sans-serif;margin:0;letter-spacing:-.015em;color:#f4f1ea;opacity:0}
+.gen-titre p{margin:0;color:#f5c33b;font:600 clamp(15px,1.8vw,19px) Inter,sans-serif;opacity:0}
+.gen-trait{width:min(340px,62vw);height:2px;background:linear-gradient(90deg,transparent,#f5c33b,transparent);transform:scaleX(0)}
+.gen-passer{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));background:rgba(18,18,18,.75);border:1px solid #333;color:#d0d0d0;border-radius:999px;padding:0 18px;min-height:44px;font:500 14px Inter,sans-serif;cursor:pointer}
+.gen-passer:hover{border-color:#b8902a;color:#fff}
+.gen-ecran{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:2147482000;background:rgba(17,17,17,.92);border:1px solid #2e2e2e;color:#d8d8d8;border-radius:999px;padding:0 14px;min-height:40px;font:500 13.5px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.gen-ecran:hover{border-color:#b8902a;color:#fff}
+.gen-ecran svg{width:16px;height:16px}
+@media(max-width:600px){.gen-ecran{width:44px;min-height:44px;padding:0;justify-content:center}.gen-ecran span{display:none}}
+body.gen-actif{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.gen,.gen-porte{transition:opacity .3s!important}.gen.ouvre{clip-path:none;opacity:0}.gen-entrer::after{animation:none}}
+</style>
+<div class="gen" id="gen" role="dialog" aria-modal="true" aria-labelledby="gen-nom">
+  <canvas id="gen-cv" aria-hidden="true"></canvas>
+  <div class="gen-porte" id="gen-porte">
+    <img class="gen-logo" alt="Trading Family">
+    <h1 id="gen-nom">Le Détecteur</h1>
+    <p>Les figures chartistes de haute qualité repérées sur les marchés, du D1 au M15.</p>
+    <button class="gen-entrer" id="gen-entrer" type="button">Entrer</button>
+    <button class="gen-son" id="gen-son" type="button" aria-pressed="true"></button>
+  </div>
+  <div class="gen-titre" id="gen-titre" aria-hidden="true">
+    <img class="gen-logo" alt="">
+    <h2>Le Détecteur</h2>
+    <div class="gen-trait" id="gen-trait"></div>
+    <p>Haute Précision · Trading Family</p>
+  </div>
+  <button class="gen-passer" id="gen-passer" type="button" hidden>Passer</button>
+</div>
+<button class="gen-ecran" id="gen-ecran" type="button" hidden></button>
+
 <div class="wrap">
 
 <style>
@@ -347,5 +401,289 @@ if(window.DETECTEUR) demarrer(window.DETECTEUR);
 else fetch(SOURCE+'?t='+Date.now()).then(r=>r.json()).then(demarrer).catch(()=>demarrer(null));
 }
 </script>
+<script>
+/* ── Générique d'entrée Haute Précision ── */
+{
+const GEN = {cle:'detecteur', figure:'Triangle symétrique'};
+const $g = id => document.getElementById(id);
+const ov = $g('gen'), cv = $g('gen-cv'), g = cv.getContext('2d');
+const porte = $g('gen-porte'), titre = $g('gen-titre'), passer = $g('gen-passer'), btSon = $g('gen-son'), btEcran = $g('gen-ecran');
+const tImg = titre.querySelector('img'), tH = titre.querySelector('h2'), tP = titre.querySelector('p'), tTrait = $g('gen-trait');
+const logoPage = document.getElementById('logo');
+const logoSrc = logoPage && logoPage.getAttribute('src') ? logoPage.src : '';
+document.querySelectorAll('.gen-logo').forEach(i => { if(logoSrc) i.src = logoSrc; });
+const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const lire = (k,d) => { try{ const v = localStorage.getItem(k); return v === null ? d : v; }catch(_){ return d; } };
+const ecrire = (k,v) => { try{ localStorage.setItem(k, v); }catch(_){} };
+const cl = v => v < 0 ? 0 : v > 1 ? 1 : v;
+const ease = v => { v = cl(v); return v < .5 ? 4*v*v*v : 1 - Math.pow(-2*v+2, 3)/2; };
+const sortie = v => 1 - Math.pow(1 - cl(v), 3);
+/* plein écran : dans la leçon systeme.io, la page vit dans un cadre de même origine ; c'est ce cadre qu'on agrandit */
+const cadreHote = (() => { try{ return window.frameElement || null; }catch(_){ return null; } })();
+const docFS = cadreHote ? cadreHote.ownerDocument : document;
+const cibleFS = cadreHote || document.documentElement;
+const fsPossible = () => !!(docFS.fullscreenEnabled || docFS.webkitFullscreenEnabled);
+const fsActif = () => !!(docFS.fullscreenElement || docFS.webkitFullscreenElement);
+function fsEntrer(){ const f = cibleFS.requestFullscreen || cibleFS.webkitRequestFullscreen; if(!f) return; try{ const p = f.call(cibleFS); if(p && p.catch) p.catch(() => {}); }catch(_){} }
+function fsSortir(){ const f = docFS.exitFullscreen || docFS.webkitExitFullscreen; if(!f) return; try{ const p = f.call(docFS); if(p && p.catch) p.catch(() => {}); }catch(_){} }
+
+/* ── le graphique du générique : un triangle symétrique après une hausse, puis la cassure ── */
+const U = i => 100 - (i-9)*0.329, L = i => 74 + (i-15)*0.357;
+const PIV = [[0,69,0],[9,U(9),1],[15,L(15),-1],[22,U(22),1],[28,L(28),-1],[34,U(34),1],[39,L(39),-1],[45,90.6,0],[49,88.3,0],[57,106,0]];
+const TOUCHES = PIV.filter(p => p[2]);
+const B = (() => {
+  let s = 7; const r = () => { s = (s*16807) % 2147483647; return (s-1)/2147483646; };
+  const path = [];
+  for(let k=0;k<PIV.length-1;k++){ const [a,va] = PIV[k], [b,vb] = PIV[k+1]; for(let i=a;i<b;i++){ const u = (i-a)/(b-a); path[i] = va + (vb-va)*(0.5-0.5*Math.cos(Math.PI*u)); } }
+  path[57] = 106;
+  const out = []; let prev = 67.5;
+  for(let i=0;i<=57;i++){
+    let c = path[i] + (r()-0.5)*1.6, piv = PIV.find(p => p[0]===i && p[2]);
+    const dans = i > 9 && i < 45;
+    if(piv) c = piv[1] - piv[2]*1.1;
+    if(dans) c = Math.min(U(i)-0.5, Math.max(L(i)+0.5, c));
+    let h = Math.max(prev,c) + r()*0.9, l = Math.min(prev,c) - r()*0.9;
+    if(dans || piv){ h = Math.min(h, U(i)-0.15); l = Math.max(l, L(i)+0.15); }
+    if(piv && piv[2] > 0) h = piv[1];
+    if(piv && piv[2] < 0) l = piv[1];
+    out.push([prev, h, l, c]); prev = c;
+  }
+  return out;
+})();
+const N = B.length + 3, VMIN = 64, VMAX = 109;
+let Wc = 0, Hc = 0, dpr = 1;
+function taille(){
+  const W = cv.clientWidth, H = cv.clientHeight, d = Math.min(window.devicePixelRatio || 1, 2);
+  if(W !== Wc || H !== Hc || d !== dpr){ Wc = W; Hc = H; dpr = d; cv.width = Math.round(W*d); cv.height = Math.round(H*d); }
+  g.setTransform(dpr,0,0,dpr,0,0);
+}
+function cadre(){
+  const cw = Math.min(Wc*0.88, 1120), ch = Math.min(Hc*0.5, cw*(Wc < 600 ? 0.92 : 0.56));
+  const x0 = (Wc-cw)/2, y0 = (Hc-ch)/2 - Hc*0.02;
+  return {x0, y0, cw, ch, X: i => x0 + (i+0.5)*cw/N, Y: v => y0 + (VMAX-v)/(VMAX-VMIN)*ch, pas: cw/N};
+}
+function bougie(F, i, k){
+  const [o,h,l,c] = B[i], up = c >= o, x = F.X(i), w = Math.max(1.5, F.pas*0.62);
+  const kk = cl(k), lo = o + (c-o)*kk, hh = o + (h-o)*kk, ll = o + (l-o)*kk;
+  g.strokeStyle = up ? '#b8902a' : '#6e6e6e'; g.lineWidth = 1;
+  g.beginPath(); g.moveTo(x, F.Y(Math.max(hh,o,lo))); g.lineTo(x, F.Y(Math.min(ll,o,lo))); g.stroke();
+  g.fillStyle = up ? '#f5c33b' : '#4a4a4a';
+  const yt = F.Y(Math.max(o,lo)), yb = F.Y(Math.min(o,lo));
+  g.fillRect(x - w/2, yt, w, Math.max(1, yb-yt));
+}
+function grille(F, a){
+  g.strokeStyle = `rgba(255,255,255,${0.055*a})`; g.lineWidth = 1;
+  for(let k=0;k<=4;k++){ const y = Math.round(F.y0 + F.ch*k/4) + 0.5; g.beginPath(); g.moveTo(F.x0, y); g.lineTo(F.x0+F.cw, y); g.stroke(); }
+}
+function pastille(txt, x, y, a){
+  g.save(); g.globalAlpha *= a; g.font = '600 13px Inter, sans-serif'; g.textAlign = 'center';
+  const tw = g.measureText(txt).width; g.fillStyle = 'rgba(8,8,8,.88)';
+  g.beginPath(); g.roundRect ? g.roundRect(x-tw/2-9, y-15, tw+18, 22, 11) : g.rect(x-tw/2-9, y-15, tw+18, 22); g.fill();
+  g.strokeStyle = 'rgba(245,195,59,.45)'; g.lineWidth = 1; g.stroke();
+  g.fillStyle = '#f5c33b'; g.fillText(txt, x, y); g.restore();
+}
+function viseur(x, y, r, rot, a, flash){
+  g.save(); g.translate(x, y); g.rotate(rot); const base = g.globalAlpha * a; g.globalAlpha = base;
+  g.strokeStyle = '#f5c33b'; g.lineWidth = 1.6; g.shadowColor = 'rgba(245,195,59,.8)'; g.shadowBlur = 10 + flash*24;
+  g.beginPath(); g.arc(0, 0, r, 0, Math.PI*2); g.stroke();
+  g.lineWidth = 2.2;
+  for(let k=0;k<4;k++){ g.rotate(Math.PI/2); g.beginPath(); g.moveTo(r+7, 0); g.lineTo(r-9, 0); g.stroke(); }
+  g.lineWidth = 1; g.globalAlpha = base*0.45; g.beginPath(); g.arc(0, 0, r*0.72, -0.5, 0.5); g.stroke(); g.beginPath(); g.arc(0, 0, r*0.72, Math.PI-0.5, Math.PI+0.5); g.stroke();
+  g.restore();
+}
+
+/* ── son (tout est synthétisé, aucun fichier) ── */
+let son = lire('tf-gen-son', '1') === '1', AC = null, maitre = null, bruit = null;
+const SOURCES = [];
+function couper(){ SOURCES.splice(0).forEach(x => { try{ x.stop(); }catch(_){} }); }
+function majSon(){
+  btSon.setAttribute('aria-pressed', String(son));
+  btSon.innerHTML = (son
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>Son activé'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="m16 9 5 6M21 9l-5 6"/></svg>Son coupé');
+  if(maitre) maitre.gain.value = son ? 0.9 : 0;
+}
+function audio(){
+  if(AC){ try{ AC.resume(); }catch(_){} maitre.gain.cancelScheduledValues(AC.currentTime); maitre.gain.setValueAtTime(son ? 0.9 : 0, AC.currentTime); return; }
+  try{
+    AC = new (window.AudioContext || window.webkitAudioContext)();
+    maitre = AC.createGain(); maitre.gain.value = son ? 0.9 : 0; maitre.connect(AC.destination);
+    bruit = AC.createBuffer(1, AC.sampleRate*2, AC.sampleRate); const d = bruit.getChannelData(0); for(let i=0;i<d.length;i++) d[i] = Math.random()*2-1;
+  }catch(_){ AC = null; }
+}
+function env(gn, t, a, vol, dur){ gn.gain.setValueAtTime(0.0001, t); gn.gain.exponentialRampToValueAtTime(vol, t+a); gn.gain.exponentialRampToValueAtTime(0.0001, t+dur); }
+function bip(f, dur, vol, at, type){
+  if(!AC) return; const t = AC.currentTime + at, o = AC.createOscillator(), gn = AC.createGain();
+  o.type = type || 'sine'; o.frequency.setValueAtTime(f, t); env(gn, t, 0.006, vol, dur); o.connect(gn); gn.connect(maitre); o.start(t); o.stop(t+dur+0.05); SOURCES.push(o);
+}
+function souffle(dur, vol, at, f0, f1){
+  if(!AC) return; const t = AC.currentTime + at, s = AC.createBufferSource(), f = AC.createBiquadFilter(), gn = AC.createGain();
+  s.buffer = bruit; f.type = 'bandpass'; f.Q.value = 1.4; f.frequency.setValueAtTime(f0, t); f.frequency.exponentialRampToValueAtTime(f1, t+dur);
+  env(gn, t, dur*0.45, vol, dur); s.connect(f); f.connect(gn); gn.connect(maitre); s.start(t); s.stop(t+dur+0.05); SOURCES.push(s);
+}
+function nappe(dur, vol, at){ [55, 82.41, 110].forEach((f,k) => { if(!AC) return; const t = AC.currentTime + at, o = AC.createOscillator(), gn = AC.createGain(); o.frequency.value = f; env(gn, t, dur*0.35, vol/(k+1), dur); o.connect(gn); gn.connect(maitre); o.start(t); o.stop(t+dur+0.05); SOURCES.push(o); }); }
+function verrou(at){ bip(1320, 0.07, 0.06, at, 'triangle'); bip(1980, 0.1, 0.045, at+0.055, 'triangle'); souffle(0.07, 0.05, at, 2400, 5200); }
+function carillon(at, vol){ [523.25, 659.25, 783.99, 1046.5, 1567.98].forEach((f,k) => bip(f, 1.8 - k*0.15, (vol||0.032)/(1+k*0.25), at + k*0.035)); }
+
+/* ── déroulé ── */
+const TOUCHE_T = []; // instant où le scan passe sur chaque touche
+let mode = null, t0 = 0, fin = 0, raf = 0, phase = 'porte', vuDejà = 0;
+const DUREE = {long: 5.15, flash: 1.3};
+function dessinerPorte(now){
+  taille(); g.clearRect(0,0,Wc,Hc); const F = cadre();
+  g.globalAlpha = 0.11; for(let i=0;i<B.length;i++) bougie(F, i, 1); g.globalAlpha = 1;
+  const p = (now/1000 % 4.6) / 4.6, x = F.x0 + F.cw*p, fade = Math.sin(Math.PI*p);
+  const gr = g.createLinearGradient(x-90, 0, x+30, 0); gr.addColorStop(0, 'rgba(245,195,59,0)'); gr.addColorStop(0.75, `rgba(245,195,59,${0.07*fade})`); gr.addColorStop(1, 'rgba(245,195,59,0)');
+  g.fillStyle = gr; g.fillRect(x-90, F.y0-10, 120, F.ch+20);
+  const gl = g.createLinearGradient(0, F.y0-10, 0, F.y0+F.ch+10); gl.addColorStop(0, 'rgba(245,195,59,0)'); gl.addColorStop(0.5, `rgba(255,220,120,${0.22*fade})`); gl.addColorStop(1, 'rgba(245,195,59,0)');
+  g.fillStyle = gl; g.fillRect(x, F.y0-10, 1, F.ch+20);
+}
+function dessinerLong(t){
+  taille(); g.clearRect(0,0,Wc,Hc); const F = cadre();
+  const dim = 1 - 0.84*ease((t-3.95)/0.45), zoom = 1 + 0.04*ease((t-3.95)/0.9);
+  g.save(); g.translate(Wc/2, Hc/2); g.scale(zoom, zoom); g.translate(-Wc/2, -Hc/2); g.globalAlpha = dim;
+  grille(F, cl((t-0.05)/0.5));
+  const nIn = 44;
+  for(let i=0;i<=nIn;i++){ const ti = 0.1 + i*0.034; if(t > ti) bougie(F, i, sortie((t-ti)/0.16)); }
+  // remplissage + bornes
+  const lock = 3.4, fl = t > lock ? Math.exp(-(t-lock)*3.2) : 0;
+  if(t > 2.35){
+    g.globalAlpha = dim * (0.06 + 0.2*fl) * cl((t-2.35)/0.3);
+    g.fillStyle = '#f5c33b'; g.beginPath(); g.moveTo(F.X(9), F.Y(U(9))); g.lineTo(F.X(45), F.Y(U(45))); g.lineTo(F.X(45), F.Y(L(45))); g.lineTo(F.X(15), F.Y(L(15))); g.closePath(); g.fill();
+    g.globalAlpha = dim;
+  }
+  [[9,U,2.3],[15,L,2.4]].forEach(([a,f,ts]) => {
+    const k = ease((t-ts)/0.45); if(k <= 0) return; const b = a + (47-a)*k;
+    g.strokeStyle = '#f5c33b'; g.lineWidth = 2.4; g.lineCap = 'round'; g.shadowColor = 'rgba(245,195,59,.55)'; g.shadowBlur = 8;
+    g.beginPath(); g.moveTo(F.X(a), F.Y(f(a))); g.lineTo(F.X(b), F.Y(f(b))); g.stroke(); g.shadowBlur = 0;
+  });
+  // scan
+  const s0 = 1.62, s1 = 2.42;
+  if(t > s0 && t < s1 + 0.25){
+    const x = F.X(5) + (F.X(47)-F.X(5))*cl((t-s0)/(s1-s0)), a = t > s1 ? 1-(t-s1)/0.25 : 1;
+    const gr = g.createLinearGradient(x-120, 0, x+2, 0); gr.addColorStop(0, 'rgba(245,195,59,0)'); gr.addColorStop(1, `rgba(245,195,59,${0.16*a})`);
+    g.fillStyle = gr; g.fillRect(x-120, F.y0-14, 122, F.ch+28);
+    g.strokeStyle = `rgba(255,220,120,${0.95*a})`; g.lineWidth = 1.5; g.shadowColor = '#f5c33b'; g.shadowBlur = 14;
+    g.beginPath(); g.moveTo(x, F.y0-14); g.lineTo(x, F.y0+F.ch+14); g.stroke(); g.shadowBlur = 0;
+  }
+  TOUCHES.forEach((p,k) => {
+    const tp = TOUCHE_T[k]; if(t < tp) return; const u = t - tp, x = F.X(p[0]), y = F.Y(p[1]);
+    if(u < 0.6){ g.strokeStyle = `rgba(245,195,59,${0.7*(1-u/0.6)})`; g.lineWidth = 1.5; g.beginPath(); g.arc(x, y, 5 + u*40, 0, Math.PI*2); g.stroke(); }
+    const sc = u < 0.18 ? 0.4 + 0.6*sortie(u/0.18)*1.15 : 1;
+    g.fillStyle = '#f5c33b'; g.strokeStyle = '#0a0a0a'; g.lineWidth = 1.5; g.beginPath(); g.arc(x, y, 4.8*sc, 0, Math.PI*2); g.fill(); g.stroke();
+  });
+  // cassure
+  for(let i=45;i<B.length;i++){ const ti = 3.45 + (i-45)*0.03; if(t > ti) bougie(F, i, sortie((t-ti)/0.12)); }
+  if(t > 3.55) pastille('Cassure', F.X(45), F.Y(B[45][1]) - 16, cl((t-3.55)/0.2) * (t > 3.85 ? 1-(t-3.85)/0.3 : 1));
+  // viseur
+  const cx = (F.X(9)+F.X(45))/2 + F.pas, cy = F.Y((U(27)+L(27))/2), rf = Math.max(34, (F.X(45)-F.X(9))*0.36);
+  if(t > 2.75 && t < 4.4){
+    const k = ease((t-2.75)/(lock-2.75)), r = rf*(2.6 - 1.6*k), rot = (1-k)*2.2;
+    const a = cl((t-2.75)/0.2) * (t > 4.0 ? 1-(t-4.0)/0.4 : 1);
+    viseur(Wc/2 + (cx-Wc/2)*k, Hc/2 + (cy-Hc/2)*k, r, rot, a, fl);
+    if(fl > 0.02){ g.strokeStyle = `rgba(245,195,59,${0.6*fl})`; g.lineWidth = 1; g.beginPath(); g.arc(cx, cy, rf + (1-fl)*60, 0, Math.PI*2); g.stroke(); }
+  }
+  if(t > lock + 0.05) pastille(GEN.figure, cx, Wc < 600 ? F.Y(L(27)) + 34 : F.Y(U(27)) - 22, cl((t-lock-0.05)/0.25) * (t > 3.85 ? 1-(t-3.85)/0.3 : 1));
+  g.restore(); g.globalAlpha = 1;
+  // titre
+  const a1 = sortie((t-3.95)/0.4), a2 = sortie((t-4.08)/0.42), a3 = ease((t-4.25)/0.45), a4 = sortie((t-4.35)/0.4);
+  tImg.style.opacity = a1; tImg.style.transform = `scale(${0.82 + 0.18*a1})`;
+  tH.style.opacity = a2; tH.style.transform = `translateY(${16*(1-a2)}px)`;
+  tTrait.style.transform = `scaleX(${a3})`;
+  tP.style.opacity = a4;
+  const halo = cl((t-4.0)/0.5);
+  if(halo > 0){ const r = Math.max(Wc,Hc)*0.45, gr = g.createRadialGradient(Wc/2, Hc/2, 0, Wc/2, Hc/2, r); gr.addColorStop(0, `rgba(245,195,59,${0.10*halo})`); gr.addColorStop(1, 'rgba(245,195,59,0)'); g.fillStyle = gr; g.fillRect(0,0,Wc,Hc); }
+}
+function dessinerFlash(t){
+  taille(); g.clearRect(0,0,Wc,Hc);
+  const rc = tImg.getBoundingClientRect(), oc = ov.getBoundingClientRect();
+  const cx = rc.left - oc.left + rc.width/2, cy = rc.top - oc.top + rc.height/2, R = rc.width/2 + 12;
+  const lock = 0.55, k = ease(t/lock), fl = t > lock ? Math.exp(-(t-lock)*4) : 0;
+  const halo = sortie(t/0.5), r0 = Math.max(Wc,Hc)*0.4, gr = g.createRadialGradient(cx, cy, 0, cx, cy, r0);
+  gr.addColorStop(0, `rgba(245,195,59,${0.11*halo})`); gr.addColorStop(1, 'rgba(245,195,59,0)'); g.fillStyle = gr; g.fillRect(0,0,Wc,Hc);
+  viseur(cx, cy, R*(2.4 - 1.4*k), (1-k)*2, cl(t/0.15) * (t > 0.95 ? 1 - (t-0.95)/0.3 : 1), fl);
+  if(fl > 0.02){ g.strokeStyle = `rgba(245,195,59,${0.6*fl})`; g.lineWidth = 1; g.beginPath(); g.arc(cx, cy, R + (1-fl)*70, 0, Math.PI*2); g.stroke(); }
+  const a1 = sortie((t-0.12)/0.4), a2 = sortie((t-0.3)/0.4), a3 = ease((t-0.45)/0.4), a4 = sortie((t-0.5)/0.4);
+  tImg.style.opacity = a1; tImg.style.transform = `scale(${0.85 + 0.15*a1})`;
+  tH.style.opacity = a2; tH.style.transform = `translateY(${12*(1-a2)}px)`;
+  tTrait.style.transform = `scaleX(${a3})`; tP.style.opacity = a4;
+}
+function boucle(now){
+  if(phase === 'porte'){ if(reduit) return; dessinerPorte(now); raf = requestAnimationFrame(boucle); return; }
+  if(phase !== 'film') return;
+  const t = (performance.now() - t0)/1000;
+  if(mode === 'long') dessinerLong(t); else dessinerFlash(t);
+  if(t >= DUREE[mode]) return ouvrir(false);
+  raf = requestAnimationFrame(boucle);
+}
+function ouvrir(vite){
+  if(phase === 'ouvre' || phase === 'fini') return;
+  phase = 'ouvre'; cancelAnimationFrame(raf); passer.hidden = true;
+  if(vite && AC && maitre){ maitre.gain.cancelScheduledValues(AC.currentTime); maitre.gain.setTargetAtTime(0, AC.currentTime, 0.05); setTimeout(couper, 250); }
+  ov.classList.toggle('vite', !!vite);
+  if(vite){ tImg.style.opacity = tH.style.opacity = tP.style.opacity = 1; tImg.style.transform = tH.style.transform = 'none'; tTrait.style.transform = 'scaleX(1)'; }
+  requestAnimationFrame(() => ov.classList.add('ouvre'));
+  setTimeout(terminer, vite ? 380 : 640);
+}
+function terminer(){
+  phase = 'fini'; ov.hidden = true; document.body.classList.remove('gen-actif');
+  majEcran(); window.dispatchEvent(new Event('resize'));
+}
+function entrer(){
+  if(phase !== 'porte') return;
+  // plein écran : uniquement possible pendant un clic
+  fsEntrer();
+  audio();
+  vuDejà = +lire('tf-gen-' + GEN.cle, '0') || 0;
+  if(!mode) mode = vuDejà > 0 ? 'flash' : 'long';
+  ecrire('tf-gen-' + GEN.cle, String(vuDejà + 1));
+  porte.classList.add('part');
+  if(reduit){ phase = 'film'; setTimeout(() => ouvrir(false), 250); return; }
+  const debut = mode === 'long' ? 0.3 : 0.18;
+  setTimeout(() => {
+    phase = 'film'; passer.hidden = false; t0 = performance.now();
+    if(mode === 'long'){
+      const F = cadre(), xs = F.X(5), xe = F.X(47);
+      TOUCHES.forEach((p,k) => { TOUCHE_T[k] = 1.62 + (F.X(p[0]) - xs)/(xe - xs)*0.8; });
+      nappe(5.2, 0.05, 0); souffle(1.5, 0.035, 0.05, 220, 900); souffle(0.85, 0.03, 1.6, 500, 2600);
+      TOUCHE_T.forEach((tp,k) => bip(1480 + k*110, 0.06, 0.028, tp, 'sine'));
+      verrou(3.4); souffle(0.45, 0.035, 3.45, 700, 3000); carillon(4.0, 0.034);
+    } else {
+      souffle(0.55, 0.03, 0, 400, 1700); verrou(0.55); carillon(0.62, 0.026);
+    }
+    cancelAnimationFrame(raf); raf = requestAnimationFrame(boucle);
+  }, debut*1000);
+}
+function majEcran(){
+  if(!fsPossible() || phase !== 'fini'){ btEcran.hidden = true; return; }
+  const dedans = fsActif();
+  btEcran.hidden = false;
+  btEcran.innerHTML = dedans
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg><span>Quitter le plein écran</span>'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Plein écran</span>';
+  btEcran.setAttribute('aria-label', dedans ? 'Quitter le plein écran' : 'Plein écran');
+}
+btEcran.addEventListener('click', () => { if(fsActif()) fsSortir(); else fsEntrer(); });
+docFS.addEventListener('fullscreenchange', majEcran);
+docFS.addEventListener('webkitfullscreenchange', majEcran);
+$g('gen-entrer').addEventListener('click', entrer);
+btSon.addEventListener('click', () => { son = !son; ecrire('tf-gen-son', son ? '1' : '0'); majSon(); });
+passer.addEventListener('click', e => { e.stopPropagation(); ouvrir(true); });
+ov.addEventListener('click', e => { if(phase === 'film' && !porte.contains(e.target)) ouvrir(true); });
+document.addEventListener('keydown', e => { if(e.key === 'Escape' && phase === 'film') ouvrir(true); });
+
+/* rejouer (sert à l'aperçu ; mode forcé 'long' ou 'flash', sinon selon les visites) */
+function rejouer(m){
+  cancelAnimationFrame(raf); couper(); mode = m || null; phase = 'porte';
+  ov.hidden = false; ov.classList.remove('ouvre', 'vite'); porte.classList.remove('part'); passer.hidden = true; btEcran.hidden = true;
+  tImg.style.opacity = tH.style.opacity = tP.style.opacity = 0; tTrait.style.transform = 'scaleX(0)';
+  document.body.classList.add('gen-actif'); raf = requestAnimationFrame(boucle);
+  setTimeout(() => { try{ $g('gen-entrer').focus({preventScroll:true}); }catch(_){} }, 50);
+}
+window.TFGenerique = {rejouer};
+majSon(); rejouer(null);
+}
+</script>
+
 </body>
 </html>
