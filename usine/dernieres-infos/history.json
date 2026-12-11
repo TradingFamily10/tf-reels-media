@@ -1381,5 +1381,19 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/3a0d9040c3baa5182dd510bcb86d217fe40d603f/2026-12-10_ep99_ia_credit.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-2653948953164951800",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-11",
+  "slot": "06:55",
+  "id": "ep100_wallstreet_krach",
+  "topic": "Wall Street jeu. 10/12 : Dow −3,13 %, S&P 500 −2,91 %, Nasdaq −3,03 %, ≈ 1 900 Md$ effacés (Fed qui prévoit 2 hausses en 2027, inflation sous-jacente 2,9 %, Nscale suspend un data center) ; Asie ven. 11/12 Kospi −4,6 %, Nikkei −3,2 %",
+  "hook_type": "breaking",
+  "hook_formula": "compte à rebours",
+  "cta_angle": "La prochaine secousse, tu veux la subir ou la voir venir ?",
+  "title": "Wall Street −3 % en une séance : voici pourquoi",
+  "caption": "Près de 1 900 milliards de dollars effacés en une seule séance à Wall Street.\nUne Fed plus dure que prévu, une inflation de fond à 2,9 % et le financement de l'IA qui coince : les 4 grands indices américains ont tous perdu autour de 3 %, et l'Asie a suivi cette nuit. Paris ouvre à 9 h.\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\nContenu éducatif, pas un conseil en investissement.\n#bourse #wallstreet #cac40 #nvidia #investissement",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/8692c6c2ff684559fae7cbfdba70f4bda4b73abe/2026-12-11_ep100_wallstreet_krach.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-6398837726048991781",
+  "tiktok": "metricool"
  }
 ]

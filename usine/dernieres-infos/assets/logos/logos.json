@@ -824,5 +824,12 @@
   "img": "RYAAY.png",
   "tile": "#073590",
   "fit": "100%"
+ },
+ "CAT": {
+  "name": "Caterpillar",
+  "ticker": "CAT",
+  "img": "CAT.png",
+  "tile": "#FFFFFF",
+  "fit": "84%"
  }
 }

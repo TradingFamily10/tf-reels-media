@@ -1,0 +1,528 @@
+{
+ "id": "ep100_wallstreet_krach",
+ "date_label": "11 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "La prochaine secousse, tu veux la subir ou la voir venir ?",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-nette-baisse-avec-l-ia-et-l-inflation-60e832ad1d43522f81a0444c93637715",
+  "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-10-wall-street-decroche-les-inquietudes-depassent-desormais-le-seul-secteur-de-lia.html",
+  "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+  "https://portfolio-terminal.com/markets/stock-market-close/december-10-2026",
+  "https://globaleye24.com/fr/news/wall-street-suffers-near-record-uniform-3-pct-selloff-4808",
+  "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Dans 2 heures, Paris ouvre. Wall Street vient d'effacer près de 2 000 milliards de dollars.",
+   "say": "Dans deux heures, Paris ouvre... Et Wall Street vient d'effacer près de deux mille milliards de dollars.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.62
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.36,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 11 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "WALL STREET",
+      "−3 % EN 1 SÉANCE",
+      "VOICI POURQUOI"
+     ]
+    },
+    {
+     "type": "ticket",
+     "at_word": 5,
+     "title": "WALL STREET · JEU. 10/12",
+     "subtitle": "Clôture · Reuters, Yahoo Finance",
+     "rows": [
+      [
+       "Dow Jones",
+       "−3,13 %"
+      ],
+      [
+       "S&P 500",
+       "−2,91 %"
+      ],
+      [
+       "Nasdaq",
+       "−3,03 %",
+       "NDAQ"
+      ]
+     ],
+     "total": [
+      "Capitalisation",
+      "≈ −1 900 Md$"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : les quatre grands indices américains ont tous perdu autour de 3 %.",
+   "say": "Et ce n'est pas le pire... les quatre grands indices américains ont tous perdu autour de trois pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.52
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES 4 GRANDS INDICES · JEU. 10/12",
+     "rows": [
+      {
+       "name": "Dow Jones",
+       "pct": "−3,13 %",
+       "at_word": 7,
+       "up": false
+      },
+      {
+       "name": "Nasdaq",
+       "key": "NDAQ",
+       "pct": "−3,03 %",
+       "at_word": 9,
+       "up": false
+      },
+      {
+       "name": "Russell 2000",
+       "pct": "−2,99 %",
+       "at_word": 12,
+       "up": false
+      },
+      {
+       "name": "S&P 500",
+       "pct": "−2,91 %",
+       "at_word": 14,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters (Boursorama) · 10 déc. 2026 · Portfolio Terminal · 10 déc. 2026 · GlobalEye24 · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le Dow Jones lâche près de 1 600 points et repasse sous les 50 000.",
+   "say": "Le Dow Jones lâche près de mille six cents points... et repasse sous les cinquante mille.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.4
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "DOW JONES · CLÔTURE JEU. 10/12",
+     "value_from": 50735,
+     "value_to": 49149,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "red",
+     "pill": "−1 587 POINTS · −3,13 %",
+     "desc": "Reuters (Boursorama) · 10 déc. 2026 · Yahoo Finance · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les 11 secteurs du S&P 500 finissent dans le rouge. Aucun refuge.",
+   "say": "Les onze secteurs du S. et P. cinq cents finissent dans le rouge. Aucun refuge.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.48
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "SECTEURS DU S&P 500 EN BAISSE",
+     "value_from": 0,
+     "value_to": 11,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " / 11",
+     "color": "red",
+     "pill": "AUCUN REFUGE",
+     "desc": "Option Finance · 10 déc. 2026 · GlobalEye24 · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Premier choc : mercredi soir, la Fed a relevé ses taux. Et elle prévoit encore deux hausses en 2027.",
+   "say": "Premier choc : mercredi soir, la Fède a relevé ses taux. Et elle prévoit encore deux hausses en deux mille vingt-sept.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LA FED MONTE…",
+      "ET PRÉVOIT 2 HAUSSES"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Reuters (Boursorama) · 10 déc. 2026 · Yahoo Finance · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Jeudi, l'inflation de fond américaine ressort à 2,9 %. Pas de répit en vue.",
+   "say": "Jeudi, l'inflation de fond américaine ressort à presque trois pour cent. Pas de répit en vue.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INFLATION SOUS-JACENTE US · NOVEMBRE",
+     "value_from": 0,
+     "value_to": 2.9,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "PUBLIÉE JEUDI 10/12",
+     "desc": "Option Finance · 10 déc. 2026 · Yahoo Finance · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… qui a vraiment fait craquer le marché ?",
+   "say": "Alors... qui a vraiment fait craquer le marché ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI A FAIT",
+      "CRAQUER LE MARCHÉ ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette secousse, je la suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Cette secousse, je la suis en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "La réponse : l'argent de l'IA commence à manquer.",
+   "say": "La réponse : l'argent de l'I.A. commence à manquer.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'ARGENT DE L'IA",
+      "COMMENCE À MANQUER"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Nscale, soutenu par Nvidia, a suspendu un data center géant faute de financement.",
+   "say": "N-Scale, soutenu par Nvidia, a suspendu un data center géant, faute de financement.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "VIRGINIE-OCCIDENTALE",
+     "right": "DÉC. 2026",
+     "tag": "IA · DATA CENTER SUSPENDU",
+     "headline": "Nscale, soutenu par Nvidia, suspend un data center faute de financement",
+     "highlight": "faute de financement",
+     "sub": "Reuters (Boursorama) · 10 déc. 2026 · Option Finance · 10 déc. 2026"
+    },
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "soutien de Nscale",
+     "y": 1480,
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Nvidia chute de 5,5 %. Caterpillar, près de 8 %.",
+   "say": "Nvidia chute de plus de cinq pour cent. Caterpillar, de près de huit pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "screen": true,
+      "under": {
+       "clip": "b10.mp4",
+       "ss": 1,
+       "cx": 0.8
+      }
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · JEUDI 10 DÉCEMBRE",
+     "rows": [
+      {
+       "name": "Nvidia",
+       "key": "NVDA",
+       "pct": "−5,46 %",
+       "at_word": 0,
+       "up": false
+      },
+      {
+       "name": "Caterpillar",
+       "key": "CAT",
+       "pct": "−7,86 %",
+       "at_word": 4,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters (Boursorama) · 10 déc. 2026 · Portfolio Terminal · 10 déc. 2026 · GlobalEye24 · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Apple, Microsoft et Alphabet sont parmi ceux qui pèsent le plus dans la chute.",
+   "say": "Apple, Microsoft et Alphabet sont parmi ceux qui pèsent le plus dans la chute.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "CEUX QUI PÈSENT LE PLUS · S&P 500",
+     "value_from": 0,
+     "value_to": -2.91,
+     "decimals": 2,
+     "suffix": " %",
+     "color": "red",
+     "pill": "PLUS DE 100 MD$ PERDUS CHACUN",
+     "keys": [
+      "AAPL",
+      "MSFT",
+      "GOOGL",
+      "NVDA"
+     ],
+     "desc": "Apple · Microsoft · Alphabet · Nvidia · Yahoo Finance · 10 déc. 2026 · Portfolio Terminal · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et cette nuit, l'Asie a suivi : Séoul perd 4,6 %, Tokyo plus de 3 %.",
+   "say": "Et cette nuit, l'Asie a suivi... Séoul perd plus de quatre pour cent, Tokyo plus de trois.",
+   "bg": {
+    "shots": [
+     {
+      "screen": true,
+      "under": {
+       "clip": "b12.mp4",
+       "ss": 1,
+       "cx": 0.67
+      }
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "ASIE · VENDREDI 11/12 · EN SÉANCE",
+     "rows": [
+      {
+       "name": "Kospi (Séoul)",
+       "pct": "−4,6 %",
+       "at_word": 6,
+       "up": false
+      },
+      {
+       "name": "Nikkei (Tokyo)",
+       "pct": "−3,2 %",
+       "at_word": 9,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "MLQ.ai · 11 déc. 2026 · GlobalEye24 · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pour toi, c'est concret : un ETF Monde ou Nasdaq dans ton PEA suit ces géants-là.",
+   "say": "Pour toi, c'est concret... un E.T.F. Monde ou Nasdaq dans ton P.E.A. suit ces géants-là.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TON PEA",
+      "EST CONCERNÉ"
+     ],
+     "at_word": 11
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : 9 heures, l'ouverture du CAC 40.",
+   "say": "Prochain rendez-vous : neuf heures, l'ouverture du CAC quarante.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "9 H",
+      "OUVERTURE DU CAC 40"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Alors : simple coup de froid… ou début d'une vraie correction ?",
+   "say": "Alors... simple coup de froid... ou début d'une vraie correction ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUP DE FROID…",
+      "OU VRAIE CORRECTION ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "La prochaine secousse, tu veux la subir… ou la voir venir ? Sur mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "La prochaine secousse, tu veux la subir... ou la voir venir ? Sur mon canal Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Wall Street −3 % : ce qui attend Paris ce matin",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 33,
+     "bio_at_word": 42,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
