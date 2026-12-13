@@ -1423,5 +1423,19 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/1c788528c7ee8dd82242243a3ea2f1bf9d39a2a4/2026-12-11_ep102_nvidia_moitie.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-8828392681569759415",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-13",
+  "slot": "06:55",
+  "id": "ep103_belgique_budget",
+  "topic": "Belgique : démission du gouvernement De Wever sam. 12/12, faute d'accord budgétaire (coalition de 5 partis, 10 Md€ d'efforts d'ici 2029, déficit > 5 % du PIB) (AFP/La Libre 12/12, Reuters/Boursorama 12/12) ; taux belge 10 ans ≈ 3,5 % -> 4 % en 6 mois, France 4,42 %, Allemagne 3,11 % (Reuters/Boursorama) ; dette belge prévue 113,4 % (Commission UE via Reuters), France pire ; France : Lescure sam. soir 22h, 4 Md€ d'efforts en plus pour 5 % de déficit 2027, plus de la moitié pour l'État, 4 800 postes, +700 M€ taxe grandes entreprises (Europe 1/AFP, Sud Radio 12/12) ; censure lun. 14/12, 2 nouveaux 49.3, adoption visée 18/12 ; loi spéciale = barème non indexé (Public Sénat, Upside). Aucune société citée ; captures tg_4b2fa9a8 + tg_3435c02c_top + tg_1eaa56f0 ; aucune photo de personnalité. Beat « Paris emprunte plus cher que Bruxelles » retiré au montage pour la durée (89 s au total). Voix Hedra 1 appel (30 crédits). Aucun post programmé ce jour sur les autres marques au moment du choix.",
+  "hook_type": "headline",
+  "hook_formula": "personne n'en parle",
+  "cta_angle": "Chaque soir je trie le bruit politique pour garder ce qui touche ton argent",
+  "title": "La Belgique perd son gouvernement : la France est-elle la prochaine ?",
+  "caption": "La Belgique n'a plus de gouvernement, faute d'accord sur 10 milliards d'euros d'économies. [...] #budget2027 #belgique #impots #economie #investissement",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/c20eb0045454b1bb3e06ebfecacbbb2eaba128c6/2026-12-13_ep103_belgique_budget.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=6811946214860931905",
+  "tiktok": "metricool"
  }
 ]
