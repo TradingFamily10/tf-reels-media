@@ -1,0 +1,459 @@
+{
+ "id": "ep104_japon_taux",
+ "date_label": "13 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "Quand Tokyo bouge c'est la nuit pour nous : moi je veille",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://globaleye24.com/fr/news/bank-of-japan-to-raise-rates-to-1-5-pct-on-18-december-4384",
+  "https://pomegra.io/news/boj-interest-rates-set-for-15-hike-highest-since-1995",
+  "https://www.indexbox.io/fr/blog/bank-of-japan-expected-to-raise-policy-rate-to-15-at-december-17-18-meeting/",
+  "https://finscans.com/fr/news/2026/12/10/le-yen-japonais-senvole-a-16110-alors-que-la-boj-envisage",
+  "https://tradingeconomics.com/united-states/foreign-treasury-holdings-japan",
+  "https://fr.le360.ma/monde/bourses-asiatiques-tokyo-enregistre-la-plus-forte-baisse-de-son-histoire_TRMVB5IQYJBV3LM5MZRL4L5CYI/",
+  "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Vendredi, le Japon peut relever ses taux au plus haut depuis 31 ans.",
+   "say": "Vendredi, le Japon peut relever ses taux... au plus haut depuis trente et un ans.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.45,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "DIMANCHE 13 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "JAPON : TAUX",
+      "AU PLUS HAUT",
+      "DEPUIS 31 ANS ?"
+     ]
+    },
+    {
+     "type": "ticket",
+     "title": "BANQUE DU JAPON",
+     "subtitle": "Décision vendredi 18 décembre",
+     "rows": [
+      [
+       "Taux actuel",
+       "1,25 %"
+      ],
+      [
+       "Attendu vendredi",
+       "1,50 %"
+      ]
+     ],
+     "total": [
+      "Plus haut depuis",
+      "1995"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Et la dernière fois que ses taux ont surpris, Tokyo a vécu sa pire séance depuis 1987.",
+   "say": "Et la dernière fois que ses taux ont surpris... Tokyo a vécu sa pire séance depuis mille neuf cent quatre-vingt-sept.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PIRE SÉANCE",
+      "DEPUIS 1987"
+     ],
+     "at_word": 13
+    },
+    {
+     "type": "source",
+     "text": "Bourse de Tokyo · Le360 / AFP · 5 août 2024"
+    }
+   ]
+  },
+  {
+   "text": "La Banque du Japon est à 1,25 %. Les 70 économistes sondés par Reuters la voient à 1,5 % vendredi.",
+   "say": "La Banque du Japon est à un et quart pour cent. Les soixante-dix économistes sondés par Reuters la voient à un et demi pour cent, vendredi.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAUX DE LA BANQUE DU JAPON",
+      "value_to": 1.25,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "depuis septembre 2026"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "ATTENDU VENDREDI",
+      "value_to": 1.5,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "70 économistes sur 70 · IndexBox / Reuters · 10 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le déclencheur : le yen. 161 yens pour un dollar, au plus bas depuis 4 mois.",
+   "say": "Le déclencheur ? Le yen. Cent soixante et un yens pour un dollar... au plus bas depuis quatre mois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "YENS POUR UN DOLLAR",
+     "value_from": 150,
+     "value_to": 161,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " ¥",
+     "color": "red",
+     "pill": "PLUS BAS DEPUIS 4 MOIS",
+     "desc": "161,47 ¥ touché la semaine dernière · IndexBox / Reuters · 10 déc. 2026 · FinScans / FXStreet · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… pourquoi un taux japonais pourrait-il toucher ton argent ?",
+   "say": "Alors... pourquoi un taux japonais pourrait-il toucher ton argent ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b3.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ET TON ARGENT",
+      "DANS TOUT ÇA ?"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Vendredi, je suis la décision en direct sur mon Telegram. Lien en bio.",
+   "say": "Vendredi, je suis la décision en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que le Japon prête au monde entier : 1 063 milliards de dollars de dette américaine.",
+   "say": "Parce que le Japon prête au monde entier... plus de mille milliards de dollars de dette américaine.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "DETTE US · EN MD$",
+     "value_from": 0,
+     "value_to": 1063,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "gold",
+     "pill": "DÉTENUE PAR LE JAPON",
+     "desc": "bons du Trésor US · Trading Economics (Trésor US) · sept. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Quand ses taux montent, cet argent a une bonne raison de rentrer au pays.",
+   "say": "Quand ses taux montent, cet argent a une bonne raison... de rentrer au pays.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.6
+     },
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'ARGENT JAPONAIS",
+      "RENTRE AU PAYS ?"
+     ],
+     "at_word": 11
+    },
+    {
+     "type": "source",
+     "text": "Scénario possible, pas une prévision"
+    }
+   ]
+  },
+  {
+   "text": "Le 5 août 2024, quelques jours après une hausse de la Banque du Japon, le Nikkei a plongé de 12,4 % en une séance.",
+   "say": "Le cinq août deux mille vingt-quatre, quelques jours après une hausse de la Banque du Japon, le Nikkei a plongé de plus de douze pour cent en une séance.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "TOKYO",
+     "right": "5 AOÛT 2024",
+     "tag": "KRACH",
+     "headline": "Le Nikkei s'effondre de 12,4 % après la hausse de taux de la Banque du Japon",
+     "highlight": "12,4 %",
+     "sub": "Le360 / AFP · 5 août 2024"
+    }
+   ]
+  },
+  {
+   "text": "Le yen remontait. Ceux qui empruntaient en yens pour investir ailleurs ont tout revendu en catastrophe.",
+   "say": "Le yen remontait. Ceux qui empruntaient en yens pour investir ailleurs... ont tout revendu en catastrophe.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 6,
+      "cx": 0.5,
+      "at_word": 13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TOUT REVENDU",
+      "EN CATASTROPHE"
+     ],
+     "at_word": 13
+    }
+   ]
+  },
+  {
+   "text": "Et cette fois, la Fed vient de monter ses taux, et la BCE vote jeudi.",
+   "say": "Et cette fois, la Fed vient de monter ses taux... et la B.C.E. vote jeudi.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES BANQUES CENTRALES CETTE SEMAINE",
+     "rows": [
+      {
+       "name": "Fed · 9 déc.",
+       "pct": "+0,25 pt",
+       "at_word": 4,
+       "up": true
+      },
+      {
+       "name": "BCE · jeu. 17 déc.",
+       "pct": "+0,25 pt ?",
+       "at_word": 12,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Fed 4-4,25 % · ABC Bourse / Fortune · 9 déc. 2026 · BCE 2,50 → 2,75 % attendu · Newsquawk · 12 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Fed, BCE, Banque du Japon : les trois serrent la vis en même temps.",
+   "say": "La Fed, la B.C.E., la Banque du Japon... les trois serrent la vis en même temps.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b2b.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.72,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "3 BANQUES CENTRALES",
+      "SERRENT LA VIS"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Banque du Japon : décision vendredi 18 décembre · Global Eye 24 · 7 déc. 2026 · Pomegra · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple formalité… ou Tokyo va-t-il encore secouer les marchés ?",
+   "say": "Alors... simple formalité... ou Tokyo va-t-il encore secouer les marchés ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "FORMALITÉ…",
+      "OU SECOUSSE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Quand Tokyo bouge, c'est la nuit pour nous. Moi, je veille. Sur mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes se réveillent déjà informées. Le lien est en bio.",
+   "say": "Quand Tokyo bouge, c'est la nuit pour nous. Moi, je veille. Sur mon canal Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes se réveillent déjà informées. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Banque du Japon : la décision vient de tomber",
+     "imgs": [
+      "tg_38e4f34b.jpg",
+      "tg_1eaa56f0.jpg",
+      "tg_4b2fa9a8.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 33,
+     "bio_at_word": 43,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
