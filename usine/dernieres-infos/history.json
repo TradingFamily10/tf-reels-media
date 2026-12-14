@@ -1493,5 +1493,19 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/70d864328cca5e4d915d131a9ea8b210328ee4b4/2026-12-14_ep107_meta_panne.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-2673657327696011",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-14",
+  "slot": "14:55",
+  "id": "ep108_oracle_verdict",
+  "topic": "Oracle résultats lun. 14/12 après la clôture : ≈ −60 % depuis le record de juin (ANC 14/12 −61 %, Chip Dispatch/GlobalEye24 ≈ −60 %) ; clôture 97,18 $ ven. 11/12, plus bas 1 an 92,27 $ le 7/12 (TradingKey, ANC, Chip Dispatch) ; options ±15 %, plus fort depuis 2011 (Cboe via CNBC/ANC, TradingKey, Chip Dispatch), fourchette 82,60–111,76 $ ; FCF ≈ −5 Md$ au dernier trimestre, RPO 664 Md$ (TradingKey, ANC) ; contrat OpenAI (Chip Dispatch, ANC) ; CDS 5 ans record 384,87 pb le 4/12, obligation 2031 à 8,47 % (Reuters/Markit via ANC, Chip Dispatch) ; options surestimées les 2 derniers trimestres (12/13 % vs 2/8,5 %) ; Nvidia ≈ −50 % depuis oct. (XTB), SoftBank ≈ −60 % depuis juin (Chip Dispatch) ; S&P 500 ≈ 10 % sous son record (Bloomberg/Swissinfo) ; PPI US mar., Micron jeu. Logos ORCL, NVDA, SFTBY ; captures tg_1eaa56f0 (CTA court) + tg_3435c02c_top ; aucune photo de personnalité. Sujets écartés car déjà pris aujourd'hui sur le compte Metricool : Puma (Média Finance France 12:15), Stellantis (TF Family France, TFamily Média), or, BCE/crédit, TotalEnergies, Anthropic lock-up, bitcoin, yen, Argan, Saint-Gobain, ticket-resto, mutuelles, Ormuz, Engie, Meta et BP (ce compte). Voix Hedra 1 appel (27 crédits), 87,7 s.",
+  "hook_type": "chip",
+  "hook_formula": "compte à rebours",
+  "cta_angle": "22 000 personnes ont déjà une longueur d'avance, il ne manque que toi",
+  "title": "Oracle : −60 % depuis juin, voici pourquoi ce soir compte",
+  "caption": "Ce soir, Oracle publie ses résultats, et l'action a déjà perdu 60 % depuis juin.\nLes options parient sur un mouvement de 15 %, du jamais vu depuis 2011 : data centers de l'IA, 5 milliards de dollars de trésorerie brûlés en un trimestre, assurance contre un défaut au record.\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\nContenu éducatif, pas un conseil en investissement.\n#oracle #bourse #wallstreet #ia #investfamily",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/6fc2458e37a13c22c84098df3f8cc5efb226b829/2026-12-14_ep108_oracle_verdict.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-7867764853576089200",
+  "tiktok": "metricool"
  }
 ]
