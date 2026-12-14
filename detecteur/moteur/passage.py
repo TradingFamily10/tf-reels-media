@@ -7,18 +7,23 @@
 
 Revue à l'œil : regarder chaque planche, garder seulement les figures vraiment propres.
 
-Étape 2 :  python3 passage.py publier 0,2,3      (numéros gardés ; « aucune » si rien n'est assez propre)
-    - écrit ../detecteur.json (12 figures max, meilleures d'abord) et ../index.html
+Le scan cherche aussi les zones + divergences RSI (support qualitatif + divergence haussière, résistance
+qualitative + divergence baissière) : candidates Z#0, Z#1… et planches apercus/planche_z0.png…
+
+Étape 2 :  python3 passage.py publier 0,2,3 --zones 1,4
+    (numéros gardés ; « aucune » si rien n'est assez propre ; sans --zones, aucune nouvelle zone)
+    - écrit ../detecteur.json (12 figures et 12 zones max, meilleures d'abord) et ../index.html
 """
 import json, os, sys, time, threading, urllib.request, urllib.error, base64
 ICI = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ICI)
 sys.path.insert(0, ICI)
-import fetch, detect, scan_fig, univers, export
+import fetch, detect, scan_fig, univers, export, zones_div
 
 DOSSIER = os.path.dirname(ICI)          # tf-reels-media/detecteur
 HEURES = 4
 MAX_FIGURES = 12
+MAX_ZONES = 12
 
 
 def telecharger():
@@ -105,7 +110,38 @@ def scan():
         etiquette = ' — DÉJÀ EN LIGNE (suivie automatiquement)' if suivi.meme_figure(g, en_ligne) else \
             (' — déjà vue puis retirée (ne sera pas republiée)' if suivi.deja_archivee(g, index) else '')
         print(f"  #{i}  {f['tk']} {f['ut']}  {f['nom_fig']} {'haussier' if f['sens'] == 1 else 'baissier'}  ({f['statut']}, note {f['note_fig']}){etiquette}")
-    print('planches :', sorted(os.listdir('apercus')) if chemins else 'aucune')
+    print('planches :', sorted(p for p in os.listdir('apercus') if p.startswith('planche_') and not p.startswith('planche_z')) if chemins else 'aucune')
+
+    # zones + divergences RSI
+    zres = zones_div.scanner_tout(paires)
+    json.dump(zres, open('candidats_zones.json', 'w'), default=lambda o: o.item() if hasattr(o, 'item') else str(o))
+    import apercu_zones
+    zch = []
+    for i, z in enumerate(zres):
+        z2 = dict(z); z2['tk'] = f"Z#{i} {z['tk']}"
+        zch.append(apercu_zones.tracer(z2, f"z{i:02d}.png"))
+    if zch:
+        ims = [Image.open(p) for p in zch]
+        w, h = ims[0].size
+        for g in range(0, len(ims), 4):
+            part = ims[g:g + 4]
+            rows = (len(part) + 1) // 2
+            s = Image.new('RGB', (w * 2, h * rows), 'white')
+            for k, im in enumerate(part):
+                s.paste(im, ((k % 2) * w, (k // 2) * h))
+            s.save(os.path.join('apercus', f'planche_z{g // 4}.png'))
+    avant = json.load(open(chemin)) if os.path.exists(chemin) else {}
+    z_en_ligne = [e['geo'] for e in avant.get('zones', []) if e.get('geo')]
+    z_retirees = avant.get('zones_retirees', [])
+    print(f"{len(zres)} zone(s) + divergence RSI :")
+    for i, z in enumerate(zres):
+        d = detect.charger(z['sym'], z['ut'])
+        g = zones_div.geo_depuis_zone(z, d, datetime.now(ZoneInfo('Europe/Paris')).isoformat())
+        etiquette = ' — DÉJÀ EN LIGNE (suivie automatiquement)' if zones_div.meme_zone(g, z_en_ligne) else \
+            (' — déjà vue puis retirée (ne sera pas republiée)' if zones_div.meme_zone(g, z_retirees) else '')
+        print(f"  Z#{i}  {z['tk']} {z['ut']}  {z['nom']}  ({z['nb']} réactions{', S/R inversé' if z['flip'] else ''}, "
+              f"RSI {z['ri']:.0f} → {z['rj']:.0f}, note {z['note']}){etiquette}")
+    print('planches zones :', sorted(p for p in os.listdir('apercus') if p.startswith('planche_z')) or 'aucune')
 
 
 def prochain_passage(maintenant):
@@ -118,7 +154,7 @@ def prochain_passage(maintenant):
     return t
 
 
-def publier(garder):
+def publier(garder, garder_z='aucune'):
     """Suivi des figures déjà en ligne + ajout des nouvelles gardées à l'œil + archive pour l'exercice."""
     import suivi
     from datetime import datetime, timedelta
@@ -175,8 +211,47 @@ def publier(garder):
         e = suivi.page_depuis_geo(g, charger(g['sym'], g['ut']))
         e['geo'] = g
         figures.append(e)
+
+    # 4) zones + divergences RSI : suivi des zones en ligne, puis nouvelles zones retenues à l'œil
+    maintenant_ms = int(maintenant.timestamp() * 1000)
+    retirees = [r for r in avant.get('zones_retirees', [])
+                if maintenant_ms - r['quand'] <= 2 * zones_div.AGE_MAX.get(r['ut'], 864000000)]
+    z_gardees = []
+    for e in avant.get('zones', []):
+        g = e.get('geo')
+        if not g:
+            continue
+        d = charger(g['sym'], g['ut'])
+        g2, raison = (None, 'données absentes') if d is None else zones_div.mettre_a_jour(g, d, suivi.ms)
+        print(f"  zone {'gardée ' if g2 else 'retirée'} : {g['tk']} {g['ut']} {g['nom']} ({raison})")
+        if g2:
+            z_gardees.append(g2)
+        else:
+            retirees.append({k: g[k] for k in ('sym', 'ut', 'sens', 'niv', 'demi')} | {'quand': maintenant_ms, 'raison': raison})
+    z_nouvelles = []
+    idx_z = [] if garder_z in ('aucune', '', 'none') else [int(x) for x in garder_z.replace('Z', '').replace('z', '').replace('#', '').split(',')]
+    zres = json.load(open('candidats_zones.json')) if idx_z else []
+    for i in idx_z:
+        z = zres[i]
+        d = charger(z['sym'], z['ut'])
+        g = zones_div.geo_depuis_zone(z, d, iso)
+        if zones_div.meme_zone(g, z_gardees + z_nouvelles):
+            print(f"  Z#{i} déjà en ligne : {g['tk']} {g['ut']} {g['nom']}")
+            continue
+        if zones_div.meme_zone(g, retirees):
+            print(f"  Z#{i} déjà vue puis retirée, pas republiée : {g['tk']} {g['ut']} {g['nom']}")
+            continue
+        g['etat'] = zones_div.etat(g, d)
+        z_nouvelles.append(g)
+        print(f"  Z#{i} nouvelle : {g['tk']} {g['ut']} {g['nom']}")
+    zones = []
+    for g in sorted(z_gardees + z_nouvelles, key=lambda g: -g['note'])[:MAX_ZONES]:
+        e = zones_div.page_depuis_geo(g, charger(g['sym'], g['ut']))
+        e['geo'] = g
+        zones.append(e)
+
     data = {'maj': iso, 'prochain': prochain_passage(maintenant).isoformat(),
-            'marches': len(univers.liquides()), 'figures': figures}
+            'marches': len(univers.liquides()), 'figures': figures, 'zones': zones, 'zones_retirees': retirees}
     json.dump(data, open(chemin, 'w'), ensure_ascii=False, separators=(',', ':'))
     # 3) archive : suite réelle des figures récentes, 300 maximum
     nb = suivi.completer(arch_dir, index, charger)
@@ -187,10 +262,18 @@ def publier(garder):
     open(os.path.join(DOSSIER, 'index.html'), 'w', encoding='utf-8').write(page)
     print(f"publié : {len(figures)} figure(s) en ligne ({len(nouvelles)} nouvelle(s), {len(gardees)} gardée(s)) — "
           f"{', '.join(e['marche'] + ' ' + e['ut'] for e in figures) or 'aucune'} ; archive : {len(index)} figure(s), {nb} suite(s) mise(s) à jour")
+    print(f"zones : {len(zones)} en ligne ({len(z_nouvelles)} nouvelle(s), {len(z_gardees)} gardée(s)) — "
+          f"{', '.join(e['marche'] + ' ' + e['ut'] for e in zones) or 'aucune'}")
 
 
 if __name__ == '__main__':
     if sys.argv[1] == 'scan':
         scan()
     elif sys.argv[1] == 'publier':
-        publier(sys.argv[2] if len(sys.argv) > 2 else 'aucune')
+        args = sys.argv[2:]
+        gz = 'aucune'
+        if '--zones' in args:
+            k = args.index('--zones')
+            gz = args[k + 1] if k + 1 < len(args) else 'aucune'
+            args = args[:k] + args[k + 2:]
+        publier(args[0] if args else 'aucune', gz)

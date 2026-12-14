@@ -3,3 +3,4 @@ apercus/
 __pycache__/
 *.pyc
 candidats.json
+candidats_zones.json
