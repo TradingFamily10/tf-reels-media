@@ -8,9 +8,12 @@ Zone qualitative (corps des bougies) :
     OU support devenu résistance (ou l'inverse) avec au moins 2 réactions avant le test actuel ;
   - réactions nettes (le prix repart d'au moins 1,2 ATR), touches étalées dans le temps, zone peu traversée ;
   - le prix est dessus maintenant (support) ou juste dessous (résistance), sans clôture franche de l'autre côté.
-Divergence classique seulement :
-  - sur le support : creux égal ou plus bas, RSI plus haut ;
-  - sous la résistance : sommet égal ou plus haut, RSI plus bas.
+Divergence classique seulement, et de qualité (règle de Clément du 14/12/2026) :
+  - sur le support : creux égal ou plus bas, RSI plus haut, avec le 1er creux du RSI en survente (≤ 30) ;
+  - sous la résistance : sommet égal ou plus haut, RSI plus bas, avec le 1er sommet du RSI en surachat (≥ 70) ;
+  - au moins 5 points d'écart de RSI, 8 à 60 bougies entre les deux points, un RSI qui repart d'au moins
+    10 points entre les deux, rien qui passe sous (ou au-dessus de) la droite de divergence, ni sur le prix
+    ni sur le RSI, et un RSI qui ne refait pas pire après le 2e point.
 
 Suivi à chaque passage : retirée si la zone casse, si le prix s'en éloigne nettement, ou si elle est trop ancienne
 (D1 10 j, H4 3 j, H1 1 j, M15 6 h).
@@ -23,7 +26,10 @@ REJ = Counter()   # raisons de rejet (diagnostic)
 
 RECUL_ZONE = 150        # bougies regardées pour trouver les réactions sur la zone
 RECENT = 12             # le test actuel de la zone a lieu dans les 12 dernières bougies
-ECART_DIV = (6, 60)     # écart (en bougies) entre les deux creux / sommets de la divergence
+ECART_DIV = (8, 60)     # écart (en bougies) entre les deux creux / sommets de la divergence
+EXTREME = 30            # 1er point de la divergence : RSI ≤ 30 (survente) ou ≥ 70 (surachat)
+ECART_RSI = 5           # écart minimum de RSI entre les deux points
+REBOND_RSI = 10         # le RSI remonte (ou redescend) d'au moins 10 points entre les deux points
 TOL = 0.4               # demi-largeur de la zone, en ATR
 REACTION = 1.2          # une réaction compte si le prix repart d'au moins 1,2 ATR
 ELOIGNE = 2.5           # retirée quand le prix s'éloigne de la zone de plus de 2,5 ATR
@@ -121,12 +127,20 @@ def trouver(d, haussier, ctx=None):
 
     # 3) divergence RSI classique entre un creux précédent i et le test actuel j
     rj = float(r[j - 1:j + 2].min())
+    # le RSI ne refait pas plus bas après le 2e creux
+    if j + 1 < n and r[j + 1:n].min() < rj - 1:
+        REJ['RSI qui refait plus bas après le test'] += 1
+        return None
     best = None
     for i in _min_local(p, j - ECART_DIV[1], j - ECART_DIV[0], k=2):
         if not (p[j] <= p[i] + 0.25 * a and p[i] - p[j] <= 2.5 * a):
             continue
         ri = float(r[i - 1:i + 2].min())
-        if not (ri <= 42 and rj >= ri + 4):
+        # règle de Clément (14/12) : 1er creux du RSI en survente (≤ 30), 1er sommet en surachat (≥ 70)
+        if not (ri <= EXTREME and rj >= ri + ECART_RSI):
+            continue
+        # deux creux du RSI bien distincts : le RSI remonte nettement entre les deux
+        if r[i:j + 1].max() - max(ri, rj) < REBOND_RSI:
             continue
         # rien ne passe sous la droite des deux creux, ni sur le prix ni sur le RSI
         m = np.arange(i + 1, j)
@@ -156,16 +170,16 @@ def trouver(d, haussier, ctx=None):
             htf = UTN.get(detect.HTF[d['ut']], '')
     meme = abs(p[i] - p[j]) <= 0.25 * a
     nb_test = sum(1 for x in tch if x[2] == 'test')
-    note = 50 + 5 * min(nb, 5) + (8 if flip else 0) + min(rj - ri, 12) + (8 if htf else 0) + (5 if ri <= 30 else 0)
+    note = 50 + 5 * min(nb, 5) + (8 if flip else 0) + min(rj - ri, 12) + (8 if htf else 0) + (5 if ri <= 25 else 0)
     note = int(round(min(note, 99)))
     if haussier:
         pq = [f"support qui a fait réagir le prix {nb} fois avant" if not flip else
               f"ancienne résistance devenue support ({nb} réactions avant)",
-              f"creux {'au même niveau' if meme else 'plus bas'}, RSI plus haut ({ri:.0f} → {rj:.0f})"]
+              f"creux {'au même niveau' if meme else 'plus bas'}, RSI plus haut : {ri:.0f} en survente, puis {rj:.0f}"]
     else:
         pq = [f"résistance qui a fait réagir le prix {nb} fois avant" if not flip else
               f"ancien support devenu résistance ({nb} réactions avant)",
-              f"sommet {'au même niveau' if meme else 'plus haut'}, RSI plus bas ({100 - ri:.0f} → {100 - rj:.0f})"]
+              f"sommet {'au même niveau' if meme else 'plus haut'}, RSI plus bas : {100 - ri:.0f} en surachat, puis {100 - rj:.0f}"]
     if htf:
         pq.append(f"zone aussi visible en {htf}")
     return {
@@ -245,6 +259,9 @@ def mettre_a_jour(g, d, maintenant_ms):
     """Garde l'observation tant qu'elle est valable. Renvoie (g mis à jour | None, raison)."""
     if d['t'][-1] - maintenant_ms(g['depuis']) > AGE_MAX[g['ut']]:
         return None, 'trop ancienne'
+    r1, r2 = (g['div'][2], g['div'][5]) if g['sens'] == 1 else (100 - g['div'][2], 100 - g['div'][5])
+    if r1 > EXTREME or r2 < r1 + ECART_RSI:
+        return None, 'divergence hors des règles de qualité (1er point hors ' + ('survente)' if g['sens'] == 1 else 'surachat)')
     a = float(np.nanmedian(d['atr'][-50:]))
     s = g['sens']
     j = idx_t(d, g['div'][3])
