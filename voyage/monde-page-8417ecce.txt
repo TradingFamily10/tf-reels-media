@@ -1,0 +1,128 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&display=swap"><style data-tfm="page">html,body{margin:0;background:#0B0A08}
+.tfm{--ink:#F3ECDC;--dim:#B3AA97;--gold:#C9A35A;--gold2:#E7C98A;--line:rgba(201,163,90,.28);max-width:880px;margin:0 auto;padding:34px 24px 60px;color:var(--ink);font:400 16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;text-align:left}
+.tfm *{box-sizing:border-box}
+.tfm a{color:inherit;text-decoration:none}
+.tfm-h{padding:34px 30px 30px;border:1px solid var(--line);border-radius:18px;background:radial-gradient(120% 140% at 0% 0%,rgba(201,163,90,.16),rgba(201,163,90,0) 55%),#12100D}
+.tfm-k{margin:0 0 10px;font:600 12px/1.3 Archivo,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
+.tfm h1{margin:0;font:500 clamp(30px,5.2vw,46px)/1.08 "Bodoni Moda",Didot,Georgia,serif;letter-spacing:.003em;color:var(--ink)}
+.tfm-lead{margin:14px 0 0;max-width:62ch;font-size:17px;line-height:1.55;color:#DDD5C4}
+.tfm-act{margin:24px 0 0}
+.tfm-btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:99px;background:linear-gradient(180deg,#E3C27A,#C09A52);color:#0B0A08!important;font:700 16px/1 Archivo,Arial,sans-serif;cursor:pointer}
+.tfm-btn:hover{filter:brightness(1.08)}
+.tfm-btn:focus-visible,.tfm-row:focus-visible,.tfm summary:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
+.tfm-note{margin:14px 0 0;font-size:14px;color:var(--dim)}
+.tfm-nogl-t{display:none}
+.tfm-nogl .tfm-nogl-t{display:block}
+.tfm-nogl .tfm-gl,.tfm-nogl .tfm-act{display:none}
+.tfm-s{margin:34px 0 0}
+.tfm h2{margin:0 0 10px;padding:0 4px;font:600 12px/1.3 Archivo,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
+.tfm-d{border-bottom:1px solid rgba(201,163,90,.14)}
+.tfm summary{display:flex;align-items:center;gap:14px;min-height:60px;padding:8px 6px;cursor:pointer;list-style:none;border-radius:10px}
+.tfm summary::-webkit-details-marker{display:none}
+.tfm summary:hover{background:rgba(201,163,90,.08)}
+.tfm summary::after{content:"";flex:none;width:9px;height:9px;margin:0 8px;border-right:1.6px solid var(--dim);border-bottom:1.6px solid var(--dim);transform:rotate(45deg);transition:transform .2s}
+.tfm details[open]>summary::after{transform:rotate(-135deg)}
+.tfm-num{flex:none;display:flex;align-items:center;justify-content:center;width:40px;height:40px;border:1px solid rgba(231,201,138,.6);border-radius:50%;font:500 19px/1 "Bodoni Moda",Didot,Georgia,serif;color:var(--gold2)}
+.tfm-num--t{width:auto;min-width:40px;padding:0 12px;border-radius:99px;font:italic 500 14px/1 "Bodoni Moda",Didot,Georgia,serif}
+.tfm-tx{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.tfm-tx b{font:500 16.5px/1.3 Archivo,Arial,sans-serif;color:var(--ink)}
+.tfm-tx i{font:400 13.5px/1.4 Archivo,Arial,sans-serif;font-style:normal;color:var(--dim)}
+.tfm-d>div{padding:2px 0 14px 54px}
+.tfm-sub{margin:12px 0 2px 10px;font:600 11px/1.3 Archivo,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#a89872}
+.tfm-row{display:flex;align-items:center;gap:13px;min-height:52px;padding:8px 10px;border-radius:10px}
+.tfm-row:hover{background:rgba(201,163,90,.1)}
+.tfm-n{flex:none;display:flex;align-items:center;justify-content:center;width:28px;height:28px;border:1px solid rgba(231,201,138,.5);border-radius:50%;font:600 12.5px/1 Archivo,Arial,sans-serif;color:var(--gold2)}
+.tfm-n--d::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold2)}
+.tfm-go{flex:none;font:600 12.5px/1 Archivo,Arial,sans-serif;color:var(--gold2)}
+.tfm-legal{margin:40px 4px 0;padding-top:16px;border-top:1px solid rgba(201,163,90,.16);font-size:12.5px;line-height:1.5;color:#8f8676}
+@media (max-width:560px){.tfm{padding:14px 12px 40px}.tfm-h{padding:24px 18px 22px;border-radius:14px}.tfm-lead{font-size:16px}.tfm-btn{width:100%}.tfm-d>div{padding-left:8px}.tfm-tx b{font-size:15.5px}}</style><div class="tfm" id="tfm"><header class="tfm-h"><p class="tfm-k">%TFM_NAME%</p><h1>%TFM_TITLE%</h1><p class="tfm-lead">%TFM_LEAD%</p><p class="tfm-act"><a class="tfm-btn" href="#monde" role="button" data-tfm-open>Entrer dans le monde 3D</a></p><p class="tfm-note tfm-gl">Glisse pour tourner, zoome, puis clique un objet pour l&#8217;ouvrir. Tout est aussi dans la liste ci-dessous.</p><p class="tfm-note tfm-nogl-t">La 3D ne s&#8217;affiche pas sur cet appareil : tout ton accompagnement est dans la liste ci-dessous.</p></header><div id="tfm-list"></div><p class="tfm-legal">%TFM_LEGAL%</p></div><script data-tfm="monde">(function(){"use strict";var D=%TFM_DATA%;function tfmNames(DATA){
+var W=window;
+return new Promise(function(done){
+var end=0,t=setTimeout(function(){fin(0)},2500);
+function fin(v){if(end)return;end=1;clearTimeout(t);done(v)}
+function nb(x){return String(x).replace(/\u00a0|\u202f/g," ")}
+try{
+if(W.top===W||!/\/school\//.test(W.top.location.pathname))return fin(0);
+var org=W.top.location.origin,N={};
+Promise.all(Object.keys(DATA.courses).map(function(c){
+return W.fetch(org+"/api/membership/course/"+DATA.courses[c].id+"/menu",{headers:{accept:"application/json"},credentials:"same-origin"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(M){M.forEach(function(m){(m.lectures||[]).forEach(function(x){if(x&&x.name)N[c+":"+x.id]=String(x.name)})})}).catch(function(){})
+})).then(function(){
+if(end)return;var ch=0;
+function fix(it){if(!it)return;var n=it.f&&it.l?N[(it.c||"A")+":"+it.l]:"";if(n&&nb(n)!==nb(it.t)){it.t=n;ch++}if(it.k&&nb(it.k)===nb(it.t)){delete it.k;ch++}}
+(DATA.groups||[]).forEach(function(g){(g.items||[]).forEach(fix)});
+[DATA.avant,DATA.apres].forEach(function(z){if(z)(z.items||[]).forEach(fix)});
+fin(ch);
+}).catch(function(){fin(0)});
+}catch(e){fin(0)}
+});
+}
+function tfmPage(DATA,P){
+var W=window,d=document,K="#0B0A08";
+try{d.documentElement.style.background=K;d.body.style.background=K;var a=d.getElementById("tfm");while(a&&a!==d.body){a.style.backgroundColor=K;a.style.boxShadow="none";if(a.id!=="tfm"){a.style.padding="0";a.style.margin="0"}a=a.parentElement}}catch(e){}
+function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;")}
+var ORG=DATA.origin||"";try{if(W.top!==W&&/\/school\//.test(W.top.location.pathname))ORG=W.top.location.origin}catch(e){}
+function url(c,l){return ORG+"/school/course/"+DATA.courses[c].slug+"/lecture/"+l}
+function row(c,l,t,x,n){return'<a class="tfm-row" href="'+esc(url(c,l))+'" target="_top">'+(n?'<span class="tfm-n">'+esc(n)+"</span>":'<span class="tfm-n tfm-n--d"></span>')+'<span class="tfm-tx"><b>'+esc(t)+"</b>"+(x?"<i>"+esc(x)+"</i>":"")+'</span><span class="tfm-go">Ouvrir</span></a>'}
+function det(num,small,t,k,inner){return'<details class="tfm-d"><summary><span class="tfm-num'+(small?" tfm-num--t":"")+'">'+esc(num)+'</span><span class="tfm-tx"><b>'+esc(t)+"</b><i>"+esc(k)+"</i></span></summary><div>"+inner+"</div></details>"}
+function draw(){try{
+var h='<section class="tfm-s"><h2>Le parcours</h2>',A=DATA.avant,Z=DATA.apres,PL={};
+(DATA.paliers||[]).forEach(function(p){PL[p.r]=p});
+if(A)h+=det(A.num,1,A.t,A.k,A.items.map(function(it,i){return row(it.c,it.l,it.t,it.d,String(i+1))}).join(""));
+(DATA.weeks||[]).forEach(function(w){var p=PL[w.p]||{},x=w.steps.map(function(s,i){return row("A",s.l,s.t,s.d,String(i+1))}).join("");
+(w.extra||[]).forEach(function(e){x+=row("A",e.l,e.t,e.d)});
+if(w.bonus&&w.bonus.length){x+='<p class="tfm-sub">Bonus</p>';w.bonus.forEach(function(b){x+=row("A",b.l,b.t,b.d)})}
+h+=det(String(w.n),0,w.t,"Semaine\u00a0"+w.n+" sur\u00a012 \u00b7 palier\u00a0"+w.p+(p.t?" \u00b7 "+p.t:""),x)});
+if(Z)h+=det(Z.num,1,Z.t,Z.k,Z.items.map(function(it,i){return row(it.c,it.l,it.t,it.d,String(i+1))}).join(""));
+h+="</section>";
+(DATA.groups||[]).forEach(function(g){h+='<section class="tfm-s"><h2>'+esc(g.t)+"</h2>";g.items.forEach(function(it){
+if(it.l)h+=row(it.c||"A",it.l,it.t,it.d);
+else if(it.href)h+='<a class="tfm-row" href="'+esc(it.href)+'" target="_top"><span class="tfm-n tfm-n--d"></span><span class="tfm-tx"><b>'+esc(it.t)+"</b><i>"+esc(it.d)+'</i></span><span class="tfm-go">\u00c9crire</span></a>';
+else if(it.find){var f=it.find["in"][0];h+='<a class="tfm-row" href="'+esc(url(f[0],f[1]))+'" target="_top"><span class="tfm-n tfm-n--d"></span><span class="tfm-tx"><b>'+esc(it.t)+"</b><i>"+esc(it.d)+'</i></span><span class="tfm-go">Voir</span></a>'}
+});h+="</section>"});
+d.getElementById("tfm-list").innerHTML=h;
+}catch(e){}}
+draw();if(P)P.then(function(ch){if(ch)draw()});
+var P2=null,FE=null;try{FE=W.frameElement;if(FE&&W.parent!==W&&W.parent.document&&/\/school\//.test(W.parent.location.pathname))P2=W.parent}catch(e){P2=null}
+if(!P2)return;
+try{var pp=FE.parentElement;for(var n=0;n<3&&pp;n++,pp=pp.parentElement){if(/overflow-y-auto/.test(pp.className||"")){pp.style.backgroundColor=K;break}}}catch(e){}
+var lastH=0;function fit(){try{var hh=Math.ceil(d.documentElement.scrollHeight);if(Math.abs(hh-lastH)<3)return;lastH=hh;var w=FE.parentElement;if(w&&w.style&&w.style.height)w.style.height=hh+"px";if(FE.style.height)FE.style.height=hh+"px"}catch(e){}}
+setTimeout(fit,80);setTimeout(fit,900);if(W.ResizeObserver)new ResizeObserver(fit).observe(d.body);
+d.addEventListener("toggle",function(){setTimeout(fit,30)},true);
+}function tfmLauncher(DATA,P){
+var W=window,T,TD;
+try{T=W.top;TD=T.document;if(T===W||!TD.body||!/\/school\/course\//.test(T.location.pathname))return}catch(e){return}
+if(W.__tfmL)return;W.__tfmL=1;
+var SRC="https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@96a95dba878b8633b630dd98a7a5f98715f04dd7/voyage/monde-138c88c4.txt",SHA="138c88c40f8611cc6af5cf7ddebc3f48c879323a96de1465fbebe9cacbba4687",ID="tfm-monde",PREF="tf_monde_pref",ov=null,timer=0,late=0;
+function ls(){try{return T.localStorage}catch(e){return null}}
+function pref(v){try{var s=ls();if(!s)return"";if(v){s.setItem(PREF,v);return v}return s.getItem(PREF)||""}catch(e){return""}}
+function aide(v){try{var q=TD.getElementById("tfqa-root");if(q)q.style.display=v?"":"none"}catch(e){}}
+function close(){clearTimeout(timer);clearTimeout(late);if(!ov)return;try{ov.parentNode.removeChild(ov)}catch(e){}ov=null;try{TD.documentElement.style.overflow=""}catch(e){}aide(1);try{T.__tfm=null}catch(e){}}
+function hex(b){return[].map.call(new Uint8Array(b),function(x){return(x<16?"0":"")+x.toString(16)}).join("")}
+function open(){
+if(ov)return;
+try{var old=TD.getElementById(ID);if(old)old.parentNode.removeChild(old)}catch(e){}
+ov=TD.createElement("div");ov.id=ID;ov.setAttribute("role","dialog");ov.setAttribute("aria-label","Ton accompagnement en 3D");
+ov.style.cssText="position:fixed;top:0;right:0;bottom:0;left:0;z-index:2147482000;background:#0B0A08";
+var sk=TD.createElement("button");sk.type="button";sk.textContent="Fermer et voir la liste";sk.onclick=function(){pref("liste");close()};
+sk.style.cssText="display:none;position:absolute;z-index:2;left:50%;bottom:9%;transform:translateX(-50%);margin:0;padding:14px 22px;border:1px solid rgba(201,163,90,.4);border-radius:99px;background:rgba(11,10,8,.72);color:#F3ECDC;font:600 14px/1 Archivo,Helvetica,Arial,sans-serif;white-space:nowrap;cursor:pointer";
+ov.appendChild(sk);TD.body.appendChild(ov);TD.documentElement.style.overflow="hidden";aide(0);
+late=setTimeout(function(){sk.style.display="block"},4500);
+timer=setTimeout(close,20000);
+var o={};try{var ac=new AbortController();o.signal=ac.signal;setTimeout(function(){ac.abort()},9000)}catch(e){}
+fetch(SRC,o).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+return W.crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)).then(function(d){if(hex(d)!==SHA)throw 0;return t})
+}).then(function(t){return P?P.then(function(){return t},function(){return t}):t}).then(function(t){
+if(!ov)return;
+T.__tfm={boot:{data:DATA,exit:close,fail:close,ready:function(){clearTimeout(timer);clearTimeout(late);sk.style.display="none"}}};
+var f=TD.createElement("iframe");f.title="Ton accompagnement en 3D";f.setAttribute("allow","autoplay; fullscreen");
+f.style.cssText="position:absolute;top:0;left:0;width:100%;height:100%;border:0;background:#0B0A08";
+f.srcdoc=t;ov.appendChild(f);try{f.focus()}catch(e){}
+}).catch(close);
+}
+document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("[data-tfm-open]"):null;if(!a)return;e.preventDefault();pref("3d");open()});
+W.addEventListener("pagehide",close);
+var gl=false;try{var c=document.createElement("canvas");gl=!!(c.getContext("webgl2")||c.getContext("webgl"))}catch(e){}
+if(!gl){try{document.documentElement.className+=" tfm-nogl"}catch(e){}return}
+var rm=false;try{rm=W.matchMedia("(prefers-reduced-motion: reduce)").matches}catch(e){}
+if(/monde|3d/.test(T.location.hash||"")||(!rm&&pref()!=="liste"))open();
+}var P=null;try{P=tfmNames(D)}catch(e){}try{tfmPage(D,P)}catch(e){}try{tfmLauncher(D,P)}catch(e){}})();</script>
