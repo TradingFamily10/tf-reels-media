@@ -1,0 +1,3225 @@
+{
+ "fps": 30,
+ "duration": 83.786,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.213,
+   "w0": 0,
+   "w1": 13,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 4.273,
+   "end": 8.474,
+   "w0": 14,
+   "w1": 23,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 8.534,
+   "end": 11.901,
+   "w0": 24,
+   "w1": 32,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 11.961,
+   "end": 14.214,
+   "w0": 33,
+   "w1": 40,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 14.274,
+   "end": 18.237,
+   "w0": 41,
+   "w1": 53,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 18.297,
+   "end": 22.064,
+   "w0": 54,
+   "w1": 64,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 22.124,
+   "end": 27.204,
+   "w0": 65,
+   "w1": 80,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 27.264,
+   "end": 32.127,
+   "w0": 81,
+   "w1": 90,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 32.187,
+   "end": 37.77,
+   "w0": 91,
+   "w1": 101,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 37.83,
+   "end": 43.294,
+   "w0": 102,
+   "w1": 112,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 43.354,
+   "end": 51.296,
+   "w0": 113,
+   "w1": 131,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 51.356,
+   "end": 57.65,
+   "w0": 132,
+   "w1": 147,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 57.71,
+   "end": 63.093,
+   "w0": 148,
+   "w1": 162,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 63.153,
+   "end": 67.429,
+   "w0": 163,
+   "w1": 177,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 67.489,
+   "end": 81.876,
+   "w0": 178,
+   "w1": 216,
+   "voice": "episodes/ep114_cac_pmi/voice/beat_14.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "Le",
+   "start": 0.0,
+   "end": 0.18,
+   "beat": 0
+  },
+  {
+   "w": "CAC",
+   "start": 0.18,
+   "end": 0.18,
+   "beat": 0
+  },
+  {
+   "w": "40",
+   "start": 0.18,
+   "end": 0.58,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.58,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "perdu",
+   "start": 0.76,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "près",
+   "start": 1.0,
+   "end": 1.22,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 1.22,
+   "end": 1.36,
+   "beat": 0
+  },
+  {
+   "w": "4 %",
+   "start": 1.36,
+   "end": 1.66,
+   "beat": 0
+  },
+  {
+   "w": "en",
+   "start": 2.16,
+   "end": 2.42,
+   "beat": 0
+  },
+  {
+   "w": "cinq",
+   "start": 2.42,
+   "end": 2.68,
+   "beat": 0
+  },
+  {
+   "w": "séances.",
+   "start": 2.68,
+   "end": 3.2,
+   "beat": 0
+  },
+  {
+   "w": "Et",
+   "start": 3.2,
+   "end": 3.46,
+   "beat": 0
+  },
+  {
+   "w": "ton",
+   "start": 3.46,
+   "end": 3.62,
+   "beat": 0
+  },
+  {
+   "w": "PEA ?",
+   "start": 3.62,
+   "end": 4.18,
+   "beat": 0
+  },
+  {
+   "w": "Ce",
+   "start": 4.273,
+   "end": 4.493,
+   "beat": 1
+  },
+  {
+   "w": "mercredi,",
+   "start": 4.493,
+   "end": 5.073,
+   "beat": 1
+  },
+  {
+   "w": "il",
+   "start": 5.133,
+   "end": 5.233,
+   "beat": 1
+  },
+  {
+   "w": "recule",
+   "start": 5.233,
+   "end": 5.633,
+   "beat": 1
+  },
+  {
+   "w": "encore :",
+   "start": 5.633,
+   "end": 5.973,
+   "beat": 1
+  },
+  {
+   "w": "8 049",
+   "start": 6.413,
+   "end": 7.173,
+   "beat": 1
+  },
+  {
+   "w": "points",
+   "start": 7.173,
+   "end": 7.493,
+   "beat": 1
+  },
+  {
+   "w": "à",
+   "start": 7.493,
+   "end": 7.713,
+   "beat": 1
+  },
+  {
+   "w": "la",
+   "start": 7.713,
+   "end": 7.793,
+   "beat": 1
+  },
+  {
+   "w": "mi-journée.",
+   "start": 7.933,
+   "end": 8.313,
+   "beat": 1
+  },
+  {
+   "w": "Sur",
+   "start": 8.534,
+   "end": 8.834,
+   "beat": 2
+  },
+  {
+   "w": "l'année",
+   "start": 8.934,
+   "end": 9.014,
+   "beat": 2
+  },
+  {
+   "w": "2026,",
+   "start": 9.014,
+   "end": 9.754,
+   "beat": 2
+  },
+  {
+   "w": "l'indice",
+   "start": 10.114,
+   "end": 10.434,
+   "beat": 2
+  },
+  {
+   "w": "est",
+   "start": 10.434,
+   "end": 10.594,
+   "beat": 2
+  },
+  {
+   "w": "repassé",
+   "start": 10.594,
+   "end": 11.094,
+   "beat": 2
+  },
+  {
+   "w": "dans",
+   "start": 11.094,
+   "end": 11.194,
+   "beat": 2
+  },
+  {
+   "w": "le",
+   "start": 11.194,
+   "end": 11.334,
+   "beat": 2
+  },
+  {
+   "w": "rouge.",
+   "start": 11.334,
+   "end": 11.614,
+   "beat": 2
+  },
+  {
+   "w": "Alors,",
+   "start": 11.961,
+   "end": 12.341,
+   "beat": 3
+  },
+  {
+   "w": "qui",
+   "start": 12.621,
+   "end": 12.761,
+   "beat": 3
+  },
+  {
+   "w": "fait",
+   "start": 12.761,
+   "end": 12.921,
+   "beat": 3
+  },
+  {
+   "w": "plier",
+   "start": 12.921,
+   "end": 13.241,
+   "beat": 3
+  },
+  {
+   "w": "la",
+   "start": 13.241,
+   "end": 13.341,
+   "beat": 3
+  },
+  {
+   "w": "Bourse",
+   "start": 13.341,
+   "end": 13.601,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 13.601,
+   "end": 13.781,
+   "beat": 3
+  },
+  {
+   "w": "Paris ?",
+   "start": 13.781,
+   "end": 14.021,
+   "beat": 3
+  },
+  {
+   "w": "Cette",
+   "start": 14.274,
+   "end": 14.674,
+   "beat": 4
+  },
+  {
+   "w": "glissade,",
+   "start": 14.674,
+   "end": 15.154,
+   "beat": 4
+  },
+  {
+   "w": "je",
+   "start": 15.314,
+   "end": 15.394,
+   "beat": 4
+  },
+  {
+   "w": "la",
+   "start": 15.394,
+   "end": 15.514,
+   "beat": 4
+  },
+  {
+   "w": "suis",
+   "start": 15.514,
+   "end": 15.714,
+   "beat": 4
+  },
+  {
+   "w": "en",
+   "start": 15.714,
+   "end": 15.914,
+   "beat": 4
+  },
+  {
+   "w": "direct",
+   "start": 15.914,
+   "end": 16.214,
+   "beat": 4
+  },
+  {
+   "w": "sur",
+   "start": 16.214,
+   "end": 16.594,
+   "beat": 4
+  },
+  {
+   "w": "mon",
+   "start": 16.594,
+   "end": 16.734,
+   "beat": 4
+  },
+  {
+   "w": "Telegram.",
+   "start": 16.734,
+   "end": 17.554,
+   "beat": 4
+  },
+  {
+   "w": "Lien",
+   "start": 17.574,
+   "end": 17.674,
+   "beat": 4
+  },
+  {
+   "w": "en",
+   "start": 17.674,
+   "end": 17.834,
+   "beat": 4
+  },
+  {
+   "w": "bio.",
+   "start": 17.834,
+   "end": 18.014,
+   "beat": 4
+  },
+  {
+   "w": "Premier",
+   "start": 18.297,
+   "end": 18.537,
+   "beat": 5
+  },
+  {
+   "w": "coupable,",
+   "start": 18.537,
+   "end": 19.017,
+   "beat": 5
+  },
+  {
+   "w": "tombé",
+   "start": 19.197,
+   "end": 19.457,
+   "beat": 5
+  },
+  {
+   "w": "ce",
+   "start": 19.457,
+   "end": 19.557,
+   "beat": 5
+  },
+  {
+   "w": "matin",
+   "start": 19.557,
+   "end": 19.877,
+   "beat": 5
+  },
+  {
+   "w": "à",
+   "start": 19.877,
+   "end": 20.077,
+   "beat": 5
+  },
+  {
+   "w": "9",
+   "start": 20.077,
+   "end": 20.077,
+   "beat": 5
+  },
+  {
+   "w": "h",
+   "start": 20.077,
+   "end": 20.077,
+   "beat": 5
+  },
+  {
+   "w": "15 :",
+   "start": 20.077,
+   "end": 20.637,
+   "beat": 5
+  },
+  {
+   "w": "l'économie",
+   "start": 21.057,
+   "end": 21.437,
+   "beat": 5
+  },
+  {
+   "w": "française.",
+   "start": 21.437,
+   "end": 21.677,
+   "beat": 5
+  },
+  {
+   "w": "En",
+   "start": 22.124,
+   "end": 22.364,
+   "beat": 6
+  },
+  {
+   "w": "décembre,",
+   "start": 22.364,
+   "end": 22.904,
+   "beat": 6
+  },
+  {
+   "w": "l'activité",
+   "start": 23.104,
+   "end": 23.564,
+   "beat": 6
+  },
+  {
+   "w": "du",
+   "start": 23.564,
+   "end": 23.684,
+   "beat": 6
+  },
+  {
+   "w": "secteur",
+   "start": 23.684,
+   "end": 24.044,
+   "beat": 6
+  },
+  {
+   "w": "privé",
+   "start": 24.044,
+   "end": 24.524,
+   "beat": 6
+  },
+  {
+   "w": "a",
+   "start": 24.524,
+   "end": 24.664,
+   "beat": 6
+  },
+  {
+   "w": "reculé",
+   "start": 24.664,
+   "end": 25.204,
+   "beat": 6
+  },
+  {
+   "w": "à",
+   "start": 25.204,
+   "end": 25.324,
+   "beat": 6
+  },
+  {
+   "w": "son",
+   "start": 25.324,
+   "end": 25.464,
+   "beat": 6
+  },
+  {
+   "w": "rythme",
+   "start": 25.464,
+   "end": 25.824,
+   "beat": 6
+  },
+  {
+   "w": "le",
+   "start": 25.824,
+   "end": 25.924,
+   "beat": 6
+  },
+  {
+   "w": "plus",
+   "start": 25.924,
+   "end": 26.104,
+   "beat": 6
+  },
+  {
+   "w": "fort",
+   "start": 26.104,
+   "end": 26.384,
+   "beat": 6
+  },
+  {
+   "w": "depuis",
+   "start": 26.384,
+   "end": 26.644,
+   "beat": 6
+  },
+  {
+   "w": "mai.",
+   "start": 26.644,
+   "end": 26.944,
+   "beat": 6
+  },
+  {
+   "w": "L'indice",
+   "start": 27.524,
+   "end": 27.844,
+   "beat": 7
+  },
+  {
+   "w": "PMI",
+   "start": 27.844,
+   "end": 28.364,
+   "beat": 7
+  },
+  {
+   "w": "tombe",
+   "start": 28.364,
+   "end": 28.844,
+   "beat": 7
+  },
+  {
+   "w": "à",
+   "start": 28.844,
+   "end": 28.984,
+   "beat": 7
+  },
+  {
+   "w": "46.",
+   "start": 28.984,
+   "end": 29.484,
+   "beat": 7
+  },
+  {
+   "w": "Sous",
+   "start": 29.864,
+   "end": 30.144,
+   "beat": 7
+  },
+  {
+   "w": "50,",
+   "start": 30.144,
+   "end": 30.484,
+   "beat": 7
+  },
+  {
+   "w": "l'activité",
+   "start": 30.824,
+   "end": 31.264,
+   "beat": 7
+  },
+  {
+   "w": "se",
+   "start": 31.264,
+   "end": 31.404,
+   "beat": 7
+  },
+  {
+   "w": "contracte.",
+   "start": 31.404,
+   "end": 31.984,
+   "beat": 7
+  },
+  {
+   "w": "Selon",
+   "start": 32.187,
+   "end": 32.627,
+   "beat": 8
+  },
+  {
+   "w": "S&P",
+   "start": 32.627,
+   "end": 33.149,
+   "beat": 8
+  },
+  {
+   "w": "Global,",
+   "start": 33.149,
+   "end": 34.367,
+   "beat": 8
+  },
+  {
+   "w": "les",
+   "start": 34.367,
+   "end": 34.447,
+   "beat": 8
+  },
+  {
+   "w": "entreprises",
+   "start": 34.447,
+   "end": 34.927,
+   "beat": 8
+  },
+  {
+   "w": "freinent",
+   "start": 34.927,
+   "end": 35.567,
+   "beat": 8
+  },
+  {
+   "w": "avant",
+   "start": 35.567,
+   "end": 35.847,
+   "beat": 8
+  },
+  {
+   "w": "la",
+   "start": 35.847,
+   "end": 35.987,
+   "beat": 8
+  },
+  {
+   "w": "présidentielle",
+   "start": 35.987,
+   "end": 36.667,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 36.667,
+   "end": 36.807,
+   "beat": 8
+  },
+  {
+   "w": "2027.",
+   "start": 36.807,
+   "end": 37.447,
+   "beat": 8
+  },
+  {
+   "w": "Deuxième",
+   "start": 37.83,
+   "end": 38.47,
+   "beat": 9
+  },
+  {
+   "w": "coupable :",
+   "start": 38.47,
+   "end": 38.93,
+   "beat": 9
+  },
+  {
+   "w": "le",
+   "start": 39.17,
+   "end": 39.27,
+   "beat": 9
+  },
+  {
+   "w": "luxe.",
+   "start": 39.27,
+   "end": 39.87,
+   "beat": 9
+  },
+  {
+   "w": "EssilorLuxottica",
+   "start": 40.35,
+   "end": 41.03,
+   "beat": 9
+  },
+  {
+   "w": "et",
+   "start": 41.03,
+   "end": 41.29,
+   "beat": 9
+  },
+  {
+   "w": "Kering",
+   "start": 41.29,
+   "end": 41.73,
+   "beat": 9
+  },
+  {
+   "w": "perdent",
+   "start": 41.73,
+   "end": 42.29,
+   "beat": 9
+  },
+  {
+   "w": "plus",
+   "start": 42.29,
+   "end": 42.49,
+   "beat": 9
+  },
+  {
+   "w": "de",
+   "start": 42.49,
+   "end": 42.61,
+   "beat": 9
+  },
+  {
+   "w": "3 %.",
+   "start": 42.61,
+   "end": 42.91,
+   "beat": 9
+  },
+  {
+   "w": "Une",
+   "start": 43.354,
+   "end": 43.634,
+   "beat": 10
+  },
+  {
+   "w": "seule",
+   "start": 43.634,
+   "end": 43.834,
+   "beat": 10
+  },
+  {
+   "w": "star",
+   "start": 43.834,
+   "end": 44.114,
+   "beat": 10
+  },
+  {
+   "w": "résiste :",
+   "start": 44.114,
+   "end": 44.774,
+   "beat": 10
+  },
+  {
+   "w": "STMicroelectronics",
+   "start": 45.594,
+   "end": 46.294,
+   "beat": 10
+  },
+  {
+   "w": "bondit",
+   "start": 46.514,
+   "end": 46.854,
+   "beat": 10
+  },
+  {
+   "w": "de",
+   "start": 46.854,
+   "end": 46.994,
+   "beat": 10
+  },
+  {
+   "w": "près",
+   "start": 46.994,
+   "end": 47.194,
+   "beat": 10
+  },
+  {
+   "w": "de",
+   "start": 47.194,
+   "end": 47.354,
+   "beat": 10
+  },
+  {
+   "w": "6 %,",
+   "start": 47.354,
+   "end": 47.614,
+   "beat": 10
+  },
+  {
+   "w": "grâce",
+   "start": 48.014,
+   "end": 48.514,
+   "beat": 10
+  },
+  {
+   "w": "à",
+   "start": 48.514,
+   "end": 48.794,
+   "beat": 10
+  },
+  {
+   "w": "un",
+   "start": 48.794,
+   "end": 48.874,
+   "beat": 10
+  },
+  {
+   "w": "contrat",
+   "start": 48.874,
+   "end": 49.254,
+   "beat": 10
+  },
+  {
+   "w": "de",
+   "start": 49.254,
+   "end": 49.474,
+   "beat": 10
+  },
+  {
+   "w": "plusieurs",
+   "start": 49.474,
+   "end": 49.734,
+   "beat": 10
+  },
+  {
+   "w": "milliards",
+   "start": 49.734,
+   "end": 50.174,
+   "beat": 10
+  },
+  {
+   "w": "avec",
+   "start": 50.174,
+   "end": 50.614,
+   "beat": 10
+  },
+  {
+   "w": "Amazon.",
+   "start": 50.614,
+   "end": 50.954,
+   "beat": 10
+  },
+  {
+   "w": "Et",
+   "start": 51.356,
+   "end": 51.796,
+   "beat": 11
+  },
+  {
+   "w": "Wall",
+   "start": 51.796,
+   "end": 51.976,
+   "beat": 11
+  },
+  {
+   "w": "Street",
+   "start": 51.976,
+   "end": 52.236,
+   "beat": 11
+  },
+  {
+   "w": "n'aide",
+   "start": 52.596,
+   "end": 52.676,
+   "beat": 11
+  },
+  {
+   "w": "pas :",
+   "start": 52.676,
+   "end": 52.896,
+   "beat": 11
+  },
+  {
+   "w": "mardi,",
+   "start": 53.176,
+   "end": 53.536,
+   "beat": 11
+  },
+  {
+   "w": "le",
+   "start": 53.756,
+   "end": 53.816,
+   "beat": 11
+  },
+  {
+   "w": "Dow",
+   "start": 53.816,
+   "end": 54.016,
+   "beat": 11
+  },
+  {
+   "w": "Jones",
+   "start": 54.016,
+   "end": 54.336,
+   "beat": 11
+  },
+  {
+   "w": "a",
+   "start": 54.336,
+   "end": 54.576,
+   "beat": 11
+  },
+  {
+   "w": "perdu",
+   "start": 54.576,
+   "end": 54.836,
+   "beat": 11
+  },
+  {
+   "w": "1,6 %,",
+   "start": 54.836,
+   "end": 56.276,
+   "beat": 11
+  },
+  {
+   "w": "sa",
+   "start": 56.276,
+   "end": 56.396,
+   "beat": 11
+  },
+  {
+   "w": "cinquième",
+   "start": 56.396,
+   "end": 56.896,
+   "beat": 11
+  },
+  {
+   "w": "baisse",
+   "start": 56.896,
+   "end": 57.116,
+   "beat": 11
+  },
+  {
+   "w": "d'affilée.",
+   "start": 57.236,
+   "end": 57.616,
+   "beat": 11
+  },
+  {
+   "w": "Prochain",
+   "start": 57.71,
+   "end": 58.15,
+   "beat": 12
+  },
+  {
+   "w": "rendez-vous :",
+   "start": 58.15,
+   "end": 58.35,
+   "beat": 12
+  },
+  {
+   "w": "jeudi",
+   "start": 58.89,
+   "end": 59.21,
+   "beat": 12
+  },
+  {
+   "w": "à",
+   "start": 59.21,
+   "end": 59.41,
+   "beat": 12
+  },
+  {
+   "w": "14",
+   "start": 59.41,
+   "end": 59.777,
+   "beat": 12
+  },
+  {
+   "w": "h",
+   "start": 59.777,
+   "end": 59.96,
+   "beat": 12
+  },
+  {
+   "w": "15,",
+   "start": 59.96,
+   "end": 60.51,
+   "beat": 12
+  },
+  {
+   "w": "la",
+   "start": 60.51,
+   "end": 60.61,
+   "beat": 12
+  },
+  {
+   "w": "BCE,",
+   "start": 60.61,
+   "end": 60.99,
+   "beat": 12
+  },
+  {
+   "w": "avec",
+   "start": 60.99,
+   "end": 61.45,
+   "beat": 12
+  },
+  {
+   "w": "une",
+   "start": 61.45,
+   "end": 61.73,
+   "beat": 12
+  },
+  {
+   "w": "hausse",
+   "start": 61.73,
+   "end": 62.07,
+   "beat": 12
+  },
+  {
+   "w": "des",
+   "start": 62.07,
+   "end": 62.15,
+   "beat": 12
+  },
+  {
+   "w": "taux",
+   "start": 62.15,
+   "end": 62.37,
+   "beat": 12
+  },
+  {
+   "w": "attendue.",
+   "start": 62.37,
+   "end": 62.89,
+   "beat": 12
+  },
+  {
+   "w": "Alors,",
+   "start": 63.153,
+   "end": 63.613,
+   "beat": 13
+  },
+  {
+   "w": "simple",
+   "start": 63.853,
+   "end": 64.073,
+   "beat": 13
+  },
+  {
+   "w": "coup",
+   "start": 64.073,
+   "end": 64.333,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 64.333,
+   "end": 64.433,
+   "beat": 13
+  },
+  {
+   "w": "froid…",
+   "start": 64.433,
+   "end": 64.813,
+   "beat": 13
+  },
+  {
+   "w": "ou",
+   "start": 64.813,
+   "end": 65.033,
+   "beat": 13
+  },
+  {
+   "w": "début",
+   "start": 65.033,
+   "end": 65.353,
+   "beat": 13
+  },
+  {
+   "w": "d'un",
+   "start": 65.533,
+   "end": 65.633,
+   "beat": 13
+  },
+  {
+   "w": "vrai",
+   "start": 65.633,
+   "end": 65.853,
+   "beat": 13
+  },
+  {
+   "w": "hiver",
+   "start": 65.853,
+   "end": 66.173,
+   "beat": 13
+  },
+  {
+   "w": "pour",
+   "start": 66.173,
+   "end": 66.413,
+   "beat": 13
+  },
+  {
+   "w": "la",
+   "start": 66.413,
+   "end": 66.513,
+   "beat": 13
+  },
+  {
+   "w": "Bourse",
+   "start": 66.513,
+   "end": 66.773,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 66.773,
+   "end": 66.953,
+   "beat": 13
+  },
+  {
+   "w": "Paris ?",
+   "start": 66.953,
+   "end": 67.193,
+   "beat": 13
+  },
+  {
+   "w": "Si",
+   "start": 67.489,
+   "end": 67.909,
+   "beat": 14
+  },
+  {
+   "w": "tu",
+   "start": 67.909,
+   "end": 68.029,
+   "beat": 14
+  },
+  {
+   "w": "veux",
+   "start": 68.029,
+   "end": 68.189,
+   "beat": 14
+  },
+  {
+   "w": "comprendre",
+   "start": 68.189,
+   "end": 68.629,
+   "beat": 14
+  },
+  {
+   "w": "avant",
+   "start": 68.629,
+   "end": 69.049,
+   "beat": 14
+  },
+  {
+   "w": "les",
+   "start": 69.049,
+   "end": 69.229,
+   "beat": 14
+  },
+  {
+   "w": "autres",
+   "start": 69.229,
+   "end": 69.509,
+   "beat": 14
+  },
+  {
+   "w": "au",
+   "start": 69.509,
+   "end": 69.749,
+   "beat": 14
+  },
+  {
+   "w": "lieu",
+   "start": 69.749,
+   "end": 69.869,
+   "beat": 14
+  },
+  {
+   "w": "de",
+   "start": 69.869,
+   "end": 70.009,
+   "beat": 14
+  },
+  {
+   "w": "subir,",
+   "start": 70.009,
+   "end": 70.349,
+   "beat": 14
+  },
+  {
+   "w": "rejoins",
+   "start": 70.789,
+   "end": 71.269,
+   "beat": 14
+  },
+  {
+   "w": "mon",
+   "start": 71.269,
+   "end": 71.409,
+   "beat": 14
+  },
+  {
+   "w": "Telegram",
+   "start": 71.409,
+   "end": 71.929,
+   "beat": 14
+  },
+  {
+   "w": "gratuit :",
+   "start": 71.929,
+   "end": 72.229,
+   "beat": 14
+  },
+  {
+   "w": "l'actu",
+   "start": 72.669,
+   "end": 72.949,
+   "beat": 14
+  },
+  {
+   "w": "géopolitique",
+   "start": 72.949,
+   "end": 73.789,
+   "beat": 14
+  },
+  {
+   "w": "et",
+   "start": 73.789,
+   "end": 73.949,
+   "beat": 14
+  },
+  {
+   "w": "financière",
+   "start": 73.949,
+   "end": 74.589,
+   "beat": 14
+  },
+  {
+   "w": "décortiquée,",
+   "start": 74.589,
+   "end": 75.269,
+   "beat": 14
+  },
+  {
+   "w": "mes",
+   "start": 75.509,
+   "end": 75.609,
+   "beat": 14
+  },
+  {
+   "w": "analyses",
+   "start": 75.609,
+   "end": 75.949,
+   "beat": 14
+  },
+  {
+   "w": "d'actions",
+   "start": 76.169,
+   "end": 76.369,
+   "beat": 14
+  },
+  {
+   "w": "détaillées,",
+   "start": 76.369,
+   "end": 77.029,
+   "beat": 14
+  },
+  {
+   "w": "mes",
+   "start": 77.229,
+   "end": 77.309,
+   "beat": 14
+  },
+  {
+   "w": "opportunités",
+   "start": 77.309,
+   "end": 78.049,
+   "beat": 14
+  },
+  {
+   "w": "en",
+   "start": 78.049,
+   "end": 78.309,
+   "beat": 14
+  },
+  {
+   "w": "temps",
+   "start": 78.309,
+   "end": 78.569,
+   "beat": 14
+  },
+  {
+   "w": "réel.",
+   "start": 78.569,
+   "end": 78.969,
+   "beat": 14
+  },
+  {
+   "w": "Plus",
+   "start": 79.109,
+   "end": 79.209,
+   "beat": 14
+  },
+  {
+   "w": "de",
+   "start": 79.209,
+   "end": 79.369,
+   "beat": 14
+  },
+  {
+   "w": "22 000",
+   "start": 79.669,
+   "end": 79.849,
+   "beat": 14
+  },
+  {
+   "w": "personnes",
+   "start": 79.849,
+   "end": 80.289,
+   "beat": 14
+  },
+  {
+   "w": "y",
+   "start": 80.289,
+   "end": 80.529,
+   "beat": 14
+  },
+  {
+   "w": "sont",
+   "start": 80.529,
+   "end": 80.689,
+   "beat": 14
+  },
+  {
+   "w": "déjà.",
+   "start": 80.689,
+   "end": 81.029,
+   "beat": 14
+  },
+  {
+   "w": "Lien",
+   "start": 81.029,
+   "end": 81.469,
+   "beat": 14
+  },
+  {
+   "w": "en",
+   "start": 81.469,
+   "end": 81.549,
+   "beat": 14
+  },
+  {
+   "w": "bio.",
+   "start": 81.549,
+   "end": 81.749,
+   "beat": 14
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ],
+   "beat": 0,
+   "end": 0.76
+  },
+  {
+   "start": 0.76,
+   "lines": [
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "beat": 0,
+   "end": 2.16
+  },
+  {
+   "start": 2.16,
+   "lines": [
+    [
+     8,
+     9
+    ],
+    [
+     10
+    ]
+   ],
+   "beat": 0,
+   "end": 3.2
+  },
+  {
+   "start": 3.2,
+   "lines": [
+    [
+     11,
+     12,
+     13
+    ]
+   ],
+   "beat": 0,
+   "end": 4.273
+  },
+  {
+   "start": 4.273,
+   "lines": [
+    [
+     14,
+     15
+    ]
+   ],
+   "beat": 1,
+   "end": 5.133
+  },
+  {
+   "start": 5.133,
+   "lines": [
+    [
+     16,
+     17
+    ],
+    [
+     18
+    ]
+   ],
+   "beat": 1,
+   "end": 6.413
+  },
+  {
+   "start": 6.413,
+   "lines": [
+    [
+     19
+    ],
+    [
+     20,
+     21
+    ]
+   ],
+   "beat": 1,
+   "end": 7.713
+  },
+  {
+   "start": 7.713,
+   "lines": [
+    [
+     22,
+     23
+    ]
+   ],
+   "beat": 1,
+   "end": 8.534
+  },
+  {
+   "start": 8.534,
+   "lines": [
+    [
+     24,
+     25
+    ],
+    [
+     26
+    ]
+   ],
+   "beat": 2,
+   "end": 10.114
+  },
+  {
+   "start": 10.114,
+   "lines": [
+    [
+     27
+    ],
+    [
+     28,
+     29
+    ]
+   ],
+   "beat": 2,
+   "end": 11.094
+  },
+  {
+   "start": 11.094,
+   "lines": [
+    [
+     30,
+     31
+    ],
+    [
+     32
+    ]
+   ],
+   "beat": 2,
+   "end": 11.961
+  },
+  {
+   "start": 11.961,
+   "lines": [
+    [
+     33,
+     34
+    ],
+    [
+     35,
+     36
+    ]
+   ],
+   "beat": 3,
+   "end": 13.241
+  },
+  {
+   "start": 13.241,
+   "lines": [
+    [
+     37,
+     38
+    ],
+    [
+     39,
+     40
+    ]
+   ],
+   "beat": 3,
+   "end": 14.274
+  },
+  {
+   "start": 14.274,
+   "lines": [
+    [
+     41,
+     42
+    ]
+   ],
+   "beat": 4,
+   "end": 15.314
+  },
+  {
+   "start": 15.314,
+   "lines": [
+    [
+     43,
+     44,
+     45
+    ]
+   ],
+   "beat": 4,
+   "end": 15.714
+  },
+  {
+   "start": 15.714,
+   "lines": [
+    [
+     46,
+     47,
+     48
+    ]
+   ],
+   "beat": 4,
+   "end": 16.594
+  },
+  {
+   "start": 16.594,
+   "lines": [
+    [
+     49,
+     50
+    ]
+   ],
+   "beat": 4,
+   "end": 17.574
+  },
+  {
+   "start": 17.574,
+   "lines": [
+    [
+     51,
+     52,
+     53
+    ]
+   ],
+   "beat": 4,
+   "end": 18.297
+  },
+  {
+   "start": 18.297,
+   "lines": [
+    [
+     54,
+     55
+    ]
+   ],
+   "beat": 5,
+   "end": 19.197
+  },
+  {
+   "start": 19.197,
+   "lines": [
+    [
+     56
+    ],
+    [
+     57,
+     58
+    ]
+   ],
+   "beat": 5,
+   "end": 19.877
+  },
+  {
+   "start": 19.877,
+   "lines": [
+    [
+     59,
+     60,
+     61,
+     62
+    ]
+   ],
+   "beat": 5,
+   "end": 21.057
+  },
+  {
+   "start": 21.057,
+   "lines": [
+    [
+     63
+    ],
+    [
+     64
+    ]
+   ],
+   "beat": 5,
+   "end": 22.124
+  },
+  {
+   "start": 22.124,
+   "lines": [
+    [
+     65,
+     66
+    ]
+   ],
+   "beat": 6,
+   "end": 23.104
+  },
+  {
+   "start": 23.104,
+   "lines": [
+    [
+     67
+    ],
+    [
+     68,
+     69
+    ]
+   ],
+   "beat": 6,
+   "end": 24.044
+  },
+  {
+   "start": 24.044,
+   "lines": [
+    [
+     70,
+     71
+    ],
+    [
+     72
+    ]
+   ],
+   "beat": 6,
+   "end": 25.204
+  },
+  {
+   "start": 25.204,
+   "lines": [
+    [
+     73,
+     74,
+     75
+    ]
+   ],
+   "beat": 6,
+   "end": 25.824
+  },
+  {
+   "start": 25.824,
+   "lines": [
+    [
+     76,
+     77
+    ],
+    [
+     78,
+     79
+    ]
+   ],
+   "beat": 6,
+   "end": 26.644
+  },
+  {
+   "start": 26.644,
+   "lines": [
+    [
+     80
+    ]
+   ],
+   "beat": 6,
+   "end": 27.524
+  },
+  {
+   "start": 27.524,
+   "lines": [
+    [
+     81
+    ],
+    [
+     82,
+     83
+    ]
+   ],
+   "beat": 7,
+   "end": 28.844
+  },
+  {
+   "start": 28.844,
+   "lines": [
+    [
+     84,
+     85
+    ]
+   ],
+   "beat": 7,
+   "end": 29.864
+  },
+  {
+   "start": 29.864,
+   "lines": [
+    [
+     86,
+     87
+    ]
+   ],
+   "beat": 7,
+   "end": 30.824
+  },
+  {
+   "start": 30.824,
+   "lines": [
+    [
+     88
+    ],
+    [
+     89,
+     90
+    ]
+   ],
+   "beat": 7,
+   "end": 32.187
+  },
+  {
+   "start": 32.187,
+   "lines": [
+    [
+     91,
+     92
+    ],
+    [
+     93
+    ]
+   ],
+   "beat": 8,
+   "end": 34.367
+  },
+  {
+   "start": 34.367,
+   "lines": [
+    [
+     94,
+     95
+    ],
+    [
+     96
+    ]
+   ],
+   "beat": 8,
+   "end": 35.567
+  },
+  {
+   "start": 35.567,
+   "lines": [
+    [
+     97,
+     98
+    ],
+    [
+     99
+    ]
+   ],
+   "beat": 8,
+   "end": 36.667
+  },
+  {
+   "start": 36.667,
+   "lines": [
+    [
+     100,
+     101
+    ]
+   ],
+   "beat": 8,
+   "end": 37.83
+  },
+  {
+   "start": 37.83,
+   "lines": [
+    [
+     102
+    ],
+    [
+     103
+    ]
+   ],
+   "beat": 9,
+   "end": 39.17
+  },
+  {
+   "start": 39.17,
+   "lines": [
+    [
+     104,
+     105
+    ]
+   ],
+   "beat": 9,
+   "end": 40.35
+  },
+  {
+   "start": 40.35,
+   "lines": [
+    [
+     106
+    ],
+    [
+     107,
+     108
+    ]
+   ],
+   "beat": 9,
+   "end": 41.73
+  },
+  {
+   "start": 41.73,
+   "lines": [
+    [
+     109
+    ],
+    [
+     110,
+     111,
+     112
+    ]
+   ],
+   "beat": 9,
+   "end": 43.354
+  },
+  {
+   "start": 43.354,
+   "lines": [
+    [
+     113,
+     114
+    ],
+    [
+     115,
+     116
+    ]
+   ],
+   "beat": 10,
+   "end": 45.594
+  },
+  {
+   "start": 45.594,
+   "lines": [
+    [
+     117
+    ],
+    [
+     118
+    ]
+   ],
+   "beat": 10,
+   "end": 46.854
+  },
+  {
+   "start": 46.854,
+   "lines": [
+    [
+     119,
+     120
+    ],
+    [
+     121,
+     122
+    ]
+   ],
+   "beat": 10,
+   "end": 48.014
+  },
+  {
+   "start": 48.014,
+   "lines": [
+    [
+     123,
+     124
+    ],
+    [
+     125,
+     126
+    ]
+   ],
+   "beat": 10,
+   "end": 49.254
+  },
+  {
+   "start": 49.254,
+   "lines": [
+    [
+     127,
+     128
+    ],
+    [
+     129
+    ]
+   ],
+   "beat": 10,
+   "end": 50.174
+  },
+  {
+   "start": 50.174,
+   "lines": [
+    [
+     130,
+     131
+    ]
+   ],
+   "beat": 10,
+   "end": 51.356
+  },
+  {
+   "start": 51.356,
+   "lines": [
+    [
+     132,
+     133
+    ],
+    [
+     134,
+     135
+    ]
+   ],
+   "beat": 11,
+   "end": 52.676
+  },
+  {
+   "start": 52.676,
+   "lines": [
+    [
+     136
+    ]
+   ],
+   "beat": 11,
+   "end": 53.176
+  },
+  {
+   "start": 53.176,
+   "lines": [
+    [
+     137,
+     138
+    ],
+    [
+     139,
+     140
+    ]
+   ],
+   "beat": 11,
+   "end": 54.336
+  },
+  {
+   "start": 54.336,
+   "lines": [
+    [
+     141,
+     142
+    ],
+    [
+     143
+    ]
+   ],
+   "beat": 11,
+   "end": 56.276
+  },
+  {
+   "start": 56.276,
+   "lines": [
+    [
+     144,
+     145
+    ],
+    [
+     146
+    ]
+   ],
+   "beat": 11,
+   "end": 57.236
+  },
+  {
+   "start": 57.236,
+   "lines": [
+    [
+     147
+    ]
+   ],
+   "beat": 11,
+   "end": 57.71
+  },
+  {
+   "start": 57.71,
+   "lines": [
+    [
+     148
+    ],
+    [
+     149
+    ]
+   ],
+   "beat": 12,
+   "end": 58.89
+  },
+  {
+   "start": 58.89,
+   "lines": [
+    [
+     150,
+     151,
+     152,
+     153
+    ]
+   ],
+   "beat": 12,
+   "end": 59.96
+  },
+  {
+   "start": 59.96,
+   "lines": [
+    [
+     154,
+     155,
+     156
+    ]
+   ],
+   "beat": 12,
+   "end": 60.99
+  },
+  {
+   "start": 60.99,
+   "lines": [
+    [
+     157,
+     158
+    ],
+    [
+     159
+    ]
+   ],
+   "beat": 12,
+   "end": 62.07
+  },
+  {
+   "start": 62.07,
+   "lines": [
+    [
+     160,
+     161
+    ],
+    [
+     162
+    ]
+   ],
+   "beat": 12,
+   "end": 63.153
+  },
+  {
+   "start": 63.153,
+   "lines": [
+    [
+     163
+    ],
+    [
+     164,
+     165
+    ]
+   ],
+   "beat": 13,
+   "end": 64.333
+  },
+  {
+   "start": 64.333,
+   "lines": [
+    [
+     166,
+     167
+    ]
+   ],
+   "beat": 13,
+   "end": 64.813
+  },
+  {
+   "start": 64.813,
+   "lines": [
+    [
+     168,
+     169
+    ],
+    [
+     170,
+     171
+    ]
+   ],
+   "beat": 13,
+   "end": 65.853
+  },
+  {
+   "start": 65.853,
+   "lines": [
+    [
+     172,
+     173
+    ],
+    [
+     174,
+     175
+    ]
+   ],
+   "beat": 13,
+   "end": 66.773
+  },
+  {
+   "start": 66.773,
+   "lines": [
+    [
+     176,
+     177
+    ]
+   ],
+   "beat": 13,
+   "end": 67.489
+  },
+  {
+   "start": 67.489,
+   "lines": [
+    [
+     178,
+     179,
+     180
+    ],
+    [
+     181
+    ]
+   ],
+   "beat": 14,
+   "end": 68.629
+  },
+  {
+   "start": 68.629,
+   "lines": [
+    [
+     182,
+     183
+    ],
+    [
+     184
+    ]
+   ],
+   "beat": 14,
+   "end": 69.509
+  },
+  {
+   "start": 69.509,
+   "lines": [
+    [
+     185,
+     186
+    ],
+    [
+     187,
+     188
+    ]
+   ],
+   "beat": 14,
+   "end": 70.789
+  },
+  {
+   "start": 70.789,
+   "lines": [
+    [
+     189,
+     190
+    ],
+    [
+     191
+    ]
+   ],
+   "beat": 14,
+   "end": 71.929
+  },
+  {
+   "start": 71.929,
+   "lines": [
+    [
+     192
+    ]
+   ],
+   "beat": 14,
+   "end": 72.669
+  },
+  {
+   "start": 72.669,
+   "lines": [
+    [
+     193
+    ],
+    [
+     194
+    ]
+   ],
+   "beat": 14,
+   "end": 73.789
+  },
+  {
+   "start": 73.789,
+   "lines": [
+    [
+     195,
+     196
+    ],
+    [
+     197
+    ]
+   ],
+   "beat": 14,
+   "end": 75.509
+  },
+  {
+   "start": 75.509,
+   "lines": [
+    [
+     198,
+     199
+    ],
+    [
+     200
+    ]
+   ],
+   "beat": 14,
+   "end": 76.369
+  },
+  {
+   "start": 76.369,
+   "lines": [
+    [
+     201,
+     202
+    ]
+   ],
+   "beat": 14,
+   "end": 77.309
+  },
+  {
+   "start": 77.309,
+   "lines": [
+    [
+     203
+    ],
+    [
+     204,
+     205
+    ]
+   ],
+   "beat": 14,
+   "end": 78.569
+  },
+  {
+   "start": 78.569,
+   "lines": [
+    [
+     206
+    ]
+   ],
+   "beat": 14,
+   "end": 79.109
+  },
+  {
+   "start": 79.109,
+   "lines": [
+    [
+     207,
+     208,
+     209
+    ],
+    [
+     210
+    ]
+   ],
+   "beat": 14,
+   "end": 80.289
+  },
+  {
+   "start": 80.289,
+   "lines": [
+    [
+     211,
+     212,
+     213
+    ]
+   ],
+   "beat": 14,
+   "end": 81.029
+  },
+  {
+   "start": 81.029,
+   "lines": [
+    [
+     214,
+     215,
+     216
+    ]
+   ],
+   "beat": 14,
+   "end": 82.076
+  }
+ ],
+ "overlays": [
+  {
+   "type": "date",
+   "text": "MERCREDI 16 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+   "until_beat": 0,
+   "start": 0.0,
+   "end": 4.273
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "−3,9 % EN 5 SÉANCES",
+    "ET TON PEA ?"
+   ],
+   "at_word": 0,
+   "start": 0.0,
+   "end": 4.273
+  },
+  {
+   "type": "stock",
+   "name": "CAC 40",
+   "sub": "sur 5 séances · 16 déc. mi-journée",
+   "pct": "−3,9 %",
+   "up": false,
+   "size": "big",
+   "y": 1520,
+   "at_word": 0,
+   "start": 0.0,
+   "end": 4.273
+  },
+  {
+   "type": "tickers",
+   "title": "CAC 40 · CE MERCREDI",
+   "rows": [
+    {
+     "name": "Vers 12 h 30",
+     "pct": "8 049 pts",
+     "at_word": 5,
+     "up": false,
+     "t": 6.363
+    },
+    {
+     "name": "Sur la séance",
+     "pct": "−0,92 %",
+     "at_word": 9,
+     "up": false,
+     "t": 7.883
+    }
+   ],
+   "start": 4.273,
+   "end": 8.534
+  },
+  {
+   "type": "source",
+   "text": "Zonebourse · 16 déc. 12h33 · Boursorama · 16 déc. 10h30",
+   "start": 4.273,
+   "end": 8.534
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "CAC 40 · DEPUIS LE 1ER JANVIER",
+   "value_from": 0,
+   "value_to": 1.2,
+   "decimals": 1,
+   "prefix": "−",
+   "suffix": " %",
+   "color": "red",
+   "pill": "16 DÉC. 2026 · MI-JOURNÉE",
+   "desc": "hors dividendes · Zonebourse · 16 déc. 12h33 · ActuCrypto Finance · 16 déc. 09h19",
+   "start": 8.534,
+   "end": 11.961
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "QUI FAIT PLIER",
+    "LA BOURSE DE PARIS ?"
+   ],
+   "at_word": 1,
+   "start": 12.621,
+   "end": 14.274
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_3435c02c_top.jpg",
+   "bio_at_word": 12,
+   "start": 14.274,
+   "end": 18.297,
+   "bio_t": 17.834
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "COUPABLE N°1 :",
+    "L'ÉCONOMIE FRANÇAISE"
+   ],
+   "at_word": 1,
+   "start": 18.537,
+   "end": 22.124
+  },
+  {
+   "type": "news",
+   "at_word": 0,
+   "left": "S&P GLOBAL",
+   "right": "16 DÉC. 2026",
+   "tag": "PMI FLASH FRANCE",
+   "headline": "Le secteur privé français recule à son rythme le plus fort depuis mai",
+   "highlight": "le plus fort depuis mai",
+   "sub": "Investing.com · 16 déc. 09h34 · InvestingLive · 16 déc. 2026",
+   "start": 22.124,
+   "end": 27.264
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "PMI COMPOSITE · NOVEMBRE",
+    "value_to": 47.1,
+    "decimals": 1,
+    "color": "gold",
+    "desc": "sous 50 = activité en recul"
+   },
+   "b_at_word": 2,
+   "b": {
+    "kicker": "PMI COMPOSITE · DÉCEMBRE",
+    "value_to": 46.0,
+    "decimals": 1,
+    "color": "red",
+    "desc": "47,7 attendu · Investing.com · 16 déc. 09h34 · InvestingLive · 16 déc. 2026"
+   },
+   "start": 27.264,
+   "end": 32.187,
+   "b_t": 28.364
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "LES PATRONS FREINENT",
+    "AVANT 2027"
+   ],
+   "at_word": 4,
+   "start": 34.447,
+   "end": 37.83
+  },
+  {
+   "type": "source",
+   "text": "Joe Hayes, S&P Global Market Intelligence · Investing.com · 16 déc. 09h34 · Boursorama · 16 déc. 10h30",
+   "start": 32.187,
+   "end": 37.83
+  },
+  {
+   "type": "tickers",
+   "title": "LUXE · CE MERCREDI",
+   "rows": [
+    {
+     "name": "Essilor",
+     "key": "EL",
+     "pct": "−4,1 %",
+     "at_word": 4,
+     "up": false,
+     "t": 40.3
+    },
+    {
+     "name": "Kering",
+     "key": "KER",
+     "pct": "−3,2 %",
+     "at_word": 6,
+     "up": false,
+     "t": 41.24
+    }
+   ],
+   "start": 37.83,
+   "end": 43.354
+  },
+  {
+   "type": "source",
+   "text": "vers 12 h 30 · Zonebourse · 16 déc. 12h33 · ActuCrypto Finance · 16 déc. 09h19",
+   "start": 37.83,
+   "end": 43.354
+  },
+  {
+   "type": "stock",
+   "key": "STM",
+   "name": "STMicro",
+   "sub": "contrat pluriannuel avec AWS",
+   "pct": "+6 %",
+   "up": true,
+   "size": "big",
+   "y": 1480,
+   "at_word": 4,
+   "start": 45.594,
+   "end": 51.356
+  },
+  {
+   "type": "source",
+   "text": "« plusieurs milliards de dollars » · Boursorama · 16 déc. 10h30 · Zonebourse · 16 déc. 12h33",
+   "start": 43.354,
+   "end": 51.356
+  },
+  {
+   "type": "stock",
+   "name": "Dow Jones",
+   "sub": "mardi 15 déc. · 5e baisse d'affilée",
+   "pct": "−1,6 %",
+   "up": false,
+   "size": "big",
+   "y": 1480,
+   "at_word": 7,
+   "start": 53.816,
+   "end": 57.71
+  },
+  {
+   "type": "source",
+   "text": "XTB · 16 déc. 2026 · Reuters via Boursorama · 15 déc.",
+   "start": 51.356,
+   "end": 57.71
+  },
+  {
+   "type": "date",
+   "text": "JEUDI 17 DÉCEMBRE · 14 H 15",
+   "until_beat": 0,
+   "start": 57.71,
+   "end": 63.153
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "DÉCISION DE LA BCE",
+    "HAUSSE ATTENDUE"
+   ],
+   "at_word": 8,
+   "start": 60.61,
+   "end": 63.153
+  },
+  {
+   "type": "source",
+   "text": "Boursorama · 16 déc. 10h30 · ActuCrypto Finance · 16 déc. 09h19",
+   "start": 57.71,
+   "end": 63.153
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "COUP DE FROID…",
+    "OU VRAI HIVER ?"
+   ],
+   "at_word": 1,
+   "start": 63.853,
+   "end": 67.489
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Comprendre avant les autres, au lieu de subir",
+   "imgs": [
+    "tg_1eaa56f0.jpg",
+    "tg_3435c02c_top.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 31,
+   "bio_at_word": 38,
+   "button": "ACCÈS GRATUIT",
+   "start": 67.489,
+   "end": 81.986,
+   "subs_t": 79.669,
+   "bio_t": 81.549
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b0.mp4",
+   "start": 0.0,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 11,
+   "src": "episodes/ep114_cac_pmi/broll/b0b.mp4",
+   "start": 3.16,
+   "end": 4.273,
+   "beat": 0
+  },
+  {
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b1.mp4",
+   "start": 4.273,
+   "end": 7.133,
+   "beat": 1
+  },
+  {
+   "clip": "b1b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 6,
+   "src": "episodes/ep114_cac_pmi/broll/b1b.mp4",
+   "start": 7.133,
+   "end": 8.534,
+   "beat": 1
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep114_cac_pmi/broll/b2.mp4",
+   "start": 8.534,
+   "end": 11.961,
+   "beat": 2
+  },
+  {
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b4.mp4",
+   "start": 11.961,
+   "end": 13.301,
+   "beat": 3
+  },
+  {
+   "clip": "b4b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 5,
+   "src": "episodes/ep114_cac_pmi/broll/b4b.mp4",
+   "start": 13.301,
+   "end": 14.274,
+   "beat": 3
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b5.mp4",
+   "start": 14.274,
+   "end": 18.297,
+   "beat": 4
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b6.mp4",
+   "start": 18.297,
+   "end": 21.017,
+   "beat": 5
+  },
+  {
+   "clip": "b6b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 9,
+   "src": "episodes/ep114_cac_pmi/broll/b6b.mp4",
+   "start": 21.017,
+   "end": 22.124,
+   "beat": 5
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b7.mp4",
+   "start": 22.124,
+   "end": 25.424,
+   "beat": 6
+  },
+  {
+   "clip": "b7b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 10,
+   "src": "episodes/ep114_cac_pmi/broll/b7b.mp4",
+   "start": 25.424,
+   "end": 27.264,
+   "beat": 6
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep114_cac_pmi/broll/b8.mp4",
+   "start": 27.264,
+   "end": 32.187,
+   "beat": 7
+  },
+  {
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b10.mp4",
+   "start": 32.187,
+   "end": 34.887,
+   "beat": 8
+  },
+  {
+   "clip": "b10b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 5,
+   "src": "episodes/ep114_cac_pmi/broll/b10b.mp4",
+   "start": 34.887,
+   "end": 37.83,
+   "beat": 8
+  },
+  {
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b11.mp4",
+   "start": 37.83,
+   "end": 41.25,
+   "beat": 9
+  },
+  {
+   "clip": "b11b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 6,
+   "src": "episodes/ep114_cac_pmi/broll/b11b.mp4",
+   "start": 41.25,
+   "end": 43.354,
+   "beat": 9
+  },
+  {
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b12.mp4",
+   "start": 43.354,
+   "end": 48.834,
+   "beat": 10
+  },
+  {
+   "clip": "b12b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 13,
+   "src": "episodes/ep114_cac_pmi/broll/b12b.mp4",
+   "start": 48.834,
+   "end": 51.356,
+   "beat": 10
+  },
+  {
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b13.mp4",
+   "start": 51.356,
+   "end": 53.776,
+   "beat": 11
+  },
+  {
+   "clip": "b13b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 7,
+   "src": "episodes/ep114_cac_pmi/broll/b13b.mp4",
+   "start": 53.776,
+   "end": 57.71,
+   "beat": 11
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b14.mp4",
+   "start": 57.71,
+   "end": 60.57,
+   "beat": 12
+  },
+  {
+   "clip": "b14b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 8,
+   "src": "episodes/ep114_cac_pmi/broll/b14b.mp4",
+   "start": 60.57,
+   "end": 63.153,
+   "beat": 12
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep114_cac_pmi/broll/b15.mp4",
+   "start": 63.153,
+   "end": 65.813,
+   "beat": 13
+  },
+  {
+   "clip": "b15b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 9,
+   "src": "episodes/ep114_cac_pmi/broll/b15b.mp4",
+   "start": 65.813,
+   "end": 67.489,
+   "beat": 13
+  },
+  {
+   "blur_prev": true,
+   "start": 67.489,
+   "end": 83.786,
+   "beat": 14
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 0,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 3.11,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 4.223,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 4.273,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 6.363,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 7.083,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 7.883,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 8.474,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 8.654,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 12.621,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 13.251,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 14.224,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 14.274,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 17.834,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 18.247,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 18.537,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 20.967,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 22.074,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 22.124,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 25.374,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 27.204,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 27.384,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 28.364,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 28.414,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 34.447,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 34.837,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 37.78,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 37.83,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 40.3,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 41.2,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 41.24,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 43.304,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 45.594,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 48.784,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 51.306,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 53.726,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 53.816,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 57.66,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 60.52,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 60.61,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 63.103,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 63.853,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 65.763,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 67.439,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 67.539,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 67.839,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 79.669,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 81.386,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 81.549,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 81.986,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   81.986,
+   84.786
+  ]
+ ],
+ "endcard": {
+  "start": 81.986,
+  "button": "ACCÈS GRATUIT",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "16 décembre 2026"
+}
