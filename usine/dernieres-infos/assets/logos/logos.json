@@ -831,5 +831,33 @@
   "img": "CAT.png",
   "tile": "#FFFFFF",
   "fit": "84%"
+ },
+ "MC": {
+  "name": "LVMH",
+  "ticker": "MC",
+  "img": "MC.png",
+  "tile": "#FFFFFF",
+  "fit": "86%"
+ },
+ "KER": {
+  "name": "Kering",
+  "ticker": "KER",
+  "img": "KER.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "RMS": {
+  "name": "Hermès",
+  "ticker": "RMS",
+  "img": "RMS.png",
+  "tile": "#FFFFFF",
+  "fit": "62%"
+ },
+ "EL": {
+  "name": "EssilorLuxottica",
+  "ticker": "EL",
+  "img": "EL.png",
+  "tile": "#FFFFFF",
+  "fit": "86%"
  }
 }

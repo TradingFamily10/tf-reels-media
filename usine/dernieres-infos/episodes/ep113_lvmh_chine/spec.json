@@ -1,0 +1,537 @@
+{
+ "id": "ep113_lvmh_chine",
+ "date_label": "16 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Pendant que le luxe vacille, sur mon Telegram on garde la tête froide",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.zonebourse.com/cours/action/LVMH-4669/",
+  "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-toujours-pas-de-repit-pour-lvmh-qui-revient-a-des-plus-bas-de-six-ans.html",
+  "https://lessentieldeleco.fr/9214-lvmh-lempire-du-luxe-qui-a-perdu-sa-couronne-a-la-bourse-de-paris/",
+  "https://www.ideal-investisseur.fr/actions-b/laction-lvmh-tombe-a-son-plus-bas-annuel-et-recule-plus-quhermes-et-kering/31733.html",
+  "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-le-recul-des-valeurs-du-luxe-et-de-totalenergies-le-cac-40-termine-en-repli-de-11-1175685.html",
+  "https://actucrypto.info/finance/cac-40-bourse-paris-16-decembre-2026/",
+  "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-evolue-en-nette-baisse-apres-le-nouveau-recul-de-wall_707720",
+  "https://www.boursorama.com/bourse/actualites/l-europe-vue-dans-le-rouge-l-ia-et-la-politique-monetaire-pesent-2e71349e2cd05176e3b061478a6bea39",
+  "https://www.abcbourse.com/marches/essilorluxottica-le-support-des-162-euros-cede-en-seance_707727",
+  "https://whtc.com/2026/12/14/chinas-factory-output-slows-in-november-retail-sales-pick-up-slightly/",
+  "https://usnewsamerica.com/china-industrial-output-rises-4-6-percent-in-november-as-retail-sales-grow-0-5-percent-and-investment-falls-8-9-percent/"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Le Covid est loin. Pourtant, LVMH est retombé à son plus bas depuis l'été 2020.",
+   "say": "Le Covid est loin derrière nous. Pourtant, l'action L.V.M.H. est retombée à son plus bas depuis l'été deux mille vingt.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 16 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "LVMH AU PLUS BAS",
+      "DEPUIS 2020",
+      "VOICI POURQUOI"
+     ]
+    },
+    {
+     "type": "stock",
+     "key": "MC",
+     "name": "LVMH",
+     "sub": "depuis le 1er janvier · plus bas depuis août 2020",
+     "pct": "−42 %",
+     "up": false,
+     "size": "big",
+     "y": 1520,
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "−42 % depuis janvier. Et ce n'est pas le pire.",
+   "say": "Moins quarante-deux pour cent depuis janvier… et ce n'est pas le pire.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "−42 % EN 2026",
+      "ET CE N'EST PAS LE PIRE"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "−42,57 % au 15 déc. · Zonebourse · 15 déc. 2026 · Option Finance · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En avril 2023, le groupe valait 454 milliards d'euros. Aujourd'hui, environ 183.",
+   "say": "En avril deux mille vingt-trois, le groupe valait quatre cent cinquante-quatre milliards d'euros. Aujourd'hui, environ cent quatre-vingt-trois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "LVMH · AVRIL 2023",
+      "value_to": 454,
+      "decimals": 0,
+      "suffix": " Md€",
+      "color": "gold",
+      "desc": "capitalisation record"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "LVMH · AUJOURD'HUI",
+      "value_to": 183,
+      "decimals": 0,
+      "prefix": "≈ ",
+      "suffix": " Md€",
+      "color": "red",
+      "desc": "L'Essentiel de l'Éco · 5 nov. 2026 · Zonebourse · 15 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et ce mercredi matin, le luxe recule encore : Kering et EssilorLuxottica perdent plus de 3 %.",
+   "say": "Et ce mercredi matin, le luxe recule encore : Kering et Essilor Luxottica perdent plus de trois pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LUXE · CE MERCREDI MATIN",
+     "rows": [
+      {
+       "name": "Kering",
+       "key": "KER",
+       "pct": "−3,5 %",
+       "at_word": 8,
+       "up": false
+      },
+      {
+       "name": "Essilor",
+       "key": "EL",
+       "pct": "−3,7 %",
+       "at_word": 10,
+       "up": false
+      },
+      {
+       "name": "LVMH",
+       "key": "MC",
+       "pct": "−2 %",
+       "at_word": 5,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Idéal Investisseur · 16 déc. 10h38 · ActuCrypto Finance · 16 déc. 09h19 · Boursorama / AFP · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le CAC 40, lui, glisse vers les 8 000 points.",
+   "say": "Le CAC quarante, lui, glisse vers les huit mille points.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "CAC 40 · CE MERCREDI",
+     "rows": [
+      {
+       "name": "Vers 10 h",
+       "pct": "≈ 8 050 pts",
+       "at_word": 1,
+       "up": false
+      },
+      {
+       "name": "Sur la séance",
+       "pct": "≈ −0,8 %",
+       "at_word": 4,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "ABC Bourse · 16 déc. 2026 · Boursorama / AFP · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui fait tomber le roi du luxe ?",
+   "say": "Alors… qui fait tomber le roi du luxe ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b6b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI FAIT TOMBER",
+      "LE ROI DU LUXE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette chute, je la suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Cette chute, je la suis en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Réponse : le client chinois a fermé son portefeuille.",
+   "say": "Réponse : le client chinois a fermé son portefeuille.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b8.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b8b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE CLIENT CHINOIS",
+      "DÉPENSE MOINS"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "En novembre, les ventes au détail en Chine n'ont progressé que de 0,5 % sur un an.",
+   "say": "En novembre, les ventes au détail en Chine n'ont progressé que d'un demi pour cent sur un an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "VENTES AU DÉTAIL · CHINE",
+     "value_from": 0,
+     "value_to": 0.5,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "red",
+     "pill": "NOVEMBRE 2026 · SUR UN AN",
+     "desc": "0,7 % attendu (sondage Reuters) · Reuters · 15 déc. 2026 · ING via US News America · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Chez LVMH, les ventes ont reculé de 1,6 % sur neuf mois.",
+   "say": "Chez L.V.M.H., les ventes ont reculé de près de deux pour cent sur neuf mois.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MC",
+     "name": "LVMH",
+     "sub": "ventes sur 9 mois : 57,1 Md€",
+     "size": "big",
+     "y": 1480,
+     "at_word": 1,
+     "pct": "−1,6 %",
+     "up": false
+    },
+    {
+     "type": "source",
+     "text": "Chine et effet de change en cause · Idéal Investisseur · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Lundi, Barclays a abaissé sa recommandation et son objectif, de 470 à 410 euros.",
+   "say": "Lundi, Barclays a abaissé sa recommandation et son objectif, de quatre cent soixante-dix à quatre cent dix euros.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "BARCLAYS SUR LVMH · LUNDI 14 DÉC.",
+     "rows": [
+      {
+       "name": "Avis",
+       "pct": "abaissé",
+       "at_word": 5,
+       "up": false
+      },
+      {
+       "name": "Objectif",
+       "pct": "470 → 410 €",
+       "at_word": 10,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Option Finance · 15 déc. 2026 · Idéal Investisseur · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et si tu as un ETF CAC 40 dans ton PEA, cette chute, tu la portes aussi.",
+   "say": "Et si tu as un E.T.F. CAC quarante dans ton P.E.A., cette chute, tu la portes aussi.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TON ETF CAC 40",
+      "AUSSI CONCERNÉ"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : jeudi à 14 h 15, la BCE, avec une hausse des taux attendue.",
+   "say": "Prochain rendez-vous : jeudi à quatorze heures quinze, la B.C.E., avec une hausse des taux attendue.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 17 DÉCEMBRE · 14 H 15",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DÉCISION DE LA BCE",
+      "HAUSSE ATTENDUE"
+     ],
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "taux de dépôt actuel 2,50 % · ActuCrypto Finance · 16 déc. 09h19 · Boursorama / AFP · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple trou d'air… ou fin d'une époque pour le luxe ?",
+   "say": "Alors… simple trou d'air, ou fin d'une époque pour le luxe ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b16b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TROU D'AIR…",
+      "OU FIN D'UNE ÉPOQUE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Pendant que le luxe vacille, sur mon Telegram, on garde la tête froide. Canal gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes nous ont déjà rejoints. Lien en bio : rejoins la famille.",
+   "say": "Pendant que le luxe vacille, sur mon Télégrame, on garde la tête froide. Canal gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes nous ont déjà rejoints. Lien en bio : rejoins la famille.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Le luxe vacille : on garde la tête froide, ensemble",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 31,
+     "bio_at_word": 39,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
