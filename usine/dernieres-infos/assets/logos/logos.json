@@ -859,5 +859,19 @@
   "img": "EL.png",
   "tile": "#FFFFFF",
   "fit": "86%"
+ },
+ "ACN": {
+  "name": "Accenture",
+  "ticker": "ACN",
+  "img": "ACN.png",
+  "tile": "#FFFFFF",
+  "fit": "86%"
+ },
+ "CAP": {
+  "name": "Capgemini",
+  "ticker": "CAP",
+  "img": "CAP.png",
+  "tile": "#FFFFFF",
+  "fit": "84%"
  }
 }

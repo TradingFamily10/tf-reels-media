@@ -1,0 +1,553 @@
+{
+ "id": "ep117_accenture_ia",
+ "date_label": "17 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "chip",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Plus de 22 000 personnes ont déjà une longueur d'avance. Il ne manque que toi.",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+  "https://finance.yahoo.com/markets/stocks/articles/accenture-reports-first-quarter-fiscal-113800121.html",
+  "https://www.upside24.com/articles/accenture-resultats-17-decembre-capgemini",
+  "https://ca.investing.com/news/stock-market-news/why-is-accenture-stock-sliding-today-93CH-5017282",
+  "https://invezz.com/fr/actualites/2026/12/17/le-nasdaq-100-gagne-460-points-en-preouverture-5-reperes-avant-wall-street/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Accenture vient de battre les attentes. Et pourtant, son action a fondu de 15 % cette année.",
+   "say": "Accenture vient de battre les attentes… Et pourtant, son action a fondu de quinze pour cent cette année.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 17 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "MIEUX QUE PRÉVU…",
+      "ET POURTANT"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "ACN",
+     "name": "Accenture",
+     "sub": "depuis le 1er janv. · au 15 déc. · Upside",
+     "pct": "−15,1 %",
+     "up": false,
+     "size": "big",
+     "y": 1500,
+     "at_word": 11
+    }
+   ]
+  },
+  {
+   "text": "Et mercredi, à la veille de ses chiffres, elle lâchait encore plus de 4 %.",
+   "say": "Et mercredi, à la veille de ses chiffres, elle lâchait encore plus de quatre pour cent.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ACN",
+     "name": "Accenture",
+     "sub": "mercredi 16 déc. · 217,68 $",
+     "pct": "−4,4 %",
+     "up": false,
+     "y": 1450,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "baisse en séance mercredi · Investing.com · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Accenture, c'est un géant mondial du conseil : environ 815 000 salariés.",
+   "say": "Accenture, c'est un géant mondial du conseil : environ huit cent quinze mille salariés.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "ACN",
+     "kicker": "SALARIÉS D'ACCENTURE",
+     "value_from": 0,
+     "value_to": 815000,
+     "decimals": 0,
+     "suffix": "",
+     "color": "gold",
+     "pill": "GÉANT MONDIAL DU CONSEIL",
+     "desc": "environ 815 000 personnes · Accenture · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le marché a une peur : que l'IA fasse le travail de ses consultants.",
+   "say": "Et le marché a une peur : que l'I.A. fasse le travail de ses consultants.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b3.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b3b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ET SI L'IA",
+      "REMPLAÇAIT",
+      "LES CONSULTANTS ?"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "crainte d'un bouleversement du secteur (Citi) · Upside · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors ce midi, avant Wall Street, qu'a-t-elle vraiment annoncé ?",
+   "say": "Alors ce midi, avant Wall Street… qu'a-t-elle vraiment annoncé ?",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CE MIDI,",
+      "QU'A-T-ELLE ANNONCÉ ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ces résultats, je les décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Ces résultats, je les décortique en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Chiffre d'affaires : 19,44 milliards de dollars, au-dessus des 19,35 attendus.",
+   "say": "Chiffre d'affaires : plus de dix-neuf milliards de dollars, un peu au-dessus des attentes.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b6.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "CA ATTENDU",
+      "value_to": 19.35,
+      "decimals": 2,
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "consensus MarketBeat · Upside · 16 déc. 2026"
+     },
+     "b_at_word": 5,
+     "b": {
+      "kicker": "PUBLIÉ CE JEUDI",
+      "logo": "ACN",
+      "value_to": 19.44,
+      "decimals": 2,
+      "suffix": " Md$",
+      "color": "green",
+      "desc": "+5 % à changes constants · Accenture · 17 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Les commandes montent à 21,45 milliards, avec 32 contrats de plus de 100 millions.",
+   "say": "Les commandes montent à plus de vingt et un milliards, avec trente-deux contrats de plus de cent millions.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "ACCENTURE · 1ER TRIMESTRE",
+     "rows": [
+      {
+       "key": "ACN",
+       "name": "Commandes",
+       "pct": "21,45 Md$",
+       "up": true,
+       "at_word": 1
+      },
+      {
+       "name": "Contrats > 100 M$",
+       "pct": "32",
+       "up": true,
+       "at_word": 8
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "commandes +4 % à changes constants · Accenture · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et sa marge opérationnelle grimpe à 17,2 %.",
+   "say": "Et sa marge opérationnelle grimpe à plus de dix-sept pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "ACN",
+     "kicker": "MARGE OPÉRATIONNELLE",
+     "value_from": 0,
+     "value_to": 17.2,
+     "decimals": 1,
+     "suffix": " %",
+     "color": "green",
+     "pill": "+1,9 POINT SUR UN AN",
+     "desc": "15,3 % un an plus tôt · Accenture · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais un chiffre manque toujours : ses commandes liées à l'IA.",
+   "say": "Mais un chiffre manque toujours… ses commandes liées à l'I.A.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b9b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN CHIFFRE MANQUE :",
+      "LES COMMANDES IA"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Accenture ne les publie plus depuis un an. Dernier chiffre connu : 2,2 milliards.",
+   "say": "Accenture ne les publie plus depuis un an. Dernier chiffre connu : un peu plus de deux milliards.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "UPSIDE",
+     "right": "16 DÉC. 2026",
+     "tag": "ACCENTURE",
+     "headline": "Les commandes liées à l'IA ne sont plus publiées depuis décembre 2025",
+     "highlight": "plus publiées",
+     "sub": "dernier chiffre : 2,2 Md$ · Upside · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce verdict ne se joue pas qu'à New York. Il se joue aussi à Paris, sur Capgemini.",
+   "say": "Et ce verdict ne se joue pas qu'à New York. Il se joue aussi à Paris… sur Capgemini.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 15
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "CAP",
+     "name": "Capgemini",
+     "sub": "Paris · depuis le 1er janv. · au 15 déc.",
+     "pct": "−13,0 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 17
+    },
+    {
+     "type": "source",
+     "text": "cours au 15 déc. 2026 · Upside · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Depuis fin 2024, Capgemini a suivi la direction d'Accenture 6 fois sur 8.",
+   "say": "Depuis fin deux mille vingt-quatre, Capgemini a suivi la direction d'Accenture six fois sur huit.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "CAP",
+     "kicker": "CAPGEMINI A SUIVI",
+     "value_from": 0,
+     "value_to": 6,
+     "decimals": 0,
+     "suffix": " / 8",
+     "color": "gold",
+     "pill": "LA DIRECTION D'ACCENTURE",
+     "desc": "8 publications depuis déc. 2024 · même sens le jour des résultats · Upside · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En juin, Accenture chutait de 18 %, Capgemini de 9 %. En octobre, l'inverse : +16 % et +7 %.",
+   "say": "En juin, Accenture chutait de dix-huit pour cent, Capgemini de neuf. En octobre, l'inverse : plus seize et plus sept.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "JOUR DES RÉSULTATS",
+     "rows": [
+      {
+       "key": "ACN",
+       "name": "18 juin",
+       "pct": "−18 %",
+       "up": false,
+       "at_word": 2
+      },
+      {
+       "key": "CAP",
+       "name": "18 juin",
+       "pct": "−8,9 %",
+       "up": false,
+       "at_word": 6
+      },
+      {
+       "key": "ACN",
+       "name": "1er oct.",
+       "pct": "+15,8 %",
+       "up": true,
+       "at_word": 10
+      },
+      {
+       "key": "CAP",
+       "name": "1er oct.",
+       "pct": "+7,4 %",
+       "up": true,
+       "at_word": 14
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Accenture −17,97 % / +15,78 % · Capgemini −8,87 % / +7,38 % · Upside · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : 15 h 30, l'ouverture de Wall Street. Les options misent sur un mouvement d'environ 8 %.",
+   "say": "Prochain rendez-vous : quinze heures trente, l'ouverture de Wall Street. Les options misent sur un mouvement d'environ huit pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "ACN",
+     "kicker": "MOUVEMENT ATTENDU",
+     "value_from": 0,
+     "value_to": 8,
+     "decimals": 0,
+     "prefix": "± ",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "OUVERTURE DE WALL STREET · 15 H 30",
+     "desc": "options sur Accenture : environ 8 %, à la hausse comme à la baisse · Invezz · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, l'IA va-t-elle vider les cabinets de conseil… ou les remplir ?",
+   "say": "Alors… l'I.A. va-t-elle vider les cabinets de conseil, ou les remplir ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'IA VA VIDER",
+      "LE CONSEIL…",
+      "OU LE REMPLIR ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Plus de 22 000 personnes ont déjà une longueur d'avance. Il ne manque que toi. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Lien en bio.",
+   "say": "Plus de vingt-deux mille personnes ont déjà une longueur d'avance. Il ne manque que toi. Sur mon Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Accenture : mon analyse des résultats est en ligne",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 2,
+     "bio_at_word": 34,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
