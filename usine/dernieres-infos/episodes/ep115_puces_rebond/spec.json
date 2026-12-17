@@ -1,0 +1,666 @@
+{
+ "id": "ep115_puces_rebond",
+ "date_label": "17 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Ce que je viens de te montrer, mes abonnés l'avaient avant tout le monde",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/",
+  "https://beinsure.com/news/micron-stock-surges-7-9-after-8-5-bn-apple-deal/",
+  "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-hausse-c4c9a418790e4d2d38fe32a483085b48",
+  "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html",
+  "https://ceoeconomy.com/article/nyse-market-close-2026-12-16",
+  "https://hdfcsky.com/news/global-markets-today-december-17-2026-asia-rises-after-wall-street-rebound-oil-spikes-india-may-open-lower",
+  "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/",
+  "https://allnews.ch/node/162905",
+  "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "8,5 milliards de dollars. Le chèque d'Apple qui a réveillé toutes les puces.",
+   "say": "Huit milliards et demi de dollars. Le chèque d'Apple qui a réveillé toutes les puces.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 8500,
+     "prefix": "",
+     "suffix": "",
+     "unit": "MILLIONS DE DOLLARS",
+     "label": "Le contrat Apple × Micron",
+     "logos": [
+      "AAPL",
+      "MU",
+      "NVDA",
+      "TSM"
+     ],
+     "reveal_at_word": 6,
+     "count_dur": 1.0
+    },
+    {
+     "type": "source",
+     "text": "accord annoncé le 16 déc. 2026 · MacRumors · 16 déc. 2026 · Reuters via Beinsure · 16 déc."
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas tout : cette nuit, l'Asie a suivi.",
+   "say": "Et ce n'est pas tout : cette nuit, l'Asie a suivi.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 17 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CETTE NUIT,",
+      "L'ASIE A SUIVI"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Hier soir, l'indice des semi-conducteurs a bondi de 6 % à Wall Street.",
+   "say": "Hier soir, l'indice des semi-conducteurs a bondi de six pour cent à Wall Street.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 3,
+     "cx": 0.5,
+     "inset": 0.09
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INDICE DES SEMI-CONDUCTEURS (SOX)",
+     "value_from": 0,
+     "value_to": 6.0,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "MERCREDI 16 DÉC. · CLÔTURE",
+     "desc": "+5,99 % à 9 369,93 pts · CEO Economy · 16 déc. · HDFC Sky · 17 déc. 08h52 IST"
+    }
+   ]
+  },
+  {
+   "text": "Le Nasdaq gagne 1,5 %, et le Dow Jones stoppe cinq séances de baisse.",
+   "say": "Le Nasdaq gagne un et demi pour cent, et le Dow Jones stoppe cinq séances de baisse.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b3.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b3b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · CLÔTURE DU 16 DÉC.",
+     "rows": [
+      {
+       "name": "Nasdaq",
+       "pct": "+1,48 %",
+       "at_word": 1,
+       "up": true
+      },
+      {
+       "name": "S&P 500",
+       "pct": "+1,17 %",
+       "at_word": 2,
+       "up": true
+      },
+      {
+       "name": "Dow Jones",
+       "pct": "+0,43 %",
+       "at_word": 6,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters via Boursorama · 16 déc. 22h43 · AP via Yahoo Finance · 16 déc."
+    }
+   ]
+  },
+  {
+   "text": "Nvidia reprend plus de 3 % dans la foulée.",
+   "say": "Nvidia reprend plus de trois pour cent dans la foulée.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "clôture du 16 déc. 2026",
+     "pct": "+3,4 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "AP via Yahoo Finance · 16 déc. · HDFC Sky · 17 déc. 08h52 IST"
+    }
+   ]
+  },
+  {
+   "text": "Ce matin, Taïwan prend plus de 3 %, Tokyo plus de 2 %.",
+   "say": "Ce matin, Taïwan prend plus de trois pour cent, Tokyo plus de deux pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAÏWAN · TAIEX",
+      "value_to": 3.4,
+      "decimals": 1,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "jeudi 17 déc. · en séance"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "TOKYO · NIKKEI 225",
+      "value_to": 2.6,
+      "decimals": 1,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "HDFC Sky · 17 déc. 08h52 IST · Boursorama"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors, qu'est-ce qu'Apple a bien pu signer ?",
+   "say": "Alors… qu'est-ce qu'Apple a bien pu signer ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b6b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QU'A SIGNÉ",
+      "APPLE ?"
+     ],
+     "at_word": 1
+    },
+    {
+     "type": "stock",
+     "key": "AAPL",
+     "name": "Apple",
+     "sub": "accord du 16 déc. 2026",
+     "size": "big",
+     "y": 1480,
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Ce rebond, je le décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce rebond, je le décortique en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Apple confie à Micron la mémoire de ses futurs modems 5G.",
+   "say": "Apple confie à Micron la mémoire de ses futurs modems cinq G.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b8.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b8b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "MACRUMORS",
+     "right": "16 DÉC. 2026",
+     "tag": "APPLE × MICRON",
+     "headline": "Apple signe 8,5 milliards de dollars de mémoire « made in USA » pour ses futurs modems",
+     "highlight": "8,5 milliards de dollars",
+     "sub": "mémoire LPDDR5X · MacRumors · 16 déc. 2026 · Reuters via Beinsure · 16 déc."
+    },
+    {
+     "type": "stock",
+     "key": "MU",
+     "name": "Micron",
+     "sub": "fournisseur de mémoire",
+     "size": "big",
+     "y": 1500,
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Des puces fabriquées aux États-Unis, en Virginie, à partir de 2028.",
+   "say": "Des puces fabriquées aux États-Unis, en Virginie, à partir de deux mille vingt-huit.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b9b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "MADE IN USA",
+      "DÈS 2028"
+     ],
+     "at_word": 10
+    },
+    {
+     "type": "source",
+     "text": "usine de Manassas (Virginie) · plus de 3 100 emplois · MacRumors · 16 déc. 2026 · Reuters via Beinsure · 16 déc."
+    }
+   ]
+  },
+  {
+   "text": "Résultat : Micron s'envole de près de 8 % en une séance.",
+   "say": "Résultat : Micron s'envole de près de huit pour cent en une séance.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MU",
+     "name": "Micron",
+     "sub": "801,79 $ · clôture du 16 déc.",
+     "pct": "+7,9 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "Reuters via Beinsure · 16 déc. · +8,5 % selon AP via Yahoo Finance · 16 déc."
+    }
+   ]
+  },
+  {
+   "text": "Mais selon Reuters, ce rebond ne dissipe pas les doutes sur la rentabilité de l'IA.",
+   "say": "Mais selon Reuters, ce rebond ne dissipe pas les doutes sur la rentabilité de l'I.A.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "REUTERS",
+     "right": "16 DÉC. 2026",
+     "tag": "WALL STREET",
+     "headline": "Le rebond ne dissipe pas les inquiétudes sur le financement et la rentabilité de l'IA",
+     "highlight": "la rentabilité de l'IA",
+     "sub": "Reuters via Boursorama · 16 déc. 22h43"
+    }
+   ]
+  },
+  {
+   "text": "Et le pétrole remonte : le Brent frôle les 88 dollars, après de nouvelles attaques de pétroliers dans le Golfe.",
+   "say": "Et le pétrole remonte : le Brent frôle les quatre-vingt-huit dollars, après de nouvelles attaques de pétroliers dans le Golfe.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "name": "Pétrole Brent",
+     "sub": "jeudi 17 déc. · le baril",
+     "pct": "≈ 88 $",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "87,7 à 87,96 $ · stocks US en baisse + attaques de pétroliers · HDFC Sky · 17 déc. 08h52 IST · Eurasia Business News · 17 déc. · Boursorama"
+    }
+   ]
+  },
+  {
+   "text": "Côté Fed, les marchés voient à plus de 80 % une hausse des taux en janvier.",
+   "say": "Côté Fed, les marchés voient à plus de quatre-vingts pour cent une hausse des taux en janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "FED · HAUSSE DES TAUX EN JANVIER ?",
+     "value_from": 0,
+     "value_to": 82.7,
+     "decimals": 1,
+     "suffix": " %",
+     "color": "gold",
+     "pill": "PROBABILITÉ · CME FEDWATCH",
+     "desc": "hausse de 0,25 pt · Reuters via Boursorama · 16 déc. 22h43"
+    }
+   ]
+  },
+  {
+   "text": "Aujourd'hui à 14 h 15, la BCE devrait relever ses taux d'un quart de point.",
+   "say": "Aujourd'hui à quatorze heures quinze, la B.C.E. devrait relever ses taux d'un quart de point.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.42,
+      "inset": 0
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "AUJOURD'HUI · 14 H 15",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "BCE : +0,25 PT",
+      "ATTENDU"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "taux de dépôt 2,50 % → 2,75 % attendu · AllNews · 14 déc. · Boursorama"
+    }
+   ]
+  },
+  {
+   "text": "Et ce soir, après la clôture de Wall Street, Micron publie ses résultats.",
+   "say": "Et ce soir, après la clôture de Wall Street, Micron publie ses résultats.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MU",
+     "name": "Micron",
+     "sub": "résultats du 1er trimestre · ce soir",
+     "size": "big",
+     "y": 1480,
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "après la clôture US · Micron via Finviz · Beinsure"
+    }
+   ]
+  },
+  {
+   "text": "Alors, vrai retour des puces… ou simple rebond d'un soir ?",
+   "say": "Alors… vrai retour des puces, ou simple rebond d'un soir ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b16b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "VRAI RETOUR…",
+      "OU REBOND D'UN SOIR ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce que je viens de te montrer, mes abonnés l'avaient avant tout le monde sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Lien en bio.",
+   "say": "Ce que je viens de te montrer, mes abonnés l'avaient avant tout le monde sur mon Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Tu l'as lu ici avant tout le monde",
+     "imgs": [
+      "tg_38e4f34b.jpg",
+      "tg_1eaa56f0.jpg",
+      "tg_4b2fa9a8.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 34,
+     "bio_at_word": 41,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
