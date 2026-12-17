@@ -503,7 +503,7 @@ def deux_bornes(d, ctx, zz):
             s = fen[0][0]
             fin = fen[-1][0]
             a = float(np.nanmedian(d['atr'][s:fin + 1]))
-            tt, te = 0.25 * a, 0.2 * a
+            tt, te = 0.35 * a, 0.2 * a  # tolérance des touches assouplie (0,25 → 0,35 ATR), choix de Clément le 17/12/2026
             bu = meilleure_ligne(d, [(p[0], p[1]) for p in H], s, fin, True, tt, te)
             bl = meilleure_ligne(d, [(p[0], p[1]) for p in L], s, fin, False, tt, te)
             if not bu or not bl:
