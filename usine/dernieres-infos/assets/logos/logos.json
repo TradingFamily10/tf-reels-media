@@ -873,5 +873,19 @@
   "img": "CAP.png",
   "tile": "#FFFFFF",
   "fit": "84%"
+ },
+ "STLA": {
+  "name": "Stellantis",
+  "ticker": "STLA",
+  "img": "STLA_ring.png",
+  "tile": "#FFFFFF",
+  "fit": "82%"
+ },
+ "RNO": {
+  "name": "Renault",
+  "ticker": "RNO",
+  "img": "RNO.png",
+  "tile": "#FFFFFF",
+  "fit": "70%"
  }
 }
