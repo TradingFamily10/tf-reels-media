@@ -887,5 +887,12 @@
   "img": "RNO.png",
   "tile": "#FFFFFF",
   "fit": "70%"
+ },
+ "NKE": {
+  "name": "Nike",
+  "ticker": "NKE",
+  "img": "NKE.png",
+  "tile": "#111111",
+  "fit": "78%"
  }
 }

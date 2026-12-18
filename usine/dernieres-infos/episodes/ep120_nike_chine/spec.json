@@ -1,0 +1,599 @@
+{
+ "id": "ep120_nike_chine",
+ "date_label": "18 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "question",
+ "hook_formula": "question directe",
+ "cta_angle": "Pendant que d'autres découvrent les résultats le lendemain, on les lit à chaud, la tête froide",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://stockanalysis.com/news/nke-q2-fy2027-earnings-miss/",
+  "https://www.marketscreener.com/news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-ce7850ddd08ef62d",
+  "https://startupfortune.com/nike-misses-on-sales-as-greater-china-falls-29-and-shares-slip-after-hours/",
+  "https://finance.yahoo.com/markets/stocks/articles/nike-nke-q2-2027-earnings-232049191.html"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Nike vaut deux fois moins en Bourse qu'en février. Comment en est-on arrivé là ?",
+   "say": "Nike vaut deux fois moins en Bourse qu'en février. Comment en est-on arrivé là ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 18 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "NIKE DIVISÉ PAR 2",
+      "MAIS POURQUOI ?"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "NKE",
+     "name": "Nike",
+     "sub": "68,49 $ (févr.) → 34,01 $ (17 déc.)",
+     "pct": "≈ −50 %",
+     "up": false,
+     "size": "big",
+     "y": 1520,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "plus haut sur 52 semaines vs clôture du 17 déc. · StockAnalysis · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas fini : hier soir, ses résultats ont encore déçu.",
+   "say": "Et ce n'est pas fini : hier soir, ses résultats ont encore déçu.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "NIKE",
+     "right": "17 DÉC. 2026",
+     "tag": "RÉSULTATS T2",
+     "headline": "Nike rate les attentes : ventes en baisse dans toutes ses grandes régions",
+     "highlight": "rate les attentes",
+     "sub": "publié après la clôture de Wall Street · StockAnalysis · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Chiffre d'affaires : 11 milliards de dollars, en baisse de 11 % sur un an.",
+   "say": "Chiffre d'affaires : onze milliards de dollars, en baisse de onze pour cent sur un an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "NKE",
+     "kicker": "CHIFFRE D'AFFAIRES · T2",
+     "value_from": 0,
+     "value_to": 11,
+     "decimals": 0,
+     "suffix": " Md$",
+     "color": "red",
+     "pill": "−11 % SUR UN AN",
+     "desc": "11,02 Md$ (sept.-nov. 2026) · 12,43 Md$ un an plus tôt · StockAnalysis · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les analystes attendaient un peu plus. Encore raté.",
+   "say": "Les analystes attendaient un peu plus. Encore raté.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "ATTENDU",
+      "logo": "NKE",
+      "value_to": 11.1,
+      "decimals": 2,
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "consensus des analystes"
+     },
+     "b_at_word": 6,
+     "b": {
+      "kicker": "PUBLIÉ",
+      "logo": "NKE",
+      "value_to": 11.02,
+      "decimals": 2,
+      "suffix": " Md$",
+      "color": "red",
+      "desc": "StockAnalysis · 17 déc. 2026 · Startup Fortune · 18 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Avant l'ouverture de Wall Street, Nike recule d'environ 3 %, Micron de plus de 5 %.",
+   "say": "Avant l'ouverture de Wall Street, Nike recule d'environ trois pour cent… Micron, de plus de cinq.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "AVANT L'OUVERTURE · 18 DÉC.",
+     "rows": [
+      {
+       "key": "NKE",
+       "name": "Nike",
+       "pct": "≈ −3 %",
+       "up": false,
+       "at_word": 5
+      },
+      {
+       "key": "MU",
+       "name": "Micron",
+       "pct": "−5,4 %",
+       "up": false,
+       "at_word": 9
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters via MarketScreener · 18 déc. 05h52 ET"
+    }
+   ]
+  },
+  {
+   "text": "Depuis janvier, l'action a déjà perdu 46 %.",
+   "say": "Depuis janvier, l'action a déjà perdu quarante-six pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 5,
+      "cx": 0.35,
+      "inset": 0
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.38,
+      "inset": 0,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "NKE",
+     "name": "Nike",
+     "sub": "depuis le 1er janvier 2026",
+     "pct": "−46 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Sportico via Startup Fortune · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui fait tomber le roi de la basket ?",
+   "say": "Alors… qui fait tomber le roi de la basket ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI FAIT TOMBER",
+      "LE ROI DE LA BASKET ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Coupable numéro un : la Chine. Les ventes y plongent de 29 %.",
+   "say": "Coupable numéro un : la Chine. Les ventes y plongent de vingt-neuf pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b8.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b8b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUPABLE N°1 :",
+      "LA CHINE"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "NKE",
+     "name": "Nike · Grande Chine",
+     "sub": "1,01 Md$ sur le trimestre",
+     "pct": "−29 %",
+     "up": false,
+     "y": 1500,
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "StockAnalysis · 17 déc. 2026 · Startup Fortune · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sa pire chute depuis que Nike publie les chiffres de la région.",
+   "say": "Sa pire chute depuis que Nike publie les chiffres de la région.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "REUTERS",
+     "right": "18 DÉC. 2026",
+     "tag": "NIKE",
+     "headline": "Le plus fort recul des ventes en Chine depuis que Nike détaille la région",
+     "highlight": "plus fort recul",
+     "sub": "Reuters via MarketScreener · 18 déc. 05h52 ET"
+    }
+   ]
+  },
+  {
+   "text": "Les résultats comme ceux-là, je les décortique à chaud sur mon Telegram. Lien en bio.",
+   "say": "Les résultats comme ceux-là, je les décortique à chaud sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Et aucune région ne tient : Amérique du Nord, Europe, Asie, tout recule.",
+   "say": "Et aucune région ne tient : Amérique du Nord, Europe, Asie… tout recule.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "VENTES PAR RÉGION",
+     "rows": [
+      {
+       "name": "Amérique du Nord",
+       "pct": "−8 %",
+       "up": false,
+       "at_word": 5
+      },
+      {
+       "name": "Europe (EMEA)",
+       "pct": "−12 %",
+       "up": false,
+       "at_word": 8
+      },
+      {
+       "name": "Asie & Am. latine",
+       "pct": "−3 %",
+       "up": false,
+       "at_word": 9
+      },
+      {
+       "name": "Grande Chine",
+       "pct": "−29 %",
+       "up": false,
+       "at_word": 10
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "StockAnalysis · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Même la marque Jordan perd 13 % en Amérique du Nord.",
+   "say": "Même la marque Jordan perd treize pour cent en Amérique du Nord.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "NKE",
+     "name": "Jordan Brand",
+     "sub": "Amérique du Nord · sept.-nov. 2026",
+     "pct": "−13 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "StockAnalysis · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ajoute les droits de douane : plus d'un milliard de dollars de coûts en plus.",
+   "say": "Ajoute les droits de douane : plus d'un milliard de dollars de coûts en plus.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "NKE",
+     "kicker": "DROITS DE DOUANE · SURCOÛT",
+     "value_from": 0,
+     "value_to": 1,
+     "decimals": 0,
+     "prefix": "> ",
+     "suffix": " Md$",
+     "color": "red",
+     "pill": "EXERCICE 2027",
+     "desc": "selon la direction · GuruFocus via Yahoo Finance · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Nike réduit ses stocks et annule des commandes de produits qui se vendent mal.",
+   "say": "Nike réduit ses stocks, et annule des commandes de produits qui se vendent mal.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "GRAND MÉNAGE",
+      "DANS LES STOCKS"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "surplus réduit, annulations sur les produits lents · GuruFocus via Yahoo Finance · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sa prévision ne bouge pas : des ventes encore en baisse sur l'année.",
+   "say": "Sa prévision ne bouge pas : des ventes encore en baisse sur l'année.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.4,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "NIKE · EXERCICE 2027",
+     "subtitle": "Prévision maintenue",
+     "rows": [
+      [
+       "Ventes",
+       "baisse à 1 chiffre",
+       "NKE"
+      ],
+      [
+       "Marge opé. ajustée",
+       "≈ 6 %"
+      ]
+     ],
+     "total": [
+      "BPA ajusté",
+      "1,15 – 1,35 $"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "StockAnalysis · 17 déc. 2026 · GuruFocus via Yahoo Finance · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain verdict : les résultats du printemps.",
+   "say": "Prochain verdict : les résultats du printemps.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PROCHAIN VERDICT :",
+      "LE PRINTEMPS"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "résultats du 3e trimestre au printemps 2027 · Startup Fortune · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple passage à vide… ou fin d'un règne ?",
+   "say": "Alors… simple passage à vide, ou fin d'un règne ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b16b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PASSAGE À VIDE…",
+      "OU FIN D'UN RÈGNE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Pendant que d'autres découvrent les résultats le lendemain, sur mon Telegram gratuit on les lit à chaud, la tête froide : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Lien en bio.",
+   "say": "Pendant que d'autres découvrent les résultats le lendemain, sur mon Télégrame gratuit on les lit à chaud, la tête froide : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Nike : les résultats lus à chaud, la tête froide",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 36,
+     "bio_at_word": 43,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
