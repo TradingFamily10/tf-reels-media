@@ -1,0 +1,543 @@
+{
+ "id": "ep118_micron_nuit",
+ "date_label": "18 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "Chaque matin, je fais le tri dans le bruit pour toi",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over/",
+  "https://ca.finance.yahoo.com/news/asian-shares-advance-led-tech-075427149.html",
+  "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+  "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542",
+  "https://unusualwhales.com/news/micron-stock-rises-ahead-of-earnings-falls-after-hours-2026-12-17",
+  "https://www.swissinfo.ch/eng/asian-stocks-rise,-yen-pares-gain-as-boj-hikes:-markets-wrap/92564074",
+  "https://mlq.ai/news/taiex-gains-16-and-nikkei-12-as-microns-slide-cools-asias-chip-rally/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Tout le monde regarde Nvidia : +12 % en une séance. Le vrai signal, lui, est ailleurs.",
+   "say": "Tout le monde regarde Nvidia : presque douze pour cent en une séance. Le vrai signal, lui… est ailleurs.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.4,
+      "inset": 0,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 18 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "NVIDIA +12 %",
+      "WALL STREET BONDIT",
+      "MAIS CETTE NUIT…"
+     ]
+    },
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "jeudi 17 déc. · clôture ≈ 137,77 $",
+     "pct": "+11,75 %",
+     "up": true,
+     "size": "big",
+     "y": 1520,
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas tout : le Nasdaq a bondi de plus de 4 %, le Dow Jones de plus de 1 000 points.",
+   "say": "Et ce n'est pas tout : le Nasdaq a bondi de plus de quatre pour cent, le Dow Jones de plus de mille points.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · JEUDI",
+     "rows": [
+      {
+       "key": "NDAQ",
+       "name": "Nasdaq",
+       "pct": "+4,14 %",
+       "up": true,
+       "at_word": 6
+      },
+      {
+       "name": "S&P 500",
+       "pct": "+3,19 %",
+       "up": true,
+       "at_word": 8
+      },
+      {
+       "name": "Dow Jones",
+       "pct": "+1 057 pts",
+       "up": true,
+       "at_word": 14
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Dow Jones +2,21 % · Motley Fool · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le déclencheur : Anthropic chercherait 17 milliards de dollars pour acheter des puces Nvidia.",
+   "say": "Le déclencheur : Anthropic chercherait dix-sept milliards de dollars… pour acheter des puces Nvidia.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "ANT",
+     "kicker": "ANTHROPIC CHERCHERAIT",
+     "value_from": 0,
+     "value_to": 17,
+     "decimals": 0,
+     "suffix": " Md$",
+     "color": "gold",
+     "pill": "POUR ACHETER DES PUCES NVIDIA",
+     "desc": "financement à l'étude, selon Bloomberg · AP via Yahoo Finance · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors pourquoi, cette nuit, la fête s'est-elle arrêtée net ?",
+   "say": "Alors pourquoi, cette nuit… la fête s'est-elle arrêtée net ?",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CETTE NUIT,",
+      "LA FÊTE S'ARRÊTE NET"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit, je l'ai suivie en direct sur mon Telegram. Lien en bio.",
+   "say": "Cette nuit, je l'ai suivie en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Le coupable s'appelle Micron, le géant de la mémoire pour l'IA.",
+   "say": "Le coupable s'appelle Micron… le géant de la mémoire pour l'I.A.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.22,
+      "inset": 0
+     },
+     {
+      "clip": "b6b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MU",
+     "name": "Micron",
+     "sub": "jeudi 17 déc. · clôture 859,81 $",
+     "pct": "+7,2 %",
+     "up": true,
+     "y": 1450,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "séance régulière avant les résultats · Unusual Whales · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Son chiffre d'affaires vient pourtant de bondir de 366 %, à 63,6 milliards de dollars.",
+   "say": "Son chiffre d'affaires vient pourtant de bondir de trois cent soixante-six pour cent, à plus de soixante-trois milliards de dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "MU",
+     "kicker": "CHIFFRE D'AFFAIRES SUR UN AN",
+     "value_from": 0,
+     "value_to": 366,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "63,61 MD$ EN UN TRIMESTRE",
+     "desc": "1er trimestre 2027 (clos le 3 déc.) vs 13,64 Md$ un an plus tôt · StockAnalysis · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et pourtant, après la clôture, l'action perd plus de 9 %.",
+   "say": "Et pourtant, après la clôture, l'action perd plus de neuf pour cent.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.72,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MU",
+     "name": "Micron",
+     "sub": "après la clôture · 18 h 40 (New York) · 781,73 $",
+     "pct": "−9,1 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "échanges après la clôture · Unusual Whales · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pourquoi ? Certains analystes espéraient plus de 70 milliards au prochain trimestre. Micron en annonce 68.",
+   "say": "Pourquoi ? Certains analystes espéraient plus de soixante-dix milliards au prochain trimestre. Micron en annonce soixante-huit.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "ESPÉRÉ PAR CERTAINS",
+      "value_to": 70,
+      "decimals": 0,
+      "prefix": "> ",
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "CA du 2e trimestre · certains analystes · Bloomberg via Swissinfo · 18 déc. 2026"
+     },
+     "b_at_word": 13,
+     "b": {
+      "kicker": "PRÉVISION DE MICRON",
+      "logo": "MU",
+      "value_to": 68,
+      "decimals": 0,
+      "suffix": " Md$",
+      "color": "red",
+      "desc": "± 1,5 Md$ · consensus 67,4 Md$ · Investing.com · 17 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Micron cite aussi des freins : exportations, data centers, consommateurs plus faibles.",
+   "say": "Micron cite aussi des freins : exportations, data centers, consommateurs plus faibles.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.6,
+      "inset": 0
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "MICRON",
+     "right": "17 DÉC. 2026",
+     "tag": "PRÉVISIONS",
+     "headline": "Licences d'exportation, règles et financement des data centers, consommation faible : « ont pesé sur nos perspectives de demande »",
+     "highlight": "ont pesé",
+     "sub": "le groupe juge l'offre de mémoire toujours très tendue · StockAnalysis · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pendant ce temps, à Tokyo, la Banque du Japon vient de relever son taux à 1,5 %.",
+   "say": "Pendant ce temps, à Tokyo, la Banque du Japon vient de relever son taux à un et demi pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 6,
+     "title": "BANQUE DU JAPON",
+     "subtitle": "Décision · vendredi 18 décembre",
+     "rows": [
+      [
+       "Avant",
+       "1,25 %"
+      ],
+      [
+       "Maintenant",
+       "1,50 %"
+      ]
+     ],
+     "total": [
+      "Hausse",
+      "+0,25 pt"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Bloomberg via Swissinfo · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Du jamais vu depuis 1995. Trois hausses en un an, une première en 37 ans.",
+   "say": "Du jamais vu depuis mille neuf cent quatre-vingt-quinze. Trois hausses en un an, une première en trente-sept ans.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "HAUSSES DE TAUX EN 2026",
+     "value_from": 0,
+     "value_to": 3,
+     "decimals": 0,
+     "suffix": "",
+     "color": "gold",
+     "pill": "UNE PREMIÈRE EN 37 ANS",
+     "desc": "taux à 1,5 % : plus haut depuis 1995 · Bloomberg via Swissinfo · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : ce matin, les contrats sur le Nasdaq reculent d'environ 1 %.",
+   "say": "Résultat : ce matin, les contrats sur le Nasdaq reculent d'environ un pour cent.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "CE MATIN · CONTRATS À TERME",
+     "rows": [
+      {
+       "key": "NDAQ",
+       "name": "Nasdaq 100",
+       "pct": "−1 %",
+       "up": false,
+       "at_word": 7
+      },
+      {
+       "name": "S&P 500",
+       "pct": "−0,5 %",
+       "up": false,
+       "at_word": 8
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "vers 11 h 59 à Tokyo · Bloomberg via Swissinfo · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Rendez-vous à 15 h 30 : Wall Street confirmera la fête d'hier… ou l'effacera.",
+   "say": "Rendez-vous à quinze heures trente : Wall Street confirmera la fête d'hier… ou l'effacera.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "15 H 30 :",
+      "CONFIRMER…",
+      "OU EFFACER ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Alors, la course à l'IA a-t-elle encore du carburant ?",
+   "say": "Alors… la course à l'I.A. a-t-elle encore du carburant ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b16b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LA COURSE À L'IA",
+      "A-T-ELLE ENCORE",
+      "DU CARBURANT ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Chaque matin, je fais le tri dans le bruit pour toi. Sur mon Telegram gratuit, plus de 22 000 personnes lisent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio.",
+   "say": "Chaque matin, je fais le tri dans le bruit pour toi. Sur mon Télégrame gratuit, plus de vingt-deux mille personnes lisent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Micron, Nvidia, Banque du Japon : le tri de la nuit est en ligne",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 17,
+     "bio_at_word": 37,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
