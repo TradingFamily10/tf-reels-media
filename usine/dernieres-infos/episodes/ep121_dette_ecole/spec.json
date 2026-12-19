@@ -1,0 +1,533 @@
+{
+ "id": "ep121_dette_ecole",
+ "date_label": "19 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "coupable inattendu",
+ "cta_angle": "Si tu veux comprendre avant les autres au lieu de subir",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.legifiscal.fr/actualites-fiscales/4798-budget-2027-definitivement-adopte-dernieres-motions-rejetees-calendrier-complet-plf.html",
+  "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b",
+  "https://selectra.info/finance/actualites/marche/impot-revenu-interets-dette-part-1000-euros",
+  "https://www.upside24.com/articles/budget-2027-lecornu-resiste-censures-charge-dette",
+  "https://acteurspublics.fr/articles/la-charge-de-la-dette-devrait-selever-a-91-milliards-deuros-en-2027-loin-devant-les-traditionnels-postes-de-depenses-de-letat/",
+  "https://www.boursorama.com/bourse/actualites/l-europe-finit-en-hausse-assimilant-les-dernieres-donnees-de-l-annee-2017ad77bf86bd84c0b0a78fe7b3dc6f"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Ni l'école, ni l'armée. Le plus gros chèque de l'État en 2027, c'est sa dette.",
+   "say": "Ni l'école, ni l'armée. Le plus gros chèque de l'État en deux mille vingt-sept… c'est sa dette.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "SAMEDI 19 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 1
+    },
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "BUDGET 2027",
+     "right": "14 DÉC. 2026",
+     "tag": "DETTE PUBLIQUE",
+     "headline": "La dette de l'État coûterait plus que l'école",
+     "highlight": "plus que l'école",
+     "sub": "charge de la dette 2027 vs enseignement scolaire · Selectra · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Hier soir, le budget 2027 a enfin été adopté. Et c'est là que tout commence.",
+   "say": "Hier soir, le budget deux mille vingt-sept a enfin été adopté. Et c'est là que tout commence.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 14
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "ASSEMBLÉE NATIONALE",
+     "right": "18 DÉC. 2026",
+     "tag": "BUDGET 2027",
+     "headline": "Les budgets de l'État et de la Sécu 2027 définitivement adoptés",
+     "highlight": "définitivement adoptés",
+     "sub": "après le rejet des dernières motions de censure · Ouest-France · 18 déc. 2026 · Légifiscal · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Vendredi, la censure la plus suivie n'a réuni que 149 voix, sur 288 nécessaires.",
+   "say": "Vendredi, la censure la plus suivie n'a réuni que cent quarante-neuf voix… sur deux cent quatre-vingt-huit nécessaires.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "VOIX POUR LA CENSURE",
+      "value_to": 149,
+      "decimals": 0,
+      "suffix": "",
+      "color": "red",
+      "desc": "motion socialiste · 18 déc."
+     },
+     "b_at_word": 12,
+     "b": {
+      "kicker": "MAJORITÉ NÉCESSAIRE",
+      "value_to": 288,
+      "decimals": 0,
+      "suffix": "",
+      "color": "gold",
+      "desc": "14 motions rejetées depuis le 11 déc. · Légifiscal · 18 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Mais derrière ce soulagement, un chiffre donne le vertige.",
+   "say": "Mais derrière ce soulagement… un chiffre donne le vertige.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN CHIFFRE",
+      "DONNE LE VERTIGE"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "En 2027, les intérêts de la dette publique vont coûter 91 milliards d'euros.",
+   "say": "En deux mille vingt-sept, les intérêts de la dette publique vont coûter quatre-vingt-onze milliards d'euros.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INTÉRÊTS DE LA DETTE · 2027",
+     "value_from": 0,
+     "value_to": 91.2,
+     "decimals": 1,
+     "suffix": " Md€",
+     "color": "red",
+     "pill": "TOUTES ADMINISTRATIONS",
+     "desc": "65,7 Md€ en 2025 · 79,2 Md€ en 2026 · Upside · 17 déc. 2026 · Selectra · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pour l'État seul, la facture grimpe de 10 milliards en un an.",
+   "say": "Pour l'État seul, la facture grimpe de dix milliards en un an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "DETTE DE L'ÉTAT · 2026",
+      "value_to": 61.6,
+      "decimals": 1,
+      "suffix": " Md€",
+      "color": "gold",
+      "desc": "estimation révisée"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "2027",
+      "value_to": 71.9,
+      "decimals": 1,
+      "suffix": " Md€",
+      "color": "red",
+      "desc": "+10,3 Md€ en un an · Selectra · 14 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors, comment en est-on arrivé là ?",
+   "say": "Alors… comment en est-on arrivé là ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COMMENT EN EST-ON",
+      "ARRIVÉ LÀ ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce dossier, je le suis de près sur mon Telegram. Lien en bio.",
+   "say": "Ce dossier, je le suis de près sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier coupable : le stock. La dette atteindra 121,7 % du PIB en 2027.",
+   "say": "Premier coupable : le stock. La dette atteindra près de cent vingt-deux pour cent du P.I.B.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "DETTE PUBLIQUE · EN % DU PIB",
+     "value_from": 0,
+     "value_to": 121.7,
+     "decimals": 1,
+     "suffix": " %",
+     "color": "red",
+     "pill": "PRÉVISION 2027",
+     "desc": "119,3 % prévu en 2026 · 3 814 Md€ · Upside · 17 déc. 2026 · Acteurs publics · 21 sept. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Deuxième coupable : les taux. La France emprunte à 4,52 % sur 10 ans, l'Allemagne à 3,17 %.",
+   "say": "Deuxième coupable : les taux. La France emprunte à plus de quatre et demi pour cent sur dix ans… l'Allemagne, à un peu plus de trois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "FRANCE · TAUX À 10 ANS",
+      "value_to": 4.52,
+      "decimals": 2,
+      "suffix": " %",
+      "color": "red",
+      "desc": "OAT · clôture du 18 déc."
+     },
+     "b_at_word": 12,
+     "b": {
+      "kicker": "ALLEMAGNE · TAUX À 10 ANS",
+      "value_to": 3.17,
+      "decimals": 2,
+      "suffix": " %",
+      "color": "gold",
+      "desc": "Bund · Reuters via Boursorama · 18 déc. 18h24"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Résultat : la dette de l'État coûte plus cher que l'école… et que l'armée.",
+   "say": "Résultat : la dette de l'État coûte plus cher que l'école… et que l'armée.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "BUDGET 2027",
+     "subtitle": "En milliards d'euros",
+     "rows": [
+      [
+       "Charge de la dette (État)",
+       "71,9"
+      ],
+      [
+       "Enseignement scolaire",
+       "65,5"
+      ],
+      [
+       "Défense",
+       "63,4"
+      ]
+     ],
+     "total": [
+      "Dette − école",
+      "+6,4 Md€"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "projet de loi de finances 2027 · Selectra · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sur 1 000 € d'impôt sur le revenu, 701 € partent dans les intérêts.",
+   "say": "Sur mille euros d'impôt sur le revenu, plus de sept cents euros partent dans les intérêts.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "SUR 1 000 € D'IMPÔT SUR LE REVENU",
+     "value_from": 0,
+     "value_to": 701,
+     "decimals": 0,
+     "suffix": " €",
+     "color": "red",
+     "pill": "POUR LES INTÉRÊTS DE LA DETTE",
+     "desc": "639 € pour l'école · 619 € pour la défense · Selectra · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La Banque de France voit le déficit à 5,4 % en 2027. L'objectif officiel : 5 %.",
+   "say": "La Banque de France voit le déficit à plus de cinq pour cent en deux mille vingt-sept. L'objectif officiel : cinq pile.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "DÉFICIT 2027 · BDF",
+      "value_to": 5.4,
+      "decimals": 1,
+      "suffix": " %",
+      "color": "red",
+      "desc": "en % du PIB"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "OBJECTIF DU GOUVERNEMENT",
+      "value_to": 5.0,
+      "decimals": 1,
+      "suffix": " %",
+      "color": "gold",
+      "desc": "Ouest-France · 18 déc. 2026 · Upside · 17 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et d'ici 2030, les intérêts pourraient dépasser 125 milliards d'euros par an.",
+   "say": "Et d'ici deux mille trente, les intérêts pourraient dépasser cent vingt-cinq milliards d'euros par an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INTÉRÊTS DE LA DETTE · 2030",
+     "value_from": 91,
+     "value_to": 125.8,
+     "decimals": 0,
+     "suffix": " Md€",
+     "color": "red",
+     "pill": "TRAJECTOIRE PRÉVUE",
+     "desc": "125,8 Md€ prévus en 2030 · 91,2 Md€ en 2027 · Upside · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochaine étape : le Conseil constitutionnel, avant le 31 décembre.",
+   "say": "Prochaine étape : le Conseil constitutionnel… avant le trente et un décembre.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LES SAGES TRANCHENT",
+      "AVANT LE 31 DÉC."
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "saisi par le Premier ministre · publication au JO avant le 31 déc. · Légifiscal · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui paiera vraiment cette facture… toi, ou tes enfants ?",
+   "say": "Alors… qui paiera vraiment cette facture ? Toi… ou tes enfants ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b16b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI PAIERA ?",
+      "TOI… OU TES ENFANTS ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. On est déjà plus de 22 000. Lien en bio.",
+   "say": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. On est déjà plus de vingt-deux mille. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Budget 2027 : ce que la dette va te coûter, décortiqué",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 34,
+     "bio_at_word": 37,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
