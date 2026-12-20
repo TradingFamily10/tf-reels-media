@@ -1,0 +1,591 @@
+{
+ "id": "ep122_anthropic_nasdaq",
+ "date_label": "20 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "logowall",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Ces mécanismes que personne n'explique au journal de 20 h, je les décortique chaque jour",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12",
+  "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed",
+  "https://financefeeds.com/anthropic-ant-stock-155-saturday-week-ahead-nasdaq-100-entry-monday-bull-175-bear-137/",
+  "https://thecompanychronicle.com/story/anthropic-record-12-8-percent-2-07-trillion-nasdaq-100-monday-december-18-2026",
+  "https://247wallst.com/investing/2026/12/18/anthropic-climbs-4-to-a-record-high-as-index-funds-get-ready-to-buy-ahead-of-its-nasdaq-100-debut-its-up-48-in-a-month/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Aucune annonce. Et pourtant, Anthropic a bondi de près de 13 % vendredi.",
+   "say": "Aucune annonce... Et pourtant, Anthropic a bondi de près de treize pour cent vendredi.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b0.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "DIMANCHE 20 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "screen_logos",
+     "kicker": "ANTHROPIC · VENDREDI 18 DÉC.",
+     "value_from": 0,
+     "value_to": 12.8,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "AUCUNE ANNONCE CE JOUR-LÀ",
+     "keys": [
+      "ANT",
+      "NDAQ"
+     ],
+     "desc": "clôture 155,07 $ vs 137,50 $ · FinanceFeeds · 19 déc. 2026 · The Company Chronicle · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et près de la moitié de ce bond est arrivée dans les dix dernières minutes.",
+   "say": "Et près de la moitié de ce bond est arrivée dans les dix dernières minutes de séance.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "≈ +6 % DANS LES",
+      "10 DERNIÈRES MINUTES"
+     ],
+     "at_word": 12
+    },
+    {
+     "type": "source",
+     "text": "Benzinga, cité par FinanceFeeds · 19 déc. 2026 et The Company Chronicle · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Clôture record à 155 dollars : presque le double de son prix d'introduction, il y a un mois.",
+   "say": "Clôture record à cent cinquante-cinq dollars : presque le double de son prix d'introduction, il y a un mois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "INTRODUCTION · 18 NOV.",
+      "logo": "ANT",
+      "value_to": 83,
+      "decimals": 0,
+      "suffix": " $",
+      "color": "cyan",
+      "desc": "prix de l'IPO"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "CLÔTURE · 18 DÉC.",
+      "logo": "ANT",
+      "value_to": 155.07,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "green",
+      "desc": "record · ≈ +87 % · FinanceFeeds · 19 déc. 2026 · The Company Chronicle · 18 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Anthropic pèse désormais plus de 2 000 milliards de dollars en Bourse.",
+   "say": "Anthropic pèse désormais plus de deux mille milliards de dollars en Bourse.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "ANT",
+     "kicker": "CAPITALISATION · MILLIARDS DE $",
+     "value_from": 0,
+     "value_to": 2070,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "cyan",
+     "pill": "AU 18 DÉC. 2026",
+     "desc": "≈ 2,07 billions de dollars · FinanceFeeds · 19 déc. 2026 (StockAnalysis) · The Company Chronicle · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui a payé aussi cher, à la toute dernière minute ?",
+   "say": "Alors… qui a payé aussi cher, à la toute dernière minute ?",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI A PAYÉ SI CHER",
+      "EN DERNIÈRE MINUTE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ces coulisses de la Bourse, je les décrypte en direct sur mon Telegram. Lien en bio.",
+   "say": "Ces coulisses de la Bourse, je les décrypte en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 15
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Réponse : des robots. Les fonds qui copient le Nasdaq-100.",
+   "say": "Réponse : des robots. Les fonds qui copient le Nasdaq cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b6b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "RÉPONSE :",
+      "DES ROBOTS"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "stock",
+     "key": "NDAQ",
+     "name": "Nasdaq-100",
+     "sub": "les fonds indiciels qui le répliquent",
+     "pct": "AUTOMATIQUE",
+     "up": true,
+     "y": 1500,
+     "at_word": 4
+    }
+   ]
+  },
+  {
+   "text": "Lundi, avant l'ouverture, Anthropic entre dans cet indice.",
+   "say": "Lundi, avant l'ouverture, Anthropic entre dans cet indice.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "NASDAQ",
+     "right": "11 DÉC. 2026",
+     "tag": "NASDAQ-100",
+     "headline": "Anthropic rejoint le Nasdaq-100 lundi 21 décembre, avant l'ouverture",
+     "highlight": "lundi 21 décembre",
+     "sub": "entrée rapide (« Fast Entry ») · Nasdaq · communiqué du 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Plus de 800 milliards de dollars suivent le Nasdaq-100 à la lettre.",
+   "say": "Plus de huit cents milliards de dollars suivent le Nasdaq cent à la lettre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "NDAQ",
+     "kicker": "SUIVENT LE NASDAQ-100",
+     "value_from": 0,
+     "value_to": 800,
+     "decimals": 0,
+     "suffix": " Md$",
+     "color": "cyan",
+     "pill": "PLUS DE 800 MD$ · + DE 200 FONDS",
+     "desc": "Nasdaq · communiqué du 11 déc. 2026 · Stock Titan · déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ces fonds doivent détenir l'action dès lundi, quel que soit son prix.",
+   "say": "Ces fonds doivent détenir l'action dès lundi… quel que soit son prix.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ANT",
+     "name": "Anthropic",
+     "sub": "à détenir par les fonds indiciels",
+     "pct": "OBLIGATOIRE",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "les fonds détiennent chaque valeur à son poids dans l'indice · 24/7 Wall St. · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Selon JPMorgan, plus de 12 milliards de dollars de demande forcée.",
+   "say": "Selon J.P. Morgan, plus de douze milliards de dollars de demande forcée.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "ANT",
+     "kicker": "ACHATS DES FONDS",
+     "value_from": 0,
+     "value_to": 12,
+     "decimals": 0,
+     "prefix": "> ",
+     "suffix": " Md$",
+     "color": "green",
+     "pill": "ESTIMATION JPMORGAN",
+     "desc": "citée par The Motley Fool, via FinanceFeeds · 19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "D'autres entrent avec elle, dont General Motors, Hilton et Kimberly-Clark.",
+   "say": "D'autres entrent avec elle, dont General Motors, Hilton et Kimberly-Clark.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "ENTRENT LUNDI DANS LE NASDAQ-100",
+     "rows": [
+      {
+       "key": "ANT",
+       "name": "Anthropic",
+       "pct": "ENTRÉE",
+       "up": true,
+       "at_word": 0
+      },
+      {
+       "key": "GM",
+       "name": "General Motors",
+       "pct": "ENTRÉE",
+       "up": true,
+       "at_word": 5
+      },
+      {
+       "key": "HLT",
+       "name": "Hilton",
+       "pct": "ENTRÉE",
+       "up": true,
+       "at_word": 7
+      },
+      {
+       "key": "KMB",
+       "name": "Kimberly-Clark",
+       "pct": "ENTRÉE",
+       "up": true,
+       "at_word": 9
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "+ Medline · Nasdaq · communiqué du 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et cinq sortent, dont CoreWeave et Microchip.",
+   "say": "Et cinq sortent, dont CoreWeave et Microchip.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "SORTENT DU NASDAQ-100",
+     "rows": [
+      {
+       "key": "CRWV",
+       "name": "CoreWeave",
+       "pct": "SORTIE",
+       "up": false,
+       "at_word": 4
+      },
+      {
+       "key": "MCHP",
+       "name": "Microchip",
+       "pct": "SORTIE",
+       "up": false,
+       "at_word": 6
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "+ DexCom, Alnylam, Old Dominion · Nasdaq · communiqué du 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais attention : l'objectif moyen des analystes, 148 dollars, est déjà sous le cours.",
+   "say": "Mais attention : l'objectif moyen des analystes, cent quarante-huit dollars, est déjà sous le cours.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "OBJECTIF ANALYSTES",
+      "logo": "ANT",
+      "value_to": 148.3,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "red",
+      "desc": "FinanceFeeds · 19 déc. 2026"
+     },
+     "b_at_word": 10,
+     "b": {
+      "kicker": "CLÔTURE DU 18 DÉC.",
+      "logo": "ANT",
+      "value_to": 155.07,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "cyan",
+      "desc": "FinanceFeeds · 19 déc. 2026 · The Company Chronicle · 18 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et début janvier, plus de 300 millions d'actions pourront être revendues.",
+   "say": "Et début janvier, plus de trois cents millions d'actions pourront être revendues.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ANT",
+     "name": "Fin de blocage",
+     "sub": "≈ 303 M d'actions · début janvier",
+     "pct": "300 M",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "FinanceFeeds · 19 déc. 2026 · 24/7 Wall St. · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : lundi, 15 h 30, son premier jour dans l'indice.",
+   "say": "Prochain test : lundi, quinze heures trente, son premier jour dans l'indice.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "LUNDI 21 DÉCEMBRE",
+     "subtitle": "Premier jour dans l'indice",
+     "rows": [
+      [
+       "Ouverture Wall Street",
+       "15 h 30 (Paris)",
+       "NDAQ"
+      ],
+      [
+       "Anthropic",
+       "dans le Nasdaq-100",
+       "ANT"
+      ]
+     ],
+     "total": [
+      "Jeudi 24",
+      "séance écourtée"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Nasdaq · communiqué du 11 déc. 2026 · FinanceFeeds · 19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, nouvelle reine du Nasdaq… ou envolée gonflée par les robots ?",
+   "say": "Alors… nouvelle reine du Nasdaq, ou envolée gonflée par les robots ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b16b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "NOUVELLE REINE…",
+      "OU BULLE DE ROBOTS ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ces mécanismes que personne n'explique au journal de 20 h, je les décortique chaque jour sur mon Telegram gratuit : l'actu géopolitique et financière, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Lien en bio.",
+   "say": "Ces mécanismes que personne n'explique au journal de vingt heures, je les décortique chaque jour sur mon Télégrame gratuit : l'actu géopolitique et financière, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Les coulisses de la Bourse, expliquées sans jargon",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 34,
+     "bio_at_word": 41,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

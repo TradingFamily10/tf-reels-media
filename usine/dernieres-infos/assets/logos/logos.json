@@ -894,5 +894,33 @@
   "img": "NKE.png",
   "tile": "#111111",
   "fit": "78%"
+ },
+ "GM": {
+  "name": "General Motors",
+  "ticker": "GM",
+  "img": "GM.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "HLT": {
+  "name": "Hilton",
+  "ticker": "HLT",
+  "img": "HLT.png",
+  "tile": "#FFFFFF",
+  "fit": "74%"
+ },
+ "KMB": {
+  "name": "Kimberly-Clark",
+  "ticker": "KMB",
+  "img": "KMB.png",
+  "tile": "#FFFFFF",
+  "fit": "82%"
+ },
+ "MCHP": {
+  "name": "Microchip",
+  "ticker": "MCHP",
+  "img": "MCHP.png",
+  "tile": "#FFFFFF",
+  "fit": "82%"
  }
 }
