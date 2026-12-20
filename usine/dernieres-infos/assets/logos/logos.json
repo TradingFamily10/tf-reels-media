@@ -922,5 +922,26 @@
   "img": "MCHP.png",
   "tile": "#FFFFFF",
   "fit": "82%"
+ },
+ "EUR": {
+  "name": "Euro",
+  "ticker": "Devise",
+  "img": "EUR.png",
+  "tile": "#121A24",
+  "fit": "80%"
+ },
+ "USD": {
+  "name": "Dollar",
+  "ticker": "Devise",
+  "img": "USD.png",
+  "tile": "#121A24",
+  "fit": "80%"
+ },
+ "JPY": {
+  "name": "Yen",
+  "ticker": "Devise",
+  "img": "JPY.png",
+  "tile": "#121A24",
+  "fit": "80%"
  }
 }
