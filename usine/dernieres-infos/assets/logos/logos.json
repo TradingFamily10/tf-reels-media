@@ -943,5 +943,12 @@
   "img": "JPY.png",
   "tile": "#121A24",
   "fit": "80%"
+ },
+ "BRENT": {
+  "name": "Pétrole Brent",
+  "ticker": "Brent",
+  "img": "BRENT.png",
+  "tile": "#121A24",
+  "fit": "86%"
  }
 }
