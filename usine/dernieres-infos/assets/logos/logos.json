@@ -950,5 +950,12 @@
   "img": "BRENT.png",
   "tile": "#121A24",
   "fit": "86%"
+ },
+ "DIS": {
+  "name": "Disney",
+  "ticker": "DIS",
+  "img": "DIS.png",
+  "tile": "#0B2A63",
+  "fit": "80%"
  }
 }

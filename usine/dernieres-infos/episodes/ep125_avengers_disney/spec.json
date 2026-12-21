@@ -1,0 +1,546 @@
+{
+ "id": "ep125_avengers_disney",
+ "date_label": "21 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "question",
+ "hook_formula": "question directe",
+ "cta_angle": "Derrière chaque gros titre, il y a une action qui bouge",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://thewaltdisneycompany.com/news/avengers-doomsday-record-box-office-opening/",
+  "https://www.goodmorningamerica.com/culture/story/avengers-doomsday-breaks-box-office-records-139078702",
+  "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-shatters-us-box-office-records-winning-dunesday-rivalry-211627178.html",
+  "https://www.disneytouristblog.com/avengers-doomsday-breaks-box-office-opening-record-despite-divided-audience-critic-reviews/",
+  "https://stockanalysis.com/stocks/dis/",
+  "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Avengers : 975 millions de dollars en trois jours. Pour un film descendu par la critique ?",
+   "say": "Avengers : neuf cent soixante-quinze millions de dollars en trois jours. Pour un film descendu par la critique ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 21 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "975 M$ EN 3 JOURS",
+      "MALGRÉ LA CRITIQUE ?"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "DIS",
+     "name": "Disney",
+     "sub": "Avengers · monde · 18-20 déc.",
+     "pct": "975 M$",
+     "up": true,
+     "y": 1520,
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Aux États-Unis, c'est même le plus gros démarrage de l'histoire.",
+   "say": "Aux États-Unis, c'est même le plus gros démarrage de l'histoire.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "BOX-OFFICE",
+     "right": "20 DÉC. 2026",
+     "tag": "ÉTATS-UNIS",
+     "headline": "Avengers: Doomsday signe le plus gros démarrage de l'histoire en Amérique du Nord",
+     "highlight": "plus gros démarrage",
+     "sub": "Disney · 20 déc. 2026 · ABC News / GMA · 20 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "365 millions de dollars. Le record de Spider-Man, établi en juillet, tombe déjà.",
+   "say": "Trois cent soixante-cinq millions de dollars. Le record de Spider-Man, établi en juillet, tombe déjà.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "SPIDER-MAN · JUILLET 2026",
+      "value_to": 360,
+      "decimals": 0,
+      "suffix": " M$",
+      "color": "cyan",
+      "desc": "ancien record nord-américain · ABC News / GMA · 20 déc. 2026"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "AVENGERS: DOOMSDAY",
+      "logo": "DIS",
+      "value_to": 365,
+      "decimals": 0,
+      "suffix": " M$",
+      "color": "gold",
+      "desc": "18-20 déc. 2026, estimation · Disney · 20 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Dans le monde, un seul film a fait mieux : Avengers Endgame, en 2019.",
+   "say": "Dans le monde, un seul film a fait mieux : Avengers Endgame, en deux mille dix-neuf.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "ENDGAME · 2019",
+      "logo": "DIS",
+      "value_to": 1224,
+      "decimals": 0,
+      "suffix": " M$",
+      "color": "gold",
+      "desc": "record mondial de démarrage · ABC News / GMA · 20 déc. 2026"
+     },
+     "b_at_word": 10,
+     "b": {
+      "kicker": "DOOMSDAY · 2026",
+      "logo": "DIS",
+      "value_to": 975,
+      "decimals": 0,
+      "suffix": " M$",
+      "color": "cyan",
+      "desc": "dont 610 M$ hors Amérique du Nord · ABC News / GMA · 20 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Pourtant, les critiques sont glaciales : 41 % d'avis positifs seulement.",
+   "say": "Pourtant, les critiques sont glaciales : quarante et un pour cent d'avis positifs, seulement.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CRITIQUES POSITIVES",
+     "value_from": 0,
+     "value_to": 41,
+     "decimals": 0,
+     "suffix": " %",
+     "color": "red",
+     "pill": "ROTTEN TOMATOES · 308 CRITIQUES",
+     "desc": "Metacritic : 39/100 · Disney Tourist Blog · 20 déc. 2026 · Yahoo · 20 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le public lui donne un B. La pire note de toute la saga Avengers.",
+   "say": "Et le public lui donne un B. La pire note de toute la saga Avengers.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "NOTE DU PUBLIC : B",
+      "LA PIRE DES AVENGERS"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "CinemaScore · Disney Tourist Blog · 20 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, comment un film mal aimé peut-il remplir plus de 4 000 salles ?",
+   "say": "Alors… comment un film mal aimé peut-il remplir plus de quatre mille salles ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "MAL AIMÉ…",
+      "4 000 SALLES PLEINES ?"
+     ],
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "4 020 salles en Amérique du Nord · Disney Tourist Blog · 20 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce genre de paradoxe, je le décortique chaque jour sur mon Telegram. Lien en bio.",
+   "say": "Ce genre de paradoxe, je le décortique chaque jour sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Réponse : la marque. Marvel détient désormais les cinq plus gros démarrages mondiaux.",
+   "say": "Réponse : la marque. Marvel détient désormais les cinq plus gros démarrages mondiaux.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LA RÉPONSE :",
+      "LA MARQUE"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "DIS",
+     "name": "Marvel (Disney)",
+     "sub": "les 5 plus gros démarrages mondiaux",
+     "pct": "TOP 5",
+     "up": true,
+     "y": 1500,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "ABC News / GMA · 20 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais la facture est énorme : environ 400 millions de budget, et plus de 150 millions de promo.",
+   "say": "Mais la facture est énorme : environ quatre cents millions de budget… et plus de cent cinquante millions de promo.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b9b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "LA FACTURE",
+     "subtitle": "Avengers: Doomsday (estimations)",
+     "rows": [
+      [
+       "Production",
+       "≈ 400 M$",
+       "DIS"
+      ],
+      [
+       "Promotion",
+       "> 150 M$",
+       "DIS"
+      ]
+     ],
+     "total": [
+      "Total",
+      "> 550 M$"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Disney Tourist Blog · 20 déc. 2026 · Variety via Yahoo · 20 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Dune 3 ajoute 78 millions. Le plus gros week-end combiné jamais vu en salles.",
+   "say": "Et Dune trois ajoute soixante-dix-huit millions. Le plus gros week-end combiné jamais vu en salles.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "DUNE 3 · DÉMARRAGE",
+     "value_from": 0,
+     "value_to": 78,
+     "decimals": 0,
+     "suffix": " M$",
+     "color": "gold",
+     "pill": "PLUS GROS WEEK-END COMBINÉ DE L'HISTOIRE",
+     "desc": "Amérique du Nord, 18-20 déc. 2026 · Yahoo · 20 déc. 2026 · ABC News / GMA · 20 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En Bourse, Disney avait glissé le 16 décembre, après les premières critiques.",
+   "say": "En Bourse, Disney avait glissé le seize décembre, après les premières critiques.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "DIS",
+     "name": "Disney",
+     "sub": "16 déc. · premières critiques négatives",
+     "pct": "en baisse",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "StockAnalysis · 18-19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Vendredi, l'action a fini à 129 dollars, en hausse de plus de 2 %.",
+   "say": "Vendredi, l'action a fini à cent vingt-neuf dollars, en hausse de plus de deux pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "DIS",
+     "kicker": "DISNEY · CLÔTURE VEN. 18 DÉC.",
+     "value_from": 100,
+     "value_to": 129.12,
+     "decimals": 2,
+     "suffix": " $",
+     "color": "green",
+     "pill": "+2,18 % SUR LA SÉANCE",
+     "desc": "52 semaines : 92,19 $ – 134,39 $ · capitalisation ≈ 220 Md$ · StockAnalysis · 18-19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Bank of America a relevé son objectif de cours à 195 dollars.",
+   "say": "Et Bank of America a relevé son objectif de cours à cent quatre-vingt-quinze dollars.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "BANK OF AMERICA",
+     "right": "15 DÉC. 2026",
+     "tag": "DISNEY",
+     "headline": "Bank of America relève son objectif de cours sur Disney de 135 à 195 dollars",
+     "highlight": "195 dollars",
+     "sub": "StockAnalysis · 18-19 déc. 2026 · objectif d'analyste, pas une prévision"
+    }
+   ]
+  },
+  {
+   "text": "Verdict cet après-midi : Wall Street rouvre à 15 h 30, et l'inflation PCE tombe mercredi.",
+   "say": "Verdict cet après-midi : Wall Street rouvre à quinze heures trente, et l'inflation P.C.E. tombe mercredi.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "LA SEMAINE DE NOËL",
+     "subtitle": "Wall Street",
+     "rows": [
+      [
+       "Lundi 21",
+       "ouverture 15 h 30",
+       "DIS"
+      ],
+      [
+       "Mercredi 23",
+       "inflation PCE (Fed)",
+       "USD"
+      ],
+      [
+       "Jeudi 24",
+       "séance écourtée",
+       "USD"
+      ]
+     ],
+     "total": [
+      "Vendredi 25",
+      "marchés US fermés"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Investing.com · 20 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, Avengers va-t-il porter Disney jusqu'à Noël… ou l'effet va-t-il retomber ?",
+   "say": "Alors… Avengers va-t-il porter Disney jusqu'à Noël… ou l'effet va-t-il retomber ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "EFFET AVENGERS…",
+      "OU FEU DE PAILLE ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Derrière chaque gros titre, il y a une action qui bouge. Sur mon Telegram gratuit, je te montre laquelle : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Lien en bio.",
+   "say": "Derrière chaque gros titre, il y a une action qui bouge. Sur mon Télégrame gratuit, je te montre laquelle : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Avengers : quel effet sur l'action Disney ?",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 35,
+     "bio_at_word": 42,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
