@@ -1,0 +1,467 @@
+{
+ "id": "ep126_nvidia_vote",
+ "date_label": "21 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "chip",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "Un vote à Washington, et c'est ton portefeuille qui tremble",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.yahoo.com/news/politics/articles/senate-unanimously-passes-chip-bills-170211695.html",
+  "https://www.asiaone.com/world/us-senate-passes-export-control-legislation-amid-nvidia-concerns",
+  "https://financefeeds.com/nvidia-nvda-stock-141-monday-senate-passes-chip-export-bills-house-vote-next-bull-150-bear-123/",
+  "https://www.tokenpost.com/news/investing/78643",
+  "https://tldrdailynews.com/news/top-news/politics/senate-unanimously-passes-ai-chip-export-controls-amid-nvidia-scandal-fhpb2abo6f",
+  "https://www.boursorama.com/bourse/actualites/l-europe-sur-de-faibles-variations-avant-les-fetes-de-noel-5082bb328ef4ca78543867bc3fe242dd",
+  "https://www.boursorama.com/bourse/actualites/seance-sans-relief-en-vue-en-europe-les-fetes-de-noel-en-approche-fe29a0115455a36f9ec20ac386e4af50"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Nvidia : presque +20 % depuis mercredi. Et aujourd'hui, un vote à Washington peut lui verrouiller la Chine.",
+   "say": "Nvidia : presque vingt pour cent de rebond depuis mercredi. Et aujourd'hui… un vote à Washington peut lui verrouiller la Chine.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 21 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "depuis le plus bas du 16 déc.",
+     "pct": "≈ +20 %",
+     "up": true,
+     "size": "big",
+     "y": 1440,
+     "at_word": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "VOTE AUJOURD'HUI :",
+      "LA CHINE FERMÉE ?"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Et le Sénat américain a déjà dit oui dimanche. À l'unanimité.",
+   "say": "Et le Sénat américain a déjà dit oui dimanche. À l'unanimité.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "SÉNAT AMÉRICAIN",
+     "right": "20 DÉC. 2026",
+     "tag": "PUCES IA",
+     "headline": "Le Sénat adopte à l'unanimité un paquet de lois sur l'export des puces vers la Chine",
+     "highlight": "à l'unanimité",
+     "sub": "The Hill via Yahoo · 20 déc. 2026 · Reuters via AsiaOne · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Trois lois en une : contrôle du Congrès, puces traçables, machines à puces sous verrou.",
+   "say": "Trois lois en une : contrôle du Congrès, puces traçables, machines à puces sous verrou.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "3 LOIS EN 1",
+     "subtitle": "adoptées par le Sénat · 20 déc.",
+     "rows": [
+      [
+       "AI Overwatch Act",
+       "contrôle du Congrès",
+       "NVDA"
+      ],
+      [
+       "Chip Security Act",
+       "puces traçables",
+       "NVDA"
+      ],
+      [
+       "MATCH Act",
+       "machines à puces",
+       "NVDA"
+      ]
+     ],
+     "total": [
+      "Prochaine étape",
+      "la Chambre"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "The Hill via Yahoo · 20 déc. 2026 · FinanceFeeds · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pourquoi ? Des puces Nvidia de pointe se seraient retrouvées en Chine, malgré les interdictions.",
+   "say": "Pourquoi ? Des puces Nvidia de pointe se seraient retrouvées en Chine, malgré les interdictions.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DES PUCES NVIDIA",
+      "EN CHINE ?"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "puces de pointe, malgré les interdictions",
+     "pct": "SOUPÇONS",
+     "up": false,
+     "y": 1480,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "The Hill via Yahoo · 20 déc. 2026 · Reuters via AsiaOne · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Une société, Megaspeed, en aurait acquis pour des milliards. Washington la soupçonne de liens avec le renseignement chinois.",
+   "say": "Une société, Mégaspide, en aurait acquis pour des milliards. Washington la soupçonne de liens avec le renseignement chinois.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "MEGASPEED",
+     "right": "21 DÉC. 2026",
+     "tag": "SOUPÇONS",
+     "headline": "Megaspeed aurait acquis des milliards de dollars de puces IA Nvidia",
+     "highlight": "des milliards de dollars",
+     "sub": "soupçons de liens avec le renseignement chinois · Reuters via AsiaOne · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, combien Nvidia a-t-il vraiment à perdre en Chine ?",
+   "say": "Alors… combien Nvidia a-t-il vraiment à perdre en Chine ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COMBIEN NVIDIA",
+      "A-T-IL À PERDRE ?"
+     ],
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "Lundi 21 déc. 2026 · vote attendu à la Chambre"
+    }
+   ]
+  },
+  {
+   "text": "Ce bras de fer, je le suis heure par heure sur mon Telegram. Lien en bio.",
+   "say": "Ce bras de fer, je le suis heure par heure sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 15
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Sur le papier, presque rien : la Chine pèse environ 2 % de ses ventes.",
+   "say": "Sur le papier, presque rien : la Chine pèse environ deux pour cent de ses ventes.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "NVDA",
+     "kicker": "PART DE LA CHINE · VENTES",
+     "value_from": 0,
+     "value_to": 2,
+     "decimals": 0,
+     "suffix": " %",
+     "color": "gold",
+     "pill": "≈ 2,4 Md$ SUR 115,8 Md$",
+     "desc": "ventes Hopper sous licence, dernier trimestre · FinanceFeeds · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le vrai enjeu, c'est ce qu'il ne vend plus : sa puce H200, stoppée vers la Chine depuis novembre.",
+   "say": "Le vrai enjeu, c'est ce qu'il ne vend plus : sa puce H deux cents, stoppée vers la Chine depuis novembre.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Puce H200",
+     "sub": "livraisons vers la Chine stoppées en novembre",
+     "pct": "STOP",
+     "up": false,
+     "size": "big",
+     "y": 1440,
+     "at_word": 11
+    },
+    {
+     "type": "source",
+     "text": "FinanceFeeds · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "KeyBanc estime cette demande chinoise à environ 30 milliards de dollars.",
+   "say": "Ki-Bank estime cette demande chinoise à environ trente milliards de dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "DEMANDE CHINOISE H200",
+     "value_from": 0,
+     "value_to": 30,
+     "decimals": 0,
+     "suffix": " Md$",
+     "logo": "NVDA",
+     "color": "gold",
+     "pill": "ESTIMATION KEYBANC",
+     "desc": "estimation d'analyste, pas une prévision · FinanceFeeds · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Vendredi, l'action a fini à 141 dollars. Encore 42 % sous son record d'octobre.",
+   "say": "Vendredi, l'action a fini à cent quarante et un dollars. Encore quarante-deux pour cent sous son record d'octobre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "RECORD · OCTOBRE 2026",
+      "logo": "NVDA",
+      "value_to": 243.37,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "cyan",
+      "desc": "plus haut de 52 semaines · FinanceFeeds · 21 déc. 2026"
+     },
+     "b_at_word": 5,
+     "b": {
+      "kicker": "CLÔTURE VEN. 18 DÉC.",
+      "logo": "NVDA",
+      "value_to": 141.22,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "red",
+      "desc": "+2,5 % sur la séance, ≈ −42 % vs record · TokenPost · 18 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Prochaine étape aujourd'hui : la Chambre vote, il faut deux tiers des voix. Et l'inflation PCE tombe mercredi.",
+   "say": "Prochaine étape aujourd'hui : la Chambre vote, il faut deux tiers des voix. Et l'inflation P.C.E. tombe mercredi.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "LA SEMAINE DÉCISIVE",
+     "subtitle": "Washington & Wall Street",
+     "rows": [
+      [
+       "Lundi 21",
+       "vote à la Chambre (2/3)",
+       "USD"
+      ],
+      [
+       "Mercredi 23",
+       "inflation PCE",
+       "USD"
+      ],
+      [
+       "Jeudi 24",
+       "séance écourtée",
+       "NDAQ"
+      ]
+     ],
+     "total": [
+      "Vendredi 25",
+      "marchés fermés"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "FinanceFeeds · 21 déc. 2026 · Reuters via Boursorama · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, Washington va-t-il casser le rebond de Nvidia… ou le marché l'a-t-il déjà digéré ?",
+   "say": "Alors… Washington va-t-il casser le rebond de Nvidia… ou le marché l'a-t-il déjà digéré ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "REBOND CASSÉ…",
+      "OU DÉJÀ DIGÉRÉ ?"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "clôture ven. 18 déc. · 141,22 $",
+     "pct": "+2,5 %",
+     "up": true,
+     "y": 1500,
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Un vote à Washington, et c'est ton portefeuille qui tremble. Sur mon Telegram gratuit, je relie les deux pour toi : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes nous ont déjà rejoints. Lien en bio.",
+   "say": "Un vote à Washington, et c'est ton portefeuille qui tremble. Sur mon Télégrame gratuit, je relie les deux pour toi : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes nous ont déjà rejoints. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Vote à Washington : ce que ça change pour Nvidia",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 36,
+     "bio_at_word": 44,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
