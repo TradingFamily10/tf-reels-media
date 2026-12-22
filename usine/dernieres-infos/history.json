@@ -1797,5 +1797,24 @@
    "youtube"
   ],
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "13:05",
+  "id": "ep129_taux_5pct",
+  "topic": "Taux US à 10 ans repassé au-dessus de 5 % : clôture 5,02 % lun. 21/12, +4 pb, 1re clôture > 5 % depuis le 8/12 (AktienCheck 22/12, Trading Economics 21/12, HNGN 22/12 : 5,01 %) ; 4,15 % début 2026, pic 5,13 % le 23/9 (Quartz 21/12) ; S&P 500 +0,7 % à 7 349, Dow 49 800, Nasdaq 25 017, 4e hausse d'affilée (HNGN) ; crédit immobilier US 30 ans 7,32 % (MBA via FinancialMarkets 21/12) ; Trump : visuel « baisser les taux de 3 points » dim. 20/12 (FinancialMarkets) et « WE NEED A GIANT ONE » le 6/12 (Fox Business, The Wealth Advisor) ; Fed +0,25 pt à 4,00-4,25 % le 9/12, vote 12-0 (Rio Times, AktienCheck) ; 83 % de chances de hausse le 27/01, 59 % en mars (AktienCheck, Trading Economics) ; PCE oct. 3,8 % (Wealth Advisor) ; or ≈ 3 637 $, > −15 % en 2026, pire année depuis 2013 (FinancialMarkets) ; adjudication 20 ans 13 Md$ mar. 22/12, PCE nov. mer. 23/12 14 h 30 Paris, attendu 3,7 % (AktienCheck). Aucune action citée (tuiles USD, NDAQ, XAU) ; captures tg_3435c02c_top (CTA court) + tg_1eaa56f0, tg_3435c02c_top ; aucune photo de personnalité. 84,9 s. Voix Hedra 1 appel (28 crédits), recoupée --max-gap 0.08.",
+  "hook_type": "headline",
+  "hook_formula": "personne n'en parle",
+  "cta_angle": "Les taux ne font jamais la une, et pourtant ils décident de tout",
+  "title": "Taux US à 5 % : le danger dont personne ne parle",
+  "caption": "Trump réclame 3 points de baisse des taux… et le marché parie sur une hausse en janvier.\nLe taux américain à 10 ans a clôturé lundi à 5,02 %, pendant que Wall Street enchaînait une 4e séance de hausse. Prochain test : l'inflation PCE mercredi à 14 h 30.\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\nContenu éducatif, pas un conseil en investissement.\n#taux #Fed #bourse #macro #investissement",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/f350a4afdd409429fae35215e18465e4e7207c76/2026-12-22_ep129_taux_5pct.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=1756148948246872245",
+  "networks": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "tiktok": "metricool"
  }
 ]
