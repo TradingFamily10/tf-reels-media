@@ -1,0 +1,509 @@
+{
+ "id": "ep130_asts_satellites",
+ "date_label": "22 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "logowall",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Les vrais coups de théâtre se jouent en coulisses",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.fxleaders.com/news/2026/12/22/asts-stock-news-satellite-partnership-att-verizon-tmobile/",
+  "https://moneymorning.com/2026/12/22/ast-spacemobile-att-verizon-tmobile-jv-partner-december-2026",
+  "https://www.ibtimes.com.au/ast-spacemobile-shares-carrier-satellite-partner-1881355",
+  "https://invezz.com/en-ae/news/2026/12/21/ast-spacemobile-stock-surges-24percent-after-atandampt-verizon-and-t-mobile-deal/",
+  "https://finance.yahoo.com/technology/articles/ast-spacemobile-shares-surge-21-155800536.html",
+  "https://www.benzinga.com/trading-ideas/movers/26/12/64341602/ast-spacemobile-stock-soars-monday-heres-why",
+  "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "+17 % en une seule séance. Et ce sont AT&T, Verizon et T-Mobile qui ont allumé la mèche.",
+   "say": "Plus dix-sept pour cent en une seule séance… Et ce sont AT&T, Verizon et T-Mobile qui ont allumé la mèche.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b0.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 22 DÉCEMBRE 2026 · AVANT WALL STREET",
+     "until_beat": 0
+    },
+    {
+     "type": "screen_logos",
+     "kicker": "AST SPACEMOBILE · LUNDI 21 DÉC.",
+     "value_from": 0,
+     "value_to": 17,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "CHOISI PAR AT&T, VERIZON ET T-MOBILE",
+     "keys": [
+      "ASTS",
+      "T",
+      "VZ",
+      "TMUS"
+     ],
+     "desc": "+16,75 % à la clôture · FX Leaders · 22 déc. 2026 · Money Morning · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Lundi, AST SpaceMobile a clôturé à 32,83 $ (plus haut : 35,46 $).",
+   "say": "Lundi, A.S.T. SpaceMobile a clôturé près de trente-trois dollars, après avoir frôlé les trente-cinq.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "VENDREDI 18 DÉC.",
+      "logo": "ASTS",
+      "value_to": 28.12,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "gold",
+      "desc": "clôture · IBTimes · 21 déc. 2026"
+     },
+     "b_at_word": 4,
+     "b": {
+      "kicker": "LUNDI 21 DÉC.",
+      "logo": "ASTS",
+      "value_to": 32.83,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "green",
+      "desc": "plus haut 35,46 $ · FX Leaders · 22 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le plus fou : ces trois rivaux se sont alliés dans une seule société commune.",
+   "say": "Et ce n'est pas le plus fou. Ces trois rivaux se sont alliés… dans une seule société commune.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LA CO-ENTREPRISE DES 3 OPÉRATEURS",
+     "rows": [
+      {
+       "name": "AT&T",
+       "pct": "associé",
+       "up": true,
+       "at_word": 8,
+       "key": "T"
+      },
+      {
+       "name": "Verizon",
+       "pct": "associé",
+       "up": true,
+       "at_word": 9,
+       "key": "VZ"
+      },
+      {
+       "name": "T-Mobile",
+       "pct": "associé",
+       "up": true,
+       "at_word": 12,
+       "key": "TMUS"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "co-entreprise annoncée en mai · Invezz · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Leur cible : tous ces endroits où ton téléphone ne capte rien.",
+   "say": "Leur cible : tous ces endroits où ton téléphone ne capte rien.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LÀ OÙ TON TÉLÉPHONE",
+      "NE CAPTE RIEN"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Il reste près de 1,3 million de km² sans vrai réseau : routes rurales, parcs nationaux, océan.",
+   "say": "Il reste plus d'un million de kilomètres carrés sans vrai réseau : routes rurales, parcs nationaux, océan.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 15
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 1,
+     "title": "LES ZONES BLANCHES DES ÉTATS-UNIS",
+     "subtitle": "≈ 500 000 miles² ≈ 1,3 million de km²",
+     "rows": [
+      [
+       "Routes rurales",
+       "pas de réseau terrestre",
+       "USD"
+      ],
+      [
+       "Parcs nationaux",
+       "montagnes, forêts",
+       "USD"
+      ],
+      [
+       "Océan",
+       "côtes, eaux ouvertes",
+       "USD"
+      ]
+     ],
+     "total": [
+      "Solution visée",
+      "satellite → smartphone"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Invezz · 21 déc. 2026 · Proactive (Yahoo Finance) · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors pourquoi ont-ils choisi ce petit acteur… et pas le géant de l'espace qu'on attendait ?",
+   "say": "Alors pourquoi ont-ils choisi ce petit acteur… et pas le géant de l'espace qu'on attendait ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CE PETIT ACTEUR…",
+      "PLUTÔT QUE LE GÉANT ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce duel dans l'espace, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce duel dans l'espace, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que SpaceX pourrait devenir leur rival : ses plans dévoilés en août vont dans ce sens.",
+   "say": "Parce que SpaceX pourrait devenir leur rival. Ses plans, dévoilés en août, vont dans ce sens.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "SPCX",
+     "name": "SpaceX",
+     "sub": "plans dévoilés en août · rival possible",
+     "pct": "Starlink",
+     "up": true,
+     "size": "big",
+     "y": 1440,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "accord non exclusif : SpaceX, Amazon Leo, Viasat restent en lice · Invezz · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "AST a déjà 13 satellites en orbite, et en vise 45 d'ici la mi-2027.",
+   "say": "A.S.T. a déjà treize satellites en orbite… et en vise quarante-cinq d'ici la mi-deux mille vingt-sept.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "EN ORBITE AUJOURD'HUI",
+      "logo": "ASTS",
+      "value_to": 13,
+      "decimals": 0,
+      "suffix": "",
+      "color": "gold",
+      "desc": "satellites BlueBird · Benzinga · 21 déc. 2026"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "OBJECTIF MI-2027",
+      "logo": "ASTS",
+      "value_to": 45,
+      "decimals": 0,
+      "suffix": "",
+      "color": "green",
+      "desc": "satellites · FX Leaders · 22 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Au 3e trimestre, son chiffre d'affaires a bondi de 187 %, à 42,3 millions de dollars.",
+   "say": "Au troisième trimestre, son chiffre d'affaires a presque triplé, à plus de quarante-deux millions de dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "CA · 3e TRIM. 2025",
+      "logo": "ASTS",
+      "value_to": 14.7,
+      "decimals": 1,
+      "suffix": " M$",
+      "color": "gold",
+      "desc": "IBTimes · 21 déc. 2026"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "CA · 3e TRIM. 2026",
+      "logo": "ASTS",
+      "value_to": 42.3,
+      "decimals": 1,
+      "suffix": " M$",
+      "color": "green",
+      "desc": "+187 % sur un an · IBTimes · 21 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Mais attention : ce n'est qu'un accord de principe, et il n'est pas exclusif.",
+   "say": "Mais attention : ce n'est qu'un accord de principe… et il n'est pas exclusif.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "CO-ENTREPRISE AT&T · VERIZON · T-MOBILE",
+     "right": "21 DÉC. 2026",
+     "tag": "À SAVOIR",
+     "headline": "Un accord de principe, non exclusif : les contrats restent à signer",
+     "highlight": "non exclusif",
+     "sub": "service commercial visé en 2027 · Proactive (Yahoo Finance) · 21 déc. 2026 · Invezz · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et malgré lundi, l'action reste environ 74 % sous son record de mai.",
+   "say": "Et malgré lundi, l'action reste environ soixante-quatorze pour cent sous son record de mai.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ASTS",
+     "name": "AST SpaceMobile",
+     "sub": "vs record de mai (133,86 $)",
+     "pct": "≈ −74 %",
+     "up": false,
+     "size": "big",
+     "y": 1440,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "plus de −55 % depuis le 1er janvier · IBTimes · 21 déc. 2026 · Proactive (Yahoo Finance) · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce mardi, le Nasdaq est attendu en repli. Mercredi, 14 h 30 : l'inflation américaine.",
+   "say": "Ce mardi, le Nasdaq est attendu en repli. Et mercredi, quatorze heures trente : l'inflation américaine.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "À SURVEILLER",
+     "subtitle": "heure de Paris",
+     "rows": [
+      [
+       "Mardi 22 · 15 h 30",
+       "ouverture de Wall Street",
+       "NDAQ"
+      ],
+      [
+       "Mardi 22 · 16 h",
+       "confiance des consommateurs US",
+       "USD"
+      ],
+      [
+       "Mercredi 23 · 14 h 30",
+       "inflation PCE de novembre",
+       "USD"
+      ]
+     ],
+     "total": [
+      "Futures Nasdaq ce matin",
+      "−1 %"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Yahoo Finance · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, ce petit challenger peut-il vraiment tenir tête au géant de l'espace ?",
+   "say": "Alors, ce petit challenger peut-il vraiment tenir tête… au géant de l'espace ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b16b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE PETIT CHALLENGER…",
+      "FACE AU GÉANT ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Les vrais coups de théâtre se jouent en coulisses. Sur mon canal Telegram gratuit, je te les raconte chaque jour : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et les opportunités en temps réel. Plus de 22 000 personnes nous ont déjà rejoints. Lien en bio.",
+   "say": "Les vrais coups de théâtre se jouent en coulisses. Sur mon canal Telegram gratuit, je te les raconte chaque jour : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et les opportunités en temps réel. Plus de vingt-deux mille personnes nous ont déjà rejoints. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Satellites : qui gagne la course au réseau depuis l'espace ?",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 37,
+     "bio_at_word": 45,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

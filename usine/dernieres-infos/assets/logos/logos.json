@@ -964,5 +964,33 @@
   "img": "LRCX.png",
   "tile": "#003F87",
   "fit": "78%"
+ },
+ "ASTS": {
+  "name": "AST SpaceMobile",
+  "ticker": "ASTS",
+  "img": "ASTS.png",
+  "tile": "#0B0F19",
+  "fit": "80%"
+ },
+ "T": {
+  "name": "AT&T",
+  "ticker": "T",
+  "img": "T.png",
+  "tile": "#FFFFFF",
+  "fit": "78%"
+ },
+ "VZ": {
+  "name": "Verizon",
+  "ticker": "VZ",
+  "img": "VZ.png",
+  "tile": "#FFFFFF",
+  "fit": "70%"
+ },
+ "TMUS": {
+  "name": "T-Mobile",
+  "ticker": "TMUS",
+  "img": "TMUS.png",
+  "tile": "#FFFFFF",
+  "fit": "72%"
  }
 }

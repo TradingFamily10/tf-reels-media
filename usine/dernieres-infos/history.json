@@ -1816,5 +1816,19 @@
    "youtube"
   ],
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "14:55",
+  "id": "ep130_asts_satellites",
+  "topic": "AST SpaceMobile choisie lun. 21/12 comme 1er partenaire satellite direct-to-device de la co-entreprise AT&T / Verizon / T-Mobile (annoncée en mai ; accord de principe, non exclusif : SpaceX, Amazon Leo, Viasat possibles ; Paul Roth PDG intérimaire) ; clôture 32,83 $ (+16,75 %), plus haut 35,46 $ (FX Leaders 22/12, Money Morning 22/12), vendredi 28,12 $ (IBTimes 21/12) ; ≈ 99 % de la population couverte, ≈ 500 000 miles² sans réseau (Invezz 21/12, Proactive/Yahoo 21/12) ; 13 satellites, 45 visés mi-2027 (FX Leaders) ; ≈ 100 Mb/s en test (Proactive, Benzinga 21/12) ; CA T3 42,3 M$ (+187 %, 14,7 M$ un an avant), ≈ −74 % vs record de mai 133,86 $, > −55 % depuis janvier (IBTimes) ; SpaceX : plans d'août en rival possible (Invezz) ; futures Nasdaq ≈ −1 % mar. 22/12, confiance conso 16 h, PCE mer. 23/12 14 h 30 (Yahoo Finance 22/12). Logos ASTS, T, VZ, TMUS ajoutés depuis nvstly/icons, SPCX ; captures tg_1eaa56f0 (CTA court) + tg_3435c02c_top, tg_1eaa56f0 (tg_38e4f34b écartée : photo de personnalité) ; aucune photo de personnalité. Beats « 99 % », « 100 Mb/s » et « Barclays objectif 30 $ » retirés au montage pour la durée (voix brute 94 s). 84,4 s. Voix Hedra 1 appel (30 crédits), recoupée --max-gap 0.08.",
+  "hook_type": "logowall",
+  "hook_formula": "chiffre choc",
+  "cta_angle": "Les vrais coups de théâtre se jouent en coulisses",
+  "title": "Satellites : 3 géants choisissent le petit, pas SpaceX",
+  "caption": "AT&T, Verizon et T-Mobile se sont alliés… et c'est un petit acteur du spatial qu'ils ont choisi, pas SpaceX.\nLundi, AST SpaceMobile a clôturé à 32,83 $ (+16,75 %) après avoir été retenue comme premier partenaire satellite de leur co-entreprise. Un accord de principe, non exclusif, avec un service visé pour 2027.\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\nContenu éducatif, pas un conseil en investissement.\n#ASTSpaceMobile #satellites #spatial #bourse #investissement",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/9a4cb0242e0066516b252a1b843f98b75ab10532/2026-12-22_ep130_asts_satellites.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=8304695270048418324",
+  "tiktok": "metricool"
  }
 ]
