@@ -957,5 +957,12 @@
   "img": "DIS.png",
   "tile": "#0B2A63",
   "fit": "80%"
+ },
+ "LRCX": {
+  "name": "Lam Research",
+  "ticker": "LRCX",
+  "img": "LRCX.png",
+  "tile": "#003F87",
+  "fit": "78%"
  }
 }

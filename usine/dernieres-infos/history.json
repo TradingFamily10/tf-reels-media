@@ -1778,5 +1778,24 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/09088928e30b866d1f04a2593f6951666b198cd2/2026-12-21_ep127_alphabet_helium.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=3185243048263632460",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-22",
+  "slot": "06:55",
+  "id": "ep128_puces_asml",
+  "topic": "Export de puces vers la Chine : la Chambre US adopte lun. 21/12 le paquet S. 6088 (Export Controls Modernization Act, dont AI Overwatch, Chip Security et MATCH Act) par 331 voix contre 0, après le Sénat à l'unanimité dim. 20/12 ; texte chez Trump, signature non acquise (ABC News 21/12, Gizmodo 21/12, AP via Unbiased Headlines 22/12, Eurasia Business News 22/12) ; MATCH Act : vente et entretien des machines (DUV) vers la Chine ; S&P 500 +0,66 % à 7 349,16, 4e hausse d'affilée, SOX −0,7 % ; Applied Materials −3,2 %, Lam Research −3,07 %, Nvidia +0,18 % à 141,47 $ (Saxo 22/12, AP via CMG 21/12, Eurasia) ; SK Hynix > −3 %, Kospi −1,6 % mar. 22/12 (HDFC Sky 22/12) ; ASML plus grosse capitalisation de l'UE > 530 Md$, Chine 1er marché en 2025, JPMorgan (nov.) ≈ −10 % du CA si la loi s'applique, −25 % depuis le sommet du 30/6 ; Pékin « mesures résolues », Conseil européen « regrette » (AP). Logos ASML, AMAT, LRCX (ajouté depuis nvstly/icons, tuile bleue), NVDA, SKH ; captures tg_1eaa56f0 (CTA court) + tg_3435c02c_top, tg_1eaa56f0 ; aucune photo de personnalité. Plan b13 remplacé (écran de cotations montrant d'autres sociétés). 83,4 s. Voix Hedra 1 appel (26 crédits), recoupée --max-gap 0.08.",
+  "hook_type": "breaking",
+  "hook_formula": "coupable inattendu",
+  "cta_angle": "Une loi votée la nuit à Washington, et c'est l'Europe qui encaisse",
+  "title": "Puces : Washington vote, ASML encaisse ?",
+  "caption": "331 voix contre 0 : Washington verrouille les puces vers la Chine… et c'est le champion européen ASML qui pourrait payer l'addition.\nLundi, Applied Materials et Lam Research ont reculé de plus de 3 %, SK Hynix chute cette nuit à Séoul, et JPMorgan estime l'impact possible à environ 10 % des ventes d'ASML.\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\nContenu éducatif, pas un conseil en investissement.\n#ASML #semiconducteurs #geopolitique #bourse #investissement",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/48f4886628f1d70bcf1721341614c524bb7a570b/2026-12-22_ep128_puces_asml.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=3664317092003004570",
+  "networks": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "tiktok": "metricool"
  }
 ]
