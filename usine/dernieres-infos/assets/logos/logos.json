@@ -992,5 +992,26 @@
   "img": "TMUS.png",
   "tile": "#FFFFFF",
   "fit": "72%"
+ },
+ "WMT": {
+  "name": "Walmart",
+  "ticker": "WMT",
+  "img": "WMT.png",
+  "tile": "#0071CE",
+  "fit": "72%"
+ },
+ "COST": {
+  "name": "Costco",
+  "ticker": "COST",
+  "img": "COST.png",
+  "tile": "#FFFFFF",
+  "fit": "86%"
+ },
+ "TGT": {
+  "name": "Target",
+  "ticker": "TGT",
+  "img": "TGT.png",
+  "tile": "#FFFFFF",
+  "fit": "74%"
  }
 }

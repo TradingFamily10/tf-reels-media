@@ -1844,5 +1844,24 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/a07948edcd45e727a39483962032cde4d0daf5ae/2026-12-23_ep131_bassora_brent.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=2574677632638274152",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-23",
+  "slot": "13:05",
+  "id": "ep132_noel_moral",
+  "topic": "Noël US en fanfare mais moral en chute : confiance Conference Board 92,2 en déc. (−10,2 pts, nov. révisé 102,4), attendu 102 (Reuters via Quartz/MarketScreener 22/12), plus forte baisse depuis avril 2020 (Advisor Perspectives 22/12), attentes 73,8 (83,0 en nov.), sous 80 = signal de récession (StockAnalysis 22/12), inflation attendue 5,4 %, emplois abondants 26,3 % vs 30,1 % (Conference Board 22/12) ; ventes des fêtes +5,7 % (Mastercard SpendingPulse), en ligne +13,7 %, magasins +2,9 %, meilleure année depuis 2022 ; WMT, COST, TGT vers un mois de décembre en baisse, AMZN vers un 2e mois de hausse, +17 % en 2026 (Stocktwits via Asianet 23/12) ; Fed +0,25 pt le 9/12, deux hausses signalées pour 2027 ; PCE nov. mer. 23/12 14h30, ≈ 3,7 % attendu, sous-jacent ≈ 3,3 % (investingLive). Logos WMT, COST, TGT ajoutés depuis nvstly/icons, AMZN, USD ; captures tg_3435c02c_top (CTA court) + tg_3435c02c_top, tg_1eaa56f0 ; aucune photo de personnalité. 1re voix (107 s) jetée, script resserré et régénéré (2 appels Hedra, 55 crédits). 81,0 s. Voix recoupée --max-gap 0.08.",
+  "hook_type": "question",
+  "hook_formula": "contre-intuitif",
+  "cta_angle": "Les tickets de caisse disent une chose, le moral en dit une autre",
+  "title": "Noël en fanfare, moral en chute",
+  "caption": "Les caisses sonnent, mais le moral des Américains décroche.\nMardi, l'indice de confiance du Conference Board a chuté de 10,2 points à 92,2, sa plus forte baisse depuis avril 2020, alors que Mastercard mesure des ventes des fêtes en hausse de 5,7 % sur un an. Prochain rendez-vous : l'inflation PCE ce mercredi à 14h30.\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\nContenu éducatif, pas un conseil en investissement.\n#économie #consommation #Fed #inflation #WallStreet #bourse #investissement #actualité",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/040e21c05898b12bf27a1500c0bf5b82369cfb32/2026-12-23_ep132_noel_moral.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-659128558618983454",
+  "networks": [
+   "facebook",
+   "tiktok",
+   "youtube"
+  ],
+  "tiktok": "metricool"
  }
 ]
