@@ -1,0 +1,483 @@
+{
+ "id": "ep131_bassora_brent",
+ "date_label": "23 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "le jour où",
+ "cta_angle": "Un drone sur un pétrolier, et c'est ton plein qui bouge",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://globaloilshock.com/en/news/brent-crude-price-tankers-hit-iraq-uae-22-december-2026/",
+  "https://www.nationthailand.com/news/world/40074950",
+  "https://www.thenationalnews.com/business/energy/2026/12/22/brent-tops-93-as-tanker-attacks-spread-to-iraqs-basra/",
+  "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Le jour où la guerre des pétroliers a atteint l'Irak, le baril a bondi de 3,6 %.",
+   "say": "Le jour où la guerre des pétroliers a atteint l'Irak… le baril a bondi de plus de trois pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 94,
+     "prefix": "≈ ",
+     "suffix": " $",
+     "unit": "LE BARIL DE BRENT",
+     "label": "+3,6 % mardi 22 déc. · clôture 93,90 $",
+     "logos": [
+      "BRENT"
+     ],
+     "reveal_at_word": 11,
+     "count_dur": 1.0
+    },
+    {
+     "type": "source",
+     "text": "Global Oil Shock · 22 déc. 2026 · Reuters via Nation Thailand · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire. À Bassora, un pétrolier a été touché en plein port.",
+   "say": "Et ce n'est pas le pire. À Bassora, un pétrolier a été touché en plein port.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "IRAK",
+     "right": "22 DÉC. 2026",
+     "tag": "PÉTROLIERS",
+     "headline": "Un pétrolier sous pavillon panaméen touché par un projectile dans le port de Bassora",
+     "highlight": "port de Bassora",
+     "sub": "The National · 22 déc. 2026 · Global Oil Shock · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Un autre a pris un drone sur sa passerelle, dans les eaux irakiennes.",
+   "say": "Un autre a pris un drone sur sa passerelle, dans les eaux irakiennes.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN DRONE SUR",
+      "LA PASSERELLE"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "tanker Trident 9, eaux irakiennes · engin non explosé trouvé à bord · Global Oil Shock · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : le Brent termine à 93,90 dollars, sa cinquième hausse d'affilée.",
+   "say": "Résultat : le Brent termine à presque quatre-vingt-quatorze dollars, sa cinquième hausse d'affilée.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BRENT",
+     "kicker": "BRENT · CLÔTURE 22 DÉC.",
+     "value_from": 80,
+     "value_to": 93.9,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " $",
+     "color": "green",
+     "pill": "+3,6 % · 5E HAUSSE D'AFFILÉE",
+     "desc": "plus haute clôture depuis le 2 déc. · Global Oil Shock · 22 déc. 2026 · Reuters via Nation Thailand · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Plus de 11 dollars gagnés en une semaine à peine.",
+   "say": "Plus de onze dollars gagnés en une semaine à peine.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "BRENT · 15 DÉC. 2026",
+      "logo": "BRENT",
+      "value_to": 82.61,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "cyan",
+      "desc": "plus bas depuis 4 mois · Reuters via Nation Thailand · 22 déc. 2026"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "BRENT · 22 DÉC. 2026",
+      "logo": "BRENT",
+      "value_to": 93.9,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "green",
+      "desc": "+11 $ en une semaine · Reuters via Nation Thailand · 22 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi ces attaques font-elles plus peur que les précédentes ?",
+   "say": "Alors… pourquoi ces attaques font-elles plus peur que les précédentes ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI ÇA FAIT",
+      "PLUS PEUR ?"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "La suite, je la publie en direct sur mon Telegram. Lien en bio.",
+   "say": "La suite, je la publie en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que le front s'élargit : au moins 4 pétroliers frappés cette semaine, au large de l'Irak et des Émirats.",
+   "say": "Parce que le front s'élargit : au moins quatre pétroliers frappés cette semaine, au large de l'Irak et des Émirats.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PÉTROLIERS FRAPPÉS",
+     "value_from": 0,
+     "value_to": 4,
+     "decimals": 0,
+     "prefix": "au moins ",
+     "suffix": "",
+     "color": "red",
+     "pill": "CETTE SEMAINE · IRAK ET ÉMIRATS",
+     "desc": "+ un tanker touché au terminal saoudien de Jazan dimanche · Reuters via Nation Thailand · 22 déc. 2026 · The National · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les Houthis disent avoir visé des sites d'Aramco jusqu'à Riyad. Riyad n'a rien confirmé.",
+   "say": "Les Houtis disent avoir visé des sites d'Aramco jusqu'à Riyad. Riyad n'a rien confirmé.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ARAMCO",
+     "name": "Saudi Aramco",
+     "sub": "sites visés selon les Houthis · non confirmé par Riyad",
+     "size": "big",
+     "y": 1480,
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Global Oil Shock · 22 déc. 2026 · Reuters via Nation Thailand · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et l'Amérique a moins de munitions : sa réserve stratégique est au plus bas depuis 1982.",
+   "say": "Et l'Amérique a moins de munitions : sa réserve stratégique est au plus bas depuis mille neuf cent quatre-vingt-deux.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "RÉSERVE STRATÉGIQUE US",
+     "value_from": 300,
+     "value_to": 259.4,
+     "decimals": 1,
+     "suffix": " M",
+     "color": "red",
+     "pill": "BARILS · PLUS BAS DEPUIS 1982",
+     "desc": "−3,7 M de barils sur la semaine · Global Oil Shock · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Un seul frein : l'Arabie saoudite exporte plus de 6 millions de barils par jour.",
+   "say": "Un seul frein : l'Arabie saoudite exporte plus de six millions de barils par jour.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "ARAMCO",
+     "kicker": "EXPORTS SAOUDIENS · OCTOBRE",
+     "value_from": 0,
+     "value_to": 6.27,
+     "decimals": 2,
+     "suffix": " M",
+     "color": "gold",
+     "pill": "BARILS / JOUR · +16,5 % SUR UN MOIS",
+     "desc": "plus haut depuis février · JODI via The National · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pour toi, tout se joue à la pompe.",
+   "say": "Pour toi, tout se joue à la pompe.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TOUT SE JOUE",
+      "À LA POMPE"
+     ],
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Paris envisage déjà de prolonger l'aide sur le carburant après le 31 janvier.",
+   "say": "Paris envisage déjà de prolonger l'aide sur le carburant après le trente et un janvier.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "FRANCE",
+     "right": "22 DÉC. 2026",
+     "tag": "CARBURANT",
+     "headline": "La France envisage de prolonger l'aide sur le prix des carburants au-delà du 31 janvier",
+     "highlight": "au-delà du 31 janvier",
+     "sub": "The National · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et un baril cher, c'est de l'inflation qui revient.",
+   "say": "Et un baril cher, c'est de l'inflation qui revient.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'INFLATION",
+      "REVIENT ?"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Prochain test aujourd'hui : l'inflation PCE à 14 h 30, puis les stocks de pétrole américains à 16 h 30.",
+   "say": "Prochain test aujourd'hui : l'inflation P.C.E. à quatorze heures trente, puis les stocks de pétrole américains à seize heures trente.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "MERCREDI 23 DÉCEMBRE",
+     "subtitle": "heure de Paris",
+     "rows": [
+      [
+       "14h30",
+       "inflation PCE US · +3,7 % attendu",
+       "USD"
+      ],
+      [
+       "16h30",
+       "stocks de pétrole US",
+       "BRENT"
+      ],
+      [
+       "Jeu. 24",
+       "Wall Street écourtée",
+       "USD"
+      ]
+     ],
+     "total": [
+      "Ven. 25",
+      "Wall Street fermée"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Eurasia Business News · 23 déc. 2026 · Global Oil Shock · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple frisson avant Noël… ou début d'un vrai choc pétrolier ?",
+   "say": "Alors… simple frisson avant Noël, ou début d'un vrai choc pétrolier ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "FRISSON OU",
+      "CHOC PÉTROLIER ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Un drone sur un pétrolier, et c'est ton plein qui bouge. Sur mon Telegram gratuit, je relie les points avant tout le monde : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Lien en bio.",
+   "say": "Un drone sur un pétrolier, et c'est ton plein qui bouge. Sur mon Télégrame gratuit, je relie les points avant tout le monde : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Bassora : pourquoi le baril s'emballe",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 39,
+     "bio_at_word": 46,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
