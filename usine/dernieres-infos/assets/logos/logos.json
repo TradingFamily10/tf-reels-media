@@ -1013,5 +1013,12 @@
   "img": "TGT.png",
   "tile": "#FFFFFF",
   "fit": "74%"
+ },
+ "CDNS": {
+  "name": "Cadence",
+  "ticker": "CDNS",
+  "img": "CDNS.png",
+  "tile": "#14161A",
+  "fit": "88%"
  }
 }
