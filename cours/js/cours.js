@@ -62,6 +62,7 @@ const DEDANS = `html,body{background:transparent!important}
 [data-tfi-air]{margin-top:calc(var(--tfi-h)*var(--tfi-air,.46))!important}
 [data-tfi-bloc]{transition:opacity .9s ease,transform 1.15s cubic-bezier(.16,.84,.3,1)!important}
 [data-tfi-bloc="avant"]{opacity:0!important;transform:perspective(1400px) translate3d(0,90px,-120px) rotateX(7deg)!important}
+.tff-rl{background:radial-gradient(closest-side,rgba(8,7,5,.9) 45%,transparent)!important}
 .tfi-inv{display:inline-flex;align-items:center;gap:14px;padding:16px 26px 16px 18px;border-radius:99px;border:1px solid rgba(235,203,139,.55);background:rgba(10,8,5,.72);color:#F3ECDC;font:500 17px/1.2 "Archivo Variable",system-ui,sans-serif;cursor:pointer;flex:0 0 auto;margin:auto}
 .tfi-inv:hover{background:#EBCB8B;color:#15110a}.tfi-inv span{text-align:left}.tfi-inv svg{width:30px;height:30px;color:#EBCB8B}.tfi-inv:hover svg{color:#15110a}.tfi-inv small{display:block;font-size:14px;opacity:.75;margin-top:3px}
 .tfi-inv.or{background:#EBCB8B;color:#15110a;border-color:#EBCB8B;font-size:19px;padding:20px 34px}.tfi-inv.or:hover{background:#F6DFA9}
