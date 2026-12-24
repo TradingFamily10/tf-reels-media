@@ -12,7 +12,7 @@ html.tfi .SIO-course__main{padding:0!important;margin:0 auto!important;max-width
 html.tfi .SIO-course__content-container{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;flex:1 1 auto!important}
 html.tfi .SIO-course-lecture__container>div>div{padding-left:0!important;padding-right:0!important}
 /* la sortie de la leçon */
-html.tfi .SIO-course-lecture__container>div>div:last-child{min-height:62vh;display:flex!important;flex-wrap:wrap;align-items:center!important;justify-content:center!important;gap:16px!important;padding:8vh 0 14vh!important}
+html.tfi .SIO-course-lecture__container>div>div:last-child{position:static!important;inset:auto!important;transform:none!important;width:auto!important;min-height:62vh;display:flex!important;flex-wrap:wrap;align-items:center!important;justify-content:center!important;gap:16px!important;padding:8vh 0 14vh!important}
 html.tfi .SIO-course-lecture__container>div>div:last-child button{min-height:54px;padding-left:26px!important;padding-right:26px!important;border-radius:99px!important;font-size:17px!important}
 /* la barre */
 html.tfi #tfi-barre{position:fixed;z-index:1000;inset:0 0 auto;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:14px;padding:12px 20px 26px;background:linear-gradient(#050403f0,#050403a8 55%,transparent);color:#F3ECDC;font:500 15px/1.2 "Archivo Variable",system-ui,sans-serif;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .4s;pointer-events:none}

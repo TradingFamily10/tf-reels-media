@@ -71,7 +71,7 @@ iframe{background-color:rgba(10,9,6,.9)}
 .tfi-inv{display:inline-flex;align-items:center;gap:14px;padding:16px 26px 16px 18px;border-radius:99px;border:1px solid rgba(235,203,139,.55);background:rgba(10,8,5,.72);color:#F3ECDC;font:500 17px/1.2 "Archivo Variable",system-ui,sans-serif;cursor:pointer;flex:0 0 auto;margin:auto}
 .tfi-inv:hover{background:#EBCB8B;color:#15110a}.tfi-inv span{text-align:left}.tfi-inv svg{width:30px;height:30px;color:#EBCB8B}.tfi-inv:hover svg{color:#15110a}.tfi-inv small{display:block;font-size:14px;opacity:.75;margin-top:3px}
 .tfi-inv.or{background:#EBCB8B;color:#15110a;border-color:#EBCB8B;font-size:19px;padding:20px 34px}.tfi-inv.or:hover{background:#F6DFA9}
-@media (max-width:760px){#app{padding:0!important}.tfx3 .tf3-hero::before,.tfk-x .tfk-hero::before,.tfm .m-hero::before,#tfb .hero::before{inset:0 -20%!important;background:radial-gradient(closest-side,rgba(8,7,5,.86) 50%,transparent)!important}.tf3-sec,[data-tfi-plaque]{box-shadow:0 0 30px 22px rgba(8,7,5,.86)!important;background-color:rgba(8,7,5,.86)!important}}
+@media (max-width:760px){#app{padding:0!important}.tfx3 .tf3-hero,.tfk-hero,.m-hero,.k-hero{padding-top:78px!important}.tfx3 .tf3-hero::before,.tfk-x .tfk-hero::before,.tfm .m-hero::before,#tfb .hero::before{inset:0 -20%!important;background:radial-gradient(closest-side,rgba(8,7,5,.86) 50%,transparent)!important}.tf3-sec,[data-tfi-plaque]{box-shadow:0 0 30px 22px rgba(8,7,5,.86)!important;background-color:rgba(8,7,5,.86)!important}}
 @media (prefers-reduced-motion:reduce){[data-tfi-bloc]{transition:none!important}}`;
 const GRAND = '.tf3-hero,.tfk-hero,.k-hero,.m-hero,#tfb .hero';
 function habiller(d) {
