@@ -11,6 +11,7 @@ html.tfi .SIO-course__side-menu-container{display:none!important}
 html.tfi .SIO-course__main{padding:0!important;margin:0 auto!important;max-width:none!important}
 html.tfi .SIO-course__content-container{width:100%!important;max-width:none!important;margin:0!important;padding:0!important;flex:1 1 auto!important}
 html.tfi .SIO-course-lecture__container>div>div{padding-left:0!important;padding-right:0!important}
+html.tfi .SIO-course-lecture__container iframe[srcdoc]:not([data-tfi-pret]){opacity:0!important}html.tfi .SIO-course-lecture__container iframe[srcdoc]{transition:opacity .6s}
 /* la sortie de la leçon */
 html.tfi .SIO-course-lecture__container>div>div:last-child{position:static!important;inset:auto!important;transform:none!important;width:auto!important;min-height:62vh;display:flex!important;flex-wrap:wrap;align-items:center!important;justify-content:center!important;gap:16px!important;padding:8vh 0 14vh!important}
 html.tfi .SIO-course-lecture__container>div>div:last-child button{min-height:54px;padding-left:26px!important;padding-right:26px!important;border-radius:99px!important;font-size:17px!important}
@@ -26,7 +27,7 @@ html.tfi.tfi-cache #tfi-barre,html.tfi.tfi-plein #tfi-barre,html.tfi.tfi-arret #
 #tfi-barre .on{display:none}#tfi-barre [aria-pressed=true] .on{display:inline}#tfi-barre [aria-pressed=true] .off{display:none}#tfi-barre [aria-pressed=true]{color:#EBCB8B}
 #tfi-barre .fil{position:absolute;left:0;top:0;height:2px;width:100%;background:#EBCB8B;transform-origin:0 0;transform:scaleX(var(--p,0))}
 /* le sommaire : le vrai menu de la formation, en tiroir */
-html.tfi.tfi-som .SIO-course__side-menu-container{display:block!important;position:fixed!important;z-index:1002!important;left:0!important;top:0!important;bottom:0!important;width:min(390px,94vw)!important;height:100dvh!important;max-height:none!important;margin:0!important;padding:14px!important;overflow:auto!important;animation:tfi-tiroir .5s cubic-bezier(.16,.84,.3,1)}
+html.tfi.tfi-som .SIO-course__side-menu-container{display:block!important;position:fixed!important;z-index:1002!important;left:0!important;top:0!important;bottom:0!important;width:min(390px,86vw)!important;height:100dvh!important;max-height:none!important;margin:0!important;padding:14px!important;overflow:auto!important;animation:tfi-tiroir .5s cubic-bezier(.16,.84,.3,1)}
 html.tfi.tfi-som .SIO-course__side-menu{height:100%!important;max-height:none!important;width:100%!important}
 html.tfi.tfi-som .SIO-course__side-menu{display:flex!important;flex-direction:column!important}html.tfi.tfi-som .SIO-course__side-menu>button{display:none!important}html.tfi.tfi-som .SIO-course__side-menu>div:nth-of-type(1){display:block!important;flex:none}html.tfi.tfi-som .SIO-course__side-menu>div:nth-of-type(2){display:flex!important;flex-direction:column;flex:1 1 0!important;min-height:0!important}html.tfi.tfi-som .SIO-course__side-menu ul.custom-scroll{overflow-y:auto!important;padding-left:12px!important;padding-right:12px!important}
 @keyframes tfi-tiroir{from{transform:translateX(-100%)}}

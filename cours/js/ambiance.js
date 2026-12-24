@@ -37,7 +37,7 @@ export class Ambiance {
   }
   image(dt) { this.camera(dt); this.M.avance(dt); this.M.rendre(); this.nf++; }
   boucle(n) {
-    if (this.fini) return; this.id = requestAnimationFrame(this.boucle); const br = n - this.av; if (document.hidden || this.pause) { this.av = n; return; } const M = this.M, calme = this.v < .02 && !this.arr && !this.dep && !M.taches.length && !this.vif; if (br < (calme ? 30 : M.portrait ? 21 : 12)) return; this.av = n; this.image(Math.min(.05, br / 1000)); this.o.image && this.o.image();
+    if (this.fini) return; this.id = requestAnimationFrame(this.boucle); const br = n - this.av; if (document.hidden || this.pause) { this.av = n; return; } const M = this.M, calme = this.v < .02 && !this.arr && !this.dep && !M.taches.length && !this.vif; if (br < (calme ? (this.cl < .2 ? 78 : 30) : M.portrait ? 21 : 12)) return; this.av = n; this.image(Math.min(.05, br / 1000)); this.o.image && this.o.image();
     if (this.nf > 25 && br < 250 && !calme) { this.len += (br - this.len) * .06; if (++this.ns % 40 === 0) { if (this.len > (M.portrait ? 42 : 26) && M.dpr > .56) { M.dpr = Math.max(.55, M.dpr * .8); M.tailler(); this.len = 16; } else if (this.len > 75 && M.dpr <= .56 && (this.lent = (this.lent || 0) + 1) > 2) this.o.tropLent && this.o.tropLent(); } }
   }
   fermer() { this.fini = true; cancelAnimationFrame(this.id); try { this.M.r.dispose(); this.M.r.forceContextLoss(); } catch (e) { } }
