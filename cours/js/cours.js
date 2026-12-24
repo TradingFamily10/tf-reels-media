@@ -9,7 +9,7 @@ const E = { id: 0, ld: null, amb: null, doc: null, son: null, ov: null, gaps: []
 const lecon = () => { const m = location.pathname.match(/\/course\/[^/]+\/lecture\/(\d+)/); return m ? +m[1] : 0; };
 const cadre = () => D.querySelector('.SIO-course-lecture__container iframe[data-test-id="course-lecture-iframe"], .SIO-course-lecture__container iframe[srcdoc]');
 const natif = n => D.querySelector(`.SIO-course__button--${n}`);
-const nomDe = id => { const a = D.querySelector(`li.SIO-course-modules-list__lecture a[href$="/lecture/${id}"]`); return a ? a.textContent.trim() : ''; };
+const nomDe = id => { const a = D.querySelector(`li.SIO-course-modules-list__lecture a[href$="/lecture/${id}"]`); if (!a) return ''; const w = D.createTreeWalker(a, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) if (n.data.trim() && !n.parentElement.closest('svg')) return n.data.trim(); return ''; };
 
 /* ---------- la barre, le sommaire, la vue simple ---------- */
 const css = el('link', { rel: 'stylesheet', href: B + 'cours.css' }); D.head.append(css);
@@ -55,7 +55,8 @@ const DEDANS = `html,body{background:transparent!important}
 .tf3-sec,.tf3-foot,[data-tfi-plaque]{background-color:rgba(8,7,5,.84)!important;box-shadow:0 0 46px 40px rgba(8,7,5,.84)!important;border-radius:26px}
 .tfx3 .tf3-hero,.tfk-hero,#tfb .hero[data-tfi-hero],.k-hero{min-height:var(--tfi-h)!important}
 .tfx3 .tf3-hero,.tfk-hero{display:flex!important;flex-direction:column;justify-content:center}
-.tfx3 .tf3-hero,.tfk-hero,#tfb .hero{background:radial-gradient(56% 46% at 27% 48%,rgba(8,7,5,.86) 30%,rgba(8,7,5,.5) 66%,transparent)!important}
+.tfx3 .tf3-hero,.tfk-hero,#tfb .hero{background:none!important;overflow:visible!important}.tfx3,.tfk-x,[data-tfi-nu]{overflow:visible!important}html{overflow-x:clip}
+.tfx3 .tf3-hero::before,.tfk-x .tfk-hero::before,#tfb .hero::before{content:""!important;display:block!important;position:absolute!important;width:auto!important;height:auto!important;inset:6% 34% 6% -24%!important;opacity:1!important;transform:none!important;animation:none!important;background:radial-gradient(closest-side,rgba(8,7,5,.92) 40%,rgba(8,7,5,.6) 68%,transparent)!important}
 .tf3-top,.tfk-top{display:none!important}
 .tf3-orn{min-height:calc(var(--tfi-h)*var(--tfi-air,.46))!important;display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;position:relative}
 [data-tfi-air]{margin-top:calc(var(--tfi-h)*var(--tfi-air,.46))!important}
@@ -64,7 +65,7 @@ const DEDANS = `html,body{background:transparent!important}
 .tfi-inv{display:inline-flex;align-items:center;gap:14px;padding:16px 26px 16px 18px;border-radius:99px;border:1px solid rgba(235,203,139,.55);background:rgba(10,8,5,.72);color:#F3ECDC;font:500 17px/1.2 "Archivo Variable",system-ui,sans-serif;cursor:pointer;flex:0 0 auto;margin:auto}
 .tfi-inv:hover{background:#EBCB8B;color:#15110a}.tfi-inv span{text-align:left}.tfi-inv svg{width:30px;height:30px;color:#EBCB8B}.tfi-inv:hover svg{color:#15110a}.tfi-inv small{display:block;font-size:14px;opacity:.75;margin-top:3px}
 .tfi-inv.or{background:#EBCB8B;color:#15110a;border-color:#EBCB8B;font-size:19px;padding:20px 34px}.tfi-inv.or:hover{background:#F6DFA9}
-@media (max-width:760px){#app{padding:0!important}.tf3-sec,[data-tfi-plaque]{box-shadow:0 0 30px 22px rgba(8,7,5,.86)!important;background-color:rgba(8,7,5,.86)!important}}
+@media (max-width:760px){#app{padding:0!important}.tfx3 .tf3-hero::before,.tfk-x .tfk-hero::before,#tfb .hero::before{inset:0 -20%!important;background:radial-gradient(closest-side,rgba(8,7,5,.86) 50%,transparent)!important}.tf3-sec,[data-tfi-plaque]{box-shadow:0 0 30px 22px rgba(8,7,5,.86)!important;background-color:rgba(8,7,5,.86)!important}}
 @media (prefers-reduced-motion:reduce){[data-tfi-bloc]{transition:none!important}}`;
 const GRAND = '.tf3-hero,.tfk-hero,.k-hero,#tfb .hero';
 function habiller(d) {
@@ -116,11 +117,12 @@ function tour() {
     const id = lecon(), t = TABLE[id]; rappel.classList.toggle('vu', !!t && simple()); if (!t || simple()) { if (H.classList.contains('tfi')) quitterVue(); E.id = simple() ? id : 0; return; }
     if (id !== E.id) { E.id = id; E.doc = E.ld = null; if (E.pause) E.pause(); if (E.ov && E.ov.remove) fermer(); H.classList.add('tfi'); H.dataset.tfiFam = t.fam; barre.classList.remove('loin'); bs('sec').hidden = !t.sem; monde(t); }
     const f = cadre(), d = f && f.contentDocument; if (d && d !== E.doc && d.readyState !== 'loading' && d.querySelector('#app') && d.body.scrollHeight > 200) { E.ld = f; habiller(d); if (t.fam === 'e') entrer(id); setTimeout(portes, 700); }
-    if (E.doc && E.doc === d) { nettoyer(); poser3(); portes(); }
+    if (E.doc && E.doc === d) { nettoyer(); poser3(); portes(); suivre(); }
     barre.querySelector('b').textContent = nomDe(id); bs('av').disabled = !natif('previous-lecture') || natif('previous-lecture').disabled; bs('ap').disabled = !natif('next-lecture') || natif('next-lecture').disabled;
     const plein = !!D.querySelector('#tfv-voyage,iframe[data-tf-plein]') || D.fullscreenElement; if (E.amb && !E.ov) E.amb.pause = !!plein; H.classList.toggle('tfi-cache', !!plein);
   } catch (e) { console.warn('immersion', e); }
 }
+W.addEventListener('scroll', suivre, { passive: true }); E.suivre = suivre; E.tour = tour;
 W.addEventListener('resize', () => { mesurer(); if (E.amb) E.amb.M.tailler(); });
 W.addEventListener('pointermove', e => { if (E.amb) E.amb.M.ptr = [e.clientX / innerWidth * 2 - 1, e.clientY / innerHeight * 2 - 1]; }, { passive: true });
 css.onload = tour; setInterval(tour, 450);
