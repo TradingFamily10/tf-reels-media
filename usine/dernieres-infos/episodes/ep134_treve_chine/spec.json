@@ -1,0 +1,589 @@
+{
+ "id": "ep134_treve_chine",
+ "date_label": "24 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "Une trêve, ça se signe en une nuit et ça se rompt aussi vite",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html",
+  "https://www.clickondetroit.com/news/politics/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+  "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-133315249.html",
+  "https://finance.yahoo.com/markets/stocks/articles/markets-shake-off-higher-expected-210317418.html",
+  "https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/",
+  "https://www.stl.news/stock-market-closing-report-december-23-2026/",
+  "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+  "https://www.tradingkey.com/analysis/stocks/more/262359865-japan-south-korea-stocks-kospi-nikkei-softbank-skhynix-skhy-samsung-kioxia-ai-nvda-sndk-ant-tradingkey",
+  "https://mlq.ai/news/nikkei-opens-09-higher-and-kospi-13-as-us-china-truce-lifts-asia/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Le 10 janvier, la guerre commerciale avec la Chine pouvait repartir. Washington vient d'appuyer sur pause.",
+   "say": "Le dix janvier, la guerre commerciale avec la Chine pouvait repartir. Washington… vient d'appuyer sur pause.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 24 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 1
+    },
+    {
+     "type": "news",
+     "at_word": 11,
+     "left": "ÉTATS-UNIS · CHINE",
+     "right": "23 DÉC. 2026",
+     "tag": "GUERRE COMMERCIALE",
+     "headline": "Washington et Pékin prolongent leur trêve commerciale de six mois",
+     "highlight": "six mois",
+     "sub": "Fin prévue le 10 janvier, repoussée au 10 juillet 2027 · AP via ClickOnDetroit · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est même pas la plus grosse surprise de la nuit.",
+   "say": "Et ce n'est même pas la plus grosse surprise de la nuit.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ET CE N'EST PAS",
+      "LE PLUS FORT"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Mercredi, Washington et Pékin ont prolongé leur trêve de 6 mois, jusqu'au 10 juillet 2027.",
+   "say": "Mercredi, Washington et Pékin ont prolongé leur trêve de six mois, jusqu'au dix juillet.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b2.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b2b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 5,
+     "title": "TRÊVE USA – CHINE",
+     "subtitle": "annonce du 23 déc. 2026",
+     "rows": [
+      [
+       "Fin 2025",
+       "Accord de Busan, 1 an",
+       "USD"
+      ],
+      [
+       "Avant",
+       "Fin au 10 janv. 2027",
+       "USD"
+      ],
+      [
+       "Désormais",
+       "Fin au 10 juil. 2027",
+       "USD"
+      ]
+     ],
+     "total": [
+      "Prolongation",
+      "+ 6 mois"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Bessent & Greer · Yahoo Finance · 23 déc. 2026 · AP via ClickOnDetroit · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En 2025, les droits de douane sur la Chine sont montés jusqu'à 145 %.",
+   "say": "En deux mille vingt-cinq, les droits de douane sur la Chine sont montés jusqu'à cent quarante-cinq pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "DROITS DE DOUANE SUR LA CHINE · JUSQU'À",
+     "value_from": 0,
+     "value_to": 145,
+     "decimals": 0,
+     "suffix": " %",
+     "color": "red",
+     "pill": "LE PIC DE LA GUERRE COMMERCIALE · 2025",
+     "desc": "AP via ClickOnDetroit · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La trêve les garde bas, et laisse passer les terres rares chinoises.",
+   "say": "La trêve les garde bas… et laisse passer les terres rares chinoises.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DOUANES BASSES",
+      "TERRES RARES",
+      "QUI CIRCULENT"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "AP via ClickOnDetroit · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi Nvidia a-t-elle bondi de plus de 4 % ?",
+   "say": "Alors, pourquoi Nvidia a-t-elle bondi de plus de quatre pour cent ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "Nasdaq · mercredi 23 déc.",
+     "pct": "+4,4 %",
+     "up": true,
+     "size": "big",
+     "y": 1440,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "STL.News · 23 déc. 2026 · ABC News (Australie) · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que Trump hésite à signer la loi qui bloque les puces vers la Chine.",
+   "say": "Parce que Trump hésite à signer la loi qui bloque les puces vers la Chine.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "MAISON-BLANCHE",
+     "right": "22-23 DÉC. 2026",
+     "tag": "LOI SUR LES PUCES",
+     "headline": "Trump n'a pas dit s'il signera la loi qui restreint les puces vendues à la Chine",
+     "highlight": "pas dit s'il signera",
+     "sub": "Export Controls Modernization Act · Yahoo Finance · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Votée 331 voix contre 0. Sa réponse : « On verra. »",
+   "say": "Votée trois cent trente et une voix contre zéro. Sa réponse : « On verra. »",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "VOTE À LA CHAMBRE · 21 DÉC.",
+     "value_from": 0,
+     "value_to": 331,
+     "decimals": 0,
+     "suffix": " – 0",
+     "color": "gold",
+     "pill": "TRUMP : « ON VERRA »",
+     "desc": "Sénat : unanimité le 20 déc. · 24/7 Wall St. via Yahoo · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Il craint un plongeon des valeurs des puces, et une guerre commerciale.",
+   "say": "Il craint un plongeon des valeurs des puces… et une guerre commerciale.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "WALL STREET JOURNAL",
+     "right": "22 DÉC. 2026",
+     "tag": "CITATION",
+     "headline": "« Ça pourrait faire baisser ces actions très fortement » … et causer « une guerre commerciale à grande échelle »",
+     "highlight": "très fortement",
+     "sub": "Donald Trump · Yahoo Finance · 23 déc. 2026 · 24/7 Wall St. via Yahoo · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : le Nasdaq prend plus de 1 %. Le Dow Jones repasse les 50 000 points.",
+   "say": "Résultat : le Nasdaq prend plus de un pour cent. Le Dow Jones repasse les cinquante mille points.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · 23 DÉC.",
+     "rows": [
+      {
+       "name": "Nasdaq",
+       "pct": "+1,14 %",
+       "at_word": 2
+      },
+      {
+       "name": "S&P 500",
+       "pct": "+0,82 %",
+       "at_word": 3
+      },
+      {
+       "name": "Dow · 50 106",
+       "pct": "+0,65 %",
+       "at_word": 8
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "VistaP Global · 23 déc. 2026 · STL.News · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Cette nuit, Séoul et Tokyo suivent. Samsung et SK Hynix gagnent plus de 1 %.",
+   "say": "Cette nuit, Séoul et Tokyo suivent. Samsung et S.K. Hynix gagnent plus de un pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "ASIE · JEUDI MATIN",
+     "rows": [
+      {
+       "name": "Kospi",
+       "pct": "+1,06 %",
+       "at_word": 2
+      },
+      {
+       "name": "Samsung",
+       "pct": "+1,16 %",
+       "at_word": 6,
+       "key": "SSU"
+      },
+      {
+       "name": "SK hynix",
+       "pct": "+1,19 %",
+       "at_word": 9,
+       "key": "SKH"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "TradingKey · 24 déc. 2026 · Nikkei > +1 % · MLQ.ai · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le pétrole américain, lui, recule de plus de 3 %.",
+   "say": "Le pétrole américain, lui, recule de plus de trois pour cent.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "BRENT",
+     "name": "Pétrole WTI",
+     "sub": "≈ 81 $ le baril · 23 déc.",
+     "pct": "−3,6 %",
+     "up": false,
+     "size": "big",
+     "y": 1440,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "VistaP Global · 23 déc. 2026 · Yahoo Finance · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais un chiffre gâche la fête : l'inflation PCE sous-jacente grimpe à 3,4 %, plus que prévu.",
+   "say": "Mais un chiffre gâche la fête : l'inflation P.C.E. sous-jacente grimpe… plus que prévu.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PCE SOUS-JACENT · ATTENDU",
+      "logo": "USD",
+      "value_to": 3.3,
+      "decimals": 1,
+      "suffix": " %",
+      "color": "gold",
+      "desc": "consensus · novembre 2026"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "PCE SOUS-JACENT · PUBLIÉ",
+      "logo": "USD",
+      "value_to": 3.4,
+      "decimals": 1,
+      "suffix": " %",
+      "color": "red",
+      "desc": "Yahoo Finance · 23 déc. 2026 · VistaP Global · 23 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Les marchés voient plus de 8 chances sur 10 d'une hausse de la Fed en janvier.",
+   "say": "Les marchés voient plus de huit chances sur dix d'une hausse de la Fed en janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "HAUSSE DES TAUX DE LA FED EN JANVIER",
+     "value_from": 0,
+     "value_to": 85,
+     "decimals": 0,
+     "suffix": " %",
+     "color": "red",
+     "pill": "PROBABILITÉ · CME FEDWATCH",
+     "desc": "Yahoo Finance · 23 déc. 2026 (VistaP : ≈ 83 %)"
+    }
+   ]
+  },
+  {
+   "text": "À surveiller : la signature, ou le veto, de Trump dans les prochains jours.",
+   "say": "À surveiller : la signature… ou le veto de Trump, dans les prochains jours.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "À SURVEILLER",
+     "subtitle": "calendrier",
+     "rows": [
+      [
+       "24 déc.",
+       "Wall Street ferme plus tôt",
+       "USD"
+      ],
+      [
+       "Prochains jours",
+       "Signature ou veto de la loi",
+       "USD"
+      ],
+      [
+       "Janvier",
+       "Réunion de la Fed",
+       "USD"
+      ]
+     ],
+     "total": [
+      "Fin de la trêve",
+      "10 juil. 2027"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "24/7 Wall St. via Yahoo · 23 déc. 2026 · VistaP Global · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Une trêve qui tient… ou juste un sursis avant le vrai choc ?",
+   "say": "Une trêve qui tient… ou juste un sursis avant le vrai choc ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b16b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UNE VRAIE TRÊVE…",
+      "OU UN SIMPLE SURSIS ?"
+     ],
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Une trêve, ça se signe en une nuit et ça se rompt aussi vite. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions et les opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Une trêve, ça se signe en une nuit… et ça se rompt aussi vite. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions, et les opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Trêve USA-Chine : ce qui peut tout faire basculer",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 34,
+     "bio_at_word": 43,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
