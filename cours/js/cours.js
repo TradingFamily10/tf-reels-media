@@ -55,8 +55,8 @@ const DEDANS = `html,body{background:transparent!important}
 .tf3-sec,.tf3-foot,[data-tfi-plaque]{background-color:rgba(8,7,5,.84)!important;box-shadow:0 0 46px 40px rgba(8,7,5,.84)!important;border-radius:26px}
 .tfx3 .tf3-hero,.tfk-hero,#tfb .hero[data-tfi-hero],.k-hero{min-height:var(--tfi-h)!important}
 .tfx3 .tf3-hero,.tfk-hero{display:flex!important;flex-direction:column;justify-content:center}
-.tfx3 .tf3-hero,.tfk-hero,#tfb .hero{background:none!important;overflow:visible!important}.tfx3,.tfk-x,[data-tfi-nu]{overflow:visible!important}html{overflow-x:clip}
-.tfx3 .tf3-hero::before,.tfk-x .tfk-hero::before,#tfb .hero::before{content:""!important;display:block!important;position:absolute!important;width:auto!important;height:auto!important;inset:6% 34% 6% -24%!important;opacity:1!important;transform:none!important;animation:none!important;background:radial-gradient(closest-side,rgba(8,7,5,.92) 40%,rgba(8,7,5,.6) 68%,transparent)!important}
+.tfx3 .tf3-hero,.tfk-hero,#tfb .hero{background:none!important;overflow:visible!important}.tfx3,.tfk-x,[data-tfi-nu]{overflow:visible!important}body{overflow:hidden!important}
+.tfx3 .tf3-hero::before,.tfk-x .tfk-hero::before,#tfb .hero::before{content:""!important;display:block!important;position:absolute!important;width:auto!important;height:auto!important;inset:6% 34% 6% -24%!important;opacity:1!important;transform:none!important;animation:none!important;transition:none!important;background:radial-gradient(closest-side,rgba(8,7,5,.92) 40%,rgba(8,7,5,.6) 68%,transparent)!important}
 .tf3-top,.tfk-top{display:none!important}
 .tf3-orn{min-height:calc(var(--tfi-h)*var(--tfi-air,.46))!important;display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;position:relative}
 [data-tfi-air]{margin-top:calc(var(--tfi-h)*var(--tfi-air,.46))!important}
