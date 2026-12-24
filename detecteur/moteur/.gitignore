@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 candidats.json
 candidats_zones.json
+candidats_trendlines.json

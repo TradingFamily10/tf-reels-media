@@ -10,20 +10,24 @@ Revue à l'œil : regarder chaque planche, garder seulement les figures vraiment
 Le scan cherche aussi les zones + divergences RSI (support qualitatif + divergence haussière, résistance
 qualitative + divergence baissière) : candidates Z#0, Z#1… et planches apercus/planche_z0.png…
 
-Étape 2 :  python3 passage.py publier 0,2,3 --zones 1,4
-    (numéros gardés ; « aucune » si rien n'est assez propre ; sans --zones, aucune nouvelle zone)
-    - écrit ../detecteur.json (12 figures et 12 zones max, meilleures d'abord) et ../index.html
+Le scan cherche enfin les cassures de longues trendlines (H4 et D1, hors forex) : candidates T#0, T#1…
+et planches apercus/planche_t0.png…
+
+Étape 2 :  python3 passage.py publier 0,2,3 --zones 1,4 --trendlines 0,2
+    (numéros gardés ; « aucune » si rien n'est assez propre ; sans --zones ou --trendlines, aucune nouveauté)
+    - écrit ../detecteur.json (12 figures, 12 zones et 12 trendlines max, meilleures d'abord) et ../index.html
 """
 import json, os, sys, time, threading, urllib.request, urllib.error, base64
 ICI = os.path.dirname(os.path.abspath(__file__))
 os.chdir(ICI)
 sys.path.insert(0, ICI)
-import fetch, detect, scan_fig, univers, export, zones_div
+import fetch, detect, scan_fig, univers, export, zones_div, trendlines
 
 DOSSIER = os.path.dirname(ICI)          # tf-reels-media/detecteur
 HEURES = 4
 MAX_FIGURES = 12
 MAX_ZONES = 12
+MAX_TRENDLINES = 12
 
 
 def telecharger():
@@ -110,7 +114,7 @@ def scan():
         etiquette = ' — DÉJÀ EN LIGNE (suivie automatiquement)' if suivi.meme_figure(g, en_ligne) else \
             (' — déjà vue puis retirée (ne sera pas republiée)' if suivi.deja_archivee(g, index) else '')
         print(f"  #{i}  {f['tk']} {f['ut']}  {f['nom_fig']} {'haussier' if f['sens'] == 1 else 'baissier'}  ({f['statut']}, note {f['note_fig']}){etiquette}")
-    print('planches :', sorted(p for p in os.listdir('apercus') if p.startswith('planche_') and not p.startswith('planche_z')) if chemins else 'aucune')
+    print('planches :', sorted(p for p in os.listdir('apercus') if p.startswith('planche_') and p[8].isdigit()) if chemins else 'aucune')
 
     # zones + divergences RSI
     zres = zones_div.scanner_tout(paires)
@@ -144,6 +148,31 @@ def scan():
     print('planches zones :', sorted(p for p in os.listdir('apercus') if p.startswith('planche_z')) or 'aucune')
 
 
+    # cassures de longues trendlines
+    tres = trendlines.scanner_tout(paires)
+    json.dump(tres, open('candidats_trendlines.json', 'w'), default=lambda o: o.item() if hasattr(o, 'item') else str(o))
+    import apercu_trendlines
+    tch = [apercu_trendlines.tracer(dict(x, tk=f"T#{i} {x['tk']}"), f"t{i:02d}.png") for i, x in enumerate(tres)]
+    if tch:
+        ims = [Image.open(p) for p in tch]
+        w, h = ims[0].size
+        for g in range(0, len(ims), 4):
+            part = ims[g:g + 4]
+            s = Image.new('RGB', (w * 2, h * ((len(part) + 1) // 2)), 'white')
+            for k, im in enumerate(part):
+                s.paste(im, ((k % 2) * w, (k // 2) * h))
+            s.save(os.path.join('apercus', f'planche_t{g // 4}.png'))
+    t_en_ligne = [e['geo'] for e in avant.get('trendlines', []) if e.get('geo')]
+    t_retirees = avant.get('trendlines_retirees', [])
+    print(f"{len(tres)} trendline(s) cassée(s) :")
+    for i, x in enumerate(tres):
+        g = trendlines.geo_depuis(x, trendlines.charger(x['sym'], x['ut']), datetime.now(ZoneInfo('Europe/Paris')).isoformat())
+        etiquette = ' — DÉJÀ EN LIGNE (suivie automatiquement)' if trendlines.meme(g, t_en_ligne) else \
+            (' — déjà vue puis retirée (ne sera pas republiée)' if trendlines.meme(g, t_retirees) else '')
+        print(f"  T#{i}  {x['tk']} {x['ut']}  {x['nom']}  ({len(x['tc'])} contacts, {x['long']} bougies, note {x['note']}){etiquette}")
+    print('planches trendlines :', sorted(p for p in os.listdir('apercus') if p.startswith('planche_t')) or 'aucune')
+
+
 def prochain_passage(maintenant):
     """Heure du prochain passage de la tâche planifiée (toutes les 4 h, à h:33 : 0h33, 4h33, 8h33…)."""
     from datetime import timedelta
@@ -154,7 +183,7 @@ def prochain_passage(maintenant):
     return t
 
 
-def publier(garder, garder_z='aucune'):
+def publier(garder, garder_z='aucune', garder_t='aucune'):
     """Suivi des figures déjà en ligne + ajout des nouvelles gardées à l'œil + archive pour l'exercice."""
     import suivi
     from datetime import datetime, timedelta
@@ -250,8 +279,47 @@ def publier(garder, garder_z='aucune'):
         e['geo'] = g
         zones.append(e)
 
+    # 5) trendlines cassées : suivi, puis nouvelles retenues à l'œil
+    t_retirees = [r for r in avant.get('trendlines_retirees', []) if maintenant_ms - r['quand'] <= 2 * trendlines.AGE_MAX[r['ut']]]
+    t_gardees, t_nouvelles, cache_t = [], [], {}
+
+    def charger_t(sym, ut):
+        if (sym, ut) not in cache_t:
+            cache_t[(sym, ut)] = trendlines.charger(sym, ut)
+        return cache_t[(sym, ut)]
+
+    for e in avant.get('trendlines', []):
+        g = e.get('geo')
+        if not g:
+            continue
+        d = charger_t(g['sym'], g['ut'])
+        g2, raison = (None, 'données absentes') if d is None else trendlines.mettre_a_jour(g, d, suivi.ms)
+        print(f"  trendline {'gardée ' if g2 else 'retirée'} : {g['tk']} {g['ut']} {g['nom']} ({raison})")
+        if g2:
+            t_gardees.append(g2)
+        else:
+            t_retirees.append({k: g[k] for k in ('sym', 'ut', 'cat', 'sens', 't_bk')} | {'quand': maintenant_ms, 'raison': raison})
+    idx_t = [] if garder_t in ('aucune', '', 'none') else [int(x) for x in garder_t.upper().replace('T', '').replace('#', '').split(',')]
+    tres = json.load(open('candidats_trendlines.json')) if idx_t else []
+    for i in idx_t:
+        x = tres[i]
+        d = charger_t(x['sym'], x['ut'])
+        g = trendlines.geo_depuis(x, d, iso)
+        if trendlines.meme(g, t_gardees + t_nouvelles) or trendlines.meme(g, t_retirees):
+            print(f"  T#{i} déjà en ligne ou déjà retirée, pas republiée : {g['tk']} {g['ut']}")
+            continue
+        g['t_retest'] = int(d['t'][x['retest']]) if x.get('retest') is not None else None
+        t_nouvelles.append(g)
+        print(f"  T#{i} nouvelle : {g['tk']} {g['ut']} {g['nom']}")
+    lignes_t = []
+    for g in sorted(t_gardees + t_nouvelles, key=lambda g: -g['note'])[:MAX_TRENDLINES]:
+        e = trendlines.page_depuis_geo(g, charger_t(g['sym'], g['ut']))
+        e['geo'] = g
+        lignes_t.append(e)
+
     data = {'maj': iso, 'prochain': prochain_passage(maintenant).isoformat(),
-            'marches': len(univers.liquides()), 'figures': figures, 'zones': zones, 'zones_retirees': retirees}
+            'marches': len(univers.liquides()), 'figures': figures, 'zones': zones, 'zones_retirees': retirees,
+            'trendlines': lignes_t, 'trendlines_retirees': t_retirees}
     json.dump(data, open(chemin, 'w'), ensure_ascii=False, separators=(',', ':'))
     # 3) archive : suite réelle des figures récentes, 300 maximum
     nb = suivi.completer(arch_dir, index, charger)
@@ -264,6 +332,8 @@ def publier(garder, garder_z='aucune'):
           f"{', '.join(e['marche'] + ' ' + e['ut'] for e in figures) or 'aucune'} ; archive : {len(index)} figure(s), {nb} suite(s) mise(s) à jour")
     print(f"zones : {len(zones)} en ligne ({len(z_nouvelles)} nouvelle(s), {len(z_gardees)} gardée(s)) — "
           f"{', '.join(e['marche'] + ' ' + e['ut'] for e in zones) or 'aucune'}")
+    print(f"trendlines : {len(lignes_t)} en ligne ({len(t_nouvelles)} nouvelle(s), {len(t_gardees)} gardée(s)) — "
+          f"{', '.join(e['marche'] + ' ' + e['ut'] for e in lignes_t) or 'aucune'}")
 
 
 if __name__ == '__main__':
@@ -271,9 +341,10 @@ if __name__ == '__main__':
         scan()
     elif sys.argv[1] == 'publier':
         args = sys.argv[2:]
-        gz = 'aucune'
-        if '--zones' in args:
-            k = args.index('--zones')
-            gz = args[k + 1] if k + 1 < len(args) else 'aucune'
-            args = args[:k] + args[k + 2:]
-        publier(args[0] if args else 'aucune', gz)
+        opt = {'--zones': 'aucune', '--trendlines': 'aucune'}
+        for o in opt:
+            if o in args:
+                k = args.index(o)
+                opt[o] = args[k + 1] if k + 1 < len(args) else 'aucune'
+                args = args[:k] + args[k + 2:]
+        publier(args[0] if args else 'aucune', opt['--zones'], opt['--trendlines'])
