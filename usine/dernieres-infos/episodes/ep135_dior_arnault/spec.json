@@ -1,0 +1,560 @@
+{
+ "id": "ep135_dior_arnault",
+ "date_label": "24 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Les grandes familles bougent leurs pions pendant les fêtes, quand tout le monde regarde ailleurs",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.boursorama.com/bourse/actualites/le-prix-fixe-pour-l-opr-sur-les-actions-christian-dior-37344c08994b5b63be11d3e9744e7fae",
+  "https://www.abcbourse.com/marches/newsContent/708102",
+  "https://www.france-epargne.fr/news/christian-dior-la-famille-arnault-offre-426-euros-par-action-tout-pres-du-cours-de-bourse",
+  "https://ch.zonebourse.com/actualite-bourse/christian-dior-le-groupe-familial-arnault-fixe-le-prix-de-son-offre-publique-da-achat-en-numerair-ce7959dade80fe20",
+  "https://www.boursorama.com/bourse/actualites/l-embellie-se-poursuit-en-europe-avant-noel-70488ac6b317adf88d222d6b4138483b"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "426 €. C'est le prix que la famille Arnault offre pour racheter les dernières actions Dior.",
+   "say": "Quatre cent vingt-six euros. C'est le prix que la famille Arnault offre… pour racheter les dernières actions Dior.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 426,
+     "suffix": " €",
+     "unit": "PAR ACTION CHRISTIAN DIOR",
+     "label": "offre de la famille Arnault · 23 déc. 2026",
+     "logos": [
+      "CDI",
+      "MC"
+     ],
+     "reveal_at_word": 7,
+     "count_dur": 1.0
+    },
+    {
+     "type": "source",
+     "text": "Boursorama · 24 déc. 2026 · ABC Bourse · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et pour les petits actionnaires, ce n'est pas vraiment un cadeau.",
+   "say": "Et pour les petits actionnaires… ce n'est pas vraiment un cadeau.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PAS VRAIMENT",
+      "UN CADEAU"
+     ],
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Annoncé mercredi soir, payé entièrement en cash.",
+   "say": "Annoncé mercredi soir… payé entièrement en cash.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "CHRISTIAN DIOR",
+     "right": "23 DÉC. 2026",
+     "tag": "OFFRE PUBLIQUE DE RETRAIT",
+     "headline": "La famille Arnault proposera 426 € par action Christian Dior, payés en numéraire",
+     "highlight": "426 €",
+     "sub": "Offre sur les actions qu'elle ne détient pas encore · ABC Bourse · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le même jour, l'action finissait à 422,60 €. La prime ? Même pas 1 %.",
+   "say": "Le même jour, l'action finissait à quatre cent vingt-deux euros. La prime ? Même pas un pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "CLÔTURE · 23 DÉC.",
+      "logo": "CDI",
+      "value_to": 422.6,
+      "decimals": 2,
+      "suffix": " €",
+      "color": "gold",
+      "desc": "Zonebourse · 23 déc. 2026"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "PRIX DE L'OFFRE",
+      "logo": "CDI",
+      "value_to": 426,
+      "decimals": 0,
+      "suffix": " €",
+      "color": "green",
+      "desc": "prime ≈ 0,8 % · France Épargne · 23 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "En septembre, on parlait de 469 €. Le nouveau prix est 9 % plus bas.",
+   "say": "En septembre, on parlait de quatre cent soixante-neuf euros. Le nouveau prix… est neuf pour cent plus bas.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PRIX DE SEPTEMBRE",
+      "logo": "CDI",
+      "value_to": 469.05,
+      "decimals": 2,
+      "suffix": " €",
+      "color": "gold",
+      "desc": "annonce du 23 sept. · France Épargne · 23 déc. 2026"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "PRIX DE DÉCEMBRE",
+      "logo": "CDI",
+      "value_to": 426,
+      "decimals": 0,
+      "suffix": " €",
+      "color": "red",
+      "desc": "≈ −9 % · France Épargne · 23 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi un tel rabais ?",
+   "say": "Alors… pourquoi un tel rabais ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI",
+      "UN TEL RABAIS ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Les coulisses de ce rachat, je les décortique sur mon Telegram. Lien en bio.",
+   "say": "Les coulisses de ce rachat, je les décortique sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que le prix est calqué sur l'action LVMH, qui fait presque toute la valeur de Dior.",
+   "say": "Parce que le prix est calqué sur l'action L.V.M.H., qui fait presque toute la valeur de Dior.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MC",
+     "name": "LVMH",
+     "sub": "Euronext Paris · 23 déc. · 372,30 €",
+     "pct": "+1,31 %",
+     "up": true,
+     "size": "big",
+     "y": 1440,
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "Prix = 95 % de l'actif net réévalué au 31 août · ABC Bourse · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et sa moyenne sur un mois est tombée de 423 à 384 €.",
+   "say": "Et sa moyenne sur un mois est tombée de quatre cent vingt-trois… à trois cent quatre-vingt-quatre euros.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "LVMH · SEPTEMBRE",
+      "logo": "MC",
+      "value_to": 423.18,
+      "decimals": 2,
+      "suffix": " €",
+      "color": "gold",
+      "desc": "cours moyen sur 1 mois · France Épargne · 23 déc. 2026"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "LVMH · DÉCEMBRE",
+      "logo": "MC",
+      "value_to": 383.51,
+      "decimals": 2,
+      "suffix": " €",
+      "color": "red",
+      "desc": "ABC Bourse · 23 déc. 2026 · France Épargne · 23 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Résultat : l'action Dior a perdu 29 % depuis le 1er janvier.",
+   "say": "Résultat : l'action Dior a perdu vingt-neuf pour cent depuis le premier janvier.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "CDI",
+     "name": "Christian Dior",
+     "sub": "depuis le 1er janvier · clôture 23 déc.",
+     "pct": "−29,03 %",
+     "up": false,
+     "size": "big",
+     "y": 1440,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Zonebourse · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La famille contrôle déjà 96 % de Dior. Le rachat du reste : près de 1,9 milliard d'euros.",
+   "say": "La famille contrôle déjà quatre-vingt-seize pour cent de Dior. Le rachat du reste : près de deux milliards d'euros.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "CDI",
+     "kicker": "FAMILLE ARNAULT",
+     "value_from": 0,
+     "value_to": 96,
+     "decimals": 0,
+     "suffix": " %",
+     "color": "gold",
+     "pill": "PART DE DIOR DÉJÀ CONTRÔLÉE",
+     "desc": "≈ 4,4 millions d'actions restantes · ABC Bourse · 23 déc. 2026"
+    },
+    {
+     "type": "ticket",
+     "at_word": 8,
+     "title": "LE RACHAT DU RESTE",
+     "subtitle": "offre de retrait · numéraire",
+     "rows": [
+      [
+       "Titres visés",
+       "≈ 4,4 millions",
+       "CDI"
+      ],
+      [
+       "Prix",
+       "426 € par action",
+       "CDI"
+      ]
+     ],
+     "total": [
+      "Montant",
+      "≈ 1,9 Md€"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "France Épargne · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais il y a un détail : pas de retrait obligatoire. Personne ne sera forcé de vendre.",
+   "say": "Mais il y a un détail : pas de retrait obligatoire. Personne ne sera forcé de vendre.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 8,
+     "left": "CHRISTIAN DIOR",
+     "right": "23 DÉC. 2026",
+     "tag": "LE DÉTAIL",
+     "headline": "L'offre ne sera pas suivie d'un retrait obligatoire",
+     "highlight": "pas suivie d'un retrait obligatoire",
+     "sub": "Personne n'est forcé d'apporter ses titres · ABC Bourse · 23 déc. 2026 · Boursorama · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sauf que le titre ne s'échange presque plus : 7 880 actions mercredi, contre 394 000 pour LVMH.",
+   "say": "Sauf que le titre ne s'échange presque plus : moins de huit mille actions mercredi… contre près de quatre cent mille pour L.V.M.H.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "DIOR · ÉCHANGES",
+      "logo": "CDI",
+      "value_to": 7880,
+      "decimals": 0,
+      "suffix": "",
+      "color": "red",
+      "desc": "mercredi 23 déc. · France Épargne · 23 déc. 2026"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "LVMH · ÉCHANGES",
+      "logo": "MC",
+      "value_to": 394000,
+      "decimals": 0,
+      "prefix": "> ",
+      "suffix": "",
+      "color": "gold",
+      "desc": "France Épargne · 23 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Pendant ce temps, le CAC 40 ne prend qu'environ 3 % cette année. Le Stoxx 600, plus de 11 %.",
+   "say": "Pendant ce temps, le CAC quarante ne prend qu'environ trois pour cent cette année. Le Stoxx six cents, plus de onze.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "BILAN 2026 · AU 24 DÉC.",
+     "rows": [
+      {
+       "name": "CAC 40",
+       "pct": "+2,74 %",
+       "at_word": 4
+      },
+      {
+       "name": "Stoxx 600",
+       "pct": "+11,2 %",
+       "at_word": 13
+      },
+      {
+       "name": "Christian Dior",
+       "pct": "−29,03 %",
+       "at_word": 17,
+       "key": "CDI"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters via Boursorama · 24 déc. 2026 · Zonebourse · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "À surveiller : le vote des actionnaires le 30 décembre, puis le dossier déposé à l'AMF en janvier.",
+   "say": "À surveiller : le vote des actionnaires le trente décembre… puis le dossier déposé à l'A.M.F. en janvier.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "À SURVEILLER",
+     "subtitle": "calendrier de l'offre",
+     "rows": [
+      [
+       "30 déc.",
+       "Vote des actionnaires (passage en SCA)",
+       "CDI"
+      ],
+      [
+       "Janvier 2027",
+       "Dépôt du projet d'offre à l'AMF",
+       "CDI"
+      ],
+      [
+       "1er trim. 2027",
+       "Ouverture de l'offre",
+       "CDI"
+      ]
+     ],
+     "total": [
+      "Prix proposé",
+      "426 €"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Boursorama · 24 déc. 2026 · France Épargne · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Un rachat équitable… ou une sortie au rabais pour les petits porteurs ?",
+   "say": "Un rachat équitable… ou une sortie au rabais pour les petits porteurs ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "RACHAT ÉQUITABLE…",
+      "OU SORTIE AU RABAIS ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Les grandes familles bougent leurs pions pendant les fêtes, quand tout le monde regarde ailleurs. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et les opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Les grandes familles bougent leurs pions pendant les fêtes… quand tout le monde regarde ailleurs. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, et les opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Dior : ce que l'offre Arnault change pour les petits porteurs",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 36,
+     "bio_at_word": 45,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

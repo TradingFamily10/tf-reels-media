@@ -1020,5 +1020,12 @@
   "img": "CDNS.png",
   "tile": "#14161A",
   "fit": "88%"
+ },
+ "CDI": {
+  "name": "Christian Dior",
+  "ticker": "CDI",
+  "img": "CDI.png",
+  "tile": "#FFFFFF",
+  "fit": "82%"
  }
 }
