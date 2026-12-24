@@ -67,7 +67,7 @@ iframe{background-color:rgba(10,9,6,.9)}
 .tf3-foot{border-radius:26px}
 #tfb .top{display:none!important}#tfb .hero{position:relative!important;min-height:calc(var(--tfi-h)*.8)!important}#tfb>div>.tfk-x:first-of-type{padding-top:92px!important}
 #tfb .list{--tfi-air:.2}#tfb .list>:not(.tffc-rel){background-color:rgba(10,9,6,.94)!important}#tfb .tffc-rel{background:radial-gradient(closest-side,rgba(8,7,5,.92) 45%,transparent)!important;border-color:transparent!important}
-.tff-rl{background:radial-gradient(closest-side,rgba(8,7,5,.9) 45%,transparent)!important}
+.tff-rl{background:rgba(8,7,5,.72)!important;box-shadow:0 0 38px 26px rgba(8,7,5,.72)!important;border-radius:40px}
 .tfi-inv{display:inline-flex;align-items:center;gap:14px;padding:16px 26px 16px 18px;border-radius:99px;border:1px solid rgba(235,203,139,.55);background:rgba(10,8,5,.72);color:#F3ECDC;font:500 17px/1.2 "Archivo Variable",system-ui,sans-serif;cursor:pointer;flex:0 0 auto;margin:auto}
 .tfi-inv:hover{background:#EBCB8B;color:#15110a}.tfi-inv span{text-align:left}.tfi-inv svg{width:30px;height:30px;color:#EBCB8B}.tfi-inv:hover svg{color:#15110a}.tfi-inv small{display:block;font-size:14px;opacity:.75;margin-top:3px}
 .tfi-inv.or{background:#EBCB8B;color:#15110a;border-color:#EBCB8B;font-size:19px;padding:20px 34px}.tfi-inv.or:hover{background:#F6DFA9}
@@ -123,7 +123,7 @@ function tour() {
     const id = lecon(), t = TABLE[id]; rappel.classList.toggle('vu', !!t && simple()); if (!t || simple()) { if (H.classList.contains('tfi')) quitterVue(); E.id = simple() ? id : 0; return; }
     if (id !== E.id) { E.id = id; E.doc = E.ld = null; if (E.pause) E.pause(); if (E.ov && E.ov.remove) fermer(); H.classList.add('tfi'); H.dataset.tfiFam = t.fam; barre.classList.remove('loin'); bs('sec').hidden = !t.sem; monde(t); }
     const f = cadre(), d = f && f.contentDocument; if (d && d !== E.doc && d.readyState !== 'loading' && d.querySelector('#app') && d.body.scrollHeight > 200) { E.ld = f; habiller(d); if (t.fam === 'e') entrer(id); setTimeout(portes, 700); }
-    if (E.doc && E.doc === d) { nettoyer(); poser3(); portes(); suivre(); }
+    if (E.doc && E.doc === d) { const h = d.body.scrollHeight; if (Math.abs(h - (E.hd || 0)) > 40 || (E.nt = (E.nt || 0) + 1) % 8 === 0) { E.hd = h; nettoyer(); poser3(); } portes(); suivre(); }
     barre.querySelector('b').textContent = nomDe(id); bs('av').disabled = !natif('previous-lecture') || natif('previous-lecture').disabled; bs('ap').disabled = !natif('next-lecture') || natif('next-lecture').disabled;
     const plein = D.querySelector('#tfv-voyage,iframe[data-tf-plein]') || D.fullscreenElement || [...D.body.children, ...H.children].some(x => x !== fond && x !== ombre && x !== D.body && x !== D.head && !(x.id || '').startsWith('tfi-') && x.offsetWidth >= innerWidth * .96 && x.offsetHeight >= innerHeight * .96 && getComputedStyle(x).position === 'fixed' && getComputedStyle(x).pointerEvents !== 'none' && getComputedStyle(x).visibility === 'visible'); if (E.amb && !E.ov) E.amb.pause = !!plein; H.classList.toggle('tfi-cache', !!plein);
   } catch (e) { console.warn('immersion', e); }
