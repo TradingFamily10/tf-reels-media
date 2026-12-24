@@ -58,13 +58,13 @@ iframe{background-color:rgba(10,9,6,.9)}
 .m-hero{background:none!important}
 .tfx3 .tf3-hero,.tfk-hero,.m-hero{display:flex!important;flex-direction:column;justify-content:center}
 .tfx3 .tf3-hero,.tfk-hero,#tfb .hero{background:none!important;overflow:visible!important}.tfx3,.tfk-x,[data-tfi-nu]{overflow:visible!important}body{overflow:hidden!important}
-.tfx3 .tf3-hero::before,.tfk-x .tfk-hero::before,.tfm .m-hero::before,#tfb .hero::before{content:""!important;display:block!important;position:absolute!important;width:auto!important;height:auto!important;inset:6% 34% 6% -24%!important;opacity:1!important;transform:none!important;animation:none!important;transition:none!important;background:radial-gradient(closest-side,rgba(8,7,5,.92) 40%,rgba(8,7,5,.6) 68%,transparent)!important}
+.tfx3 .tf3-hero::before,.tfk-x .tfk-hero::before,.tfm .m-hero::before,#tfb .hero::before{content:""!important;display:block!important;position:absolute!important;width:auto!important;height:auto!important;inset:-6% 32% 0 -26%!important;opacity:1!important;transform:none!important;animation:none!important;transition:none!important;background:radial-gradient(closest-side,rgba(8,7,5,.92) 40%,rgba(8,7,5,.6) 68%,transparent)!important}
 .tf3-top,.tfk-top,.k-hero .k-top,.m-hero .m-top{display:none!important}
 .tf3-orn{min-height:calc(var(--tfi-h)*var(--tfi-air,.46))!important;display:flex!important;flex-wrap:wrap;align-items:center;justify-content:center;position:relative}
 [data-tfi-air]{margin-top:calc(var(--tfi-h)*var(--tfi-air,.46))!important}
 [data-tfi-bloc]{transition:opacity .9s ease,transform 1.15s cubic-bezier(.16,.84,.3,1)!important}
 [data-tfi-bloc="avant"]{opacity:0!important;transform:perspective(1400px) translate3d(0,90px,-120px) rotateX(7deg)!important}
-.tf3-foot{border-radius:26px}
+.tf3-foot{border-radius:26px}.tf3-hero .tfp,.tfk-hero .tfp{background:rgba(8,7,5,.76)!important}
 #tfb .top{display:none!important}#tfb .hero{position:relative!important;min-height:calc(var(--tfi-h)*.8)!important}#tfb>div>.tfk-x:first-of-type{padding-top:92px!important}
 #tfb .list{--tfi-air:.2}#tfb .list>:not(.tffc-rel){background-color:rgba(10,9,6,.94)!important}#tfb .tffc-rel{background:radial-gradient(closest-side,rgba(8,7,5,.92) 45%,transparent)!important;border-color:transparent!important}
 .tff-rl{background:rgba(8,7,5,.72)!important;box-shadow:0 0 38px 26px rgba(8,7,5,.72)!important;border-radius:40px}
