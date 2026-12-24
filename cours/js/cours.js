@@ -52,7 +52,7 @@ const DEDANS = `html,body{background:transparent!important}
 [data-tfi-nu]::before,[data-tfi-nu]::after{display:none!important}
 [data-tfi-nu]{background:transparent!important;border-color:transparent!important;box-shadow:none!important}
 .tf3-foot,.tfk-foot{background-image:none!important;border-color:transparent!important}
-.tf3-sec,.tfl-sec,.tf3-foot,[data-tfi-plaque]{background-color:rgba(8,7,5,.88)!important;box-shadow:0 0 46px 40px rgba(8,7,5,.88)!important;border-radius:26px}
+.tf3-sec,.tfl-sec,.tf3-foot,.tff-som,.tfk-foot,.tfv,#tfb .foot,#tfb .tfk-x>.tfp,#tf-analyseur,#tf-gf-video,#tfm-list,.tfm-legal,[data-tfi-plaque]{background-color:rgba(8,7,5,.88)!important;box-shadow:0 0 46px 40px rgba(8,7,5,.88)!important;border-radius:26px}
 .tfx3 .tf3-hero,.tfk-hero,.k-hero,.m-hero{min-height:var(--tfi-h)!important}
 iframe{background-color:rgba(10,9,6,.9)}
 .m-hero{background:none!important}
