@@ -1,0 +1,530 @@
+{
+ "id": "ep138_bhv_fermeture",
+ "date_label": "25 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "Les faillites ne préviennent jamais, les signaux sont toujours là",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://entrevue.fr/economie/apres-170-ans-dhistoire-le-bhv-marais-et-parly-2-ferme-definitivement/",
+  "https://www.sortiraparis.com/actualites/a-paris/articles/361936-bhv-marais-a-paris-vers-une-fermeture-definitive-en-janvier-2027-apres-170-ans-d-histoire",
+  "https://www.boursorama.com/actualite-economique/",
+  "https://www.lejournaldesentreprises.com/article/la-banque-de-france-recense-71153-defaillances-dentreprises-sur-douze-mois-2148959"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Dimanche, 19 h. Après 170 ans, le BHV Marais éteint la lumière. Pour toujours.",
+   "say": "Dimanche, dix-neuf heures. Après cent soixante-dix ans… le B.H.V. Marais éteint la lumière. Pour toujours.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 25 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "DIMANCHE, 19 H…",
+      "170 ANS D'HISTOIRE",
+      "S'ÉTEIGNENT"
+     ]
+    },
+    {
+     "type": "stock",
+     "key": "BHV",
+     "name": "BHV Marais",
+     "sub": "fondé en 1856 · Paris",
+     "pct": "FERMETURE",
+     "up": false,
+     "size": "big",
+     "y": 1540,
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : le BHV Parly 2 ferme le même soir.",
+   "say": "Et ce n'est pas le pire : le B.H.V. Parly deux ferme le même soir.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PARLY 2 AUSSI",
+      "LE MÊME SOIR"
+     ],
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "Entrevue · 24 déc. 2026 · Sortiraparis · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Près de 660 salariés sont concernés.",
+   "say": "Près de six cent soixante salariés sont concernés.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BHV",
+     "kicker": "SALARIÉS CONCERNÉS",
+     "value_from": 0,
+     "value_to": 660,
+     "decimals": 0,
+     "suffix": "",
+     "color": "red",
+     "pill": "MARAIS + PARLY 2",
+     "desc": "« près de 660 » · Entrevue · 24 déc. 2026 · Sortiraparis · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La fermeture était prévue le 11 janvier. Elle a été avancée de deux semaines.",
+   "say": "La fermeture était prévue le onze janvier. Elle a été avancée de deux semaines.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "FERMETURE AVANCÉE",
+     "subtitle": "BHV Marais et BHV Parly 2",
+     "rows": [
+      [
+       "Prévu",
+       "lun. 11 janv. 2027",
+       "BHV"
+      ],
+      [
+       "Finalement",
+       "dim. 27 déc. · 19 h",
+       "BHV"
+      ]
+     ],
+     "total": [
+      "Avance",
+      "2 semaines"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Entrevue · 24 déc. 2026 · Sortiraparis · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La raison : plus de trésorerie au-delà du 31 décembre.",
+   "say": "La raison : plus de trésorerie… au-delà du trente et un décembre.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "TRIBUNAL DE PARIS",
+     "right": "18 DÉC. 2026",
+     "tag": "AUDIENCE",
+     "headline": "Mandataires et procureur pour la liquidation, faute de trésorerie au-delà du 31 décembre",
+     "highlight": "faute de trésorerie",
+     "sub": "tribunal des activités économiques de Paris · Sortiraparis · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En un an, le chiffre d'affaires a fondu de près de 30 %.",
+   "say": "En un an, le chiffre d'affaires a fondu de près de trente pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "CHIFFRE D'AFFAIRES 2024",
+      "logo": "BHV",
+      "value_to": 242.7,
+      "decimals": 1,
+      "suffix": " M€",
+      "color": "gold",
+      "desc": "SEGM BHV · Entrevue · 24 déc. 2026"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "CHIFFRE D'AFFAIRES 2025",
+      "logo": "BHV",
+      "value_to": 170.3,
+      "decimals": 1,
+      "suffix": " M€",
+      "color": "red",
+      "desc": "près de −30 % · Entrevue · 24 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Côté dettes : 161 millions d'euros déclarés. En caisse, à peine 410 000 euros.",
+   "say": "Côté dettes : cent soixante et un millions d'euros déclarés. En caisse… à peine quatre cent dix mille euros.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b6.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PASSIF DÉCLARÉ",
+      "logo": "BHV",
+      "value_to": 161.5,
+      "decimals": 1,
+      "suffix": " M€",
+      "color": "red",
+      "desc": "jugement du 2 nov. 2026 · Entrevue · 24 déc. 2026"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "DISPONIBLE EN CAISSE",
+      "logo": "BHV",
+      "value_to": 0.41,
+      "decimals": 2,
+      "suffix": " M€",
+      "color": "gold",
+      "desc": "≈ 410 000 € · Entrevue · 24 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors, comment un monument de Paris en arrive-t-il là ?",
+   "say": "Alors… comment un monument de Paris en arrive-t-il là ?",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COMMENT EN",
+      "ARRIVER LÀ ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ces faillites qui secouent la France, je les décortique sur mon Telegram. Lien en bio.",
+   "say": "Ces faillites qui secouent la France, je les décortique sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Fin 2023, les Galeries Lafayette vendent le BHV à la Société des Grands Magasins.",
+   "say": "Fin deux mille vingt-trois, les Galeries Lafayette vendent le B.H.V. à la Société des Grands Magasins.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.42,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "LA CHUTE EN 4 DATES",
+     "subtitle": "BHV Marais",
+     "rows": [
+      [
+       "Nov. 2023",
+       "Vendu à la SGM",
+       "BHV"
+      ],
+      [
+       "Nov. 2025",
+       "Arrivée de Shein",
+       "BHV"
+      ],
+      [
+       "Juin 2026",
+       "Nouvelle direction",
+       "BHV"
+      ],
+      [
+       "2 nov. 2026",
+       "Redressement judiciaire",
+       "BHV"
+      ]
+     ],
+     "total": [
+      "Fin",
+      "27 déc. 2026"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Entrevue · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Fin 2025, Shein s'installe dans le magasin. Polémique, départs de marques.",
+   "say": "Fin deux mille vingt-cinq, Shein s'installe dans le magasin. Polémique, départs de marques.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "BHV MARAIS",
+     "right": "NOV. 2025",
+     "tag": "LA POLÉMIQUE",
+     "headline": "Shein s'installe au BHV : polémique, manifestations et départs de marques",
+     "highlight": "Shein",
+     "sub": "dont la créatrice Agnès b. · Entrevue · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sept mois plus tard, la nouvelle direction rompt avec Shein. Trop tard.",
+   "say": "Sept mois plus tard, la nouvelle direction rompt avec Shein. Trop tard.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "7 MOIS PLUS TARD…",
+      "TROP TARD"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Dernier espoir : une reprise avec 106 emplois. Elle bute sur le loyer avec Brookfield, le propriétaire des murs.",
+   "say": "Dernier espoir : une reprise avec cent six emplois. Elle bute sur le loyer avec Brookfield, le propriétaire des murs.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BAM",
+     "kicker": "REPRISE AVORTÉE",
+     "value_from": 0,
+     "value_to": 106,
+     "decimals": 0,
+     "suffix": "",
+     "color": "gold",
+     "pill": "EMPLOIS GARDÉS · LOYER REFUSÉ",
+     "desc": "projet de Cédric Meston · propriétaire des murs : Brookfield · Sortiraparis · 24 déc. 2026 · Entrevue · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le BHV n'est pas seul : 71 153 entreprises ont fait faillite en France en un an.",
+   "say": "Et le B.H.V. n'est pas seul : plus de soixante et onze mille entreprises ont fait faillite en France en un an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "EUR",
+     "kicker": "DÉFAILLANCES · 12 MOIS",
+     "value_from": 60000,
+     "value_to": 71153,
+     "decimals": 0,
+     "suffix": "",
+     "color": "red",
+     "pill": "+4,5 % SUR UN AN",
+     "desc": "cumul à fin octobre 2026 · Banque de France · Le Journal des Entreprises · 9 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochaine date : le 11 janvier, le tribunal doit trancher. Cartes cadeaux à déclarer avant le 18.",
+   "say": "Prochaine date : le onze janvier, le tribunal doit trancher. Cartes cadeaux à déclarer avant le dix-huit.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.36,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "À SURVEILLER",
+     "subtitle": "la fin du BHV Marais",
+     "rows": [
+      [
+       "Dim. 27 déc.",
+       "Fermeture à 19 h",
+       "BHV"
+      ],
+      [
+       "Lun. 11 janv.",
+       "Décision du tribunal",
+       "BHV"
+      ],
+      [
+       "Lun. 18 janv.",
+       "Cartes cadeaux à déclarer",
+       "BHV"
+      ]
+     ],
+     "total": [
+      "Auprès de",
+      "mandataires"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Sortiraparis · 24 déc. 2026 · Entrevue · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le grand magasin à la française peut-il encore survivre ?",
+   "say": "Le grand magasin à la française… peut-il encore survivre ?",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.62,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE GRAND MAGASIN…",
+      "PEUT-IL SURVIVRE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Les faillites ne préviennent jamais. Les signaux, eux, sont toujours là. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et les opportunités en temps réel. Plus de 22 000 personnes y lisent déjà les signaux. Le lien est en bio.",
+   "say": "Les faillites ne préviennent jamais. Les signaux, eux, sont toujours là. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, et les opportunités en temps réel. Plus de vingt-deux mille personnes y lisent déjà les signaux. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "BHV : ce que sa chute dit du commerce français",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 32,
+     "bio_at_word": 43,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

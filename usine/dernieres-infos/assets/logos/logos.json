@@ -1034,5 +1034,19 @@
   "img": "MP.png",
   "tile": "#14161A",
   "fit": "88%"
+ },
+ "BAM": {
+  "name": "Brookfield",
+  "ticker": "BAM",
+  "img": "BAM.png",
+  "tile": "#14161A",
+  "fit": "84%"
+ },
+ "BHV": {
+  "name": "BHV Marais",
+  "ticker": "BHV",
+  "img": "BHV.png",
+  "tile": "#FFFFFF",
+  "fit": "82%"
  }
 }
