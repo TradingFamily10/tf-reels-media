@@ -1027,5 +1027,12 @@
   "img": "CDI.png",
   "tile": "#FFFFFF",
   "fit": "82%"
+ },
+ "MP": {
+  "name": "MP Materials",
+  "ticker": "MP",
+  "img": "MP.png",
+  "tile": "#14161A",
+  "fit": "88%"
  }
 }
