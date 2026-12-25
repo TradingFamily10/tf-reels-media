@@ -1947,5 +1947,19 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/416b5b8dc3e59e5f4ff9f1f93e926aff094d92ea/2026-12-25_ep138_bhv_fermeture.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-3515183124428471521",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-25",
+  "slot": "14:55",
+  "id": "ep139_bitcoin_noel",
+  "topic": "Bitcoin repasse 50 000 $ le jour de Noël : ≈ 50 300 $ le 25/12 vers 11 h, +4,4 % sur 24 h, plus haut depuis le 10/12, +13,4 % sur 7 jours, sous 43 000 $ le 16/12, 260 M$ de positions vendeuses liquidées en 24 h (CoinGlass), ETF bitcoin au comptant +281,7 M$ le 24/12, meilleure journée depuis le 8/12 (Farside) (Cointelegraph via The Circuitry 25/12) ; pétrole en baisse pour la 2e séance après Trump (pas de reprise immédiate des frappes sur l'Iran) (CoinDesk 25/12) ; échéance Deribit 25/12 9 h ≈ 195 000 BTC ≈ 9,5 Md$, max pain 60 000 $, put/call 0,58 ; ≈ −60 % vs record > 126 000 $ (oct. 2025) ; Fear & Greed 15/100 (CryptoTicker 25/12) ; Glassnode résistance 48 700–51 000 $, support 41 000–42 500 $ (Seoul Economic Daily 25/12) ; croisement baissier hebdo possible en janvier, moyenne 200 sem. ≈ 68 700 $ (Circuitry). Logos BTC, USD, BRENT ; captures tg_1eaa56f0 (CTA court) + tg_3435c02c_top, tg_1eaa56f0 ; aucune photo de personnalité. Phrases « jour férié » et « Glassnode 1 cassure sur 2 » coupées de la voix (91 s → 83,7 s). Voix Hedra 1 appel (29 crédits), recoupée --max-gap 0.05.",
+  "hook_type": "bignum",
+  "hook_formula": "personne n'en parle",
+  "cta_angle": "Ce rebond, tu peux le subir ou le comprendre",
+  "title": "Bitcoin : le rebond de Noël",
+  "caption": "Les Bourses sont fermées pour Noël. Le bitcoin, lui, a repassé les 50 000 dollars. (…) #bitcoin #crypto #noel #bourse #investissement",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/94b58b59c0d1c841face0fdaa2dd74b696703038/2026-12-25_ep139_bitcoin_noel.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=2901025745313483476",
+  "tiktok": "metricool"
  }
 ]
