@@ -1048,5 +1048,19 @@
   "img": "BHV.png",
   "tile": "#FFFFFF",
   "fit": "82%"
+ },
+ "HMC": {
+  "name": "Honda",
+  "ticker": "7267",
+  "img": "HMC.png",
+  "tile": "#FFFFFF",
+  "fit": "86%"
+ },
+ "BYD": {
+  "name": "BYD",
+  "ticker": "1211",
+  "img": "BYD.png",
+  "tile": "#FFFFFF",
+  "fit": "82%"
  }
 }
