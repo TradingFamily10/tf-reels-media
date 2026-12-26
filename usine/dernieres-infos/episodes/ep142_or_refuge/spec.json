@@ -1,0 +1,493 @@
+{
+ "id": "ep142_or_refuge",
+ "date_label": "26 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "chip",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "L'or ne prévient jamais quand il se retourne",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026",
+  "https://www.usagold.com/daily-precious-metals-market-report-december-24-2026/",
+  "https://tradersunion.com/news/stocks/show/4859558-wall-street-2027-forecasts-rate-valuation-shocks/",
+  "https://www.riotimesonline.com/global-economy-briefing-december-26-2026"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Une guerre avec l'Iran, une inflation qui repart… et pourtant, l'or a perdu 19 % en un an.",
+   "say": "Une guerre avec l'Iran, une inflation qui repart… et pourtant, l'or a perdu dix-neuf pour cent en un an.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.4,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.55,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "SAMEDI 26 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LA GUERRE…",
+      "ET L'OR RECULE"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "XAU",
+     "name": "Or",
+     "sub": "sur un an · au 24 déc. 2026",
+     "pct": "−19 %",
+     "up": false,
+     "size": "big",
+     "y": 1500,
+     "at_word": 9
+    }
+   ]
+  },
+  {
+   "text": "Le 24 décembre, l'once finit à 3 647 dollars. Un an plus tôt : plus de 4 500.",
+   "say": "Le vingt-quatre décembre, l'once finit sous les trois mille sept cents dollars. Un an plus tôt : plus de quatre mille cinq cents.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.6,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "JEU. 24 DÉC. 2026",
+      "logo": "XAU",
+      "value_to": 3647,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "l'once · contrat à terme · The Company Chronicle · 24 déc. 2026"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "UN AN PLUS TÔT",
+      "logo": "XAU",
+      "value_to": 4503,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " $",
+      "color": "green",
+      "desc": "24 déc. 2025 · The Company Chronicle · 24 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : l'argent, lui, a fondu de près de 40 %.",
+   "say": "Et ce n'est pas le pire : l'argent, lui, a fondu de près de quarante pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "XAG",
+     "kicker": "ARGENT · SUR UN AN",
+     "value_from": 0,
+     "value_to": -39.8,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "71 $ → 42,75 $ L'ONCE",
+     "desc": "contrat à terme · The Company Chronicle · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et l'or reste plus de 35 % sous son record de janvier.",
+   "say": "Et l'or reste plus de trente-cinq pour cent sous son record de janvier.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "XAU",
+     "name": "Or",
+     "sub": "sous son record de janvier 2026",
+     "pct": "> −35 %",
+     "up": false,
+     "size": "big",
+     "y": 1500,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "usagold · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui a cassé la valeur refuge ?",
+   "say": "Alors… qui a cassé la valeur refuge ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.45,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI A CASSÉ",
+      "LA VALEUR REFUGE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce dossier, je le décortique chaque semaine sur mon Telegram. Lien en bio.",
+   "say": "Ce dossier, je le décortique chaque semaine sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier coupable : la Fed. Deux hausses de taux cette année, quand le marché attendait deux baisses.",
+   "say": "Premier coupable : la Fed. Deux hausses de taux cette année, quand le marché attendait deux baisses.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 4,
+     "left": "RÉSERVE FÉDÉRALE",
+     "right": "2026",
+     "tag": "PREMIER COUPABLE",
+     "headline": "Deux hausses de taux en 2026, quand le marché attendait deux baisses",
+     "highlight": "Deux hausses",
+     "sub": "Traders Union · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Son taux directeur : 4 à 4,25 %. Et le taux à 10 ans américain frôle les 5 %.",
+   "say": "Son taux directeur dépasse quatre pour cent. Et le taux à dix ans américain frôle les cinq pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.6,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAUX DIRECTEUR DE LA FED",
+      "logo": "USD",
+      "value_to": 4.25,
+      "decimals": 2,
+      "prefix": "4 à ",
+      "suffix": " %",
+      "color": "red",
+      "desc": "depuis le 9 déc. 2026 · The Rio Times · 26 déc. 2026"
+     },
+     "b_at_word": 6,
+     "b": {
+      "kicker": "TAUX À 10 ANS AMÉRICAIN",
+      "logo": "USD",
+      "value_to": 5,
+      "decimals": 0,
+      "prefix": "≈ ",
+      "suffix": " %",
+      "color": "red",
+      "desc": "Kitco via The Company Chronicle · 24 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "L'or ne verse aucun intérêt : quand les taux montent, il perd son attrait.",
+   "say": "L'or ne verse aucun intérêt : quand les taux montent, il perd son attrait.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.3,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "0 % D'INTÉRÊT",
+      "POUR L'OR"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Deuxième coupable : le dollar, en hausse de 8,5 % sur l'année.",
+   "say": "Deuxième coupable : le dollar, en hausse de plus de huit pour cent sur l'année.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "DOLLAR · SUR UN AN",
+     "value_from": 0,
+     "value_to": 8.5,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "DEUXIÈME COUPABLE",
+     "desc": "indice dollar BullionVault · The Company Chronicle · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En euros, la chute de l'or est moins dure : environ 11,6 %.",
+   "say": "En euros, la chute de l'or est moins dure : environ douze pour cent.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "L'OR SUR UN AN · AU 24 DÉC.",
+     "rows": [
+      {
+       "name": "Or en dollars",
+       "pct": "−19 %",
+       "at_word": 0,
+       "up": false,
+       "key": "XAU"
+      },
+      {
+       "name": "Or en euros",
+       "pct": "−11,6 %",
+       "at_word": 9,
+       "up": false,
+       "key": "EUR"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "BullionVault · The Company Chronicle · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mercredi 30 décembre, la Fed publie le compte rendu de sa réunion.",
+   "say": "Mercredi trente décembre, la Fed publie le compte rendu de sa réunion.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 30 DÉCEMBRE · FED",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "30 DÉCEMBRE :",
+      "LE COMPTE RENDU"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Et fin janvier, le marché voit à 85 % une nouvelle hausse.",
+   "say": "Et fin janvier, le marché voit à quatre-vingt-cinq pour cent une nouvelle hausse.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "NOUVELLE HAUSSE FIN JANVIER ?",
+     "value_from": 0,
+     "value_to": 85,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "PROBABILITÉ · CME FEDWATCH",
+     "desc": "usagold · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le Conseil mondial de l'or voit jusqu'à 20 % de rebond si l'économie ralentit… et encore 10 % de baisse si l'inflation tient.",
+   "say": "Le Conseil mondial de l'or voit jusqu'à vingt pour cent de rebond si l'économie ralentit… et encore dix pour cent de baisse si l'inflation tient.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "SCÉNARIOS 2027",
+     "subtitle": "Conseil mondial de l'or",
+     "rows": [
+      [
+       "Ralentissement",
+       "+10 à +20 %",
+       "XAU"
+      ],
+      [
+       "Inflation tenace",
+       "−10 %",
+       "XAU"
+      ],
+      [
+       "Scénario central",
+       "± 5 %",
+       "XAU"
+      ]
+     ],
+     "total": [
+      "Fed",
+      "fin janvier",
+      "USD"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Joseph Cavatoni (WGC) · usagold · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, valeur refuge cassée… ou simple pause ?",
+   "say": "Alors, valeur refuge cassée… ou simple pause ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "REFUGE CASSÉ…",
+      "OU SIMPLE PAUSE ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "L'or ne prévient jamais quand il se retourne. Sur mon canal Telegram gratuit, plus de 22 000 personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Pour voir venir le prochain virage : lien en bio.",
+   "say": "L'or ne prévient jamais quand il se retourne. Sur mon canal Telegram gratuit, plus de vingt-deux mille personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Pour voir venir le prochain virage : lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Or, argent, Fed : le point avant le compte rendu du 30 déc.",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 15,
+     "bio_at_word": 41,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
