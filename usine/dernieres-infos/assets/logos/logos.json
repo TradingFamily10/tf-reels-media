@@ -1062,5 +1062,19 @@
   "img": "BYD.png",
   "tile": "#FFFFFF",
   "fit": "82%"
+ },
+ "RHM": {
+  "name": "Rheinmetall",
+  "ticker": "RHM",
+  "img": "RHM.png",
+  "tile": "#FFFFFF",
+  "fit": "70%"
+ },
+ "SAAB": {
+  "name": "Saab",
+  "ticker": "SAAB B",
+  "img": "SAAB.png",
+  "tile": "#FFFFFF",
+  "fit": "86%"
  }
 }

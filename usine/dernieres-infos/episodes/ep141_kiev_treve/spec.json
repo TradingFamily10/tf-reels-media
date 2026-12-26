@@ -1,0 +1,489 @@
+{
+ "id": "ep141_kiev_treve",
+ "date_label": "26 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "La guerre ne prend pas de vacances, les marchés non plus",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.boursorama.com/actualite-economique/actualites/kiev-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-def026337e8856531e7b6af90e34c384",
+  "https://fr.euronews.com/2026/12/26/la-russie-frappe-kyiv-avec-des-missiles-balistiques-a-lexpiration-de-la-treve-de-noel",
+  "https://www.presse-evasion.fr/article/revue-presse-26-12-2026",
+  "https://aktiencheck.de/en/artikel/weihnachtswaffenruhe-ukraine-drei-feuerpausen-null-frieden-was-das-fuer",
+  "https://gilaver.com/research/defence-stocks-valuation-december-2026",
+  "https://cotidianul.md/en/45200/Natural-gas-is-getting-cheaper-on-European-stock-exchanges-on-Christmas-Eve--TTF-quotes-below-65-euros-MWH--what-could-it-mean-for-the-Republic-of-Moldova/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "48 heures de trêve. Et une heure après la fin, les missiles sont retombés sur Kiev.",
+   "say": "Quarante-huit heures de trêve… Et une heure après la fin, les missiles sont retombés sur Kiev.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "SAMEDI 26 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 1
+    },
+    {
+     "type": "news",
+     "at_word": 4,
+     "left": "UKRAINE · RUSSIE",
+     "right": "26 DÉC. 2026",
+     "tag": "FIN DE LA TRÊVE",
+     "headline": "Kiev visée par des missiles balistiques une heure après la fin de la trêve de Noël",
+     "highlight": "une heure après",
+     "sub": "trêve de 48 h, la première des trois prévues · AFP via Boursorama · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Vers 23 h, heure de Paris, des explosions. Au moins 11 blessés, et l'eau coupée dans une grande partie de la ville.",
+   "say": "Vers vingt-trois heures, heure de Paris, des explosions. Au moins onze blessés, et l'eau coupée dans une grande partie de la ville.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "KIEV · NUIT DU 25 AU 26 DÉC.",
+     "value_from": 0,
+     "value_to": 11,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "red",
+     "pill": "BLESSÉS AU MOINS · EAU COUPÉE",
+     "desc": "administration militaire de Kiev · AFP via Euronews · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : Moscou refuse de prolonger, malgré Kiev et les Européens.",
+   "say": "Et ce n'est pas le pire : Moscou refuse de prolonger, malgré Kiev et les Européens.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PROLONGATION",
+      "REFUSÉE"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Kremlin, vendredi 25 déc. · AFP via Euronews · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pendant ces deux jours, chacun accuse l'autre : plus de 7 380 violations selon Kiev, plus de 3 000 selon Moscou.",
+   "say": "Pendant ces deux jours, chacun accuse l'autre : plus de sept mille violations selon Kiev, plus de trois mille selon Moscou.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "VIOLATIONS · SELON KIEV",
+      "value_to": 7380,
+      "decimals": 0,
+      "prefix": "> ",
+      "suffix": "",
+      "color": "red",
+      "desc": "surtout des drones · AFP via Euronews · 26 déc. 2026"
+     },
+     "b_at_word": 13,
+     "b": {
+      "kicker": "VIOLATIONS · SELON MOSCOU",
+      "value_to": 3000,
+      "decimals": 0,
+      "prefix": "> ",
+      "suffix": "",
+      "color": "red",
+      "desc": "chiffres non vérifiés · AFP via Euronews · 26 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Moscou dit avoir visé une centrale qui alimente des usines militaires.",
+   "say": "Moscou dit avoir visé une centrale qui alimente des usines militaires.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "MINISTÈRE RUSSE DE LA DÉFENSE",
+     "right": "26 DÉC. 2026",
+     "tag": "MOSCOU REVENDIQUE",
+     "headline": "Frappe sur une centrale électrique qui alimente des sites de production militaire",
+     "highlight": "centrale électrique",
+     "sub": "AFP via Euronews · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, quand la paix recule, qui gagne et qui perd sur les marchés ?",
+   "say": "Alors… quand la paix recule, qui gagne et qui perd sur les marchés ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.6,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI GAGNE,",
+      "QUI PERD ?"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Ce dossier, je le suis heure par heure sur mon Telegram. Lien en bio.",
+   "say": "Ce dossier, je le suis heure par heure sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier signal : le gaz européen. Près de 8 % de baisse en deux séances avant Noël.",
+   "say": "Premier signal : le gaz européen. Près de huit pour cent de baisse en deux séances avant Noël.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "EUR",
+     "kicker": "GAZ EUROPÉEN · TTF",
+     "value_from": 0,
+     "value_to": -7.8,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "EN DEUX SÉANCES · 22 → 24 DÉC.",
+     "desc": "ICE Endex via Cotidianul · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sous les 65 euros le mégawattheure le 24 décembre, contre 70 deux jours plus tôt.",
+   "say": "Sous les soixante-cinq euros le mégawattheure le vingt-quatre décembre, contre soixante-dix deux jours plus tôt.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "MAR. 22 DÉC.",
+      "logo": "EUR",
+      "value_to": 70.09,
+      "decimals": 2,
+      "suffix": " €",
+      "color": "green",
+      "desc": "le mégawattheure · contrat janvier · ICE Endex via Cotidianul · 24 déc. 2026"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "JEU. 24 DÉC. · PLUS BAS",
+      "logo": "EUR",
+      "value_to": 64.66,
+      "decimals": 2,
+      "suffix": " €",
+      "color": "red",
+      "desc": "≈ −7,8 % en deux séances · ICE Endex via Cotidianul · 24 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Deuxième signal : la défense. Ces valeurs reculent souvent les jours où la paix avance.",
+   "say": "Deuxième signal : la défense. Ces valeurs reculent souvent les jours où la paix avance.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LA PAIX AVANCE ?",
+      "LA DÉFENSE RECULE"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "souvent −1 à −3 % ces jours-là · TradingView via Gilaver · 9 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais elles n'avancent pas toutes au même pas : au 8 décembre, Saab prenait 28 % depuis janvier, Thales 13 %.",
+   "say": "Mais elles n'avancent pas toutes au même pas : au huit décembre, Saab prenait vingt-huit pour cent depuis janvier, Thales treize pour cent.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "DÉFENSE · DEPUIS JANVIER · AU 8 DÉC.",
+     "rows": [
+      {
+       "name": "Saab",
+       "pct": "+28 %",
+       "at_word": 11,
+       "up": true,
+       "key": "SAAB"
+      },
+      {
+       "name": "Thales",
+       "pct": "+13 %",
+       "at_word": 16,
+       "up": true,
+       "key": "HO"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "TradingView via Gilaver · 9 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Rheinmetall, lui, avait perdu 51 %. La faute à ses propres retards, pas à la paix.",
+   "say": "Rheinmetall, lui, avait perdu cinquante et un pour cent. La faute à ses propres retards, pas à la paix.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "RHM",
+     "name": "Rheinmetall",
+     "sub": "depuis janvier · au 8 déc. 2026",
+     "pct": "−51 %",
+     "up": false,
+     "size": "big",
+     "y": 1500,
+     "at_word": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "SES PROPRES",
+      "RETARDS"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "objectif de ventes 2026 abaissé le 5 nov. · TradingView via Gilaver · 9 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Lundi, les Bourses européennes rouvrent : premier vrai test après ces frappes.",
+   "say": "Lundi, les Bourses européennes rouvrent : premier vrai test après ces frappes.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 28 DÉCEMBRE · RÉOUVERTURE",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LUNDI,",
+      "PREMIER TEST"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Prochaines trêves : du 31 décembre au 2 janvier, puis du 6 au 8 janvier.",
+   "say": "Prochaines trêves : du trente et un décembre au deux janvier, puis du six au huit janvier.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "À SURVEILLER",
+     "subtitle": "trêves de 48 h",
+     "rows": [
+      [
+       "31 déc. → 2 janv.",
+       "Nouvel An",
+       ""
+      ],
+      [
+       "6 → 8 janv.",
+       "Noël orthodoxe",
+       ""
+      ],
+      [
+       "Gaz TTF",
+       "< 65 €/MWh",
+       "EUR"
+      ]
+     ],
+     "total": [
+      "Défense",
+      "lundi 28 déc.",
+      "RHM"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "AFP via Boursorama · 26 déc. 2026 · aktiencheck · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple pause des fêtes… ou vrai chemin vers la paix ?",
+   "say": "Alors, simple pause des fêtes… ou vrai chemin vers la paix ?",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PAUSE DES FÊTES…",
+      "OU VRAIE PAIX ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "La guerre ne prend pas de vacances, les marchés non plus. Sur mon canal Telegram gratuit, plus de 22 000 personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Ne découvre pas la suite lundi : lien en bio.",
+   "say": "La guerre ne prend pas de vacances, les marchés non plus. Sur mon canal Telegram gratuit, plus de vingt-deux mille personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Ne découvre pas la suite lundi : lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Kiev, gaz, défense : la suite avant l'ouverture de lundi",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 18,
+     "bio_at_word": 44,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

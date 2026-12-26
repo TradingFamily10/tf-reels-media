@@ -1,0 +1,3648 @@
+{
+ "fps": 30,
+ "duration": 85.28,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.256,
+   "w0": 0,
+   "w1": 15,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 4.316,
+   "end": 9.969,
+   "w0": 16,
+   "w1": 37,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 10.029,
+   "end": 14.502,
+   "w0": 38,
+   "w1": 52,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 14.562,
+   "end": 20.275,
+   "w0": 53,
+   "w1": 70,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 20.335,
+   "end": 23.673,
+   "w0": 71,
+   "w1": 81,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 23.733,
+   "end": 27.122,
+   "w0": 82,
+   "w1": 94,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 27.182,
+   "end": 30.591,
+   "w0": 95,
+   "w1": 108,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 30.651,
+   "end": 35.663,
+   "w0": 109,
+   "w1": 123,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 35.723,
+   "end": 41.032,
+   "w0": 124,
+   "w1": 138,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 41.092,
+   "end": 45.719,
+   "w0": 139,
+   "w1": 152,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 45.779,
+   "end": 52.276,
+   "w0": 153,
+   "w1": 170,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 52.336,
+   "end": 57.329,
+   "w0": 171,
+   "w1": 185,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 57.389,
+   "end": 61.303,
+   "w0": 186,
+   "w1": 196,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 61.363,
+   "end": 65.943,
+   "w0": 197,
+   "w1": 210,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 66.003,
+   "end": 68.967,
+   "w0": 211,
+   "w1": 221,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 69.027,
+   "end": 83.97,
+   "w0": 222,
+   "w1": 266,
+   "voice": "episodes/ep141_kiev_treve/voice/beat_15.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "48",
+   "start": 0.0,
+   "end": 0.0,
+   "beat": 0
+  },
+  {
+   "w": "heures",
+   "start": 0.0,
+   "end": 0.2,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 0.58,
+   "end": 0.7,
+   "beat": 0
+  },
+  {
+   "w": "trêve.",
+   "start": 0.7,
+   "end": 1.14,
+   "beat": 0
+  },
+  {
+   "w": "Et",
+   "start": 1.14,
+   "end": 1.32,
+   "beat": 0
+  },
+  {
+   "w": "une",
+   "start": 1.32,
+   "end": 1.58,
+   "beat": 0
+  },
+  {
+   "w": "heure",
+   "start": 1.58,
+   "end": 1.74,
+   "beat": 0
+  },
+  {
+   "w": "après",
+   "start": 1.74,
+   "end": 1.9,
+   "beat": 0
+  },
+  {
+   "w": "la",
+   "start": 1.9,
+   "end": 2.06,
+   "beat": 0
+  },
+  {
+   "w": "fin,",
+   "start": 2.06,
+   "end": 2.28,
+   "beat": 0
+  },
+  {
+   "w": "les",
+   "start": 2.48,
+   "end": 2.56,
+   "beat": 0
+  },
+  {
+   "w": "missiles",
+   "start": 2.56,
+   "end": 2.86,
+   "beat": 0
+  },
+  {
+   "w": "sont",
+   "start": 2.86,
+   "end": 3.1,
+   "beat": 0
+  },
+  {
+   "w": "retombés",
+   "start": 3.1,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "sur",
+   "start": 3.64,
+   "end": 3.78,
+   "beat": 0
+  },
+  {
+   "w": "Kiev.",
+   "start": 3.78,
+   "end": 3.96,
+   "beat": 0
+  },
+  {
+   "w": "Vers",
+   "start": 4.316,
+   "end": 4.516,
+   "beat": 1
+  },
+  {
+   "w": "23",
+   "start": 4.516,
+   "end": 4.836,
+   "beat": 1
+  },
+  {
+   "w": "h,",
+   "start": 4.836,
+   "end": 5.276,
+   "beat": 1
+  },
+  {
+   "w": "heure",
+   "start": 5.276,
+   "end": 5.376,
+   "beat": 1
+  },
+  {
+   "w": "de",
+   "start": 5.376,
+   "end": 5.536,
+   "beat": 1
+  },
+  {
+   "w": "Paris,",
+   "start": 5.536,
+   "end": 5.836,
+   "beat": 1
+  },
+  {
+   "w": "des",
+   "start": 6.056,
+   "end": 6.116,
+   "beat": 1
+  },
+  {
+   "w": "explosions.",
+   "start": 6.116,
+   "end": 6.636,
+   "beat": 1
+  },
+  {
+   "w": "Au",
+   "start": 6.796,
+   "end": 6.876,
+   "beat": 1
+  },
+  {
+   "w": "moins",
+   "start": 6.876,
+   "end": 7.056,
+   "beat": 1
+  },
+  {
+   "w": "11",
+   "start": 7.056,
+   "end": 7.356,
+   "beat": 1
+  },
+  {
+   "w": "blessés,",
+   "start": 7.356,
+   "end": 7.876,
+   "beat": 1
+  },
+  {
+   "w": "et",
+   "start": 7.876,
+   "end": 8.056,
+   "beat": 1
+  },
+  {
+   "w": "l'eau",
+   "start": 8.176,
+   "end": 8.236,
+   "beat": 1
+  },
+  {
+   "w": "coupée",
+   "start": 8.236,
+   "end": 8.516,
+   "beat": 1
+  },
+  {
+   "w": "dans",
+   "start": 8.516,
+   "end": 8.616,
+   "beat": 1
+  },
+  {
+   "w": "une",
+   "start": 8.616,
+   "end": 8.796,
+   "beat": 1
+  },
+  {
+   "w": "grande",
+   "start": 8.796,
+   "end": 9.036,
+   "beat": 1
+  },
+  {
+   "w": "partie",
+   "start": 9.036,
+   "end": 9.316,
+   "beat": 1
+  },
+  {
+   "w": "de",
+   "start": 9.316,
+   "end": 9.496,
+   "beat": 1
+  },
+  {
+   "w": "la",
+   "start": 9.496,
+   "end": 9.616,
+   "beat": 1
+  },
+  {
+   "w": "ville.",
+   "start": 9.616,
+   "end": 9.796,
+   "beat": 1
+  },
+  {
+   "w": "Et",
+   "start": 10.029,
+   "end": 10.209,
+   "beat": 2
+  },
+  {
+   "w": "ce",
+   "start": 10.209,
+   "end": 10.329,
+   "beat": 2
+  },
+  {
+   "w": "n'est",
+   "start": 10.349,
+   "end": 10.409,
+   "beat": 2
+  },
+  {
+   "w": "pas",
+   "start": 10.409,
+   "end": 10.529,
+   "beat": 2
+  },
+  {
+   "w": "le",
+   "start": 10.529,
+   "end": 10.609,
+   "beat": 2
+  },
+  {
+   "w": "pire :",
+   "start": 10.609,
+   "end": 10.949,
+   "beat": 2
+  },
+  {
+   "w": "Moscou",
+   "start": 11.089,
+   "end": 11.509,
+   "beat": 2
+  },
+  {
+   "w": "refuse",
+   "start": 11.509,
+   "end": 11.889,
+   "beat": 2
+  },
+  {
+   "w": "de",
+   "start": 11.889,
+   "end": 12.169,
+   "beat": 2
+  },
+  {
+   "w": "prolonger,",
+   "start": 12.169,
+   "end": 12.729,
+   "beat": 2
+  },
+  {
+   "w": "malgré",
+   "start": 12.969,
+   "end": 13.289,
+   "beat": 2
+  },
+  {
+   "w": "Kiev",
+   "start": 13.289,
+   "end": 13.549,
+   "beat": 2
+  },
+  {
+   "w": "et",
+   "start": 13.549,
+   "end": 13.829,
+   "beat": 2
+  },
+  {
+   "w": "les",
+   "start": 13.829,
+   "end": 13.969,
+   "beat": 2
+  },
+  {
+   "w": "Européens.",
+   "start": 13.969,
+   "end": 14.469,
+   "beat": 2
+  },
+  {
+   "w": "Pendant",
+   "start": 14.562,
+   "end": 14.862,
+   "beat": 3
+  },
+  {
+   "w": "ces",
+   "start": 14.862,
+   "end": 14.942,
+   "beat": 3
+  },
+  {
+   "w": "deux",
+   "start": 14.942,
+   "end": 15.122,
+   "beat": 3
+  },
+  {
+   "w": "jours,",
+   "start": 15.122,
+   "end": 15.322,
+   "beat": 3
+  },
+  {
+   "w": "chacun",
+   "start": 15.542,
+   "end": 15.722,
+   "beat": 3
+  },
+  {
+   "w": "accuse",
+   "start": 15.722,
+   "end": 16.062,
+   "beat": 3
+  },
+  {
+   "w": "l'autre :",
+   "start": 16.222,
+   "end": 16.382,
+   "beat": 3
+  },
+  {
+   "w": "plus",
+   "start": 16.582,
+   "end": 16.682,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 16.682,
+   "end": 16.822,
+   "beat": 3
+  },
+  {
+   "w": "7 380",
+   "start": 16.822,
+   "end": 17.302,
+   "beat": 3
+  },
+  {
+   "w": "violations",
+   "start": 17.302,
+   "end": 17.762,
+   "beat": 3
+  },
+  {
+   "w": "selon",
+   "start": 17.762,
+   "end": 18.102,
+   "beat": 3
+  },
+  {
+   "w": "Kiev,",
+   "start": 18.102,
+   "end": 18.402,
+   "beat": 3
+  },
+  {
+   "w": "plus",
+   "start": 18.682,
+   "end": 18.782,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 18.782,
+   "end": 18.882,
+   "beat": 3
+  },
+  {
+   "w": "3 000",
+   "start": 19.202,
+   "end": 19.362,
+   "beat": 3
+  },
+  {
+   "w": "selon",
+   "start": 19.362,
+   "end": 19.642,
+   "beat": 3
+  },
+  {
+   "w": "Moscou.",
+   "start": 19.642,
+   "end": 20.162,
+   "beat": 3
+  },
+  {
+   "w": "Moscou",
+   "start": 20.335,
+   "end": 20.795,
+   "beat": 4
+  },
+  {
+   "w": "dit",
+   "start": 20.795,
+   "end": 20.895,
+   "beat": 4
+  },
+  {
+   "w": "avoir",
+   "start": 20.895,
+   "end": 21.095,
+   "beat": 4
+  },
+  {
+   "w": "visé",
+   "start": 21.095,
+   "end": 21.455,
+   "beat": 4
+  },
+  {
+   "w": "une",
+   "start": 21.455,
+   "end": 21.535,
+   "beat": 4
+  },
+  {
+   "w": "centrale",
+   "start": 21.535,
+   "end": 22.075,
+   "beat": 4
+  },
+  {
+   "w": "qui",
+   "start": 22.075,
+   "end": 22.195,
+   "beat": 4
+  },
+  {
+   "w": "alimente",
+   "start": 22.195,
+   "end": 22.615,
+   "beat": 4
+  },
+  {
+   "w": "des",
+   "start": 22.615,
+   "end": 22.795,
+   "beat": 4
+  },
+  {
+   "w": "usines",
+   "start": 22.795,
+   "end": 23.115,
+   "beat": 4
+  },
+  {
+   "w": "militaires.",
+   "start": 23.115,
+   "end": 23.595,
+   "beat": 4
+  },
+  {
+   "w": "Alors,",
+   "start": 23.733,
+   "end": 23.973,
+   "beat": 5
+  },
+  {
+   "w": "quand",
+   "start": 24.233,
+   "end": 24.313,
+   "beat": 5
+  },
+  {
+   "w": "la",
+   "start": 24.313,
+   "end": 24.453,
+   "beat": 5
+  },
+  {
+   "w": "paix",
+   "start": 24.453,
+   "end": 24.673,
+   "beat": 5
+  },
+  {
+   "w": "recule,",
+   "start": 24.673,
+   "end": 25.053,
+   "beat": 5
+  },
+  {
+   "w": "qui",
+   "start": 25.193,
+   "end": 25.313,
+   "beat": 5
+  },
+  {
+   "w": "gagne",
+   "start": 25.313,
+   "end": 25.673,
+   "beat": 5
+  },
+  {
+   "w": "et",
+   "start": 25.673,
+   "end": 25.853,
+   "beat": 5
+  },
+  {
+   "w": "qui",
+   "start": 25.853,
+   "end": 26.053,
+   "beat": 5
+  },
+  {
+   "w": "perd",
+   "start": 26.053,
+   "end": 26.293,
+   "beat": 5
+  },
+  {
+   "w": "sur",
+   "start": 26.293,
+   "end": 26.473,
+   "beat": 5
+  },
+  {
+   "w": "les",
+   "start": 26.473,
+   "end": 26.593,
+   "beat": 5
+  },
+  {
+   "w": "marchés ?",
+   "start": 26.593,
+   "end": 26.993,
+   "beat": 5
+  },
+  {
+   "w": "Ce",
+   "start": 27.182,
+   "end": 27.362,
+   "beat": 6
+  },
+  {
+   "w": "dossier,",
+   "start": 27.362,
+   "end": 27.762,
+   "beat": 6
+  },
+  {
+   "w": "je",
+   "start": 27.762,
+   "end": 27.902,
+   "beat": 6
+  },
+  {
+   "w": "le",
+   "start": 27.902,
+   "end": 28.022,
+   "beat": 6
+  },
+  {
+   "w": "suis",
+   "start": 28.022,
+   "end": 28.262,
+   "beat": 6
+  },
+  {
+   "w": "heure",
+   "start": 28.262,
+   "end": 28.502,
+   "beat": 6
+  },
+  {
+   "w": "par",
+   "start": 28.502,
+   "end": 28.702,
+   "beat": 6
+  },
+  {
+   "w": "heure",
+   "start": 28.702,
+   "end": 28.882,
+   "beat": 6
+  },
+  {
+   "w": "sur",
+   "start": 28.882,
+   "end": 29.082,
+   "beat": 6
+  },
+  {
+   "w": "mon",
+   "start": 29.082,
+   "end": 29.222,
+   "beat": 6
+  },
+  {
+   "w": "Telegram.",
+   "start": 29.222,
+   "end": 29.962,
+   "beat": 6
+  },
+  {
+   "w": "Lien",
+   "start": 30.022,
+   "end": 30.122,
+   "beat": 6
+  },
+  {
+   "w": "en",
+   "start": 30.122,
+   "end": 30.282,
+   "beat": 6
+  },
+  {
+   "w": "bio.",
+   "start": 30.282,
+   "end": 30.442,
+   "beat": 6
+  },
+  {
+   "w": "Premier",
+   "start": 30.651,
+   "end": 30.891,
+   "beat": 7
+  },
+  {
+   "w": "signal :",
+   "start": 30.891,
+   "end": 31.331,
+   "beat": 7
+  },
+  {
+   "w": "le",
+   "start": 31.671,
+   "end": 31.751,
+   "beat": 7
+  },
+  {
+   "w": "gaz",
+   "start": 31.751,
+   "end": 31.971,
+   "beat": 7
+  },
+  {
+   "w": "européen.",
+   "start": 31.971,
+   "end": 32.531,
+   "beat": 7
+  },
+  {
+   "w": "Près",
+   "start": 32.611,
+   "end": 32.751,
+   "beat": 7
+  },
+  {
+   "w": "de",
+   "start": 32.751,
+   "end": 32.931,
+   "beat": 7
+  },
+  {
+   "w": "8 %",
+   "start": 32.931,
+   "end": 33.151,
+   "beat": 7
+  },
+  {
+   "w": "de",
+   "start": 33.551,
+   "end": 33.751,
+   "beat": 7
+  },
+  {
+   "w": "baisse",
+   "start": 33.751,
+   "end": 34.071,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 34.071,
+   "end": 34.231,
+   "beat": 7
+  },
+  {
+   "w": "deux",
+   "start": 34.231,
+   "end": 34.451,
+   "beat": 7
+  },
+  {
+   "w": "séances",
+   "start": 34.451,
+   "end": 34.891,
+   "beat": 7
+  },
+  {
+   "w": "avant",
+   "start": 34.891,
+   "end": 35.131,
+   "beat": 7
+  },
+  {
+   "w": "Noël.",
+   "start": 35.131,
+   "end": 35.531,
+   "beat": 7
+  },
+  {
+   "w": "Sous",
+   "start": 35.723,
+   "end": 36.063,
+   "beat": 8
+  },
+  {
+   "w": "les",
+   "start": 36.063,
+   "end": 36.223,
+   "beat": 8
+  },
+  {
+   "w": "65",
+   "start": 36.223,
+   "end": 36.983,
+   "beat": 8
+  },
+  {
+   "w": "euros",
+   "start": 36.983,
+   "end": 36.983,
+   "beat": 8
+  },
+  {
+   "w": "le",
+   "start": 36.983,
+   "end": 37.123,
+   "beat": 8
+  },
+  {
+   "w": "mégawattheure",
+   "start": 37.123,
+   "end": 37.683,
+   "beat": 8
+  },
+  {
+   "w": "le",
+   "start": 37.683,
+   "end": 37.883,
+   "beat": 8
+  },
+  {
+   "w": "24",
+   "start": 37.883,
+   "end": 38.183,
+   "beat": 8
+  },
+  {
+   "w": "décembre,",
+   "start": 38.183,
+   "end": 38.883,
+   "beat": 8
+  },
+  {
+   "w": "contre",
+   "start": 38.883,
+   "end": 39.183,
+   "beat": 8
+  },
+  {
+   "w": "70",
+   "start": 39.183,
+   "end": 40.203,
+   "beat": 8
+  },
+  {
+   "w": "deux",
+   "start": 40.203,
+   "end": 40.423,
+   "beat": 8
+  },
+  {
+   "w": "jours",
+   "start": 40.423,
+   "end": 40.583,
+   "beat": 8
+  },
+  {
+   "w": "plus",
+   "start": 40.583,
+   "end": 40.783,
+   "beat": 8
+  },
+  {
+   "w": "tôt.",
+   "start": 40.783,
+   "end": 41.003,
+   "beat": 8
+  },
+  {
+   "w": "Deuxième",
+   "start": 41.092,
+   "end": 41.572,
+   "beat": 9
+  },
+  {
+   "w": "signal :",
+   "start": 41.572,
+   "end": 41.872,
+   "beat": 9
+  },
+  {
+   "w": "la",
+   "start": 42.252,
+   "end": 42.352,
+   "beat": 9
+  },
+  {
+   "w": "défense.",
+   "start": 42.352,
+   "end": 42.992,
+   "beat": 9
+  },
+  {
+   "w": "Ces",
+   "start": 43.052,
+   "end": 43.232,
+   "beat": 9
+  },
+  {
+   "w": "valeurs",
+   "start": 43.232,
+   "end": 43.572,
+   "beat": 9
+  },
+  {
+   "w": "reculent",
+   "start": 43.572,
+   "end": 43.912,
+   "beat": 9
+  },
+  {
+   "w": "souvent",
+   "start": 43.912,
+   "end": 44.252,
+   "beat": 9
+  },
+  {
+   "w": "les",
+   "start": 44.252,
+   "end": 44.532,
+   "beat": 9
+  },
+  {
+   "w": "jours",
+   "start": 44.532,
+   "end": 44.712,
+   "beat": 9
+  },
+  {
+   "w": "où",
+   "start": 44.712,
+   "end": 44.872,
+   "beat": 9
+  },
+  {
+   "w": "la",
+   "start": 44.872,
+   "end": 44.992,
+   "beat": 9
+  },
+  {
+   "w": "paix",
+   "start": 44.992,
+   "end": 45.232,
+   "beat": 9
+  },
+  {
+   "w": "avance.",
+   "start": 45.232,
+   "end": 45.592,
+   "beat": 9
+  },
+  {
+   "w": "Mais",
+   "start": 45.779,
+   "end": 45.979,
+   "beat": 10
+  },
+  {
+   "w": "elles",
+   "start": 45.979,
+   "end": 46.119,
+   "beat": 10
+  },
+  {
+   "w": "n'avancent",
+   "start": 46.219,
+   "end": 46.439,
+   "beat": 10
+  },
+  {
+   "w": "pas",
+   "start": 46.439,
+   "end": 46.599,
+   "beat": 10
+  },
+  {
+   "w": "toutes",
+   "start": 46.599,
+   "end": 46.759,
+   "beat": 10
+  },
+  {
+   "w": "au",
+   "start": 46.759,
+   "end": 47.039,
+   "beat": 10
+  },
+  {
+   "w": "même",
+   "start": 47.039,
+   "end": 47.199,
+   "beat": 10
+  },
+  {
+   "w": "pas :",
+   "start": 47.199,
+   "end": 47.479,
+   "beat": 10
+  },
+  {
+   "w": "au",
+   "start": 47.639,
+   "end": 47.699,
+   "beat": 10
+  },
+  {
+   "w": "8",
+   "start": 47.699,
+   "end": 47.879,
+   "beat": 10
+  },
+  {
+   "w": "décembre,",
+   "start": 47.879,
+   "end": 48.439,
+   "beat": 10
+  },
+  {
+   "w": "Saab",
+   "start": 48.539,
+   "end": 48.879,
+   "beat": 10
+  },
+  {
+   "w": "prenait",
+   "start": 48.879,
+   "end": 49.319,
+   "beat": 10
+  },
+  {
+   "w": "28 %",
+   "start": 49.319,
+   "end": 49.619,
+   "beat": 10
+  },
+  {
+   "w": "depuis",
+   "start": 50.019,
+   "end": 50.239,
+   "beat": 10
+  },
+  {
+   "w": "janvier,",
+   "start": 50.239,
+   "end": 50.739,
+   "beat": 10
+  },
+  {
+   "w": "Thales",
+   "start": 50.739,
+   "end": 51.119,
+   "beat": 10
+  },
+  {
+   "w": "13 %.",
+   "start": 51.119,
+   "end": 52.099,
+   "beat": 10
+  },
+  {
+   "w": "Rheinmetall,",
+   "start": 52.556,
+   "end": 52.816,
+   "beat": 11
+  },
+  {
+   "w": "lui,",
+   "start": 52.816,
+   "end": 53.076,
+   "beat": 11
+  },
+  {
+   "w": "avait",
+   "start": 53.076,
+   "end": 53.416,
+   "beat": 11
+  },
+  {
+   "w": "perdu",
+   "start": 53.416,
+   "end": 53.796,
+   "beat": 11
+  },
+  {
+   "w": "51 %.",
+   "start": 53.796,
+   "end": 54.976,
+   "beat": 11
+  },
+  {
+   "w": "La",
+   "start": 54.976,
+   "end": 55.196,
+   "beat": 11
+  },
+  {
+   "w": "faute",
+   "start": 55.196,
+   "end": 55.516,
+   "beat": 11
+  },
+  {
+   "w": "à",
+   "start": 55.516,
+   "end": 55.676,
+   "beat": 11
+  },
+  {
+   "w": "ses",
+   "start": 55.676,
+   "end": 55.816,
+   "beat": 11
+  },
+  {
+   "w": "propres",
+   "start": 55.816,
+   "end": 56.256,
+   "beat": 11
+  },
+  {
+   "w": "retards,",
+   "start": 56.256,
+   "end": 56.756,
+   "beat": 11
+  },
+  {
+   "w": "pas",
+   "start": 56.856,
+   "end": 56.936,
+   "beat": 11
+  },
+  {
+   "w": "à",
+   "start": 56.936,
+   "end": 57.036,
+   "beat": 11
+  },
+  {
+   "w": "la",
+   "start": 57.036,
+   "end": 57.076,
+   "beat": 11
+  },
+  {
+   "w": "paix.",
+   "start": 57.076,
+   "end": 57.296,
+   "beat": 11
+  },
+  {
+   "w": "Lundi,",
+   "start": 57.389,
+   "end": 57.869,
+   "beat": 12
+  },
+  {
+   "w": "les",
+   "start": 58.029,
+   "end": 58.109,
+   "beat": 12
+  },
+  {
+   "w": "Bourses",
+   "start": 58.109,
+   "end": 58.449,
+   "beat": 12
+  },
+  {
+   "w": "européennes",
+   "start": 58.449,
+   "end": 58.829,
+   "beat": 12
+  },
+  {
+   "w": "rouvrent :",
+   "start": 58.829,
+   "end": 59.269,
+   "beat": 12
+  },
+  {
+   "w": "premier",
+   "start": 59.349,
+   "end": 59.669,
+   "beat": 12
+  },
+  {
+   "w": "vrai",
+   "start": 59.669,
+   "end": 59.949,
+   "beat": 12
+  },
+  {
+   "w": "test",
+   "start": 59.949,
+   "end": 60.329,
+   "beat": 12
+  },
+  {
+   "w": "après",
+   "start": 60.329,
+   "end": 60.629,
+   "beat": 12
+  },
+  {
+   "w": "ces",
+   "start": 60.629,
+   "end": 60.829,
+   "beat": 12
+  },
+  {
+   "w": "frappes.",
+   "start": 60.829,
+   "end": 61.269,
+   "beat": 12
+  },
+  {
+   "w": "Prochaines",
+   "start": 61.363,
+   "end": 61.763,
+   "beat": 13
+  },
+  {
+   "w": "trêves :",
+   "start": 61.763,
+   "end": 62.223,
+   "beat": 13
+  },
+  {
+   "w": "du",
+   "start": 62.223,
+   "end": 62.443,
+   "beat": 13
+  },
+  {
+   "w": "31",
+   "start": 62.443,
+   "end": 62.763,
+   "beat": 13
+  },
+  {
+   "w": "décembre",
+   "start": 62.763,
+   "end": 63.423,
+   "beat": 13
+  },
+  {
+   "w": "au",
+   "start": 63.423,
+   "end": 63.543,
+   "beat": 13
+  },
+  {
+   "w": "2",
+   "start": 63.543,
+   "end": 63.743,
+   "beat": 13
+  },
+  {
+   "w": "janvier,",
+   "start": 63.743,
+   "end": 64.183,
+   "beat": 13
+  },
+  {
+   "w": "puis",
+   "start": 64.183,
+   "end": 64.443,
+   "beat": 13
+  },
+  {
+   "w": "du",
+   "start": 64.443,
+   "end": 64.603,
+   "beat": 13
+  },
+  {
+   "w": "6",
+   "start": 64.603,
+   "end": 64.943,
+   "beat": 13
+  },
+  {
+   "w": "au",
+   "start": 64.943,
+   "end": 65.223,
+   "beat": 13
+  },
+  {
+   "w": "8",
+   "start": 65.223,
+   "end": 65.423,
+   "beat": 13
+  },
+  {
+   "w": "janvier.",
+   "start": 65.423,
+   "end": 65.863,
+   "beat": 13
+  },
+  {
+   "w": "Alors,",
+   "start": 66.003,
+   "end": 66.283,
+   "beat": 14
+  },
+  {
+   "w": "simple",
+   "start": 66.283,
+   "end": 66.763,
+   "beat": 14
+  },
+  {
+   "w": "pause",
+   "start": 66.763,
+   "end": 67.043,
+   "beat": 14
+  },
+  {
+   "w": "des",
+   "start": 67.043,
+   "end": 67.223,
+   "beat": 14
+  },
+  {
+   "w": "fêtes…",
+   "start": 67.223,
+   "end": 67.563,
+   "beat": 14
+  },
+  {
+   "w": "ou",
+   "start": 67.563,
+   "end": 67.743,
+   "beat": 14
+  },
+  {
+   "w": "vrai",
+   "start": 67.743,
+   "end": 68.083,
+   "beat": 14
+  },
+  {
+   "w": "chemin",
+   "start": 68.083,
+   "end": 68.403,
+   "beat": 14
+  },
+  {
+   "w": "vers",
+   "start": 68.403,
+   "end": 68.563,
+   "beat": 14
+  },
+  {
+   "w": "la",
+   "start": 68.563,
+   "end": 68.703,
+   "beat": 14
+  },
+  {
+   "w": "paix ?",
+   "start": 68.703,
+   "end": 68.883,
+   "beat": 14
+  },
+  {
+   "w": "La",
+   "start": 69.027,
+   "end": 69.207,
+   "beat": 15
+  },
+  {
+   "w": "guerre",
+   "start": 69.207,
+   "end": 69.387,
+   "beat": 15
+  },
+  {
+   "w": "ne",
+   "start": 69.387,
+   "end": 69.607,
+   "beat": 15
+  },
+  {
+   "w": "prend",
+   "start": 69.607,
+   "end": 69.787,
+   "beat": 15
+  },
+  {
+   "w": "pas",
+   "start": 69.787,
+   "end": 69.987,
+   "beat": 15
+  },
+  {
+   "w": "de",
+   "start": 69.987,
+   "end": 70.047,
+   "beat": 15
+  },
+  {
+   "w": "vacances,",
+   "start": 70.047,
+   "end": 70.567,
+   "beat": 15
+  },
+  {
+   "w": "les",
+   "start": 70.727,
+   "end": 70.807,
+   "beat": 15
+  },
+  {
+   "w": "marchés",
+   "start": 70.807,
+   "end": 71.207,
+   "beat": 15
+  },
+  {
+   "w": "non",
+   "start": 71.207,
+   "end": 71.347,
+   "beat": 15
+  },
+  {
+   "w": "plus.",
+   "start": 71.347,
+   "end": 71.607,
+   "beat": 15
+  },
+  {
+   "w": "Sur",
+   "start": 71.867,
+   "end": 71.967,
+   "beat": 15
+  },
+  {
+   "w": "mon",
+   "start": 71.967,
+   "end": 72.107,
+   "beat": 15
+  },
+  {
+   "w": "canal",
+   "start": 72.107,
+   "end": 72.367,
+   "beat": 15
+  },
+  {
+   "w": "Telegram",
+   "start": 72.367,
+   "end": 73.227,
+   "beat": 15
+  },
+  {
+   "w": "gratuit,",
+   "start": 73.227,
+   "end": 73.227,
+   "beat": 15
+  },
+  {
+   "w": "plus",
+   "start": 73.467,
+   "end": 73.587,
+   "beat": 15
+  },
+  {
+   "w": "de",
+   "start": 73.587,
+   "end": 73.747,
+   "beat": 15
+  },
+  {
+   "w": "22 000",
+   "start": 74.067,
+   "end": 74.247,
+   "beat": 15
+  },
+  {
+   "w": "personnes",
+   "start": 74.247,
+   "end": 74.667,
+   "beat": 15
+  },
+  {
+   "w": "reçoivent",
+   "start": 74.667,
+   "end": 75.247,
+   "beat": 15
+  },
+  {
+   "w": "l'actu",
+   "start": 75.347,
+   "end": 75.607,
+   "beat": 15
+  },
+  {
+   "w": "géopolitique",
+   "start": 75.607,
+   "end": 76.427,
+   "beat": 15
+  },
+  {
+   "w": "et",
+   "start": 76.427,
+   "end": 76.527,
+   "beat": 15
+  },
+  {
+   "w": "financière",
+   "start": 76.527,
+   "end": 77.147,
+   "beat": 15
+  },
+  {
+   "w": "décortiquée,",
+   "start": 77.147,
+   "end": 77.807,
+   "beat": 15
+  },
+  {
+   "w": "mes",
+   "start": 78.187,
+   "end": 78.307,
+   "beat": 15
+  },
+  {
+   "w": "analyses",
+   "start": 78.307,
+   "end": 78.627,
+   "beat": 15
+  },
+  {
+   "w": "d'actions",
+   "start": 78.847,
+   "end": 79.067,
+   "beat": 15
+  },
+  {
+   "w": "détaillées",
+   "start": 79.067,
+   "end": 79.727,
+   "beat": 15
+  },
+  {
+   "w": "et",
+   "start": 79.727,
+   "end": 79.927,
+   "beat": 15
+  },
+  {
+   "w": "mes",
+   "start": 79.927,
+   "end": 80.047,
+   "beat": 15
+  },
+  {
+   "w": "opportunités",
+   "start": 80.047,
+   "end": 80.867,
+   "beat": 15
+  },
+  {
+   "w": "en",
+   "start": 80.867,
+   "end": 81.107,
+   "beat": 15
+  },
+  {
+   "w": "temps",
+   "start": 81.107,
+   "end": 81.247,
+   "beat": 15
+  },
+  {
+   "w": "réel.",
+   "start": 81.247,
+   "end": 81.607,
+   "beat": 15
+  },
+  {
+   "w": "Ne",
+   "start": 81.687,
+   "end": 81.787,
+   "beat": 15
+  },
+  {
+   "w": "découvre",
+   "start": 81.787,
+   "end": 82.247,
+   "beat": 15
+  },
+  {
+   "w": "pas",
+   "start": 82.247,
+   "end": 82.407,
+   "beat": 15
+  },
+  {
+   "w": "la",
+   "start": 82.407,
+   "end": 82.507,
+   "beat": 15
+  },
+  {
+   "w": "suite",
+   "start": 82.507,
+   "end": 82.727,
+   "beat": 15
+  },
+  {
+   "w": "lundi :",
+   "start": 82.727,
+   "end": 83.227,
+   "beat": 15
+  },
+  {
+   "w": "lien",
+   "start": 83.367,
+   "end": 83.567,
+   "beat": 15
+  },
+  {
+   "w": "en",
+   "start": 83.607,
+   "end": 83.667,
+   "beat": 15
+  },
+  {
+   "w": "bio.",
+   "start": 83.667,
+   "end": 83.827,
+   "beat": 15
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "beat": 0,
+   "end": 1.14
+  },
+  {
+   "start": 1.14,
+   "lines": [
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "beat": 0,
+   "end": 1.9
+  },
+  {
+   "start": 1.9,
+   "lines": [
+    [
+     8,
+     9
+    ]
+   ],
+   "beat": 0,
+   "end": 2.48
+  },
+  {
+   "start": 2.48,
+   "lines": [
+    [
+     10,
+     11
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "beat": 0,
+   "end": 3.64
+  },
+  {
+   "start": 3.64,
+   "lines": [
+    [
+     14,
+     15
+    ]
+   ],
+   "beat": 0,
+   "end": 4.316
+  },
+  {
+   "start": 4.316,
+   "lines": [
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "beat": 1,
+   "end": 5.276
+  },
+  {
+   "start": 5.276,
+   "lines": [
+    [
+     19,
+     20
+    ],
+    [
+     21
+    ]
+   ],
+   "beat": 1,
+   "end": 6.056
+  },
+  {
+   "start": 6.056,
+   "lines": [
+    [
+     22,
+     23
+    ]
+   ],
+   "beat": 1,
+   "end": 6.796
+  },
+  {
+   "start": 6.796,
+   "lines": [
+    [
+     24,
+     25
+    ],
+    [
+     26,
+     27
+    ]
+   ],
+   "beat": 1,
+   "end": 7.876
+  },
+  {
+   "start": 7.876,
+   "lines": [
+    [
+     28,
+     29
+    ],
+    [
+     30
+    ]
+   ],
+   "beat": 1,
+   "end": 8.516
+  },
+  {
+   "start": 8.516,
+   "lines": [
+    [
+     31,
+     32
+    ],
+    [
+     33,
+     34
+    ]
+   ],
+   "beat": 1,
+   "end": 9.316
+  },
+  {
+   "start": 9.316,
+   "lines": [
+    [
+     35,
+     36,
+     37
+    ]
+   ],
+   "beat": 1,
+   "end": 10.029
+  },
+  {
+   "start": 10.029,
+   "lines": [
+    [
+     38,
+     39
+    ],
+    [
+     40,
+     41
+    ]
+   ],
+   "beat": 2,
+   "end": 10.529
+  },
+  {
+   "start": 10.529,
+   "lines": [
+    [
+     42,
+     43
+    ]
+   ],
+   "beat": 2,
+   "end": 11.089
+  },
+  {
+   "start": 11.089,
+   "lines": [
+    [
+     44,
+     45
+    ]
+   ],
+   "beat": 2,
+   "end": 11.889
+  },
+  {
+   "start": 11.889,
+   "lines": [
+    [
+     46,
+     47
+    ]
+   ],
+   "beat": 2,
+   "end": 12.969
+  },
+  {
+   "start": 12.969,
+   "lines": [
+    [
+     48
+    ],
+    [
+     49,
+     50
+    ]
+   ],
+   "beat": 2,
+   "end": 13.829
+  },
+  {
+   "start": 13.829,
+   "lines": [
+    [
+     51,
+     52
+    ]
+   ],
+   "beat": 2,
+   "end": 14.562
+  },
+  {
+   "start": 14.562,
+   "lines": [
+    [
+     53,
+     54
+    ],
+    [
+     55,
+     56
+    ]
+   ],
+   "beat": 3,
+   "end": 15.542
+  },
+  {
+   "start": 15.542,
+   "lines": [
+    [
+     57,
+     58
+    ],
+    [
+     59
+    ]
+   ],
+   "beat": 3,
+   "end": 16.582
+  },
+  {
+   "start": 16.582,
+   "lines": [
+    [
+     60,
+     61,
+     62
+    ],
+    [
+     63
+    ]
+   ],
+   "beat": 3,
+   "end": 17.762
+  },
+  {
+   "start": 17.762,
+   "lines": [
+    [
+     64,
+     65
+    ]
+   ],
+   "beat": 3,
+   "end": 18.682
+  },
+  {
+   "start": 18.682,
+   "lines": [
+    [
+     66,
+     67
+    ],
+    [
+     68,
+     69
+    ]
+   ],
+   "beat": 3,
+   "end": 19.642
+  },
+  {
+   "start": 19.642,
+   "lines": [
+    [
+     70
+    ]
+   ],
+   "beat": 3,
+   "end": 20.335
+  },
+  {
+   "start": 20.335,
+   "lines": [
+    [
+     71,
+     72
+    ],
+    [
+     73,
+     74
+    ]
+   ],
+   "beat": 4,
+   "end": 21.455
+  },
+  {
+   "start": 21.455,
+   "lines": [
+    [
+     75,
+     76
+    ],
+    [
+     77,
+     78
+    ]
+   ],
+   "beat": 4,
+   "end": 22.615
+  },
+  {
+   "start": 22.615,
+   "lines": [
+    [
+     79,
+     80
+    ],
+    [
+     81
+    ]
+   ],
+   "beat": 4,
+   "end": 23.733
+  },
+  {
+   "start": 23.733,
+   "lines": [
+    [
+     82,
+     83
+    ],
+    [
+     84,
+     85
+    ]
+   ],
+   "beat": 5,
+   "end": 24.673
+  },
+  {
+   "start": 24.673,
+   "lines": [
+    [
+     86
+    ],
+    [
+     87,
+     88
+    ]
+   ],
+   "beat": 5,
+   "end": 25.673
+  },
+  {
+   "start": 25.673,
+   "lines": [
+    [
+     89,
+     90,
+     91
+    ]
+   ],
+   "beat": 5,
+   "end": 26.293
+  },
+  {
+   "start": 26.293,
+   "lines": [
+    [
+     92,
+     93
+    ],
+    [
+     94
+    ]
+   ],
+   "beat": 5,
+   "end": 27.182
+  },
+  {
+   "start": 27.182,
+   "lines": [
+    [
+     95,
+     96
+    ]
+   ],
+   "beat": 6,
+   "end": 27.762
+  },
+  {
+   "start": 27.762,
+   "lines": [
+    [
+     97,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "beat": 6,
+   "end": 28.502
+  },
+  {
+   "start": 28.502,
+   "lines": [
+    [
+     101,
+     102,
+     103
+    ]
+   ],
+   "beat": 6,
+   "end": 29.082
+  },
+  {
+   "start": 29.082,
+   "lines": [
+    [
+     104,
+     105
+    ]
+   ],
+   "beat": 6,
+   "end": 30.022
+  },
+  {
+   "start": 30.022,
+   "lines": [
+    [
+     106,
+     107,
+     108
+    ]
+   ],
+   "beat": 6,
+   "end": 30.651
+  },
+  {
+   "start": 30.651,
+   "lines": [
+    [
+     109,
+     110
+    ]
+   ],
+   "beat": 7,
+   "end": 31.671
+  },
+  {
+   "start": 31.671,
+   "lines": [
+    [
+     111,
+     112
+    ],
+    [
+     113
+    ]
+   ],
+   "beat": 7,
+   "end": 32.611
+  },
+  {
+   "start": 32.611,
+   "lines": [
+    [
+     114,
+     115,
+     116
+    ]
+   ],
+   "beat": 7,
+   "end": 33.551
+  },
+  {
+   "start": 33.551,
+   "lines": [
+    [
+     117,
+     118
+    ],
+    [
+     119,
+     120
+    ]
+   ],
+   "beat": 7,
+   "end": 34.451
+  },
+  {
+   "start": 34.451,
+   "lines": [
+    [
+     121
+    ],
+    [
+     122,
+     123
+    ]
+   ],
+   "beat": 7,
+   "end": 35.723
+  },
+  {
+   "start": 35.723,
+   "lines": [
+    [
+     124,
+     125
+    ],
+    [
+     126,
+     127
+    ]
+   ],
+   "beat": 8,
+   "end": 36.983
+  },
+  {
+   "start": 36.983,
+   "lines": [
+    [
+     128,
+     129
+    ],
+    [
+     130,
+     131
+    ]
+   ],
+   "beat": 8,
+   "end": 38.183
+  },
+  {
+   "start": 38.183,
+   "lines": [
+    [
+     132
+    ],
+    [
+     133,
+     134,
+     135
+    ]
+   ],
+   "beat": 8,
+   "end": 40.423
+  },
+  {
+   "start": 40.423,
+   "lines": [
+    [
+     136
+    ],
+    [
+     137,
+     138
+    ]
+   ],
+   "beat": 8,
+   "end": 41.092
+  },
+  {
+   "start": 41.092,
+   "lines": [
+    [
+     139,
+     140
+    ]
+   ],
+   "beat": 9,
+   "end": 42.252
+  },
+  {
+   "start": 42.252,
+   "lines": [
+    [
+     141,
+     142
+    ]
+   ],
+   "beat": 9,
+   "end": 43.052
+  },
+  {
+   "start": 43.052,
+   "lines": [
+    [
+     143,
+     144
+    ],
+    [
+     145
+    ]
+   ],
+   "beat": 9,
+   "end": 43.912
+  },
+  {
+   "start": 43.912,
+   "lines": [
+    [
+     146,
+     147
+    ],
+    [
+     148,
+     149
+    ]
+   ],
+   "beat": 9,
+   "end": 44.872
+  },
+  {
+   "start": 44.872,
+   "lines": [
+    [
+     150,
+     151
+    ],
+    [
+     152
+    ]
+   ],
+   "beat": 9,
+   "end": 45.779
+  },
+  {
+   "start": 45.779,
+   "lines": [
+    [
+     153,
+     154
+    ],
+    [
+     155
+    ]
+   ],
+   "beat": 10,
+   "end": 46.439
+  },
+  {
+   "start": 46.439,
+   "lines": [
+    [
+     156,
+     157
+    ],
+    [
+     158,
+     159
+    ]
+   ],
+   "beat": 10,
+   "end": 47.199
+  },
+  {
+   "start": 47.199,
+   "lines": [
+    [
+     160
+    ]
+   ],
+   "beat": 10,
+   "end": 47.639
+  },
+  {
+   "start": 47.639,
+   "lines": [
+    [
+     161,
+     162
+    ],
+    [
+     163
+    ]
+   ],
+   "beat": 10,
+   "end": 48.539
+  },
+  {
+   "start": 48.539,
+   "lines": [
+    [
+     164,
+     165
+    ],
+    [
+     166,
+     167
+    ]
+   ],
+   "beat": 10,
+   "end": 50.239
+  },
+  {
+   "start": 50.239,
+   "lines": [
+    [
+     168
+    ],
+    [
+     169,
+     170
+    ]
+   ],
+   "beat": 10,
+   "end": 52.556
+  },
+  {
+   "start": 52.556,
+   "lines": [
+    [
+     171,
+     172
+    ]
+   ],
+   "beat": 11,
+   "end": 53.076
+  },
+  {
+   "start": 53.076,
+   "lines": [
+    [
+     173
+    ],
+    [
+     174,
+     175
+    ]
+   ],
+   "beat": 11,
+   "end": 54.976
+  },
+  {
+   "start": 54.976,
+   "lines": [
+    [
+     176,
+     177,
+     178
+    ]
+   ],
+   "beat": 11,
+   "end": 55.676
+  },
+  {
+   "start": 55.676,
+   "lines": [
+    [
+     179,
+     180
+    ],
+    [
+     181
+    ]
+   ],
+   "beat": 11,
+   "end": 56.856
+  },
+  {
+   "start": 56.856,
+   "lines": [
+    [
+     182,
+     183
+    ],
+    [
+     184,
+     185
+    ]
+   ],
+   "beat": 11,
+   "end": 57.389
+  },
+  {
+   "start": 57.389,
+   "lines": [
+    [
+     186,
+     187
+    ],
+    [
+     188
+    ]
+   ],
+   "beat": 12,
+   "end": 58.449
+  },
+  {
+   "start": 58.449,
+   "lines": [
+    [
+     189
+    ],
+    [
+     190
+    ]
+   ],
+   "beat": 12,
+   "end": 59.349
+  },
+  {
+   "start": 59.349,
+   "lines": [
+    [
+     191,
+     192
+    ],
+    [
+     193,
+     194
+    ]
+   ],
+   "beat": 12,
+   "end": 60.629
+  },
+  {
+   "start": 60.629,
+   "lines": [
+    [
+     195,
+     196
+    ]
+   ],
+   "beat": 12,
+   "end": 61.363
+  },
+  {
+   "start": 61.363,
+   "lines": [
+    [
+     197
+    ],
+    [
+     198
+    ]
+   ],
+   "beat": 13,
+   "end": 62.223
+  },
+  {
+   "start": 62.223,
+   "lines": [
+    [
+     199,
+     200
+    ],
+    [
+     201
+    ]
+   ],
+   "beat": 13,
+   "end": 63.423
+  },
+  {
+   "start": 63.423,
+   "lines": [
+    [
+     202,
+     203,
+     204
+    ]
+   ],
+   "beat": 13,
+   "end": 64.183
+  },
+  {
+   "start": 64.183,
+   "lines": [
+    [
+     205,
+     206,
+     207
+    ]
+   ],
+   "beat": 13,
+   "end": 64.943
+  },
+  {
+   "start": 64.943,
+   "lines": [
+    [
+     208,
+     209,
+     210
+    ]
+   ],
+   "beat": 13,
+   "end": 66.003
+  },
+  {
+   "start": 66.003,
+   "lines": [
+    [
+     211
+    ],
+    [
+     212,
+     213
+    ]
+   ],
+   "beat": 14,
+   "end": 67.043
+  },
+  {
+   "start": 67.043,
+   "lines": [
+    [
+     214,
+     215
+    ]
+   ],
+   "beat": 14,
+   "end": 67.563
+  },
+  {
+   "start": 67.563,
+   "lines": [
+    [
+     216,
+     217
+    ],
+    [
+     218,
+     219
+    ]
+   ],
+   "beat": 14,
+   "end": 68.563
+  },
+  {
+   "start": 68.563,
+   "lines": [
+    [
+     220,
+     221
+    ]
+   ],
+   "beat": 14,
+   "end": 69.027
+  },
+  {
+   "start": 69.027,
+   "lines": [
+    [
+     222,
+     223
+    ],
+    [
+     224,
+     225
+    ]
+   ],
+   "beat": 15,
+   "end": 69.787
+  },
+  {
+   "start": 69.787,
+   "lines": [
+    [
+     226,
+     227
+    ],
+    [
+     228
+    ]
+   ],
+   "beat": 15,
+   "end": 70.727
+  },
+  {
+   "start": 70.727,
+   "lines": [
+    [
+     229,
+     230
+    ],
+    [
+     231,
+     232
+    ]
+   ],
+   "beat": 15,
+   "end": 71.867
+  },
+  {
+   "start": 71.867,
+   "lines": [
+    [
+     233,
+     234,
+     235
+    ],
+    [
+     236
+    ]
+   ],
+   "beat": 15,
+   "end": 73.227
+  },
+  {
+   "start": 73.227,
+   "lines": [
+    [
+     237,
+     238
+    ],
+    [
+     239,
+     240
+    ]
+   ],
+   "beat": 15,
+   "end": 74.247
+  },
+  {
+   "start": 74.247,
+   "lines": [
+    [
+     241
+    ],
+    [
+     242,
+     243
+    ]
+   ],
+   "beat": 15,
+   "end": 75.607
+  },
+  {
+   "start": 75.607,
+   "lines": [
+    [
+     244
+    ],
+    [
+     245,
+     246
+    ]
+   ],
+   "beat": 15,
+   "end": 77.147
+  },
+  {
+   "start": 77.147,
+   "lines": [
+    [
+     247
+    ],
+    [
+     248,
+     249
+    ]
+   ],
+   "beat": 15,
+   "end": 78.847
+  },
+  {
+   "start": 78.847,
+   "lines": [
+    [
+     250
+    ],
+    [
+     251
+    ]
+   ],
+   "beat": 15,
+   "end": 79.727
+  },
+  {
+   "start": 79.727,
+   "lines": [
+    [
+     252,
+     253
+    ],
+    [
+     254
+    ]
+   ],
+   "beat": 15,
+   "end": 80.867
+  },
+  {
+   "start": 80.867,
+   "lines": [
+    [
+     255,
+     256
+    ],
+    [
+     257
+    ]
+   ],
+   "beat": 15,
+   "end": 81.687
+  },
+  {
+   "start": 81.687,
+   "lines": [
+    [
+     258,
+     259
+    ],
+    [
+     260
+    ]
+   ],
+   "beat": 15,
+   "end": 82.407
+  },
+  {
+   "start": 82.407,
+   "lines": [
+    [
+     261,
+     262
+    ],
+    [
+     263
+    ]
+   ],
+   "beat": 15,
+   "end": 83.367
+  },
+  {
+   "start": 83.367,
+   "lines": [
+    [
+     264,
+     265,
+     266
+    ]
+   ],
+   "beat": 15,
+   "end": 84.17
+  }
+ ],
+ "overlays": [
+  {
+   "type": "date",
+   "text": "SAMEDI 26 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+   "until_beat": 1,
+   "start": 0.0,
+   "end": 10.029
+  },
+  {
+   "type": "news",
+   "at_word": 4,
+   "left": "UKRAINE · RUSSIE",
+   "right": "26 DÉC. 2026",
+   "tag": "FIN DE LA TRÊVE",
+   "headline": "Kiev visée par des missiles balistiques une heure après la fin de la trêve de Noël",
+   "highlight": "une heure après",
+   "sub": "trêve de 48 h, la première des trois prévues · AFP via Boursorama · 26 déc. 2026",
+   "start": 1.14,
+   "end": 4.316
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "KIEV · NUIT DU 25 AU 26 DÉC.",
+   "value_from": 0,
+   "value_to": 11,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": "",
+   "color": "red",
+   "pill": "BLESSÉS AU MOINS · EAU COUPÉE",
+   "desc": "administration militaire de Kiev · AFP via Euronews · 26 déc. 2026",
+   "start": 4.316,
+   "end": 10.029
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "PROLONGATION",
+    "REFUSÉE"
+   ],
+   "at_word": 7,
+   "start": 11.509,
+   "end": 14.562
+  },
+  {
+   "type": "source",
+   "text": "Kremlin, vendredi 25 déc. · AFP via Euronews · 26 déc. 2026",
+   "start": 10.029,
+   "end": 14.562
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "VIOLATIONS · SELON KIEV",
+    "value_to": 7380,
+    "decimals": 0,
+    "prefix": "> ",
+    "suffix": "",
+    "color": "red",
+    "desc": "surtout des drones · AFP via Euronews · 26 déc. 2026"
+   },
+   "b_at_word": 13,
+   "b": {
+    "kicker": "VIOLATIONS · SELON MOSCOU",
+    "value_to": 3000,
+    "decimals": 0,
+    "prefix": "> ",
+    "suffix": "",
+    "color": "red",
+    "desc": "chiffres non vérifiés · AFP via Euronews · 26 déc. 2026"
+   },
+   "start": 14.562,
+   "end": 20.335,
+   "b_t": 18.682
+  },
+  {
+   "type": "news",
+   "at_word": 0,
+   "left": "MINISTÈRE RUSSE DE LA DÉFENSE",
+   "right": "26 DÉC. 2026",
+   "tag": "MOSCOU REVENDIQUE",
+   "headline": "Frappe sur une centrale électrique qui alimente des sites de production militaire",
+   "highlight": "centrale électrique",
+   "sub": "AFP via Euronews · 26 déc. 2026",
+   "start": 20.335,
+   "end": 23.733
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "QUI GAGNE,",
+    "QUI PERD ?"
+   ],
+   "at_word": 5,
+   "start": 25.193,
+   "end": 27.182
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_1eaa56f0.jpg",
+   "bio_at_word": 13,
+   "start": 27.182,
+   "end": 30.651,
+   "bio_t": 30.282
+  },
+  {
+   "type": "screen_counter",
+   "logo": "EUR",
+   "kicker": "GAZ EUROPÉEN · TTF",
+   "value_from": 0,
+   "value_to": -7.8,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "pill": "EN DEUX SÉANCES · 22 → 24 DÉC.",
+   "desc": "ICE Endex via Cotidianul · 24 déc. 2026",
+   "start": 30.651,
+   "end": 35.723
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "MAR. 22 DÉC.",
+    "logo": "EUR",
+    "value_to": 70.09,
+    "decimals": 2,
+    "suffix": " €",
+    "color": "green",
+    "desc": "le mégawattheure · contrat janvier · ICE Endex via Cotidianul · 24 déc. 2026"
+   },
+   "b_at_word": 9,
+   "b": {
+    "kicker": "JEU. 24 DÉC. · PLUS BAS",
+    "logo": "EUR",
+    "value_to": 64.66,
+    "decimals": 2,
+    "suffix": " €",
+    "color": "red",
+    "desc": "≈ −7,8 % en deux séances · ICE Endex via Cotidianul · 24 déc. 2026"
+   },
+   "start": 35.723,
+   "end": 41.092,
+   "b_t": 38.883,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "LA PAIX AVANCE ?",
+    "LA DÉFENSE RECULE"
+   ],
+   "at_word": 4,
+   "start": 43.052,
+   "end": 45.779
+  },
+  {
+   "type": "source",
+   "text": "souvent −1 à −3 % ces jours-là · TradingView via Gilaver · 9 déc. 2026",
+   "start": 41.092,
+   "end": 45.779
+  },
+  {
+   "type": "tickers",
+   "title": "DÉFENSE · DEPUIS JANVIER · AU 8 DÉC.",
+   "rows": [
+    {
+     "name": "Saab",
+     "pct": "+28 %",
+     "at_word": 11,
+     "up": true,
+     "key": "SAAB",
+     "t": 48.489
+    },
+    {
+     "name": "Thales",
+     "pct": "+13 %",
+     "at_word": 16,
+     "up": true,
+     "key": "HO",
+     "t": 50.689
+    }
+   ],
+   "start": 45.779,
+   "end": 52.336
+  },
+  {
+   "type": "source",
+   "text": "TradingView via Gilaver · 9 déc. 2026",
+   "start": 45.779,
+   "end": 52.336
+  },
+  {
+   "type": "stock",
+   "key": "RHM",
+   "name": "Rheinmetall",
+   "sub": "depuis janvier · au 8 déc. 2026",
+   "pct": "−51 %",
+   "up": false,
+   "size": "big",
+   "y": 1500,
+   "at_word": 0,
+   "start": 52.556,
+   "end": 57.389
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "SES PROPRES",
+    "RETARDS"
+   ],
+   "at_word": 6,
+   "start": 55.196,
+   "end": 57.389
+  },
+  {
+   "type": "source",
+   "text": "objectif de ventes 2026 abaissé le 5 nov. · TradingView via Gilaver · 9 déc. 2026",
+   "start": 52.336,
+   "end": 57.389
+  },
+  {
+   "type": "date",
+   "text": "LUNDI 28 DÉCEMBRE · RÉOUVERTURE",
+   "until_beat": 0,
+   "start": 57.389,
+   "end": 61.363
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "LUNDI,",
+    "PREMIER TEST"
+   ],
+   "at_word": 5,
+   "start": 59.349,
+   "end": 61.363
+  },
+  {
+   "type": "ticket",
+   "at_word": 0,
+   "title": "À SURVEILLER",
+   "subtitle": "trêves de 48 h",
+   "rows": [
+    [
+     "31 déc. → 2 janv.",
+     "Nouvel An",
+     ""
+    ],
+    [
+     "6 → 8 janv.",
+     "Noël orthodoxe",
+     ""
+    ],
+    [
+     "Gaz TTF",
+     "< 65 €/MWh",
+     "EUR"
+    ]
+   ],
+   "total": [
+    "Défense",
+    "lundi 28 déc.",
+    "RHM"
+   ],
+   "start": 61.363,
+   "end": 66.003
+  },
+  {
+   "type": "source",
+   "text": "AFP via Boursorama · 26 déc. 2026 · aktiencheck · 22 déc. 2026",
+   "start": 61.363,
+   "end": 66.003
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "PAUSE DES FÊTES…",
+    "OU VRAIE PAIX ?"
+   ],
+   "at_word": 0,
+   "start": 66.003,
+   "end": 69.027
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Kiev, gaz, défense : la suite avant l'ouverture de lundi",
+   "imgs": [
+    "tg_3435c02c_top.jpg",
+    "tg_1eaa56f0.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 18,
+   "bio_at_word": 44,
+   "button": "ENTRE DANS LE CANAL",
+   "start": 69.027,
+   "end": 84.08,
+   "subs_t": 74.067,
+   "bio_t": 83.667
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b0.mp4",
+   "start": 0.0,
+   "end": 1.1,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "at_word": 4,
+   "src": "episodes/ep141_kiev_treve/broll/b0b.mp4",
+   "start": 1.1,
+   "end": 4.316,
+   "beat": 0
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep141_kiev_treve/broll/b1.mp4",
+   "start": 4.316,
+   "end": 10.029,
+   "beat": 1
+  },
+  {
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b2.mp4",
+   "start": 10.029,
+   "end": 14.562,
+   "beat": 2
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep141_kiev_treve/broll/b3.mp4",
+   "start": 14.562,
+   "end": 20.335,
+   "beat": 3
+  },
+  {
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b4.mp4",
+   "start": 20.335,
+   "end": 23.733,
+   "beat": 4
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.6,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b5.mp4",
+   "start": 23.733,
+   "end": 27.182,
+   "beat": 5
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b6.mp4",
+   "start": 27.182,
+   "end": 30.651,
+   "beat": 6
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep141_kiev_treve/broll/b7.mp4",
+   "start": 30.651,
+   "end": 35.723,
+   "beat": 7
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep141_kiev_treve/broll/b8.mp4",
+   "start": 35.723,
+   "end": 41.092,
+   "beat": 8
+  },
+  {
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b9.mp4",
+   "start": 41.092,
+   "end": 45.779,
+   "beat": 9
+  },
+  {
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b10.mp4",
+   "start": 45.779,
+   "end": 52.336,
+   "beat": 10
+  },
+  {
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b11.mp4",
+   "start": 52.336,
+   "end": 57.389,
+   "beat": 11
+  },
+  {
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b12.mp4",
+   "start": 57.389,
+   "end": 61.363,
+   "beat": 12
+  },
+  {
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b13.mp4",
+   "start": 61.363,
+   "end": 66.003,
+   "beat": 13
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep141_kiev_treve/broll/b14.mp4",
+   "start": 66.003,
+   "end": 69.027,
+   "beat": 14
+  },
+  {
+   "blur_prev": true,
+   "start": 69.027,
+   "end": 85.28,
+   "beat": 15
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 1.05,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 1.14,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 4.256,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 4.436,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 11.509,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 14.502,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 14.682,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 18.682,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 18.732,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 20.335,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 23.683,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 25.193,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 27.132,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 27.182,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 30.282,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 30.591,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 30.771,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 35.693,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 35.843,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 38.883,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 38.933,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 43.052,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 45.729,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 45.779,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 48.489,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 50.689,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 52.286,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 52.556,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 55.196,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 57.339,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 59.349,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 61.313,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 61.363,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 65.953,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 66.003,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 68.977,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 69.077,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 69.377,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 74.067,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 83.48,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 83.667,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 84.08,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   84.08,
+   86.28
+  ]
+ ],
+ "endcard": {
+  "start": 84.08,
+  "button": "ENTRE DANS LE CANAL",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "26 décembre 2026"
+}
