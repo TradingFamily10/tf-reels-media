@@ -2,7 +2,7 @@
 <script>
 (function () {
   if (window.__tfZeroBloc) return; window.__tfZeroBloc = 1;
-  var B = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@e93d698dc268089ec1c091ea858c3a3c9fa31264/cours/zero/', S = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@e93d698dc268089ec1c091ea858c3a3c9fa31264/cours/zero/tf_zero_son_v1.js';
+  var B = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@aa9388ab4e9eb50164d8de2af4880c1bc80a2751/cours/zero/', S = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@aa9388ab4e9eb50164d8de2af4880c1bc80a2751/cours/zero/tf_zero_son_v1.js';
   // f : le formulaire de la leçon ; s : le fichier ; g : la fonction ; ou : le bouton se pose après cet élément
   var L = {
     '11867024': { f: 'tfq-onboarding', s: 'tf_zero_v2.js', g: 'tfZero', vu: 'tf_zero_vu', ou: '#tfq-onboarding .top p', n: ['Répondre en 3D', 'Reprendre en 3D', 'Revoir mon chronographe en 3D'], t: 'Tes réponses s’écrivent aussi dans le formulaire, plus bas.', en: function (f) { return parseInt((f.querySelector('.f-prog') || {}).textContent, 10) > 1; } },
