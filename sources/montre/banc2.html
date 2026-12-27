@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;background:#000}canvas{position:fixed;inset:0;width:100%;height:100%}</style><canvas id=c></canvas>
+<script type=module>
+import {Ambiance} from './dist/ambiance.js';window.erreur=null;
+window.init=(o)=>new Promise(ok=>{const A=window.A=new Ambiance(document.getElementById('c'),{main:1,sem:1,fam:'o',acquis:[],cadran:()=>window.CAD,...o});const i=setInterval(()=>{if(A.pret){clearInterval(i);setTimeout(()=>ok(1),400)}},50)});
+window.img=o=>{const A=window.A;if(o.poser){A.poser(o.poser);}A.placer(o.portes||[.12,.27,.45,.6,.75,.9],1);A.saute=1;A.arr=o.arr||0;A.noir=o.noir||0;A.y=o.y||0;A.clair=o.clair??1;A.dep=0;A.sx=A.sy=0;if(o.t)A.t=o.t;A.nf=1;A.image(.0001);A.saute=1;for(let i=0;i<13;i++)A.hi[i]=(A.recit&&A.V.fin>.5&&A.o.sem===i)?1:0;A.image(.0001);return document.getElementById('c').toDataURL('image/jpeg',.9)};
+window.pretmod=1;
+</script>
