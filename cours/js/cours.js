@@ -71,7 +71,7 @@ iframe{background-color:rgba(10,9,6,.9)}
 [data-tfi-bloc]{transition:opacity .9s ease,transform 1.15s cubic-bezier(.16,.84,.3,1)!important}
 [data-tfi-bloc="avant"]{opacity:0!important;transform:perspective(1400px) translate3d(0,90px,-120px) rotateX(7deg)!important}
 .tf3-foot{border-radius:26px}.tf3-hero .tfp,.tfk-hero .tfp{background:rgba(8,7,5,.76)!important}
-[data-tfi-montre] .tf3-dialw{visibility:hidden!important}#tfb .top{display:none!important}#tfb .hero{position:relative!important;min-height:calc(var(--tfi-h)*.8)!important}#tfb>div>.tfk-x:first-of-type{padding-top:92px!important}
+[data-tfi-montre] .tf3-dialw{visibility:hidden!important}[data-tfi-montre] .tf3-nav{background:rgba(9,8,6,.86)!important}[data-tfi-montre] .tf3-nav a:not([aria-current]){color:#CFC6B4!important}#tfb .top{display:none!important}#tfb .hero{position:relative!important;min-height:calc(var(--tfi-h)*.8)!important}#tfb>div>.tfk-x:first-of-type{padding-top:92px!important}
 #tfb .list{--tfi-air:.2}#tfb .list>:not(.tffc-rel){background-color:rgba(10,9,6,.94)!important}#tfb .tffc-rel{background:radial-gradient(closest-side,rgba(8,7,5,.92) 45%,transparent)!important;border-color:transparent!important}
 .tff-rl{background:rgba(8,7,5,.72)!important;box-shadow:0 0 38px 26px rgba(8,7,5,.72)!important;border-radius:40px}
 #tfb .hero::before{z-index:-1!important;inset:-14px -10px!important;border-radius:26px;background:rgba(8,7,5,.8)!important;box-shadow:0 0 40px 26px rgba(8,7,5,.8)!important}#tfb .hero{isolation:isolate}
@@ -82,7 +82,7 @@ iframe{background-color:rgba(10,9,6,.9)}
 @media (prefers-reduced-motion:reduce){[data-tfi-bloc]{transition:none!important}}`;
 const GRAND = '.tf3-hero,.tfk-hero,.k-hero,.m-hero,#tfb .hero';
 function habiller(d) {
-  E.doc = d; E.vus = new Set(); if (!d.getElementById('tfi-dedans')) { const s = d.createElement('style'); s.id = 'tfi-dedans'; s.textContent = '@media screen{' + DEDANS + '}'; d.addEventListener('pointerdown', reveil, { passive: true }); d.head.append(s); } mesurer(); nettoyer(); const t = TABLE[E.id], air = innerWidth < 700 ? .34 : .46; d.documentElement.style.setProperty('--tfi-air', t.fam === 'e' ? .22 : air); if ('xp'.includes(t.fam)) d.documentElement.style.setProperty('--tfi-l', '1400px'); poser3(); reveler(); E.ld.dataset.tfiPret = ''; if (!d.querySelector(GRAND)) { const a = d.querySelector('#app'); if (a) a.style.paddingTop = '84px'; }
+  E.doc = d; E.vus = new Set(); if (!d.getElementById('tfi-dedans')) { const s = d.createElement('style'); s.id = 'tfi-dedans'; s.textContent = '@media screen{' + DEDANS + '}'; d.addEventListener('pointerdown', reveil, { passive: true }); d.head.append(s); } mesurer(); nettoyer(); const t = TABLE[E.id], air = innerWidth < 700 ? .34 : .46; d.documentElement.style.setProperty('--tfi-air', t.fam === 'e' ? .22 : air); if ('xp'.includes(t.fam)) d.documentElement.style.setProperty('--tfi-l', '1400px'); poser3(); reveler(); E.ld.dataset.tfiPret = ''; if (!d.querySelector(GRAND)) { const a = d.querySelector('#app'); if (a) a.style.setProperty('padding-top', '84px', 'important'); }
 }
 /* rien de tout cela n'est enregistré : seul l'affichage de la page ouverte change */
 function nettoyer() {
