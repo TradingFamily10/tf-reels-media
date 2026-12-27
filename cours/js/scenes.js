@@ -85,6 +85,8 @@ export class Scenes {
     const J = this.J, M = this.M; this.vider(0); this.ac = []; for (let i = 0; i < 54; i++) { const a = i * 2.399, r = 3.2 + i * .24, up = hasard() > .42, w = .16 + hasard() * .24, h = .4 + hasard() * 1.5, p = [Math.cos(a) * r * 1.25, 5 + Math.sin(a) * r * .55, -2 - hasard() * 16 + (i % 9 === 0 ? 11 : 0)], az = (hasard() - .5) * .5; const o = { p, h: [w, h, w], az, c: up ? EMER : RUBIS, g: .55, m: .12 }; J.pose(2 * i, o); J.pose(2 * i + 1, { ...o, h: [.03, h * (1.3 + hasard() * .5), .03], g: .8, m: .5 }); this.ac.push(p); }
     this.nc = 54; M.camera({ p: V(0, 4.6, 19), c: V(0, 5, 0), f: 34, h: 0 }); M.anime(60, u => { M.k.p.z = 19 - u * 6; M.k.p.x = Math.sin(u * 5) * 1.4; }, E.lin, 'cam'); M.mur.voir(false);
   }
+  /* l'accueil sans bougies : la montre de la leçon se voit derrière */
+  calme() { const M = this.M; this.vider(0); for (let i = 0; i < 1300; i++) this.J.cache(i, M.t, .01); this.nc = 0; M.camera({ p: V(0, 4.6, 19), c: V(0, 5, 0), f: 34, h: 0 }); M.mur.voir(false); }
   /* ---------- film d'ouverture ---------- */
   async film(S, dire, F, co) {
     const M = this.M, J = this.J, t0 = M.t, [A, B, C, D] = F, dz = 1.12, Z0 = 5, K = 132, zd = Z0 + K * dz; this.et.vide(); this.vider(0); for (let i = 0; i < 1300; i++) J.pose(i, { h: [0, 0, 0] }); M.mur.voir(false); M.f.noir.value = 1; M.uf.uFaisc.value = .3;
