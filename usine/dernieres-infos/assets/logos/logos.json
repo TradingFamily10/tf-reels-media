@@ -1076,5 +1076,19 @@
   "img": "SAAB.png",
   "tile": "#FFFFFF",
   "fit": "86%"
+ },
+ "RCL": {
+  "name": "Royal Caribbean",
+  "ticker": "RCL",
+  "img": "RCL.png",
+  "tile": "#14161A",
+  "fit": "84%"
+ },
+ "CCL": {
+  "name": "Carnival",
+  "ticker": "CCL",
+  "img": "CCL.png",
+  "tile": "#14161A",
+  "fit": "84%"
  }
 }
