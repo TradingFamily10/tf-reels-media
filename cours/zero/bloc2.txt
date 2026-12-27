@@ -2,7 +2,7 @@
 <script>
 (function () {
   if (window.__tfPieces) return; window.__tfPieces = 1;
-  var B = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@546a396281c45dd1e1a33c955994bac23c28e233/cours/zero/', S = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@546a396281c45dd1e1a33c955994bac23c28e233/cours/zero/tf_zero_son_v1.js', C = '/school/course/accompagnement/lecture/';
+  var B = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@fe656895d851cefb8a327d47ce6b89c6f912fb2c/cours/zero/', S = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@fe656895d851cefb8a327d47ce6b89c6f912fb2c/cours/zero/tf_zero_son_v1.js', C = '/school/course/accompagnement/lecture/';
   function memo(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return '1'; } }
   function un(d, s) { return d.querySelector(s); }
   // f : la pièce de la leçon à attendre ; s : le fichier ; g : la fonction ; ou : le bouton se pose après cet élément ; n : son nom ; auto : la marque de la première ouverture, ou rien
