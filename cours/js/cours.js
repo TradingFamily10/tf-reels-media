@@ -2,6 +2,8 @@
    window.__tfImm = { base, cle } est posé par le bloc « tf:immersion » du cours. */
 import { TABLE } from './table.js';
 const CFG = window.__tfImm, B = CFG.base, D = document, H = D.documentElement, W = window;
+/* « Démarrer ici » : ses leçons sont ajoutées à la table, et CFG.sauf liste celles qui ont déjà leur propre décor */
+if (CFG.lecons) for (const id in CFG.lecons) TABLE[id] = CFG.lecons[id];
 const memo = (k, v) => { try { if (v === undefined) return localStorage.getItem('tfi_' + k); localStorage.setItem('tfi_' + k, v); } catch (e) { return null; } };
 const el = (t, a = {}, h = '') => { const e = D.createElement(t); for (const k in a) e.setAttribute(k, a[k]); e.innerHTML = h; return e; };
 const doux = matchMedia('(prefers-reduced-motion:reduce)').matches, webgl = (() => { try { const c = D.createElement('canvas').getContext('webgl2'); if (!c) return false; const x = c.getExtension('WEBGL_debug_renderer_info'), n = x ? c.getParameter(x.UNMASKED_RENDERER_WEBGL) : ''; c.getExtension('WEBGL_lose_context')?.loseContext(); return !/swiftshader|software|llvmpipe|basic render/i.test(n) || CFG.force; } catch (e) { return false; } })();
@@ -12,7 +14,7 @@ const PIECES = ['la platine', 'le barillet', 'la roue de centre', 'la roue moyen
 const ETAPES = {}; for (const id in TABLE) if (TABLE[id].sem && 'oedl'.includes(TABLE[id].fam)) (ETAPES[TABLE[id].sem] = ETAPES[TABLE[id].sem] || []).push(id);
 const acquis = CFG.acquis || (() => { const o = []; for (let s = 1; s <= 12; s++) o[s] = ETAPES[s].every(id => D.querySelector(`li.SIO-course-modules-list__lecture--completed a[href$="/lecture/${id}"]`)); return o; });
 const E = { id: 0, ld: null, amb: null, doc: null, son: null, ov: null, gaps: [] }; CFG.E = E;
-const lecon = () => { const m = location.pathname.match(/\/course\/[^/]+\/lecture\/(\d+)/); return m ? +m[1] : 0; };
+const lecon = () => { const m = location.pathname.match(/\/course\/[^/]+\/lecture\/(\d+)/), id = m ? +m[1] : 0; return CFG.sauf && CFG.sauf.includes(id) ? 0 : id; };
 const cadre = () => D.querySelector('.SIO-course-lecture__container iframe[data-test-id="course-lecture-iframe"], .SIO-course-lecture__container iframe[srcdoc]');
 const natif = n => D.querySelector(`.SIO-course__button--${n}`);
 const nomDe = id => { const a = D.querySelector(`li.SIO-course-modules-list__lecture a[href$="/lecture/${id}"]`); if (!a) return ''; const w = D.createTreeWalker(a, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) if (n.data.trim() && !n.parentElement.closest('svg')) return n.data.trim(); return ''; };
@@ -140,7 +142,7 @@ function tour() {
     if (f && !E.doc && performance.now() - E.t0 > 6000) f.dataset.tfiPret = '';
     if (E.doc && E.doc === d) { const h = d.body.scrollHeight; if (Math.abs(h - (E.hd || 0)) > 40 || (E.nt = (E.nt || 0) + 1) % 8 === 0) { E.hd = h; nettoyer(); poser3(); } portes(); suivre(); } montrer();
     barre.querySelector('b').textContent = nomDe(id); bs('av').disabled = !natif('previous-lecture') || natif('previous-lecture').disabled; bs('ap').disabled = !natif('next-lecture') || natif('next-lecture').disabled;
-    const plein = D.querySelector('#tfv-voyage,iframe[data-tf-plein]') || D.fullscreenElement || [...D.body.children, ...H.children].some(x => x !== fond && x !== ombre && x !== D.body && x !== D.head && !(x.id || '').startsWith('tfi-') && x.offsetWidth >= innerWidth * .96 && x.offsetHeight >= innerHeight * .96 && getComputedStyle(x).position === 'fixed' && getComputedStyle(x).pointerEvents !== 'none' && getComputedStyle(x).visibility === 'visible'); if (E.amb && !H.classList.contains('tfi-plein')) E.amb.pause = !!plein; H.classList.toggle('tfi-cache', !!plein);
+    const plein = D.querySelector('#tfv-voyage,iframe[data-tf-plein]') || D.fullscreenElement || [...D.body.children, ...H.children].some(x => x !== fond && x !== ombre && x !== D.body && x !== D.head && !(x.id || '').startsWith('tfi-') && x.offsetWidth >= innerWidth * .96 && x.offsetHeight >= innerHeight * .96 && getComputedStyle(x).position === 'fixed' && getComputedStyle(x).pointerEvents !== 'none' && getComputedStyle(x).visibility === 'visible'); if (E.amb && !H.classList.contains('tfi-plein')) E.amb.pause = !!plein; H.classList.toggle('tfi-cache', !!plein); if (!!plein !== !!E.pl) { E.pl = !!plein; if (E.son && E.son.c && E.son.on && !E.ov) E.son.musique(plein || muet() ? null : 'calme', .20, 1); }
   } catch (e) { console.warn('immersion', e); }
 }
 W.addEventListener('scroll', suivre, { passive: true }); E.suivre = suivre; E.tour = tour;
