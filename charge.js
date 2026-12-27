@@ -1,6 +1,6 @@
 /* Trading Family · la visite, posée en plein écran par-dessus la leçon systeme.io */
 (function(){"use strict";
-var B="https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@be0ee2796496eae952ea9cff6d41be123df97bcb/",W=window;try{if(W.parent!==W&&W.parent.document&&W.parent.document.body)W=W.parent}catch(e){W=window}
+var B="https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@f271587973123f45145f4e5962dd0795fcd39500/",W=window;try{if(W.parent!==W&&W.parent.document&&W.parent.document.body)W=W.parent}catch(e){W=window}
 var D=W.document;if(D.getElementById("tfv-cadre"))return;
 var c=D.createElement("div");c.id="tfv-cadre";c.setAttribute("style","position:fixed;top:0;left:0;right:0;bottom:0;width:100%;height:100vh;height:100dvh;z-index:2147483000;background:#0B0A08;display:flex;align-items:center;justify-content:center");
 c.innerHTML='<p style="margin:0;color:#B3AA97;font:400 17px/1.6 Archivo,Helvetica,Arial,sans-serif">Ta visite s\u2019ouvre\u2026</p>';D.body.appendChild(c);
