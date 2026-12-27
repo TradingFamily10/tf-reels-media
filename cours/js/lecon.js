@@ -1,0 +1,11 @@
+/* lit la vraie leçon : les questions (CASES) et les deux quiz de la page, puis rejoue chaque réponse dans la page.
+   Le score, la tentative et l'envoi au coach restent ceux de la leçon. */
+function json(t, i) { let d = 0, q = false; for (let k = i; k < t.length; k++) { const c = t[k]; if (q) { if (c === '\\') k++; else if (c === '"') q = false; } else if (c === '"') q = true; else if (c === '[' || c === '{') d++; else if (c === ']' || c === '}') { if (!--d) return JSON.parse(t.slice(i, k + 1)); } } return null; }
+export function lire(doc) {
+  const L = {}; for (const s of doc.scripts) { const t = s.textContent; if (t.length < 5000 || /__PRELOADED_STATE__/.test(t.slice(0, 300))) continue; const i = t.search(/var CASES = \[/); if (i < 0) continue; const nom = (t.match(/var QUIZ = "([^"]+)"/) || [])[1], mode = (t.match(/MODE = "([^"]+)"/) || [])[1], sem = +(t.match(/SEMAINE = (\d+)/) || [])[1]; if (!nom || !mode) continue; const rac = doc.querySelector(`.tfq[data-quiz="${nom}"]`); if (!rac) continue; try { const qs = json(t, t.indexOf('[', i)); if (qs && qs.length) L[mode === 'entrainement' ? 'e' : 'g'] = { nom, mode, sem, qs, lien: lien(rac) }; } catch (e) { } }
+  return L.e || L.g ? L : null;
+}
+function lien(r) {
+  const $ = s => r.querySelector(s), carte = id => r.querySelector(`.q[data-case="${id}"]`);
+  return { racine: r, faite: id => { const c = carte(id); if (!c) return null; const a = c.getAttribute('data-answered'); return a === '1' ? true : a === '0' ? false : null; }, repondre: (id, j) => { const c = carte(id), b = c && c.querySelector(`.opt[data-i="${j}"]`); if (b) b.click(); return !!b; }, recommencer: () => { const b = $('.reset'); if (b) b.click(); }, bilan: () => { const n = $('input[name="nom"]'), m = $('input[name="email"]'), s = $('.send-msg'), g = $('.msg'); return { nom: n ? n.value : '', email: m ? m.value : '', etat: s ? s.textContent.trim() : '', cl: s ? (s.className.match(/\b(ok|ko)\b/) || [''])[0] : '', msg: g ? g.textContent.trim() : '' }; }, envoyer: (nom, email) => { const n = $('input[name="nom"]'), m = $('input[name="email"]'); if (n) { n.value = nom; n.dispatchEvent(new Event('input', { bubbles: true })); } if (m) { m.value = email; m.dispatchEvent(new Event('input', { bubbles: true })); } const b = $('.send-btn'); if (b) b.click(); } };
+}
