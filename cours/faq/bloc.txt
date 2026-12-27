@@ -4,7 +4,8 @@
   if (window.__tfFaqBloc) return; window.__tfFaqBloc = 1;
   var B = '@@BASE@@', S = '@@SON@@', ID = '11867026', charges = {}, sons = null, ouvert = false, vue = null, quand = false;
   function memo(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return '1'; } }
-  function script(u) { return charges[u] || (charges[u] = new Promise(function (ok, non) { var s = document.createElement('script'); s.src = u; s.async = true; s.onload = ok; s.onerror = function () { delete charges[u]; s.remove(); non(new Error('fichier introuvable')); }; document.head.appendChild(s); })); }
+  function essai(u, k) { return new Promise(function (ok, non) { var s = document.createElement('script'); s.src = u + (k ? '?r=' + k : ''); s.async = true; s.onload = ok; s.onerror = function () { s.remove(); non(new Error('fichier introuvable')); }; document.head.appendChild(s); }); }
+  function script(u) { return charges[u] || (charges[u] = essai(u, 0).catch(function () { return new Promise(function (r) { setTimeout(r, 1500); }).then(function () { return essai(u, 1); }); }).catch(function (e) { delete charges[u]; throw e; })); }
   function ici() { return /*ICI*/new RegExp('/lecture/' + ID + '(?![0-9])').test(location.pathname)/*FIN*/; }
   function cadre() { if (!ici()) return null; var F = document.querySelectorAll('iframe[srcdoc]'); for (var i = 0; i < F.length; i++) { try { var d = F[i].contentDocument, q = d && d.querySelector('details.tf3-faq'); if (q && d.querySelector('.tf3-sec--first .tf3-sh')) return d; } catch (e) {} } return null; }
   function ouvre(d) {
