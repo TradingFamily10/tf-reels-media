@@ -50,7 +50,7 @@
   function tour() {
     var id = ici(), c = cadre(); if (vue && ouvert && ouvert !== id) vue.quitter();
     if (c) { bouton(c); if (!ouvert && quand !== id) { var k = c.l.auto(c.form); if (k) { quand = id; if (!memo(k)) ouvre(c); } } } else if (!id) quand = '';
-    setTimeout(tour, c ? 1000 : id ? 150 : 1200);
+    setTimeout(tour, c ? 1000 : id ? 150 : 400);
   }
   tour();
 })();
