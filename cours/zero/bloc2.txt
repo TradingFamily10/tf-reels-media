@@ -1,8 +1,8 @@
-<!-- === tf:pieces (début) === · 27 déc. 2026 · leçons en 3D de l'accompagnement : « Les six bougies » (grille /30), « Les mille fils » (simulateur de séries noires), « La dernière pièce » (certificat), « Ta courbe » (Ma progression), « La carte de tes trades » (autopsies). Pour les retirer : supprimer ce bloc, de « début » à « fin ». Les leçons, les formulaires et les notes ne sont pas remplacés. -->
+<!-- === tf:pieces (début) === · 27 déc. 2026 · leçons en 3D de l'accompagnement : « Les six bougies » (grille /30), « Les mille fils » (simulateur de séries noires), « La dernière pièce » (certificat), « Ta courbe » (Ma progression), « La carte de tes trades » (autopsies), « La traversée » (Et après ?). Pour les retirer : supprimer ce bloc, de « début » à « fin ». Les leçons, les formulaires et les notes ne sont pas remplacés. -->
 <script>
 (function () {
   if (window.__tfPieces) return; window.__tfPieces = 1;
-  var B = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@2089ad1d40adfd04b062699becef9dbe6b28aabb/cours/zero/', S = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@2089ad1d40adfd04b062699becef9dbe6b28aabb/cours/zero/tf_zero_son_v1.js', C = '/school/course/accompagnement/lecture/';
+  var B = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@4aad84e6ee200825e497c036fa97d979075d27f8/cours/zero/', S = 'https://cdn.jsdelivr.net/gh/TradingFamily10/tf-reels-media@4aad84e6ee200825e497c036fa97d979075d27f8/cours/zero/tf_zero_son_v1.js', C = '/school/course/accompagnement/lecture/';
   function memo(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return '1'; } }
   function un(d, s) { return d.querySelector(s); }
   // f : la pièce de la leçon à attendre ; s : le fichier ; g : la fonction ; ou : le bouton se pose après cet élément ; n : son nom ; auto : la marque de la première ouverture, ou rien
@@ -13,6 +13,7 @@
     '11291298': { f: function (d) { for (var i = 0; i < 5; i++) if (!d.getElementById('tfl-cert-' + i)) return null; return un(d, '.tfl-ck'); }, s: 'tf_finale_v1.js', g: 'tfCertificat', ou: '.tfl-count', att: 'On prépare ta montre', t: 'Les cinq conditions, pièce par pièce.', n: function () { return 'Voir ma montre en 3D'; },
       auto: function (f) { if (!f.classList.contains('tfsc-auto')) return ''; var k = f.querySelectorAll('input:checked').length; return k === 5 ? 'tf_cert_fini' : 'tf_cert_vu'; } },
     '11651072': carte('tf_carte_vu'), '11651087': carte('tf_carte_fin_vu', true),
+    '11291299': { f: function (d) { return d.querySelectorAll('.tfl-dates .tfl-date').length === 3 && un(d, '.tfl-fin') ? d.getElementById('tfl-fin-a') : null; }, s: 'tf_traversee_v1.js', g: 'tfTraversee', ou: '.tfl .tf3-lead', att: 'On prépare la mer', t: 'Tes trois rendez-vous, et le mot de la fin.', n: function () { return 'Prendre le large en 3D'; }, auto: function () { return 'tf_mer_vu'; } },
     '11309042': { f: function (d) { return ecoute(d) ? un(d, '.tfx3') : null; }, s: 'tf_courbe_v1.js', g: 'tfCourbe', ou: '.tfl .tf3-lead', att: 'On prépare ta courbe', t: 'Une bougie par semaine, avec tes vraies notes.', n: function () { return 'Voir ma courbe en 3D'; }, auto: function () { return 'tf_courbe_vu'; },
       a: function (d) { var m = ecoute(d); return { d: m.d, prenom: m.prenom || '', liens: { grille: C + '11309040', examen: C + '11394690' } }; } }
   };
