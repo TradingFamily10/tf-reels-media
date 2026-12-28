@@ -1,0 +1,18 @@
+T = [
+('86 millions de dollars. Volés à Coinbase… le matin de Noël.', 'Quatre-vingt-six millions de dollars. Volés à Coinbase… le matin de Noël.'),
+("Pas en piratant des comptes. En exploitant un simple bug dans le traitement des dépôts.", "Pas en piratant des comptes. En exploitant un simple bug dans le traitement des dépôts."),
+("Et ce n'est pas le pire : c'est plus que tout son bénéfice d'exploitation du dernier trimestre.", "Et ce n'est pas le pire : c'est plus que tout son bénéfice d'exploitation du dernier trimestre."),
+("Selon The Block, 43 portefeuilles ont vidé 81 millions en USDC et 5 millions en bitcoin.", "Selon The Block, quarante-trois portefeuilles ont vidé quatre-vingt-un millions en U.S.D.C. et cinq millions en bitcoin."),
+("La méthode : un script qui retire 99 % du solde, encore et encore, jusqu'au dernier dollar.", "La méthode : un script qui retire quatre-vingt-dix-neuf pour cent du solde, encore et encore, jusqu'au dernier dollar."),
+("Coinbase parle d'une « petite somme » et assure que l'argent des clients n'est pas touché.", "Coinbase parle d'une petite somme… et assure que l'argent des clients n'est pas touché."),
+("Alors… pourquoi cette « petite somme » inquiète-t-elle autant ?", "Alors… pourquoi cette petite somme inquiète-t-elle autant ?"),
+("Ce dossier, je le suis en direct sur mon Telegram. Lien en bio.", "Ce dossier, je le suis en direct sur mon Telegram. Lien en bio."),
+("Parce que deux portefeuilles du vol avaient déjà retiré 550 000 $ les 20 et 23 décembre.", "Parce que deux portefeuilles du vol avaient déjà retiré plus d'un demi-million, les vingt et vingt-trois décembre."),
+("Sur un contrat qui suit l'action, Coinbase a perdu environ 5 %. Deux fois plus que le bitcoin.", "Sur un contrat qui suit l'action, Coinbase a perdu environ cinq pour cent. Deux fois plus que le bitcoin."),
+("Et 2026 bat un record : près de 9 milliards de dollars volés aux plateformes, selon Chainalysis.", "Et deux mille vingt-six bat un record : près de neuf milliards de dollars volés aux plateformes, selon Chainalysis."),
+("Dont 6,3 milliards chez Binance en octobre. Le plus gros vol de l'histoire.", "Dont plus de six milliards chez Binance, en octobre. Le plus gros vol de l'histoire."),
+("Le tout dans un marché déjà à cran : bitcoin sous les 50 000 $.", "Le tout dans un marché déjà à cran : bitcoin sous les cinquante mille dollars."),
+("Prochaine date : ce lundi à 15 h 30. Wall Street rouvre, et l'action Coinbase avec.", "Prochaine date : ce lundi, à quinze heures trente. Wall Street rouvre… et l'action Coinbase avec."),
+("Alors, simple accroc… ou fissure dans la confiance envers la crypto ?", "Alors, simple accroc… ou fissure dans la confiance envers la crypto ?"),
+("Une faille à 86 millions, c'est le genre d'info que je décortique avant qu'elle fasse la une. Sur mon canal Telegram gratuit, plus de 22 000 personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio.", "Une faille à quatre-vingt-six millions, c'est le genre d'info que je décortique avant qu'elle fasse la une. Sur mon canal Telegram gratuit, plus de vingt-deux mille personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio."),
+]

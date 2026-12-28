@@ -1090,5 +1090,19 @@
   "img": "CCL.png",
   "tile": "#14161A",
   "fit": "84%"
+ },
+ "ETH": {
+  "name": "Ether",
+  "ticker": "ETH",
+  "img": "ETH.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "USDC": {
+  "name": "USD Coin",
+  "ticker": "USDC",
+  "img": "USDC.png",
+  "tile": "#FFFFFF",
+  "fit": "84%"
  }
 }

@@ -2045,5 +2045,19 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/a8d6c48b586533d30e7b358045439b4e66bf3100/2026-12-27_ep145_terres_rares.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-6061141231543629645",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-28",
+  "slot": "06:55",
+  "id": "ep146_coinbase_noel",
+  "topic": "Piratage de Coinbase le matin de Noël (25/12) via un bug de traitement des dépôts : 43 portefeuilles, 81,4 M$ en USDC + 5 M$ en cbBTC, ≈ 86 M$ (The Block 26/12), > bénéfice d'exploitation T3 61,7 M$ ; méthode : script retirant 99 % du solde en boucle ; retraits préalables 150 000 $ (20/12) et 400 000 $ (23/12) selon r00k ; Jeff Lunglhofer (CSO) : « petite somme », fonds clients non touchés, bug corrigé (Investing.com via Yahoo 26/12, PYMNTS 27/12) ; contrat perpétuel COIN Hyperliquid ≈ −5 % vs BTC −2 % ; Chainalysis : près de 9 Md$ volés aux plateformes en 2026, > triple 2025 ; Binance ≈ 6,3 Md$ en octobre (PYMNTS) ; BTC 49 278 $ le 26/12, peur 15/100 (CryptoTicker) ; COIN 101,72 $ (+3,6 %) à la clôture du 24/12, réouverture Wall Street lun. 28/12 15 h 30 (Nacionale 27/12). Logos COIN, BTC, USDC (ajouté depuis nvstly/icons crypto_icons, + ETH ajouté non utilisé) ; captures tg_3435c02c_top (CTA court) + tg_1eaa56f0, tg_3435c02c_top ; aucune photo de personnalité. 82,3 s. Voix Hedra 1 appel (28 crédits), recoupée --max-gap 0.05. MP4 ré-encodé 380 → 81 Mo par publish_media. Loi américaine sur les puces (Trump la laisse passer sans signature) écartée : suite directe d'ep145.",
+  "hook_type": "headline",
+  "hook_formula": "chiffre choc",
+  "cta_angle": "Ce genre d'info, je la décortique avant qu'elle fasse la une",
+  "title": "Coinbase : 86 M$ pris le matin de Noël",
+  "caption": "Un bug, un script, et 86 millions de dollars envolés pendant que tout le monde ouvrait ses cadeaux. 🎄💻\n\nSelon The Block, 43 portefeuilles ont vidé environ 81 M$ en USDC et 5 M$ en bitcoin chez Coinbase le 25 décembre : plus que son bénéfice d'exploitation du dernier trimestre (61,7 M$). Coinbase parle d'une « petite somme » et assure que les fonds des clients ne sont pas touchés. Wall Street rouvre ce lundi à 15 h 30.\n\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\n\nContenu éducatif, pas un conseil en investissement.\n\n#coinbase #crypto #bitcoin #bourse #investfamilyfr",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/a3da32443c5add95205af18c600fa78477c6063e/2026-12-28_ep146_coinbase_noel.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-983240979938522118",
+  "tiktok": "metricool"
  }
 ]
