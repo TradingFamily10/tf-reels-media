@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Ma réponse, Haute Précision</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050403">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&display=swap">
+<style>
+:root{color-scheme:dark;--k0:#050403;--iv:#f7efdd;--tx:#ded5c3;--mu:#b9ae99;--au:#c9a35a;--au2:#ebd39a;--rg:#ff8a90;--fil:rgba(222,184,110,.3);--pap:#f5eddb;--enc:#1c160b;--enc2:#5b4f38;--fd:"Bodoni Moda",Didot,"Bodoni 72",Georgia,serif;--fb:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{background:var(--k0);-webkit-text-size-adjust:100%;scrollbar-color:#3a2f1c #050403}
+body{position:relative;min-height:100svh;margin:0;background:var(--k0);color:var(--tx);font:400 17px/1.55 var(--fb);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p{margin:0;font:inherit}img{display:block}a{color:inherit}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+[hidden]{display:none!important}:focus-visible{outline:2px solid var(--au2);outline-offset:3px}
+h1{font:500 clamp(42px,5vw,72px)/1.02 var(--fd);color:var(--iv);letter-spacing:-.01em;text-wrap:balance}
+.or{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border-radius:28px;font:600 17px/1.2 var(--fb);color:#1a1206;text-align:center;text-decoration:none;background:linear-gradient(180deg,#fbe9bd 0,#e8c983 22%,#cfa556 58%,#b78a3c 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(90,55,5,.5),0 10px 34px rgba(214,160,66,.25);transition:filter .25s}
+.or:hover{filter:brightness(1.07)}.or[disabled]{filter:saturate(.5) brightness(.75);cursor:default}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body data-vue="form">
+
+<style>
+.barre{position:relative;z-index:5;display:flex;align-items:center;gap:12px;padding:calc(18px + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-right,0px)) 0 max(24px,env(safe-area-inset-left,0px));color:var(--iv);font-weight:600;font-size:15px;line-height:1.25}
+.barre img{width:42px;height:42px;border-radius:50%}.barre small{display:block;font:italic 500 16px/1.2 var(--fd);color:var(--au2)}
+.montre{position:fixed;z-index:0;left:29%;top:50%;width:min(94vh,62vw);aspect-ratio:1;transform:translate(-50%,-47.5%);transition:left .9s cubic-bezier(.3,.7,.1,1),opacity .9s,filter .9s;-webkit-mask:radial-gradient(closest-side,#000 90%,transparent);mask:radial-gradient(closest-side,#000 90%,transparent)}
+.montre img{width:100%;height:100%}
+.lueur{position:absolute;left:50.2%;top:47.4%;width:70.5%;aspect-ratio:1;margin:-35.25% 0 0 -35.25%;border-radius:50%;opacity:0;transition:opacity .35s;background:conic-gradient(from 0deg,transparent 0 55%,rgba(255,226,160,.5) 82%,#fff6dc 97%,transparent 99.5%);-webkit-mask:radial-gradient(closest-side,transparent 79%,#000 82% 96%,transparent 99%);mask:radial-gradient(closest-side,transparent 79%,#000 82% 96%,transparent 99%);mix-blend-mode:plus-lighter}
+[data-vue=cherche] .lueur{opacity:.9;animation:tour 1.15s linear infinite}@keyframes tour{to{transform:rotate(1turn)}}
+[data-vue=lettre] .montre{left:12%;opacity:.42}
+main{position:relative;z-index:2;min-height:calc(100svh - 62px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);align-items:center;padding:24px max(28px,calc(50vw - 600px)) 96px}
+.ouvrir{grid-column:2}.ouvrir>p{margin-top:18px;max-width:32em}
+@media(max-width:860px){
+ .montre{position:absolute;left:50%;top:50px;width:min(92vw,40svh);transform:translateX(-50%)}
+ [data-vue=lettre] .montre{left:50%;opacity:.3}
+ main{display:block;padding:calc(min(92vw,40svh) - 14px) 22px 110px}.ouvrir>p{margin-top:12px}[data-vue=lettre] main{padding:26px 12px 110px}
+}
+</style>
+<header class="barre"><img src="assets/logo.png" alt="" width="42" height="42"><span>Trading Family<small>Haute Précision, session de janvier</small></span></header>
+<div class="montre" aria-hidden="true"><img src="assets/montre.jpg" alt=""><i class="lueur"></i></div>
+
+<main>
+<style>
+form{display:grid;gap:14px;margin-top:28px}@media(max-width:860px){form{margin-top:20px}}label{display:block;font-weight:600;font-size:15.5px;color:var(--iv)}
+input[type=email],input[type=text]{display:block;width:100%;min-height:56px;margin-top:7px;padding:0 17px;border-radius:12px;border:1px solid rgba(222,184,110,.42);background:rgba(8,6,4,.86);color:var(--iv);font:500 17px var(--fb);transition:border-color .2s,box-shadow .2s}
+input:focus{outline:0;border-color:var(--au2);box-shadow:0 0 0 4px rgba(214,165,80,.22)}input[aria-invalid=true]{border-color:var(--rg)}
+form .or{margin-top:8px}.note{font-size:15px;color:var(--mu)}.msg{font-size:15.5px;color:var(--rg)}.msg a{color:var(--iv)}
+.ouvrir>.sans{margin-top:26px;padding-top:18px;border-top:1px solid var(--fil);font-size:16px}.sans a{display:inline-block;padding:6px 0;font-weight:600;color:var(--au2);text-underline-offset:4px}
+.jauge{margin-top:22px}.jauge .crans{display:flex;gap:4px;height:22px}.jauge .crans i{flex:1;max-width:12px;border-radius:2px;background:rgba(222,184,110,.2)}.jauge .crans i.pris{background:linear-gradient(#ffe9b4,#c9963f)}.jauge p{margin-top:9px;font-size:16px;line-height:1.4;color:var(--iv)}.jauge b{font-weight:600;color:var(--au2)}.talon .jauge{margin-top:18px}.talon .jauge p{margin-top:9px}@media(max-width:860px){.jauge{margin-top:14px}.jauge .crans{height:18px}}
+.temps{display:flex;gap:22px;margin-top:30px}.temps b{display:block;font:600 46px/1 var(--fd);font-variation-settings:'opsz' 18;color:var(--au2);font-variant-numeric:lining-nums tabular-nums}.temps span{font-size:15px;color:var(--mu)}
+</style>
+<section class="ouvrir" id="avant" hidden>
+  <h1>Ta réponse s’ouvre ce lundi à 9 h.</h1>
+  <p>J’ai lu ton dossier moi-même. Reviens ici le lundi 28 décembre à partir de 9 h : ta réponse t’attendra.</p>
+  <div class="temps" id="temps" role="timer"></div>
+</section>
+
+<section class="ouvrir" id="form">
+  <h1 id="titre">Ta réponse est prête.</h1>
+  <p>J’ai lu ton dossier moi-même. Entre l’email et le nom que tu y as mis pour ouvrir ma réponse.</p>
+  <div class="jauge" id="places" hidden></div>
+  <form id="f" novalidate>
+    <label for="email">Email de ton dossier<input id="email" name="email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" maxlength="120" required></label>
+    <label for="nom">Nom de famille<input id="nom" name="nom" type="text" autocomplete="family-name" maxlength="80" required></label>
+    <p class="msg" id="msg" role="alert" hidden></p>
+    <button class="or" id="go" type="submit">Voir ma réponse</button>
+    <p class="note">Ton nom sert à vérifier que c’est bien ton dossier.</p>
+  </form>
+  <p class="sans">Tu n’as pas déposé de dossier ? <a href="https://www.tfamily.fr/haute-precision?candidature" target="_blank" rel="noopener">Être prévenu de la prochaine session</a></p>
+</section>
+
+<style>
+.lettre{grid-column:1/-1;justify-self:end;width:min(100%,720px);background:var(--pap);color:var(--enc);border-radius:4px;box-shadow:0 40px 120px rgba(0,0,0,.7),0 2px 0 #fff8e8 inset;animation:monte .85s cubic-bezier(.2,.75,.15,1)}
+@keyframes monte{from{transform:translateY(60px);opacity:0;clip-path:inset(46% 0 46% 0)}to{transform:none;opacity:1;clip-path:inset(0 0 0 0)}}
+.corps{padding:clamp(26px,5vw,56px) clamp(22px,5.4vw,60px) clamp(28px,4vw,44px)}
+.tete{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:15px;line-height:1.35;color:var(--enc2)}.tete button{min-height:44px;text-decoration:underline;text-underline-offset:3px;color:var(--enc);flex:none}
+.lettre h2{margin-top:clamp(22px,4vw,40px);font:500 clamp(38px,5.4vw,62px)/1.03 var(--fd);letter-spacing:-.01em;text-wrap:balance;outline:0;font-variation-settings:'opsz' 34}
+.resume{margin-top:16px;font-weight:600;font-size:18px;line-height:1.45}
+.mot{margin-top:24px;white-space:pre-line;font-size:18px;line-height:1.65;max-width:34em}
+.film{background:#050403;color:var(--iv);border-radius:4px 4px 0 0;padding:clamp(16px,3vw,28px) clamp(16px,3vw,28px) 20px;text-align:center}
+.film video{display:block;margin:0 auto;height:min(74svh,680px);width:auto;max-width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px;background:#050403}
+.film div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:16px}.film button,.film a{display:inline-flex;align-items:center;min-height:46px;font-weight:600;font-size:16px;color:var(--au2)}.film button{gap:10px;padding:0 22px;border:1px solid rgba(222,184,110,.55);border-radius:23px}.film button svg{width:14px;height:14px;fill:currentColor}.film a{text-underline-offset:4px}@media(max-width:860px){.film{padding:14px 14px 16px}.film video{height:min(62svh,620px)}.film div{margin-top:12px}}
+.mot a{font-weight:600;color:#6d4c12;text-underline-offset:4px}.prix.un{grid-template-columns:1fr}
+.vocal{display:flex;align-items:center;gap:16px;margin-top:28px;padding:14px 0;border-block:1px solid rgba(28,22,11,.22)}
+.vocal button{flex:none;width:54px;height:54px;border-radius:50%;background:var(--enc);color:var(--au2);display:grid;place-items:center}.vocal svg{width:20px;height:20px;fill:currentColor}.vocal .pa,.vocal.joue .pl{display:none}.vocal.joue .pa{display:block}
+.vocal div{flex:1}.vocal b{display:block;font-weight:600}.piste{display:block;height:4px;margin-top:9px;border-radius:2px;background:rgba(28,22,11,.2)}.piste i{display:block;height:100%;width:0;border-radius:2px;background:#8a6420}.vocal span{font-size:15px;color:var(--enc2)}
+.signe{display:flex;align-items:center;gap:16px;margin-top:30px}.signe img{width:60px;height:60px;border-radius:50%}
+.paraphe{width:170px;height:70px;background:var(--enc);-webkit-mask:url(assets/signature.png) left center/contain no-repeat;mask:url(assets/signature.png) left center/contain no-repeat}
+.signe p{font-size:15px;color:var(--enc2)}
+.talon{padding:clamp(24px,4vw,38px) clamp(22px,5.4vw,60px) clamp(28px,4vw,42px);border-top:2px dashed rgba(28,22,11,.34)}
+.talon h3{font:600 clamp(26px,3vw,33px)/1.12 var(--fd);font-variation-settings:'opsz' 18}.talon p{margin-top:10px;max-width:36em}
+.oui .talon{background:#0d0a07;color:var(--tx);border-top:2px dashed #b9975a;border-radius:0 0 4px 4px}.oui .talon h3{color:var(--iv)}
+.prix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:20px 0 24px}.prix b{display:block;white-space:nowrap;font:600 clamp(24px,3.6vw,38px)/1.15 var(--fd);font-variation-settings:'opsz' 13;color:var(--au2);font-variant-numeric:lining-nums}.prix s{color:var(--mu);font-size:15.5px}.prix span{display:block;font-size:15.5px;color:var(--iv)}
+.oui .or{width:100%;padding:0 12px}@media(max-width:480px){.oui .or{font-size:16px}.prix{gap:14px}}.lien{display:inline-flex;align-items:center;min-height:48px;margin-top:8px;font-weight:600;text-underline-offset:4px}
+.pied{grid-column:1/-1;justify-self:end;width:min(100%,720px);padding:22px 4px 0;font-size:15px;color:var(--mu)}.pied p+p{margin-top:8px}.pied a{color:var(--iv)}
+@media(max-width:860px){.pied{padding-inline:12px}.lettre{margin-inline:auto}}
+</style>
+<article class="lettre" id="lettre" aria-labelledby="lt" hidden>
+  <section class="film" id="film" aria-label="Ta vidéo" hidden>
+    <video id="fv" playsinline muted preload="none" width="810" height="1440"></video>
+    <div><button type="button" id="fson"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5v15l12-7.5z"/></svg><span id="ftxt">Avec le son</span></button><a id="fgarde" hidden>Garder ma vidéo</a></div>
+  </section>
+  <div class="corps">
+    <div class="tete"><p><span id="ldate"></span><br><span id="lref"></span></p><button type="button" id="fermer">Refermer</button></div>
+    <h2 id="lt" tabindex="-1"></h2>
+    <p class="resume" id="lres"></p>
+    <p class="mot" id="lmot"></p>
+    <div class="vocal" id="vocal" hidden>
+      <button type="button" id="lire" aria-label="Écouter le message vocal de Clément"><svg class="pl" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5v15l12-7.5z"/></svg><svg class="pa" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg></button>
+      <div><b>Je t’ai aussi laissé un vocal</b><span class="piste"><i id="av"></i></span><span id="duree" role="status">Appuie pour écouter</span></div>
+      <audio id="son" preload="none"></audio>
+    </div>
+    <div class="signe"><img src="assets/clement.jpg" alt="" width="60" height="60"><div><div class="paraphe" role="img" aria-label="Signature de Clément"></div><p>Clément, fondateur de Trading Family</p></div></div>
+  </div>
+  <div class="talon" id="talon"></div>
+</article>
+<footer class="pied" id="pied" hidden>
+  <p>Une question ? Écris-moi à contact@tradingfamily.pro ou sur Telegram : <a href="https://t.me/clemtradingfamily" target="_blank" rel="noopener">@clemtradingfamily</a>. Attention aux faux comptes : je ne t’écris jamais en premier en privé.</p>
+  <p>Formation pédagogique, sans conseil en investissement. Le trading comporte un risque de perte en capital.</p>
+</footer>
+</main>
+
+
+<script>
+{
+/* ═════ RÉGLAGES ═════ */
+const CFG = {
+  RELAIS: 'https://script.google.com/macros/s/AKfycbyKrWVHJYrNcg_o41Nc7IiZJ4AEcUCG3nbTZROHlW8f8VRbDcZUDcyxbpfgx8VrDdSK/exec',                                     // script Google « Réponses » (/exec)
+  DOSSIERS: 'https://script.google.com/macros/s/AKfycby9fbByH0lwKVRHqqS--M6aNGyHxFd1In6mNJN75ugC_PuGcSbGbjCfckqVAKbZhail/exec', // relais des candidatures : seulement pour écouter le vocal
+  OUVERTURE: '2026-12-28T09:00:00+01:00',
+  DATE: 'Lundi 28 décembre 2026',
+  PLACES: 25,
+  PRISES: 8, // places déjà payées : à augmenter seulement quand un paiement de plus est reçu (0 = compteur caché)
+  FIN_PAIEMENT: '2027-01-08T23:59:00+01:00',
+  PAIEMENT: 'https://www.tfamily.pro/haute-precision-paiement',
+  ESPACE: 'https://www.tradingfamily.pro/school/course/demarrer-ici',
+  SUITE: 'https://www.tfamily.fr/haute-precision?candidature',
+  VIDEOS: 'https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/haute-precision-reponses/' // vidéo personnelle de chaque candidat, montrée seulement quand la réponse est partie (vide = sans vidéo)
+};
+const $ = (i) => document.getElementById(i), body = document.body;
+const el = (t, x, c) => { const e = document.createElement(t); if (x != null) e.textContent = x; if (c) e.className = c; return e; };
+const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/* ═════ LES RÉPONSES ═════ */
+const TEXTES = {
+  accepte: (p) => ({ t: `${p}, c’est oui.`, r: 'Ton dossier est accepté pour la session de janvier de Haute Précision.' }),
+  attente: (p) => ({ t: `${p}, tu es sur la liste d’attente.`, r: 'Ton dossier est retenu, mais je n’ai pas de place à te garantir aujourd’hui.' }),
+  refuse: (p) => ({ t: `${p}, ce ne sera pas pour cette session.`, r: 'Je ne retiens pas ton dossier pour la session de janvier.' }),
+  paye: (p) => ({ t: `${p}, ta place est confirmée.`, r: 'Ton paiement est bien arrivé. Bienvenue dans Haute Précision.' }),
+  recu: (p) => ({ t: `${p}, je termine ta réponse.`, r: 'Ton dossier est bien arrivé. Reviens ici dans la journée, ou surveille tes emails.' })
+};
+const lien = (txt, url, c) => { const a = el('a', txt, c); a.href = url; a.target = '_blank'; a.rel = 'noopener'; return a; };
+function jauge() {
+  const n = Math.min(CFG.PRISES, CFG.PLACES), g = el('div', null, 'jauge'), c = el('div', null, 'crans'), p = el('p');
+  c.setAttribute('aria-hidden', 'true'); for (let i = 0; i < CFG.PLACES; i++) c.append(el('i', null, i < n ? 'pris' : ''));
+  p.append(el('b', n + (n > 1 ? ' places prises' : ' place prise')), ` sur ${CFG.PLACES}`); g.append(c, p); return g;
+}
+const perso = (mot) => { const u = /https:\/\/www\.tfamily\.pro\/haute-precision-paiement\?code=[A-Z0-9]{6,24}/.exec(mot || ''); if (!u) return null; const p = /(\d[\d\s]*,\d\d)\s€[^.]{0,30}au lieu de/.exec(mot); return { url: u[0], prix: p ? p[1].trim() + ' €' : '' }; };
+function ecrireMot(e, mot) { const u = perso(mot); e.textContent = ''; if (!u) { e.textContent = mot; return; } const [a, b] = mot.split(u.url); e.append(a, lien('Ouvrir mon lien de paiement', u.url), b || ''); }
+const montrerJauge = () => CFG.PRISES > 0 && Date.now() <= Date.parse(CFG.FIN_PAIEMENT);
+function talon(d) {
+  const t = $('talon'); t.replaceChildren(); t.hidden = false;
+  if (d.statut === 'accepte' && Date.now() <= Date.parse(CFG.FIN_PAIEMENT)) {
+    const mien = perso(d.mot), px = el('div', null, 'prix' + (mien && mien.prix ? ' un' : ''));
+    (mien && mien.prix ? [[mien.prix, 'en une fois, ton prix à toi', '979,90 €']] : [['979,90 €', 'en une fois', '3 289,90 €'], ['2 × 499,90 €', 'en deux fois', '2 × 1 689,90 €']]).forEach(([a, b, c]) => { const x = el('div'); x.append(el('b', a), el('span', b), el('s', c)); px.append(x); });
+    t.append(el('h3', 'Confirme ta place'), el('p', 'Les 25 places partent dans l’ordre des paiements, jusqu’au vendredi 8 janvier à 23 h 59.'), ...(montrerJauge() ? [jauge()] : []), px, lien('Régler et rejoindre Haute Précision', (mien && mien.url) || d.paiement || CFG.PAIEMENT, 'or'), el('p', 'Tes accès arrivent par email juste après. La semaine 1 commence le dimanche 10 janvier.'));
+  } else if (d.statut === 'accepte') {
+    t.append(el('h3', 'Les paiements sont clos'), el('p', 'Écris-moi si tu veux être prévenu de la prochaine session.'));
+  } else if (d.statut === 'attente') {
+    t.append(el('h3', 'La suite'), el('p', 'Si une place se libère, je te préviens par email. Tu n’as rien à payer ni à renvoyer.'));
+  } else if (d.statut === 'refuse') {
+    t.append(el('h3', 'La suite'), el('p', 'Tu pourras déposer un nouveau dossier à une prochaine session.'), lien('Être prévenu de la prochaine session', CFG.SUITE, 'lien'));
+  } else if (d.statut === 'paye') {
+    t.append(el('h3', 'Tu peux commencer'), el('p', 'Connecte-toi avec le lien reçu par email, puis ouvre « Démarrer ici ». La semaine 1 commence le dimanche 10 janvier.'), lien('Ouvrir « Démarrer ici »', CFG.ESPACE, 'lien'));
+  } else t.hidden = true;
+}
+let courant = null;
+function vue(v) { stopSon(); if (v !== 'lettre') stopFilm(); body.dataset.vue = v; $('avant').hidden = v !== 'avant'; $('form').hidden = v !== 'form' && v !== 'cherche'; $('lettre').hidden = $('pied').hidden = v !== 'lettre'; }
+function lettre(d) {
+  courant = d; const s = TEXTES[d.statut] ? d.statut : 'recu', x = TEXTES[s](String(d.prenom || '').trim() || 'Bonjour');
+  $('lettre').className = 'lettre' + (s === 'accepte' ? ' oui' : '');
+  $('ldate').textContent = CFG.DATE; $('lref').textContent = d.ref ? 'Dossier ' + d.ref : '';
+  $('lt').textContent = x.t; $('lres').textContent = x.r;
+  const mot = s === 'recu' ? '' : String(d.mot || '').trim(); ecrireMot($('lmot'), mot); $('lmot').hidden = !mot;
+  $('vocal').hidden = !d.vocal || s === 'recu'; $('duree').textContent = 'Appuie pour écouter'; $('av').style.width = 0; $('son').removeAttribute('src');
+  talon(Object.assign({}, d, { statut: s })); vue('lettre');
+  if (s !== 'recu' && d.ref) relais({ action: 'statut', ref: d.ref, email: d.email }, 30000, CFG.DOSSIERS).then((j) => { if (j && j.ok && j.vocal && courant === d) $('vocal').hidden = false; }).catch(() => { });
+  if (s === 'accepte' || s === 'paye') lancerFilm(d); scrollTo(0, 0); $('lt').focus({ preventScroll: true });
+}
+
+/* ═════ LA VIDÉO ═════ */
+const fv = $('fv'); let film = null;
+function stopFilm() { fv.pause(); $('film').hidden = true; }
+/* l'image d'abord, pour que la lettre ne saute pas ; sans vidéo pour ce dossier, rien ne s'affiche */
+async function preparerFilm(d) {
+  film = null; if (!CFG.VIDEOS || !d.ref || !(d.statut === 'accepte' || d.statut === 'paye')) return;
+  try {
+    const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('hp-2027|' + d.ref)), k = [...new Uint8Array(h)].map((x) => x.toString(16).padStart(2, '0')).join('').slice(0, 20);
+    const im = new Image(), u = CFG.VIDEOS + k; im.src = u + '.jpg';
+    if (await Promise.race([im.decode().then(() => true), attendre(5000)])) film = { ref: d.ref, img: im.src, url: u + '.mp4', prenom: String(d.prenom || '').trim() };
+  } catch (e) { }
+}
+async function lancerFilm(d) {
+  if (!film || film.ref !== d.ref) return; const f = film;
+  fv.muted = true; fv.removeAttribute('src'); fv.poster = f.img; $('ftxt').textContent = 'Avec le son'; $('fgarde').hidden = true; $('film').hidden = false;
+  try {
+    if (!f.blob) f.blob = new Blob([await (await fetch(f.url)).arrayBuffer()], { type: 'video/mp4' });
+    if (film !== f || $('film').hidden) return;
+    fv.src = f.src = f.src || URL.createObjectURL(f.blob);
+    const a = $('fgarde'); a.href = f.src; a.download = ('Haute Precision ' + f.prenom).trim() + '.mp4'; a.hidden = false;
+    if (f.son) return jouerFilm(); if (!matchMedia('(prefers-reduced-motion:reduce)').matches) await fv.play();
+  } catch (e) { }
+}
+function jouerFilm() { stopSon(); fv.muted = false; fv.currentTime = 0; fv.play().catch(() => { }); }
+$('fson').addEventListener('click', () => { if (!film) return; if (!film.src) { film.son = true; $('ftxt').textContent = 'Ta vidéo arrive…'; return; } jouerFilm(); });
+fv.addEventListener('playing', () => { $('ftxt').textContent = fv.muted ? 'Avec le son' : 'Reprendre'; });
+fv.addEventListener('ended', () => { $('ftxt').textContent = fv.muted ? 'Avec le son' : 'Revoir'; });
+$('fgarde').addEventListener('click', async (e) => {
+  try { const f = new File([film.blob], $('fgarde').download, { type: 'video/mp4' }); if (matchMedia('(pointer:coarse)').matches && navigator.canShare && navigator.canShare({ files: [f] })) { e.preventDefault(); await navigator.share({ files: [f] }); } }
+  catch (x) { if (x.name !== 'AbortError') { const a = el('a'); a.href = film.src; a.download = $('fgarde').download; a.click(); } }
+});
+
+/* ═════ LE VOCAL ═════ */
+const son = $('son'), mn = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+function stopSon() { son.pause(); $('vocal').classList.remove('joue'); }
+const relais = (o, ms, url) => { const c = new AbortController(), t = setTimeout(() => c.abort(), ms || 25000); return fetch(url || CFG.RELAIS, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(o), redirect: 'follow', signal: c.signal }).then((r) => r.json()).finally(() => clearTimeout(t)); };
+$('lire').addEventListener('click', async () => {
+  if (!son.paused) return stopSon();
+  try {
+    if (!son.src) { $('duree').textContent = 'Chargement du vocal…'; const j = await relais({ action: 'vocal', ref: courant.ref, email: courant.email }, 90000, CFG.DOSSIERS); if (!j || !j.data) throw 0; const b = atob(j.data), u = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) u[i] = b.charCodeAt(i); son.src = URL.createObjectURL(new Blob([u], { type: j.mime || 'audio/mpeg' })); }
+    fv.pause(); await son.play(); $('vocal').classList.add('joue');
+  } catch (e) { $('duree').textContent = 'Le vocal ne s’est pas chargé. Appuie de nouveau pour réessayer.'; }
+});
+son.addEventListener('timeupdate', () => { const d = isFinite(son.duration) ? son.duration : 0; $('av').style.width = d ? son.currentTime / d * 100 + '%' : 0; $('duree').textContent = mn(son.currentTime) + (d ? ' sur ' + mn(d) : ''); });
+son.addEventListener('ended', stopSon);
+
+/* ═════ LE FORMULAIRE ═════ */
+function erreur(txt, champ, contact) {
+  const m = $('msg'); m.replaceChildren(document.createTextNode(txt));
+  if (contact) m.append(' Sinon, écris-moi à contact@tradingfamily.pro ou sur Telegram : ', lien('@clemtradingfamily', 'https://t.me/clemtradingfamily'), '.');
+  m.hidden = false; if (champ) { champ.setAttribute('aria-invalid', 'true'); champ.focus(); }
+}
+function propre() { $('msg').hidden = true; [$('email'), $('nom')].forEach((i) => i.removeAttribute('aria-invalid')); }
+const INTROUVABLE = 'Aucun dossier ne correspond à cet email et à ce nom. Vérifie l’adresse que tu as utilisée pour ton dossier.';
+$('f').addEventListener('submit', async (e) => {
+  e.preventDefault(); if (body.dataset.vue === 'cherche') return; propre();
+  const email = $('email').value.trim().toLowerCase(), nom = $('nom').value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return erreur('Entre une adresse email complète, par exemple prenom@gmail.com.', $('email'));
+  if (nom.length < 2) return erreur('Entre le nom de famille de ton dossier.', $('nom'));
+  vue('cherche'); $('go').disabled = true; $('go').textContent = 'Je cherche ton dossier…';
+  try {
+    const [j] = await Promise.all([relais({ action: 'reponse', email, nom }), attendre(1500)]);
+    if (j && j.avant) { vue('avant'); compte(); } else if (j && j.trop) { vue('form'); erreur('Trop d’essais avec cette adresse. Réessaie dans un quart d’heure.', null, true); } else if (j && !j.ok && j.erreur !== 'inconnu') throw 0; else if (j && j.ok) { const d = Object.assign({ email, nom }, j); await preparerFilm(d); lettre(d); } else { vue('form'); erreur(INTROUVABLE, null, true); }
+  } catch (x) { vue('form'); erreur('La connexion a échoué. Vérifie ton réseau, puis réessaie.', null, true); }
+  $('go').disabled = false; $('go').textContent = 'Voir ma réponse';
+});
+$('fermer').addEventListener('click', () => { vue('form'); $('email').focus(); });
+
+/* ═════ AVANT 9 H ═════ */
+let tic = 0;
+function compte() {
+  clearInterval(tic); const cible = Date.parse(CFG.OUVERTURE);
+  const f = () => { const s = Math.max(0, Math.floor((cible - Date.now()) / 1000)); if (!s) { clearInterval(tic); return vue('form'); }
+    $('temps').replaceChildren(...[[Math.floor(s / 3600), 'heures'], [Math.floor(s / 60) % 60, 'minutes'], [s % 60, 'secondes']].map(([n, l]) => { const d = el('div'); d.append(el('b', String(n).padStart(2, '0')), el('span', l)); return d; })); };
+  f(); tic = setInterval(f, 1000);
+}
+
+if (montrerJauge()) { $('places').replaceChildren(...jauge().childNodes); $('places').hidden = false; }
+if (Date.now() < Date.parse(CFG.OUVERTURE)) { vue('avant'); compte(); }
+}
+</script>
+</body>
+</html>
