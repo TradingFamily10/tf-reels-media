@@ -36,8 +36,9 @@ return q.X['index.html'].replace(/<link rel="icon"[^>]*>/,'').split('img/logo.pn
 var ov=null;
 function ouvre(n){if(ov)return;ov=D.createElement('div');ov.id='tf-casse';ov.setAttribute('role','dialog');ov.setAttribute('aria-label','Le Casse');ov.style.cssText='position:fixed;inset:0;z-index:2147483000;background:#050403;color:#F3ECDC;font:500 17px/1.5 Archivo,Arial,sans-serif';
 ov.innerHTML='<div data-m style="position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:18px;padding:24px;text-align:center"><p style="margin:0;color:#EBCB8B">On ouvre la salle des coffres…</p><button type="button" data-x style="min-height:44px;padding:0 18px;border:0;border-bottom:1px solid rgba(235,203,139,.5);background:none;color:#B3AA97;font:inherit;cursor:pointer">Annuler</button></div>';
+var I=null;try{I=P.__tfImm&&P.__tfImm.E}catch(e){}var a0=I&&I.amb,p0=a0?a0.pause:0;try{if(a0)a0.pause=true;if(I&&I.son&&I.son.on&&I.son.c)I.son.musique(null,0,.6)}catch(e){}
 var de=D.documentElement,o0=de.style.overflow,b0=D.body.style.overflow,h=0,fini=0,moi=ov;de.style.overflow=D.body.style.overflow='hidden';D.body.appendChild(ov);
-function ferme(){if(fini)return;fini=1;P.removeEventListener('popstate',ferme);D.removeEventListener('keydown',touche);P.__tfCasse=null;moi.remove();ov=null;de.style.overflow=o0;D.body.style.overflow=b0;if(h){h=0;try{if(P.history.state&&P.history.state.tfCasse)P.history.back()}catch(e){}}etat()}
+function ferme(){if(fini)return;fini=1;P.removeEventListener('popstate',ferme);D.removeEventListener('keydown',touche);P.__tfCasse=null;moi.remove();ov=null;de.style.overflow=o0;D.body.style.overflow=b0;try{if(a0)a0.pause=p0;if(I&&I.son&&I.son.on&&I.son.c)I.son.musique('calme',.2,1.5)}catch(e){}if(h){h=0;try{if(P.history.state&&P.history.state.tfCasse)P.history.back()}catch(e){}}etat()}
 function touche(e){if(e.key==='Escape')ferme()}
 P.__tfCasse=ferme;D.addEventListener('keydown',touche);try{var s=P.history.state,s2={};for(var k in s||{})s2[k]=s[k];s2.tfCasse=1;P.history.pushState(s2,'');h=1;P.addEventListener('popstate',ferme)}catch(e){}
 moi.querySelector('[data-x]').onclick=ferme;
