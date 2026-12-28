@@ -1,0 +1,3640 @@
+{
+ "fps": 30,
+ "duration": 84.789,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.743,
+   "w0": 0,
+   "w1": 14,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 3.803,
+   "end": 7.365,
+   "w0": 15,
+   "w1": 29,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 7.425,
+   "end": 11.305,
+   "w0": 30,
+   "w1": 42,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 11.365,
+   "end": 15.035,
+   "w0": 43,
+   "w1": 56,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 15.095,
+   "end": 20.166,
+   "w0": 57,
+   "w1": 72,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 20.226,
+   "end": 24.572,
+   "w0": 73,
+   "w1": 85,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 24.632,
+   "end": 26.702,
+   "w0": 86,
+   "w1": 91,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 26.762,
+   "end": 31.062,
+   "w0": 92,
+   "w1": 108,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 31.122,
+   "end": 35.513,
+   "w0": 109,
+   "w1": 122,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 35.573,
+   "end": 40.436,
+   "w0": 123,
+   "w1": 136,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 40.496,
+   "end": 45.046,
+   "w0": 137,
+   "w1": 151,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 45.106,
+   "end": 49.946,
+   "w0": 152,
+   "w1": 162,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 50.006,
+   "end": 54.433,
+   "w0": 163,
+   "w1": 179,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 54.493,
+   "end": 59.893,
+   "w0": 180,
+   "w1": 195,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 59.953,
+   "end": 65.437,
+   "w0": 196,
+   "w1": 207,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 65.497,
+   "end": 67.786,
+   "w0": 208,
+   "w1": 213,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_15.wav"
+  },
+  {
+   "i": 16,
+   "start": 67.846,
+   "end": 82.879,
+   "w0": 214,
+   "w1": 255,
+   "voice": "episodes/ep123_dollar_roi/voice/beat_16.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "Plus",
+   "start": 0.0,
+   "end": 0.16,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 0.16,
+   "end": 0.3,
+   "beat": 0
+  },
+  {
+   "w": "10 % :",
+   "start": 0.3,
+   "end": 0.92,
+   "beat": 0
+  },
+  {
+   "w": "c'est",
+   "start": 1.18,
+   "end": 1.26,
+   "beat": 0
+  },
+  {
+   "w": "ce",
+   "start": 1.26,
+   "end": 1.34,
+   "beat": 0
+  },
+  {
+   "w": "que",
+   "start": 1.34,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "l'euro",
+   "start": 1.5,
+   "end": 1.66,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.66,
+   "end": 1.76,
+   "beat": 0
+  },
+  {
+   "w": "perdu",
+   "start": 1.76,
+   "end": 2.0,
+   "beat": 0
+  },
+  {
+   "w": "face",
+   "start": 2.0,
+   "end": 2.26,
+   "beat": 0
+  },
+  {
+   "w": "au",
+   "start": 2.26,
+   "end": 2.26,
+   "beat": 0
+  },
+  {
+   "w": "dollar",
+   "start": 2.26,
+   "end": 2.6,
+   "beat": 0
+  },
+  {
+   "w": "depuis",
+   "start": 2.6,
+   "end": 3.04,
+   "beat": 0
+  },
+  {
+   "w": "fin",
+   "start": 3.04,
+   "end": 3.28,
+   "beat": 0
+  },
+  {
+   "w": "janvier.",
+   "start": 3.28,
+   "end": 3.66,
+   "beat": 0
+  },
+  {
+   "w": "Et",
+   "start": 3.803,
+   "end": 3.923,
+   "beat": 1
+  },
+  {
+   "w": "ce",
+   "start": 3.923,
+   "end": 4.003,
+   "beat": 1
+  },
+  {
+   "w": "n'est",
+   "start": 4.063,
+   "end": 4.123,
+   "beat": 1
+  },
+  {
+   "w": "pas",
+   "start": 4.123,
+   "end": 4.223,
+   "beat": 1
+  },
+  {
+   "w": "le",
+   "start": 4.223,
+   "end": 4.343,
+   "beat": 1
+  },
+  {
+   "w": "pire.",
+   "start": 4.343,
+   "end": 4.703,
+   "beat": 1
+  },
+  {
+   "w": "Le",
+   "start": 4.843,
+   "end": 4.923,
+   "beat": 1
+  },
+  {
+   "w": "dollar",
+   "start": 4.923,
+   "end": 5.163,
+   "beat": 1
+  },
+  {
+   "w": "vient",
+   "start": 5.163,
+   "end": 5.403,
+   "beat": 1
+  },
+  {
+   "w": "d'aligner",
+   "start": 5.523,
+   "end": 5.783,
+   "beat": 1
+  },
+  {
+   "w": "8",
+   "start": 5.783,
+   "end": 6.043,
+   "beat": 1
+  },
+  {
+   "w": "semaines",
+   "start": 6.043,
+   "end": 6.343,
+   "beat": 1
+  },
+  {
+   "w": "de",
+   "start": 6.343,
+   "end": 6.563,
+   "beat": 1
+  },
+  {
+   "w": "hausse",
+   "start": 6.563,
+   "end": 6.863,
+   "beat": 1
+  },
+  {
+   "w": "d'affilée.",
+   "start": 6.903,
+   "end": 7.243,
+   "beat": 1
+  },
+  {
+   "w": "Sa",
+   "start": 7.425,
+   "end": 7.585,
+   "beat": 2
+  },
+  {
+   "w": "plus",
+   "start": 7.585,
+   "end": 7.765,
+   "beat": 2
+  },
+  {
+   "w": "longue",
+   "start": 7.765,
+   "end": 7.985,
+   "beat": 2
+  },
+  {
+   "w": "série",
+   "start": 7.985,
+   "end": 8.265,
+   "beat": 2
+  },
+  {
+   "w": "depuis",
+   "start": 8.265,
+   "end": 8.565,
+   "beat": 2
+  },
+  {
+   "w": "juillet",
+   "start": 8.565,
+   "end": 8.985,
+   "beat": 2
+  },
+  {
+   "w": "2023,",
+   "start": 8.985,
+   "end": 9.585,
+   "beat": 2
+  },
+  {
+   "w": "au",
+   "start": 9.585,
+   "end": 9.865,
+   "beat": 2
+  },
+  {
+   "w": "plus",
+   "start": 9.865,
+   "end": 10.025,
+   "beat": 2
+  },
+  {
+   "w": "haut",
+   "start": 10.025,
+   "end": 10.205,
+   "beat": 2
+  },
+  {
+   "w": "depuis",
+   "start": 10.205,
+   "end": 10.525,
+   "beat": 2
+  },
+  {
+   "w": "21",
+   "start": 10.525,
+   "end": 10.865,
+   "beat": 2
+  },
+  {
+   "w": "mois.",
+   "start": 10.865,
+   "end": 11.205,
+   "beat": 2
+  },
+  {
+   "w": "Le",
+   "start": 11.365,
+   "end": 11.505,
+   "beat": 3
+  },
+  {
+   "w": "plus",
+   "start": 11.505,
+   "end": 11.685,
+   "beat": 3
+  },
+  {
+   "w": "fou ?",
+   "start": 11.685,
+   "end": 11.865,
+   "beat": 3
+  },
+  {
+   "w": "Cette",
+   "start": 12.065,
+   "end": 12.205,
+   "beat": 3
+  },
+  {
+   "w": "semaine,",
+   "start": 12.205,
+   "end": 12.565,
+   "beat": 3
+  },
+  {
+   "w": "l'Europe",
+   "start": 12.905,
+   "end": 13.085,
+   "beat": 3
+  },
+  {
+   "w": "et",
+   "start": 13.085,
+   "end": 13.245,
+   "beat": 3
+  },
+  {
+   "w": "le",
+   "start": 13.245,
+   "end": 13.345,
+   "beat": 3
+  },
+  {
+   "w": "Japon",
+   "start": 13.345,
+   "end": 13.625,
+   "beat": 3
+  },
+  {
+   "w": "ont",
+   "start": 13.625,
+   "end": 13.885,
+   "beat": 3
+  },
+  {
+   "w": "pourtant",
+   "start": 13.885,
+   "end": 14.185,
+   "beat": 3
+  },
+  {
+   "w": "monté",
+   "start": 14.185,
+   "end": 14.625,
+   "beat": 3
+  },
+  {
+   "w": "leurs",
+   "start": 14.625,
+   "end": 14.725,
+   "beat": 3
+  },
+  {
+   "w": "taux.",
+   "start": 14.725,
+   "end": 14.965,
+   "beat": 3
+  },
+  {
+   "w": "Jeudi,",
+   "start": 15.095,
+   "end": 15.535,
+   "beat": 4
+  },
+  {
+   "w": "la",
+   "start": 15.775,
+   "end": 15.855,
+   "beat": 4
+  },
+  {
+   "w": "BCE",
+   "start": 15.855,
+   "end": 16.135,
+   "beat": 4
+  },
+  {
+   "w": "relève",
+   "start": 16.135,
+   "end": 16.555,
+   "beat": 4
+  },
+  {
+   "w": "son",
+   "start": 16.555,
+   "end": 16.675,
+   "beat": 4
+  },
+  {
+   "w": "taux.",
+   "start": 16.675,
+   "end": 16.935,
+   "beat": 4
+  },
+  {
+   "w": "Vendredi,",
+   "start": 17.095,
+   "end": 17.655,
+   "beat": 4
+  },
+  {
+   "w": "Tokyo",
+   "start": 17.755,
+   "end": 17.955,
+   "beat": 4
+  },
+  {
+   "w": "fait",
+   "start": 17.955,
+   "end": 18.195,
+   "beat": 4
+  },
+  {
+   "w": "pareil,",
+   "start": 18.195,
+   "end": 18.515,
+   "beat": 4
+  },
+  {
+   "w": "au",
+   "start": 18.735,
+   "end": 18.835,
+   "beat": 4
+  },
+  {
+   "w": "plus",
+   "start": 18.835,
+   "end": 18.975,
+   "beat": 4
+  },
+  {
+   "w": "haut",
+   "start": 18.975,
+   "end": 19.115,
+   "beat": 4
+  },
+  {
+   "w": "depuis",
+   "start": 19.115,
+   "end": 19.335,
+   "beat": 4
+  },
+  {
+   "w": "31",
+   "start": 19.335,
+   "end": 19.875,
+   "beat": 4
+  },
+  {
+   "w": "ans.",
+   "start": 19.875,
+   "end": 20.135,
+   "beat": 4
+  },
+  {
+   "w": "Et",
+   "start": 20.226,
+   "end": 20.366,
+   "beat": 5
+  },
+  {
+   "w": "pourtant,",
+   "start": 20.366,
+   "end": 20.706,
+   "beat": 5
+  },
+  {
+   "w": "le",
+   "start": 20.966,
+   "end": 21.086,
+   "beat": 5
+  },
+  {
+   "w": "yen",
+   "start": 21.086,
+   "end": 21.306,
+   "beat": 5
+  },
+  {
+   "w": "est",
+   "start": 21.306,
+   "end": 21.386,
+   "beat": 5
+  },
+  {
+   "w": "retombé",
+   "start": 21.386,
+   "end": 21.886,
+   "beat": 5
+  },
+  {
+   "w": "au-delà",
+   "start": 22.106,
+   "end": 22.426,
+   "beat": 5
+  },
+  {
+   "w": "de",
+   "start": 22.426,
+   "end": 22.566,
+   "beat": 5
+  },
+  {
+   "w": "161",
+   "start": 22.566,
+   "end": 23.406,
+   "beat": 5
+  },
+  {
+   "w": "yens",
+   "start": 23.406,
+   "end": 23.726,
+   "beat": 5
+  },
+  {
+   "w": "pour",
+   "start": 23.726,
+   "end": 23.966,
+   "beat": 5
+  },
+  {
+   "w": "un",
+   "start": 23.966,
+   "end": 24.206,
+   "beat": 5
+  },
+  {
+   "w": "dollar.",
+   "start": 24.206,
+   "end": 24.406,
+   "beat": 5
+  },
+  {
+   "w": "Alors,",
+   "start": 24.632,
+   "end": 24.932,
+   "beat": 6
+  },
+  {
+   "w": "pourquoi",
+   "start": 25.272,
+   "end": 25.492,
+   "beat": 6
+  },
+  {
+   "w": "rien",
+   "start": 25.492,
+   "end": 25.852,
+   "beat": 6
+  },
+  {
+   "w": "n'arrête",
+   "start": 26.012,
+   "end": 26.212,
+   "beat": 6
+  },
+  {
+   "w": "le",
+   "start": 26.212,
+   "end": 26.292,
+   "beat": 6
+  },
+  {
+   "w": "dollar ?",
+   "start": 26.292,
+   "end": 26.472,
+   "beat": 6
+  },
+  {
+   "w": "Ce",
+   "start": 26.762,
+   "end": 27.002,
+   "beat": 7
+  },
+  {
+   "w": "bras",
+   "start": 27.002,
+   "end": 27.222,
+   "beat": 7
+  },
+  {
+   "w": "de",
+   "start": 27.222,
+   "end": 27.342,
+   "beat": 7
+  },
+  {
+   "w": "fer",
+   "start": 27.342,
+   "end": 27.502,
+   "beat": 7
+  },
+  {
+   "w": "des",
+   "start": 27.502,
+   "end": 27.662,
+   "beat": 7
+  },
+  {
+   "w": "monnaies,",
+   "start": 27.662,
+   "end": 28.042,
+   "beat": 7
+  },
+  {
+   "w": "je",
+   "start": 28.122,
+   "end": 28.202,
+   "beat": 7
+  },
+  {
+   "w": "le",
+   "start": 28.202,
+   "end": 28.322,
+   "beat": 7
+  },
+  {
+   "w": "suis",
+   "start": 28.322,
+   "end": 28.502,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 28.502,
+   "end": 28.702,
+   "beat": 7
+  },
+  {
+   "w": "direct",
+   "start": 28.702,
+   "end": 29.002,
+   "beat": 7
+  },
+  {
+   "w": "sur",
+   "start": 29.002,
+   "end": 29.302,
+   "beat": 7
+  },
+  {
+   "w": "mon",
+   "start": 29.302,
+   "end": 29.442,
+   "beat": 7
+  },
+  {
+   "w": "Telegram.",
+   "start": 29.442,
+   "end": 30.162,
+   "beat": 7
+  },
+  {
+   "w": "Lien",
+   "start": 30.182,
+   "end": 30.382,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 30.382,
+   "end": 30.662,
+   "beat": 7
+  },
+  {
+   "w": "bio.",
+   "start": 30.662,
+   "end": 30.842,
+   "beat": 7
+  },
+  {
+   "w": "Réponse :",
+   "start": 31.122,
+   "end": 31.642,
+   "beat": 8
+  },
+  {
+   "w": "près",
+   "start": 31.782,
+   "end": 32.042,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 32.042,
+   "end": 32.042,
+   "beat": 8
+  },
+  {
+   "w": "5 %.",
+   "start": 32.042,
+   "end": 32.822,
+   "beat": 8
+  },
+  {
+   "w": "Le",
+   "start": 32.822,
+   "end": 33.022,
+   "beat": 8
+  },
+  {
+   "w": "rendement",
+   "start": 33.022,
+   "end": 33.362,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 33.362,
+   "end": 33.482,
+   "beat": 8
+  },
+  {
+   "w": "la",
+   "start": 33.482,
+   "end": 33.582,
+   "beat": 8
+  },
+  {
+   "w": "dette",
+   "start": 33.582,
+   "end": 33.722,
+   "beat": 8
+  },
+  {
+   "w": "américaine",
+   "start": 33.722,
+   "end": 34.302,
+   "beat": 8
+  },
+  {
+   "w": "à",
+   "start": 34.302,
+   "end": 34.362,
+   "beat": 8
+  },
+  {
+   "w": "10",
+   "start": 34.362,
+   "end": 34.582,
+   "beat": 8
+  },
+  {
+   "w": "ans",
+   "start": 34.582,
+   "end": 34.742,
+   "beat": 8
+  },
+  {
+   "w": "vendredi.",
+   "start": 34.742,
+   "end": 35.442,
+   "beat": 8
+  },
+  {
+   "w": "La",
+   "start": 35.573,
+   "end": 35.733,
+   "beat": 9
+  },
+  {
+   "w": "Fed",
+   "start": 35.733,
+   "end": 35.993,
+   "beat": 9
+  },
+  {
+   "w": "est",
+   "start": 35.993,
+   "end": 36.073,
+   "beat": 9
+  },
+  {
+   "w": "déjà",
+   "start": 36.073,
+   "end": 36.333,
+   "beat": 9
+  },
+  {
+   "w": "au-dessus",
+   "start": 36.533,
+   "end": 36.813,
+   "beat": 9
+  },
+  {
+   "w": "de",
+   "start": 36.813,
+   "end": 36.953,
+   "beat": 9
+  },
+  {
+   "w": "4 %",
+   "start": 36.953,
+   "end": 37.253,
+   "beat": 9
+  },
+  {
+   "w": "et",
+   "start": 37.713,
+   "end": 37.973,
+   "beat": 9
+  },
+  {
+   "w": "annonce",
+   "start": 37.973,
+   "end": 38.353,
+   "beat": 9
+  },
+  {
+   "w": "encore",
+   "start": 38.353,
+   "end": 38.653,
+   "beat": 9
+  },
+  {
+   "w": "deux",
+   "start": 38.653,
+   "end": 39.033,
+   "beat": 9
+  },
+  {
+   "w": "hausses",
+   "start": 39.033,
+   "end": 39.553,
+   "beat": 9
+  },
+  {
+   "w": "en",
+   "start": 39.553,
+   "end": 39.673,
+   "beat": 9
+  },
+  {
+   "w": "2027.",
+   "start": 39.673,
+   "end": 40.233,
+   "beat": 9
+  },
+  {
+   "w": "Résultat :",
+   "start": 40.496,
+   "end": 41.156,
+   "beat": 10
+  },
+  {
+   "w": "l'argent",
+   "start": 41.396,
+   "end": 41.616,
+   "beat": 10
+  },
+  {
+   "w": "du",
+   "start": 41.616,
+   "end": 41.816,
+   "beat": 10
+  },
+  {
+   "w": "monde",
+   "start": 41.816,
+   "end": 42.036,
+   "beat": 10
+  },
+  {
+   "w": "entier",
+   "start": 42.036,
+   "end": 42.356,
+   "beat": 10
+  },
+  {
+   "w": "file",
+   "start": 42.356,
+   "end": 42.716,
+   "beat": 10
+  },
+  {
+   "w": "là",
+   "start": 42.716,
+   "end": 43.076,
+   "beat": 10
+  },
+  {
+   "w": "où",
+   "start": 43.076,
+   "end": 43.176,
+   "beat": 10
+  },
+  {
+   "w": "il",
+   "start": 43.176,
+   "end": 43.256,
+   "beat": 10
+  },
+  {
+   "w": "rapporte",
+   "start": 43.256,
+   "end": 43.636,
+   "beat": 10
+  },
+  {
+   "w": "le",
+   "start": 43.636,
+   "end": 43.796,
+   "beat": 10
+  },
+  {
+   "w": "plus.",
+   "start": 43.796,
+   "end": 44.096,
+   "beat": 10
+  },
+  {
+   "w": "Vers",
+   "start": 44.096,
+   "end": 44.476,
+   "beat": 10
+  },
+  {
+   "w": "le",
+   "start": 44.476,
+   "end": 44.656,
+   "beat": 10
+  },
+  {
+   "w": "dollar.",
+   "start": 44.656,
+   "end": 44.876,
+   "beat": 10
+  },
+  {
+   "w": "Même",
+   "start": 45.106,
+   "end": 45.446,
+   "beat": 11
+  },
+  {
+   "w": "l'or",
+   "start": 45.626,
+   "end": 45.686,
+   "beat": 11
+  },
+  {
+   "w": "recule :",
+   "start": 45.686,
+   "end": 46.166,
+   "beat": 11
+  },
+  {
+   "w": "deuxième",
+   "start": 46.326,
+   "end": 46.666,
+   "beat": 11
+  },
+  {
+   "w": "semaine",
+   "start": 46.666,
+   "end": 46.926,
+   "beat": 11
+  },
+  {
+   "w": "de",
+   "start": 46.926,
+   "end": 47.106,
+   "beat": 11
+  },
+  {
+   "w": "baisse,",
+   "start": 47.106,
+   "end": 47.426,
+   "beat": 11
+  },
+  {
+   "w": "vers",
+   "start": 47.586,
+   "end": 47.746,
+   "beat": 11
+  },
+  {
+   "w": "3 675",
+   "start": 48.046,
+   "end": 49.006,
+   "beat": 11
+  },
+  {
+   "w": "dollars",
+   "start": 49.006,
+   "end": 49.586,
+   "beat": 11
+  },
+  {
+   "w": "l'once.",
+   "start": 49.586,
+   "end": 49.926,
+   "beat": 11
+  },
+  {
+   "w": "Pour",
+   "start": 50.006,
+   "end": 50.146,
+   "beat": 12
+  },
+  {
+   "w": "toi,",
+   "start": 50.146,
+   "end": 50.366,
+   "beat": 12
+  },
+  {
+   "w": "c'est",
+   "start": 50.666,
+   "end": 50.746,
+   "beat": 12
+  },
+  {
+   "w": "concret :",
+   "start": 50.746,
+   "end": 51.066,
+   "beat": 12
+  },
+  {
+   "w": "le",
+   "start": 51.326,
+   "end": 51.366,
+   "beat": 12
+  },
+  {
+   "w": "pétrole",
+   "start": 51.366,
+   "end": 51.746,
+   "beat": 12
+  },
+  {
+   "w": "se",
+   "start": 51.746,
+   "end": 51.886,
+   "beat": 12
+  },
+  {
+   "w": "paie",
+   "start": 51.886,
+   "end": 52.106,
+   "beat": 12
+  },
+  {
+   "w": "en",
+   "start": 52.106,
+   "end": 52.166,
+   "beat": 12
+  },
+  {
+   "w": "dollars.",
+   "start": 52.166,
+   "end": 52.406,
+   "beat": 12
+  },
+  {
+   "w": "Un",
+   "start": 52.706,
+   "end": 52.846,
+   "beat": 12
+  },
+  {
+   "w": "euro",
+   "start": 52.846,
+   "end": 53.046,
+   "beat": 12
+  },
+  {
+   "w": "faible",
+   "start": 53.046,
+   "end": 53.466,
+   "beat": 12
+  },
+  {
+   "w": "le",
+   "start": 53.466,
+   "end": 53.686,
+   "beat": 12
+  },
+  {
+   "w": "rend",
+   "start": 53.686,
+   "end": 53.846,
+   "beat": 12
+  },
+  {
+   "w": "plus",
+   "start": 53.846,
+   "end": 54.066,
+   "beat": 12
+  },
+  {
+   "w": "cher.",
+   "start": 54.066,
+   "end": 54.286,
+   "beat": 12
+  },
+  {
+   "w": "Et",
+   "start": 54.493,
+   "end": 54.653,
+   "beat": 13
+  },
+  {
+   "w": "l'inflation",
+   "start": 54.753,
+   "end": 55.173,
+   "beat": 13
+  },
+  {
+   "w": "en",
+   "start": 55.173,
+   "end": 55.313,
+   "beat": 13
+  },
+  {
+   "w": "zone",
+   "start": 55.313,
+   "end": 55.493,
+   "beat": 13
+  },
+  {
+   "w": "euro",
+   "start": 55.493,
+   "end": 55.793,
+   "beat": 13
+  },
+  {
+   "w": "est",
+   "start": 55.793,
+   "end": 56.013,
+   "beat": 13
+  },
+  {
+   "w": "déjà",
+   "start": 56.013,
+   "end": 56.253,
+   "beat": 13
+  },
+  {
+   "w": "proche",
+   "start": 56.253,
+   "end": 56.593,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 56.593,
+   "end": 56.693,
+   "beat": 13
+  },
+  {
+   "w": "4 %,",
+   "start": 56.693,
+   "end": 56.973,
+   "beat": 13
+  },
+  {
+   "w": "avec",
+   "start": 57.453,
+   "end": 57.813,
+   "beat": 13
+  },
+  {
+   "w": "l'énergie",
+   "start": 57.993,
+   "end": 58.353,
+   "beat": 13
+  },
+  {
+   "w": "à",
+   "start": 58.353,
+   "end": 58.653,
+   "beat": 13
+  },
+  {
+   "w": "plus",
+   "start": 58.653,
+   "end": 58.793,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 58.793,
+   "end": 58.933,
+   "beat": 13
+  },
+  {
+   "w": "18 %.",
+   "start": 58.933,
+   "end": 59.613,
+   "beat": 13
+  },
+  {
+   "w": "Prochain",
+   "start": 59.953,
+   "end": 60.293,
+   "beat": 14
+  },
+  {
+   "w": "test :",
+   "start": 60.293,
+   "end": 60.593,
+   "beat": 14
+  },
+  {
+   "w": "mercredi",
+   "start": 60.873,
+   "end": 61.373,
+   "beat": 14
+  },
+  {
+   "w": "23",
+   "start": 61.373,
+   "end": 61.713,
+   "beat": 14
+  },
+  {
+   "w": "décembre,",
+   "start": 61.713,
+   "end": 62.253,
+   "beat": 14
+  },
+  {
+   "w": "l'inflation",
+   "start": 62.453,
+   "end": 62.913,
+   "beat": 14
+  },
+  {
+   "w": "PCE,",
+   "start": 62.913,
+   "end": 63.533,
+   "beat": 14
+  },
+  {
+   "w": "l'indicateur",
+   "start": 63.793,
+   "end": 64.333,
+   "beat": 14
+  },
+  {
+   "w": "préféré",
+   "start": 64.333,
+   "end": 64.813,
+   "beat": 14
+  },
+  {
+   "w": "de",
+   "start": 64.813,
+   "end": 64.913,
+   "beat": 14
+  },
+  {
+   "w": "la",
+   "start": 64.913,
+   "end": 65.033,
+   "beat": 14
+  },
+  {
+   "w": "Fed.",
+   "start": 65.033,
+   "end": 65.313,
+   "beat": 14
+  },
+  {
+   "w": "Alors,",
+   "start": 65.497,
+   "end": 65.757,
+   "beat": 15
+  },
+  {
+   "w": "le",
+   "start": 66.077,
+   "end": 66.177,
+   "beat": 15
+  },
+  {
+   "w": "dollar",
+   "start": 66.177,
+   "end": 66.477,
+   "beat": 15
+  },
+  {
+   "w": "roi…",
+   "start": 66.477,
+   "end": 66.837,
+   "beat": 15
+  },
+  {
+   "w": "jusqu'où",
+   "start": 66.957,
+   "end": 67.057,
+   "beat": 15
+  },
+  {
+   "w": "ira-t-il ?",
+   "start": 67.277,
+   "end": 67.577,
+   "beat": 15
+  },
+  {
+   "w": "Le",
+   "start": 67.846,
+   "end": 68.126,
+   "beat": 16
+  },
+  {
+   "w": "dollar,",
+   "start": 68.126,
+   "end": 68.446,
+   "beat": 16
+  },
+  {
+   "w": "l'euro,",
+   "start": 68.906,
+   "end": 69.166,
+   "beat": 16
+  },
+  {
+   "w": "le",
+   "start": 69.466,
+   "end": 69.566,
+   "beat": 16
+  },
+  {
+   "w": "yen :",
+   "start": 69.566,
+   "end": 69.906,
+   "beat": 16
+  },
+  {
+   "w": "chaque",
+   "start": 70.106,
+   "end": 70.266,
+   "beat": 16
+  },
+  {
+   "w": "secousse",
+   "start": 70.266,
+   "end": 70.646,
+   "beat": 16
+  },
+  {
+   "w": "des",
+   "start": 70.646,
+   "end": 70.806,
+   "beat": 16
+  },
+  {
+   "w": "monnaies,",
+   "start": 70.806,
+   "end": 71.166,
+   "beat": 16
+  },
+  {
+   "w": "je",
+   "start": 71.286,
+   "end": 71.346,
+   "beat": 16
+  },
+  {
+   "w": "te",
+   "start": 71.346,
+   "end": 71.466,
+   "beat": 16
+  },
+  {
+   "w": "l'explique",
+   "start": 71.566,
+   "end": 71.926,
+   "beat": 16
+  },
+  {
+   "w": "sans",
+   "start": 71.926,
+   "end": 72.086,
+   "beat": 16
+  },
+  {
+   "w": "jargon",
+   "start": 72.086,
+   "end": 72.506,
+   "beat": 16
+  },
+  {
+   "w": "sur",
+   "start": 72.506,
+   "end": 72.746,
+   "beat": 16
+  },
+  {
+   "w": "mon",
+   "start": 72.746,
+   "end": 72.886,
+   "beat": 16
+  },
+  {
+   "w": "Telegram",
+   "start": 72.886,
+   "end": 73.446,
+   "beat": 16
+  },
+  {
+   "w": "gratuit.",
+   "start": 73.446,
+   "end": 73.726,
+   "beat": 16
+  },
+  {
+   "w": "L'actu",
+   "start": 74.046,
+   "end": 74.346,
+   "beat": 16
+  },
+  {
+   "w": "géopolitique",
+   "start": 74.346,
+   "end": 75.146,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 75.146,
+   "end": 75.206,
+   "beat": 16
+  },
+  {
+   "w": "financière",
+   "start": 75.206,
+   "end": 75.786,
+   "beat": 16
+  },
+  {
+   "w": "décortiquée,",
+   "start": 75.786,
+   "end": 76.426,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 76.646,
+   "end": 76.766,
+   "beat": 16
+  },
+  {
+   "w": "analyses",
+   "start": 76.766,
+   "end": 77.106,
+   "beat": 16
+  },
+  {
+   "w": "d'actions",
+   "start": 77.326,
+   "end": 77.506,
+   "beat": 16
+  },
+  {
+   "w": "détaillées,",
+   "start": 77.506,
+   "end": 78.166,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 78.306,
+   "end": 78.406,
+   "beat": 16
+  },
+  {
+   "w": "opportunités",
+   "start": 78.406,
+   "end": 79.106,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 79.106,
+   "end": 79.346,
+   "beat": 16
+  },
+  {
+   "w": "temps",
+   "start": 79.346,
+   "end": 79.526,
+   "beat": 16
+  },
+  {
+   "w": "réel.",
+   "start": 79.526,
+   "end": 79.906,
+   "beat": 16
+  },
+  {
+   "w": "Plus",
+   "start": 80.046,
+   "end": 80.186,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 80.186,
+   "end": 80.346,
+   "beat": 16
+  },
+  {
+   "w": "22 000",
+   "start": 80.626,
+   "end": 80.826,
+   "beat": 16
+  },
+  {
+   "w": "personnes",
+   "start": 80.826,
+   "end": 81.166,
+   "beat": 16
+  },
+  {
+   "w": "y",
+   "start": 81.166,
+   "end": 81.346,
+   "beat": 16
+  },
+  {
+   "w": "sont",
+   "start": 81.346,
+   "end": 81.466,
+   "beat": 16
+  },
+  {
+   "w": "déjà.",
+   "start": 81.466,
+   "end": 81.746,
+   "beat": 16
+  },
+  {
+   "w": "Lien",
+   "start": 81.746,
+   "end": 82.206,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 82.206,
+   "end": 82.446,
+   "beat": 16
+  },
+  {
+   "w": "bio.",
+   "start": 82.446,
+   "end": 82.706,
+   "beat": 16
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     2
+    ]
+   ],
+   "beat": 0,
+   "end": 1.18
+  },
+  {
+   "start": 1.18,
+   "lines": [
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "beat": 0,
+   "end": 1.66
+  },
+  {
+   "start": 1.66,
+   "lines": [
+    [
+     7,
+     8,
+     9
+    ]
+   ],
+   "beat": 0,
+   "end": 2.26
+  },
+  {
+   "start": 2.26,
+   "lines": [
+    [
+     10,
+     11
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "beat": 0,
+   "end": 3.28
+  },
+  {
+   "start": 3.28,
+   "lines": [
+    [
+     14
+    ]
+   ],
+   "beat": 0,
+   "end": 3.803
+  },
+  {
+   "start": 3.803,
+   "lines": [
+    [
+     15,
+     16
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "beat": 1,
+   "end": 4.223
+  },
+  {
+   "start": 4.223,
+   "lines": [
+    [
+     19,
+     20
+    ]
+   ],
+   "beat": 1,
+   "end": 4.843
+  },
+  {
+   "start": 4.843,
+   "lines": [
+    [
+     21,
+     22
+    ],
+    [
+     23,
+     24
+    ]
+   ],
+   "beat": 1,
+   "end": 5.783
+  },
+  {
+   "start": 5.783,
+   "lines": [
+    [
+     25,
+     26
+    ],
+    [
+     27,
+     28
+    ]
+   ],
+   "beat": 1,
+   "end": 6.903
+  },
+  {
+   "start": 6.903,
+   "lines": [
+    [
+     29
+    ]
+   ],
+   "beat": 1,
+   "end": 7.425
+  },
+  {
+   "start": 7.425,
+   "lines": [
+    [
+     30,
+     31
+    ],
+    [
+     32,
+     33
+    ]
+   ],
+   "beat": 2,
+   "end": 8.265
+  },
+  {
+   "start": 8.265,
+   "lines": [
+    [
+     34
+    ],
+    [
+     35,
+     36
+    ]
+   ],
+   "beat": 2,
+   "end": 9.585
+  },
+  {
+   "start": 9.585,
+   "lines": [
+    [
+     37,
+     38
+    ],
+    [
+     39,
+     40
+    ]
+   ],
+   "beat": 2,
+   "end": 10.525
+  },
+  {
+   "start": 10.525,
+   "lines": [
+    [
+     41,
+     42
+    ]
+   ],
+   "beat": 2,
+   "end": 11.365
+  },
+  {
+   "start": 11.365,
+   "lines": [
+    [
+     43,
+     44,
+     45
+    ]
+   ],
+   "beat": 3,
+   "end": 12.065
+  },
+  {
+   "start": 12.065,
+   "lines": [
+    [
+     46,
+     47
+    ]
+   ],
+   "beat": 3,
+   "end": 12.905
+  },
+  {
+   "start": 12.905,
+   "lines": [
+    [
+     48
+    ],
+    [
+     49,
+     50,
+     51
+    ]
+   ],
+   "beat": 3,
+   "end": 13.625
+  },
+  {
+   "start": 13.625,
+   "lines": [
+    [
+     52,
+     53
+    ],
+    [
+     54,
+     55
+    ]
+   ],
+   "beat": 3,
+   "end": 14.725
+  },
+  {
+   "start": 14.725,
+   "lines": [
+    [
+     56
+    ]
+   ],
+   "beat": 3,
+   "end": 15.095
+  },
+  {
+   "start": 15.095,
+   "lines": [
+    [
+     57,
+     58
+    ],
+    [
+     59,
+     60
+    ]
+   ],
+   "beat": 4,
+   "end": 16.555
+  },
+  {
+   "start": 16.555,
+   "lines": [
+    [
+     61,
+     62
+    ]
+   ],
+   "beat": 4,
+   "end": 17.095
+  },
+  {
+   "start": 17.095,
+   "lines": [
+    [
+     63
+    ],
+    [
+     64,
+     65
+    ]
+   ],
+   "beat": 4,
+   "end": 18.195
+  },
+  {
+   "start": 18.195,
+   "lines": [
+    [
+     66,
+     67
+    ],
+    [
+     68,
+     69
+    ]
+   ],
+   "beat": 4,
+   "end": 19.115
+  },
+  {
+   "start": 19.115,
+   "lines": [
+    [
+     70
+    ],
+    [
+     71,
+     72
+    ]
+   ],
+   "beat": 4,
+   "end": 20.226
+  },
+  {
+   "start": 20.226,
+   "lines": [
+    [
+     73,
+     74
+    ]
+   ],
+   "beat": 5,
+   "end": 20.966
+  },
+  {
+   "start": 20.966,
+   "lines": [
+    [
+     75,
+     76,
+     77
+    ],
+    [
+     78
+    ]
+   ],
+   "beat": 5,
+   "end": 22.106
+  },
+  {
+   "start": 22.106,
+   "lines": [
+    [
+     79,
+     80
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "beat": 5,
+   "end": 23.726
+  },
+  {
+   "start": 23.726,
+   "lines": [
+    [
+     83,
+     84
+    ],
+    [
+     85
+    ]
+   ],
+   "beat": 5,
+   "end": 24.632
+  },
+  {
+   "start": 24.632,
+   "lines": [
+    [
+     86
+    ],
+    [
+     87,
+     88
+    ]
+   ],
+   "beat": 6,
+   "end": 26.012
+  },
+  {
+   "start": 26.012,
+   "lines": [
+    [
+     89
+    ],
+    [
+     90,
+     91
+    ]
+   ],
+   "beat": 6,
+   "end": 26.762
+  },
+  {
+   "start": 26.762,
+   "lines": [
+    [
+     92,
+     93
+    ],
+    [
+     94,
+     95
+    ]
+   ],
+   "beat": 7,
+   "end": 27.502
+  },
+  {
+   "start": 27.502,
+   "lines": [
+    [
+     96,
+     97
+    ]
+   ],
+   "beat": 7,
+   "end": 28.122
+  },
+  {
+   "start": 28.122,
+   "lines": [
+    [
+     98,
+     99,
+     100
+    ]
+   ],
+   "beat": 7,
+   "end": 28.502
+  },
+  {
+   "start": 28.502,
+   "lines": [
+    [
+     101,
+     102,
+     103
+    ]
+   ],
+   "beat": 7,
+   "end": 29.302
+  },
+  {
+   "start": 29.302,
+   "lines": [
+    [
+     104,
+     105
+    ]
+   ],
+   "beat": 7,
+   "end": 30.182
+  },
+  {
+   "start": 30.182,
+   "lines": [
+    [
+     106,
+     107,
+     108
+    ]
+   ],
+   "beat": 7,
+   "end": 31.122
+  },
+  {
+   "start": 31.122,
+   "lines": [
+    [
+     109
+    ]
+   ],
+   "beat": 8,
+   "end": 31.782
+  },
+  {
+   "start": 31.782,
+   "lines": [
+    [
+     110,
+     111,
+     112
+    ]
+   ],
+   "beat": 8,
+   "end": 32.822
+  },
+  {
+   "start": 32.822,
+   "lines": [
+    [
+     113
+    ],
+    [
+     114,
+     115
+    ]
+   ],
+   "beat": 8,
+   "end": 33.482
+  },
+  {
+   "start": 33.482,
+   "lines": [
+    [
+     116,
+     117
+    ],
+    [
+     118
+    ]
+   ],
+   "beat": 8,
+   "end": 34.302
+  },
+  {
+   "start": 34.302,
+   "lines": [
+    [
+     119,
+     120,
+     121
+    ],
+    [
+     122
+    ]
+   ],
+   "beat": 8,
+   "end": 35.573
+  },
+  {
+   "start": 35.573,
+   "lines": [
+    [
+     123,
+     124
+    ],
+    [
+     125,
+     126
+    ]
+   ],
+   "beat": 9,
+   "end": 36.533
+  },
+  {
+   "start": 36.533,
+   "lines": [
+    [
+     127
+    ],
+    [
+     128,
+     129
+    ]
+   ],
+   "beat": 9,
+   "end": 37.713
+  },
+  {
+   "start": 37.713,
+   "lines": [
+    [
+     130,
+     131
+    ],
+    [
+     132,
+     133
+    ]
+   ],
+   "beat": 9,
+   "end": 39.033
+  },
+  {
+   "start": 39.033,
+   "lines": [
+    [
+     134
+    ],
+    [
+     135,
+     136
+    ]
+   ],
+   "beat": 9,
+   "end": 40.496
+  },
+  {
+   "start": 40.496,
+   "lines": [
+    [
+     137
+    ]
+   ],
+   "beat": 10,
+   "end": 41.396
+  },
+  {
+   "start": 41.396,
+   "lines": [
+    [
+     138,
+     139
+    ],
+    [
+     140,
+     141
+    ]
+   ],
+   "beat": 10,
+   "end": 42.356
+  },
+  {
+   "start": 42.356,
+   "lines": [
+    [
+     142,
+     143,
+     144,
+     145
+    ]
+   ],
+   "beat": 10,
+   "end": 43.256
+  },
+  {
+   "start": 43.256,
+   "lines": [
+    [
+     146
+    ],
+    [
+     147,
+     148
+    ]
+   ],
+   "beat": 10,
+   "end": 44.096
+  },
+  {
+   "start": 44.096,
+   "lines": [
+    [
+     149,
+     150
+    ],
+    [
+     151
+    ]
+   ],
+   "beat": 10,
+   "end": 45.106
+  },
+  {
+   "start": 45.106,
+   "lines": [
+    [
+     152,
+     153
+    ],
+    [
+     154
+    ]
+   ],
+   "beat": 11,
+   "end": 46.326
+  },
+  {
+   "start": 46.326,
+   "lines": [
+    [
+     155,
+     156
+    ]
+   ],
+   "beat": 11,
+   "end": 46.926
+  },
+  {
+   "start": 46.926,
+   "lines": [
+    [
+     157,
+     158
+    ]
+   ],
+   "beat": 11,
+   "end": 47.586
+  },
+  {
+   "start": 47.586,
+   "lines": [
+    [
+     159,
+     160
+    ],
+    [
+     161,
+     162
+    ]
+   ],
+   "beat": 11,
+   "end": 50.006
+  },
+  {
+   "start": 50.006,
+   "lines": [
+    [
+     163,
+     164
+    ]
+   ],
+   "beat": 12,
+   "end": 50.666
+  },
+  {
+   "start": 50.666,
+   "lines": [
+    [
+     165,
+     166
+    ]
+   ],
+   "beat": 12,
+   "end": 51.326
+  },
+  {
+   "start": 51.326,
+   "lines": [
+    [
+     167,
+     168
+    ],
+    [
+     169,
+     170
+    ]
+   ],
+   "beat": 12,
+   "end": 52.106
+  },
+  {
+   "start": 52.106,
+   "lines": [
+    [
+     171,
+     172
+    ]
+   ],
+   "beat": 12,
+   "end": 52.706
+  },
+  {
+   "start": 52.706,
+   "lines": [
+    [
+     173,
+     174
+    ],
+    [
+     175
+    ]
+   ],
+   "beat": 12,
+   "end": 53.466
+  },
+  {
+   "start": 53.466,
+   "lines": [
+    [
+     176,
+     177
+    ],
+    [
+     178,
+     179
+    ]
+   ],
+   "beat": 12,
+   "end": 54.493
+  },
+  {
+   "start": 54.493,
+   "lines": [
+    [
+     180,
+     181
+    ],
+    [
+     182,
+     183
+    ]
+   ],
+   "beat": 13,
+   "end": 55.493
+  },
+  {
+   "start": 55.493,
+   "lines": [
+    [
+     184,
+     185
+    ],
+    [
+     186,
+     187
+    ]
+   ],
+   "beat": 13,
+   "end": 56.593
+  },
+  {
+   "start": 56.593,
+   "lines": [
+    [
+     188,
+     189
+    ]
+   ],
+   "beat": 13,
+   "end": 57.453
+  },
+  {
+   "start": 57.453,
+   "lines": [
+    [
+     190
+    ],
+    [
+     191,
+     192
+    ]
+   ],
+   "beat": 13,
+   "end": 58.653
+  },
+  {
+   "start": 58.653,
+   "lines": [
+    [
+     193,
+     194,
+     195
+    ]
+   ],
+   "beat": 13,
+   "end": 59.953
+  },
+  {
+   "start": 59.953,
+   "lines": [
+    [
+     196,
+     197
+    ]
+   ],
+   "beat": 14,
+   "end": 60.873
+  },
+  {
+   "start": 60.873,
+   "lines": [
+    [
+     198,
+     199
+    ],
+    [
+     200
+    ]
+   ],
+   "beat": 14,
+   "end": 62.453
+  },
+  {
+   "start": 62.453,
+   "lines": [
+    [
+     201,
+     202
+    ]
+   ],
+   "beat": 14,
+   "end": 63.793
+  },
+  {
+   "start": 63.793,
+   "lines": [
+    [
+     203
+    ],
+    [
+     204
+    ]
+   ],
+   "beat": 14,
+   "end": 64.813
+  },
+  {
+   "start": 64.813,
+   "lines": [
+    [
+     205,
+     206,
+     207
+    ]
+   ],
+   "beat": 14,
+   "end": 65.497
+  },
+  {
+   "start": 65.497,
+   "lines": [
+    [
+     208,
+     209
+    ],
+    [
+     210,
+     211
+    ]
+   ],
+   "beat": 15,
+   "end": 66.957
+  },
+  {
+   "start": 66.957,
+   "lines": [
+    [
+     212
+    ],
+    [
+     213
+    ]
+   ],
+   "beat": 15,
+   "end": 67.846
+  },
+  {
+   "start": 67.846,
+   "lines": [
+    [
+     214,
+     215
+    ]
+   ],
+   "beat": 16,
+   "end": 68.906
+  },
+  {
+   "start": 68.906,
+   "lines": [
+    [
+     216
+    ],
+    [
+     217,
+     218
+    ]
+   ],
+   "beat": 16,
+   "end": 70.106
+  },
+  {
+   "start": 70.106,
+   "lines": [
+    [
+     219,
+     220
+    ]
+   ],
+   "beat": 16,
+   "end": 70.646
+  },
+  {
+   "start": 70.646,
+   "lines": [
+    [
+     221,
+     222
+    ]
+   ],
+   "beat": 16,
+   "end": 71.286
+  },
+  {
+   "start": 71.286,
+   "lines": [
+    [
+     223,
+     224
+    ],
+    [
+     225,
+     226
+    ]
+   ],
+   "beat": 16,
+   "end": 72.086
+  },
+  {
+   "start": 72.086,
+   "lines": [
+    [
+     227,
+     228
+    ],
+    [
+     229,
+     230
+    ]
+   ],
+   "beat": 16,
+   "end": 73.446
+  },
+  {
+   "start": 73.446,
+   "lines": [
+    [
+     231
+    ]
+   ],
+   "beat": 16,
+   "end": 74.046
+  },
+  {
+   "start": 74.046,
+   "lines": [
+    [
+     232
+    ],
+    [
+     233
+    ]
+   ],
+   "beat": 16,
+   "end": 75.146
+  },
+  {
+   "start": 75.146,
+   "lines": [
+    [
+     234,
+     235
+    ],
+    [
+     236
+    ]
+   ],
+   "beat": 16,
+   "end": 76.646
+  },
+  {
+   "start": 76.646,
+   "lines": [
+    [
+     237,
+     238
+    ],
+    [
+     239
+    ]
+   ],
+   "beat": 16,
+   "end": 77.506
+  },
+  {
+   "start": 77.506,
+   "lines": [
+    [
+     240,
+     241
+    ]
+   ],
+   "beat": 16,
+   "end": 78.406
+  },
+  {
+   "start": 78.406,
+   "lines": [
+    [
+     242
+    ],
+    [
+     243,
+     244
+    ]
+   ],
+   "beat": 16,
+   "end": 79.526
+  },
+  {
+   "start": 79.526,
+   "lines": [
+    [
+     245
+    ]
+   ],
+   "beat": 16,
+   "end": 80.046
+  },
+  {
+   "start": 80.046,
+   "lines": [
+    [
+     246,
+     247,
+     248
+    ],
+    [
+     249
+    ]
+   ],
+   "beat": 16,
+   "end": 81.166
+  },
+  {
+   "start": 81.166,
+   "lines": [
+    [
+     250,
+     251,
+     252
+    ]
+   ],
+   "beat": 16,
+   "end": 81.746
+  },
+  {
+   "start": 81.746,
+   "lines": [
+    [
+     253,
+     254,
+     255
+    ]
+   ],
+   "beat": 16,
+   "end": 83.079
+  }
+ ],
+ "overlays": [
+  {
+   "type": "date",
+   "text": "DIMANCHE 20 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+   "until_beat": 0,
+   "start": 0.0,
+   "end": 3.803
+  },
+  {
+   "type": "hook_bignum",
+   "value_to": 10,
+   "prefix": "−",
+   "suffix": " %",
+   "unit": "L'EURO FACE AU DOLLAR DEPUIS FIN JANVIER",
+   "label": "1,1974 $ → 1,0711 $ (cours BCE)",
+   "logos": [
+    "EUR",
+    "USD"
+   ],
+   "reveal_at_word": 11,
+   "count_dur": 1.0,
+   "start": 0.0,
+   "end": 3.803,
+   "reveal_t": 2.26
+  },
+  {
+   "type": "source",
+   "text": "cours de référence BCE 28 janv. et 17 déc. 2026 · Sesamedisk · 17 déc. 2026 (cours BCE)",
+   "start": 0.0,
+   "end": 3.803
+  },
+  {
+   "type": "screen_counter",
+   "logo": "USD",
+   "kicker": "DOLLAR · SEMAINES DE HAUSSE D'AFFILÉE",
+   "value_from": 0,
+   "value_to": 8,
+   "decimals": 0,
+   "suffix": "",
+   "color": "green",
+   "pill": "AU 18 DÉC. 2026",
+   "desc": "indice dollar · BigGo Finance · 19 déc. 2026 · FinancialMarkets · 18 déc. 2026",
+   "start": 3.803,
+   "end": 7.425
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "PLUS LONGUE SÉRIE",
+    "DEPUIS JUILLET 2023"
+   ],
+   "at_word": 5,
+   "start": 8.565,
+   "end": 11.365
+  },
+  {
+   "type": "stock",
+   "key": "USD",
+   "name": "Indice dollar",
+   "sub": "106,65 mercredi · plus haut depuis 21 mois",
+   "pct": "21 MOIS",
+   "up": true,
+   "y": 1500,
+   "at_word": 11,
+   "start": 10.525,
+   "end": 11.365
+  },
+  {
+   "type": "source",
+   "text": "FinancialMarkets · 18 déc. 2026 · FXStreet · 18 déc. 2026",
+   "start": 7.425,
+   "end": 11.365
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "L'EUROPE ET LE JAPON",
+    "MONTENT LEURS TAUX"
+   ],
+   "at_word": 5,
+   "start": 12.905,
+   "end": 15.095
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "BCE · JEUDI 17 DÉC.",
+    "logo": "EUR",
+    "value_to": 2.75,
+    "decimals": 2,
+    "suffix": " %",
+    "color": "cyan",
+    "desc": "taux de dépôt · 3e hausse de 2026 · Sesamedisk · 17 déc. 2026 (cours BCE)"
+   },
+   "b_at_word": 7,
+   "b": {
+    "kicker": "BANQUE DU JAPON · VEN. 18 DÉC.",
+    "logo": "JPY",
+    "value_to": 1.5,
+    "decimals": 1,
+    "suffix": " %",
+    "color": "green",
+    "desc": "plus haut depuis 1995 · FXStreet · 18 déc. 2026 · BigGo Finance · 19 déc. 2026"
+   },
+   "start": 15.095,
+   "end": 20.226,
+   "b_t": 17.755
+  },
+  {
+   "type": "stock",
+   "key": "JPY",
+   "name": "Yen",
+   "sub": "pour 1 dollar · vendredi 18 déc.",
+   "pct": "161,8 ¥",
+   "up": false,
+   "size": "big",
+   "y": 1480,
+   "at_word": 8,
+   "start": 22.566,
+   "end": 24.632
+  },
+  {
+   "type": "source",
+   "text": "4e semaine de baisse du yen · BigGo Finance · 19 déc. 2026 · FinancialMarkets · 18 déc. 2026",
+   "start": 20.226,
+   "end": 24.632
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "POURQUOI RIEN",
+    "N'ARRÊTE LE DOLLAR ?"
+   ],
+   "at_word": 1,
+   "start": 25.272,
+   "end": 26.762
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_1eaa56f0.jpg",
+   "bio_at_word": 16,
+   "start": 26.762,
+   "end": 31.122,
+   "bio_t": 30.662
+  },
+  {
+   "type": "screen_counter",
+   "logo": "USD",
+   "kicker": "DETTE AMÉRICAINE À 10 ANS · RENDEMENT",
+   "value_from": 0,
+   "value_to": 4.98,
+   "decimals": 2,
+   "suffix": " %",
+   "color": "gold",
+   "pill": "VENDREDI 18 DÉC. 2026",
+   "desc": "4,88 % une semaine plus tôt · The Company Chronicle · 19 déc. 2026 · BigGo Finance · 19 déc. 2026",
+   "start": 31.122,
+   "end": 35.573
+  },
+  {
+   "type": "news",
+   "at_word": 0,
+   "left": "FED",
+   "right": "9 DÉC. 2026",
+   "tag": "TAUX",
+   "headline": "La Fed relève ses taux à 4,00-4,25 % et signale deux hausses en 2027",
+   "highlight": "deux hausses en 2027",
+   "sub": "FXStreet · 18 déc. 2026",
+   "start": 35.573,
+   "end": 40.496
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "L'ARGENT FILE",
+    "VERS LE DOLLAR"
+   ],
+   "at_word": 14,
+   "start": 44.656,
+   "end": 45.106
+  },
+  {
+   "type": "source",
+   "text": "écarts de taux favorables au dollar · FinancialMarkets · 18 déc. 2026",
+   "start": 40.496,
+   "end": 45.106
+  },
+  {
+   "type": "stock",
+   "key": "XAU",
+   "name": "Or",
+   "sub": "2e semaine de baisse · contrat à terme",
+   "pct": "3 675 $",
+   "up": false,
+   "size": "big",
+   "y": 1480,
+   "at_word": 2,
+   "start": 45.686,
+   "end": 50.006
+  },
+  {
+   "type": "source",
+   "text": "≈ −2 % sur la semaine · The Company Chronicle · 19 déc. 2026 · FXStreet · 18 déc. 2026",
+   "start": 45.106,
+   "end": 50.006
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "LE PÉTROLE SE PAIE",
+    "EN DOLLARS"
+   ],
+   "at_word": 5,
+   "start": 51.366,
+   "end": 54.493
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "INFLATION ZONE EURO · NOV.",
+    "logo": "EUR",
+    "value_to": 3.7,
+    "decimals": 1,
+    "suffix": " %",
+    "color": "red",
+    "desc": "4,0 % en octobre · Sesamedisk · 17 déc. 2026 (cours BCE)"
+   },
+   "b_at_word": 11,
+   "b": {
+    "kicker": "ÉNERGIE · SUR UN AN",
+    "logo": "EUR",
+    "value_to": 18.1,
+    "decimals": 1,
+    "prefix": "+",
+    "suffix": " %",
+    "color": "red",
+    "desc": "objectif BCE : 2 % · Sesamedisk · 17 déc. 2026 (cours BCE)"
+   },
+   "start": 54.493,
+   "end": 59.953,
+   "b_t": 57.993
+  },
+  {
+   "type": "ticket",
+   "at_word": 0,
+   "title": "MERCREDI 23 DÉCEMBRE",
+   "subtitle": "La semaine du dollar",
+   "rows": [
+    [
+     "Inflation PCE (États-Unis)",
+     "l'indicateur de la Fed",
+     "USD"
+    ],
+    [
+     "Taux BCE à 2,75 %",
+     "entre en vigueur",
+     "EUR"
+    ]
+   ],
+   "total": [
+    "Lundi 21",
+    "BoJ à 1,5 % en vigueur"
+   ],
+   "start": 59.953,
+   "end": 65.497
+  },
+  {
+   "type": "source",
+   "text": "FXStreet · 18 déc. 2026 · FinancialMarkets · 18 déc. 2026",
+   "start": 59.953,
+   "end": 65.497
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "LE DOLLAR ROI…",
+    "JUSQU'OÙ ?"
+   ],
+   "at_word": 1,
+   "start": 66.077,
+   "end": 67.846
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Dollar, euro, yen : la secousse expliquée sans jargon",
+   "imgs": [
+    "tg_1eaa56f0.jpg",
+    "tg_3435c02c.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 34,
+   "bio_at_word": 41,
+   "button": "ACCÈS GRATUIT",
+   "start": 67.846,
+   "end": 82.989,
+   "subs_t": 80.626,
+   "bio_t": 82.446
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b0.mp4",
+   "start": 0.0,
+   "end": 2.22,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.62,
+   "inset": 0,
+   "at_word": 11,
+   "src": "episodes/ep123_dollar_roi/broll/b0b.mp4",
+   "start": 2.22,
+   "end": 3.803,
+   "beat": 0
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep123_dollar_roi/broll/b1.mp4",
+   "start": 3.803,
+   "end": 7.425,
+   "beat": 1
+  },
+  {
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b2.mp4",
+   "start": 7.425,
+   "end": 11.365,
+   "beat": 2
+  },
+  {
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b3.mp4",
+   "start": 11.365,
+   "end": 13.305,
+   "beat": 3
+  },
+  {
+   "clip": "b3b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "at_word": 8,
+   "src": "episodes/ep123_dollar_roi/broll/b3b.mp4",
+   "start": 13.305,
+   "end": 15.095,
+   "beat": 3
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.75,
+    "inset": 0
+   },
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.75,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep123_dollar_roi/broll/b4.mp4",
+   "start": 15.095,
+   "end": 20.226,
+   "beat": 4
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b5.mp4",
+   "start": 20.226,
+   "end": 24.632,
+   "beat": 5
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b6.mp4",
+   "start": 24.632,
+   "end": 26.762,
+   "beat": 6
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b7.mp4",
+   "start": 26.762,
+   "end": 31.122,
+   "beat": 7
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep123_dollar_roi/broll/b8.mp4",
+   "start": 31.122,
+   "end": 35.573,
+   "beat": 8
+  },
+  {
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b9.mp4",
+   "start": 35.573,
+   "end": 40.496,
+   "beat": 9
+  },
+  {
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b10.mp4",
+   "start": 40.496,
+   "end": 44.616,
+   "beat": 10
+  },
+  {
+   "clip": "b10b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "at_word": 14,
+   "src": "episodes/ep123_dollar_roi/broll/b10b.mp4",
+   "start": 44.616,
+   "end": 45.106,
+   "beat": 10
+  },
+  {
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b11.mp4",
+   "start": 45.106,
+   "end": 50.006,
+   "beat": 11
+  },
+  {
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b12.mp4",
+   "start": 50.006,
+   "end": 54.493,
+   "beat": 12
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep123_dollar_roi/broll/b13.mp4",
+   "start": 54.493,
+   "end": 59.953,
+   "beat": 13
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b14.mp4",
+   "start": 59.953,
+   "end": 65.497,
+   "beat": 14
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep123_dollar_roi/broll/b15.mp4",
+   "start": 65.497,
+   "end": 66.437,
+   "beat": 15
+  },
+  {
+   "clip": "b15b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "at_word": 3,
+   "src": "episodes/ep123_dollar_roi/broll/b15b.mp4",
+   "start": 66.437,
+   "end": 67.846,
+   "beat": 15
+  },
+  {
+   "blur_prev": true,
+   "start": 67.846,
+   "end": 84.789,
+   "beat": 16
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0.02,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 0.15,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 0.22,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 1.0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 2.17,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 2.21,
+   "k": "swish",
+   "g": 0.8
+  },
+  {
+   "t": 3.743,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 3.923,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 8.565,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 10.525,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 11.315,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 12.905,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 13.255,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 15.035,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 15.215,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 17.755,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 17.805,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 22.566,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 24.582,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 25.272,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 26.712,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 26.762,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 30.662,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 31.062,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 31.242,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 35.573,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 40.446,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 44.566,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 44.656,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 45.056,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 45.686,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 49.956,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 51.366,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 54.433,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 54.613,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 57.993,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 58.043,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 59.953,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 65.447,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 66.077,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 66.387,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 67.796,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 67.896,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 68.196,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 80.626,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 82.389,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 82.446,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 82.989,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   0.0,
+   3.8529999999999998
+  ],
+  [
+   82.989,
+   85.789
+  ]
+ ],
+ "endcard": {
+  "start": 82.989,
+  "button": "ACCÈS GRATUIT",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "20 décembre 2026"
+}

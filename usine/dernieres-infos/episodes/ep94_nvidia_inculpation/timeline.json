@@ -1,0 +1,3335 @@
+{
+ "fps": 30,
+ "duration": 84.687,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.341,
+   "w0": 0,
+   "w1": 14,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 5.401,
+   "end": 10.15,
+   "w0": 15,
+   "w1": 27,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 10.21,
+   "end": 16.399,
+   "w0": 28,
+   "w1": 45,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 16.459,
+   "end": 22.034,
+   "w0": 46,
+   "w1": 60,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 22.094,
+   "end": 27.646,
+   "w0": 61,
+   "w1": 75,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 27.706,
+   "end": 30.267,
+   "w0": 76,
+   "w1": 82,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 30.327,
+   "end": 33.993,
+   "w0": 83,
+   "w1": 96,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 34.053,
+   "end": 39.056,
+   "w0": 97,
+   "w1": 111,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 39.116,
+   "end": 43.955,
+   "w0": 112,
+   "w1": 125,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 44.015,
+   "end": 49.25,
+   "w0": 126,
+   "w1": 139,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 49.31,
+   "end": 52.994,
+   "w0": 140,
+   "w1": 149,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 53.054,
+   "end": 56.944,
+   "w0": 150,
+   "w1": 165,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 57.004,
+   "end": 60.814,
+   "w0": 166,
+   "w1": 180,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 60.874,
+   "end": 64.234,
+   "w0": 181,
+   "w1": 190,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 64.294,
+   "end": 68.725,
+   "w0": 191,
+   "w1": 204,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 68.785,
+   "end": 82.777,
+   "w0": 205,
+   "w1": 243,
+   "voice": "episodes/ep94_nvidia_inculpation/voice/beat_15.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "−14 %",
+   "start": 0.2,
+   "end": 0.68,
+   "beat": 0
+  },
+  {
+   "w": "en",
+   "start": 1.08,
+   "end": 1.42,
+   "beat": 0
+  },
+  {
+   "w": "une",
+   "start": 1.42,
+   "end": 1.58,
+   "beat": 0
+  },
+  {
+   "w": "semaine.",
+   "start": 1.58,
+   "end": 2.02,
+   "beat": 0
+  },
+  {
+   "w": "Et",
+   "start": 2.02,
+   "end": 2.34,
+   "beat": 0
+  },
+  {
+   "w": "Nvidia",
+   "start": 2.34,
+   "end": 2.86,
+   "beat": 0
+  },
+  {
+   "w": "n'a",
+   "start": 2.86,
+   "end": 3.06,
+   "beat": 0
+  },
+  {
+   "w": "plus",
+   "start": 3.12,
+   "end": 3.24,
+   "beat": 0
+  },
+  {
+   "w": "que",
+   "start": 3.24,
+   "end": 3.36,
+   "beat": 0
+  },
+  {
+   "w": "quelques",
+   "start": 3.36,
+   "end": 3.68,
+   "beat": 0
+  },
+  {
+   "w": "heures",
+   "start": 3.68,
+   "end": 4.08,
+   "beat": 0
+  },
+  {
+   "w": "pour",
+   "start": 4.08,
+   "end": 4.3,
+   "beat": 0
+  },
+  {
+   "w": "rendre",
+   "start": 4.3,
+   "end": 4.56,
+   "beat": 0
+  },
+  {
+   "w": "ses",
+   "start": 4.56,
+   "end": 4.8,
+   "beat": 0
+  },
+  {
+   "w": "comptes.",
+   "start": 4.8,
+   "end": 5.18,
+   "beat": 0
+  },
+  {
+   "w": "Hier",
+   "start": 5.401,
+   "end": 5.701,
+   "beat": 1
+  },
+  {
+   "w": "soir,",
+   "start": 5.701,
+   "end": 5.961,
+   "beat": 1
+  },
+  {
+   "w": "la",
+   "start": 6.121,
+   "end": 6.161,
+   "beat": 1
+  },
+  {
+   "w": "Justice",
+   "start": 6.161,
+   "end": 6.401,
+   "beat": 1
+  },
+  {
+   "w": "américaine",
+   "start": 6.401,
+   "end": 7.181,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 7.181,
+   "end": 7.321,
+   "beat": 1
+  },
+  {
+   "w": "inculpé",
+   "start": 7.321,
+   "end": 7.781,
+   "beat": 1
+  },
+  {
+   "w": "le",
+   "start": 7.781,
+   "end": 7.861,
+   "beat": 1
+  },
+  {
+   "w": "patron",
+   "start": 7.861,
+   "end": 8.101,
+   "beat": 1
+  },
+  {
+   "w": "d'une",
+   "start": 8.281,
+   "end": 8.361,
+   "beat": 1
+  },
+  {
+   "w": "entreprise",
+   "start": 8.361,
+   "end": 8.781,
+   "beat": 1
+  },
+  {
+   "w": "chinoise",
+   "start": 8.781,
+   "end": 9.261,
+   "beat": 1
+  },
+  {
+   "w": "d'électronique.",
+   "start": 9.361,
+   "end": 9.981,
+   "beat": 1
+  },
+  {
+   "w": "Il",
+   "start": 10.21,
+   "end": 10.49,
+   "beat": 2
+  },
+  {
+   "w": "aurait",
+   "start": 10.49,
+   "end": 10.61,
+   "beat": 2
+  },
+  {
+   "w": "fait",
+   "start": 10.61,
+   "end": 10.79,
+   "beat": 2
+  },
+  {
+   "w": "passer",
+   "start": 10.79,
+   "end": 11.01,
+   "beat": 2
+  },
+  {
+   "w": "en",
+   "start": 11.01,
+   "end": 11.19,
+   "beat": 2
+  },
+  {
+   "w": "Chine",
+   "start": 11.19,
+   "end": 11.55,
+   "beat": 2
+  },
+  {
+   "w": "des",
+   "start": 11.55,
+   "end": 11.75,
+   "beat": 2
+  },
+  {
+   "w": "serveurs",
+   "start": 11.75,
+   "end": 12.27,
+   "beat": 2
+  },
+  {
+   "w": "remplis",
+   "start": 12.27,
+   "end": 12.79,
+   "beat": 2
+  },
+  {
+   "w": "de",
+   "start": 12.79,
+   "end": 12.85,
+   "beat": 2
+  },
+  {
+   "w": "puces",
+   "start": 12.85,
+   "end": 13.15,
+   "beat": 2
+  },
+  {
+   "w": "Nvidia,",
+   "start": 13.15,
+   "end": 13.59,
+   "beat": 2
+  },
+  {
+   "w": "via",
+   "start": 13.59,
+   "end": 14.09,
+   "beat": 2
+  },
+  {
+   "w": "Megaspeed,",
+   "start": 14.09,
+   "end": 14.85,
+   "beat": 2
+  },
+  {
+   "w": "une",
+   "start": 14.97,
+   "end": 15.05,
+   "beat": 2
+  },
+  {
+   "w": "société",
+   "start": 15.05,
+   "end": 15.37,
+   "beat": 2
+  },
+  {
+   "w": "de",
+   "start": 15.37,
+   "end": 15.57,
+   "beat": 2
+  },
+  {
+   "w": "Singapour.",
+   "start": 15.57,
+   "end": 16.21,
+   "beat": 2
+  },
+  {
+   "w": "Et",
+   "start": 16.459,
+   "end": 16.719,
+   "beat": 3
+  },
+  {
+   "w": "ce",
+   "start": 16.719,
+   "end": 16.859,
+   "beat": 3
+  },
+  {
+   "w": "matin,",
+   "start": 16.859,
+   "end": 17.099,
+   "beat": 3
+  },
+  {
+   "w": "l'onde",
+   "start": 17.499,
+   "end": 17.579,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 17.579,
+   "end": 17.719,
+   "beat": 3
+  },
+  {
+   "w": "choc",
+   "start": 17.719,
+   "end": 18.059,
+   "beat": 3
+  },
+  {
+   "w": "touche",
+   "start": 18.059,
+   "end": 18.299,
+   "beat": 3
+  },
+  {
+   "w": "Séoul :",
+   "start": 18.299,
+   "end": 18.719,
+   "beat": 3
+  },
+  {
+   "w": "Samsung",
+   "start": 18.899,
+   "end": 19.299,
+   "beat": 3
+  },
+  {
+   "w": "et",
+   "start": 19.299,
+   "end": 19.759,
+   "beat": 3
+  },
+  {
+   "w": "SK",
+   "start": 19.759,
+   "end": 20.119,
+   "beat": 3
+  },
+  {
+   "w": "Hynix",
+   "start": 20.119,
+   "end": 20.559,
+   "beat": 3
+  },
+  {
+   "w": "reculent",
+   "start": 20.559,
+   "end": 21.079,
+   "beat": 3
+  },
+  {
+   "w": "d'environ",
+   "start": 21.119,
+   "end": 21.359,
+   "beat": 3
+  },
+  {
+   "w": "2 %.",
+   "start": 21.359,
+   "end": 21.939,
+   "beat": 3
+  },
+  {
+   "w": "Nvidia",
+   "start": 22.094,
+   "end": 22.714,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 22.714,
+   "end": 23.254,
+   "beat": 4
+  },
+  {
+   "w": "fini",
+   "start": 23.254,
+   "end": 23.454,
+   "beat": 4
+  },
+  {
+   "w": "mardi",
+   "start": 23.454,
+   "end": 23.814,
+   "beat": 4
+  },
+  {
+   "w": "à",
+   "start": 23.814,
+   "end": 23.911,
+   "beat": 4
+  },
+  {
+   "w": "129,86",
+   "start": 23.911,
+   "end": 24.494,
+   "beat": 4
+  },
+  {
+   "w": "dollars,",
+   "start": 24.494,
+   "end": 24.854,
+   "beat": 4
+  },
+  {
+   "w": "contre",
+   "start": 24.854,
+   "end": 25.414,
+   "beat": 4
+  },
+  {
+   "w": "151,72",
+   "start": 25.414,
+   "end": 25.848,
+   "beat": 4
+  },
+  {
+   "w": "dollars",
+   "start": 25.848,
+   "end": 26.354,
+   "beat": 4
+  },
+  {
+   "w": "il",
+   "start": 26.354,
+   "end": 26.814,
+   "beat": 4
+  },
+  {
+   "w": "y",
+   "start": 26.814,
+   "end": 26.894,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 26.894,
+   "end": 26.954,
+   "beat": 4
+  },
+  {
+   "w": "une",
+   "start": 26.954,
+   "end": 27.094,
+   "beat": 4
+  },
+  {
+   "w": "semaine.",
+   "start": 27.094,
+   "end": 27.354,
+   "beat": 4
+  },
+  {
+   "w": "Alors,",
+   "start": 27.706,
+   "end": 28.086,
+   "beat": 5
+  },
+  {
+   "w": "pourquoi",
+   "start": 28.086,
+   "end": 28.666,
+   "beat": 5
+  },
+  {
+   "w": "ce",
+   "start": 28.666,
+   "end": 28.866,
+   "beat": 5
+  },
+  {
+   "w": "dossier",
+   "start": 28.866,
+   "end": 29.206,
+   "beat": 5
+  },
+  {
+   "w": "fait-il",
+   "start": 29.206,
+   "end": 29.346,
+   "beat": 5
+  },
+  {
+   "w": "si",
+   "start": 29.526,
+   "end": 29.726,
+   "beat": 5
+  },
+  {
+   "w": "peur ?",
+   "start": 29.726,
+   "end": 30.006,
+   "beat": 5
+  },
+  {
+   "w": "Ce",
+   "start": 30.327,
+   "end": 30.587,
+   "beat": 6
+  },
+  {
+   "w": "dossier,",
+   "start": 30.587,
+   "end": 31.047,
+   "beat": 6
+  },
+  {
+   "w": "je",
+   "start": 31.207,
+   "end": 31.287,
+   "beat": 6
+  },
+  {
+   "w": "le",
+   "start": 31.287,
+   "end": 31.407,
+   "beat": 6
+  },
+  {
+   "w": "suis",
+   "start": 31.407,
+   "end": 31.627,
+   "beat": 6
+  },
+  {
+   "w": "heure",
+   "start": 31.627,
+   "end": 31.907,
+   "beat": 6
+  },
+  {
+   "w": "par",
+   "start": 31.907,
+   "end": 32.127,
+   "beat": 6
+  },
+  {
+   "w": "heure",
+   "start": 32.127,
+   "end": 32.267,
+   "beat": 6
+  },
+  {
+   "w": "sur",
+   "start": 32.267,
+   "end": 32.507,
+   "beat": 6
+  },
+  {
+   "w": "mon",
+   "start": 32.507,
+   "end": 32.647,
+   "beat": 6
+  },
+  {
+   "w": "Telegram.",
+   "start": 32.647,
+   "end": 33.407,
+   "beat": 6
+  },
+  {
+   "w": "Lien",
+   "start": 33.467,
+   "end": 33.587,
+   "beat": 6
+  },
+  {
+   "w": "en",
+   "start": 33.587,
+   "end": 33.687,
+   "beat": 6
+  },
+  {
+   "w": "bio.",
+   "start": 33.687,
+   "end": 33.867,
+   "beat": 6
+  },
+  {
+   "w": "Parce",
+   "start": 34.053,
+   "end": 34.233,
+   "beat": 7
+  },
+  {
+   "w": "que",
+   "start": 34.233,
+   "end": 34.353,
+   "beat": 7
+  },
+  {
+   "w": "Nvidia",
+   "start": 34.353,
+   "end": 34.713,
+   "beat": 7
+  },
+  {
+   "w": "n'a",
+   "start": 34.713,
+   "end": 35.113,
+   "beat": 7
+  },
+  {
+   "w": "toujours",
+   "start": 35.193,
+   "end": 35.413,
+   "beat": 7
+  },
+  {
+   "w": "pas",
+   "start": 35.413,
+   "end": 35.653,
+   "beat": 7
+  },
+  {
+   "w": "publié",
+   "start": 35.653,
+   "end": 36.093,
+   "beat": 7
+  },
+  {
+   "w": "ses",
+   "start": 36.093,
+   "end": 36.193,
+   "beat": 7
+  },
+  {
+   "w": "comptes",
+   "start": 36.193,
+   "end": 36.533,
+   "beat": 7
+  },
+  {
+   "w": "du",
+   "start": 36.533,
+   "end": 36.633,
+   "beat": 7
+  },
+  {
+   "w": "trimestre.",
+   "start": 36.633,
+   "end": 37.193,
+   "beat": 7
+  },
+  {
+   "w": "Une",
+   "start": 37.333,
+   "end": 37.433,
+   "beat": 7
+  },
+  {
+   "w": "première",
+   "start": 37.433,
+   "end": 37.893,
+   "beat": 7
+  },
+  {
+   "w": "depuis",
+   "start": 37.893,
+   "end": 38.213,
+   "beat": 7
+  },
+  {
+   "w": "2006.",
+   "start": 38.213,
+   "end": 38.593,
+   "beat": 7
+  },
+  {
+   "w": "En",
+   "start": 39.116,
+   "end": 39.436,
+   "beat": 8
+  },
+  {
+   "w": "cause :",
+   "start": 39.436,
+   "end": 39.696,
+   "beat": 8
+  },
+  {
+   "w": "une",
+   "start": 39.956,
+   "end": 40.076,
+   "beat": 8
+  },
+  {
+   "w": "enquête",
+   "start": 40.076,
+   "end": 40.396,
+   "beat": 8
+  },
+  {
+   "w": "interne,",
+   "start": 40.396,
+   "end": 40.976,
+   "beat": 8
+  },
+  {
+   "w": "des",
+   "start": 41.156,
+   "end": 41.216,
+   "beat": 8
+  },
+  {
+   "w": "failles",
+   "start": 41.216,
+   "end": 41.516,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 41.516,
+   "end": 41.596,
+   "beat": 8
+  },
+  {
+   "w": "contrôle,",
+   "start": 41.596,
+   "end": 42.036,
+   "beat": 8
+  },
+  {
+   "w": "et",
+   "start": 42.036,
+   "end": 42.316,
+   "beat": 8
+  },
+  {
+   "w": "des",
+   "start": 42.316,
+   "end": 42.456,
+   "beat": 8
+  },
+  {
+   "w": "livraisons",
+   "start": 42.456,
+   "end": 43.036,
+   "beat": 8
+  },
+  {
+   "w": "à",
+   "start": 43.036,
+   "end": 43.176,
+   "beat": 8
+  },
+  {
+   "w": "revérifier.",
+   "start": 43.176,
+   "end": 43.816,
+   "beat": 8
+  },
+  {
+   "w": "Et",
+   "start": 44.015,
+   "end": 44.355,
+   "beat": 9
+  },
+  {
+   "w": "l'affaire",
+   "start": 44.435,
+   "end": 44.675,
+   "beat": 9
+  },
+  {
+   "w": "est",
+   "start": 44.675,
+   "end": 44.755,
+   "beat": 9
+  },
+  {
+   "w": "lourde :",
+   "start": 44.755,
+   "end": 45.115,
+   "beat": 9
+  },
+  {
+   "w": "2,5",
+   "start": 45.235,
+   "end": 45.455,
+   "beat": 9
+  },
+  {
+   "w": "milliards",
+   "start": 45.455,
+   "end": 45.675,
+   "beat": 9
+  },
+  {
+   "w": "de",
+   "start": 46.035,
+   "end": 46.215,
+   "beat": 9
+  },
+  {
+   "w": "dollars",
+   "start": 46.215,
+   "end": 46.515,
+   "beat": 9
+  },
+  {
+   "w": "de",
+   "start": 46.515,
+   "end": 46.755,
+   "beat": 9
+  },
+  {
+   "w": "technologie",
+   "start": 46.755,
+   "end": 47.335,
+   "beat": 9
+  },
+  {
+   "w": "Nvidia",
+   "start": 47.335,
+   "end": 47.955,
+   "beat": 9
+  },
+  {
+   "w": "auraient",
+   "start": 47.955,
+   "end": 48.435,
+   "beat": 9
+  },
+  {
+   "w": "été",
+   "start": 48.435,
+   "end": 48.575,
+   "beat": 9
+  },
+  {
+   "w": "détournés.",
+   "start": 48.575,
+   "end": 49.215,
+   "beat": 9
+  },
+  {
+   "w": "Nvidia",
+   "start": 49.31,
+   "end": 49.95,
+   "beat": 10
+  },
+  {
+   "w": "n'est",
+   "start": 49.99,
+   "end": 50.07,
+   "beat": 10
+  },
+  {
+   "w": "pas",
+   "start": 50.07,
+   "end": 50.21,
+   "beat": 10
+  },
+  {
+   "w": "poursuivie,",
+   "start": 50.21,
+   "end": 50.75,
+   "beat": 10
+  },
+  {
+   "w": "et",
+   "start": 50.75,
+   "end": 51.01,
+   "beat": 10
+  },
+  {
+   "w": "Megaspeed",
+   "start": 51.01,
+   "end": 51.69,
+   "beat": 10
+  },
+  {
+   "w": "assure",
+   "start": 51.69,
+   "end": 52.13,
+   "beat": 10
+  },
+  {
+   "w": "être",
+   "start": 52.13,
+   "end": 52.49,
+   "beat": 10
+  },
+  {
+   "w": "en",
+   "start": 52.49,
+   "end": 52.65,
+   "beat": 10
+  },
+  {
+   "w": "règle.",
+   "start": 52.65,
+   "end": 52.91,
+   "beat": 10
+  },
+  {
+   "w": "Mais",
+   "start": 53.054,
+   "end": 53.294,
+   "beat": 11
+  },
+  {
+   "w": "ce",
+   "start": 53.294,
+   "end": 53.434,
+   "beat": 11
+  },
+  {
+   "w": "soir",
+   "start": 53.434,
+   "end": 53.774,
+   "beat": 11
+  },
+  {
+   "w": "à",
+   "start": 53.934,
+   "end": 54.014,
+   "beat": 11
+  },
+  {
+   "w": "20",
+   "start": 54.014,
+   "end": 54.474,
+   "beat": 11
+  },
+  {
+   "w": "h,",
+   "start": 54.474,
+   "end": 54.694,
+   "beat": 11
+  },
+  {
+   "w": "la",
+   "start": 54.694,
+   "end": 54.794,
+   "beat": 11
+  },
+  {
+   "w": "Fed",
+   "start": 54.794,
+   "end": 55.154,
+   "beat": 11
+  },
+  {
+   "w": "devrait",
+   "start": 55.154,
+   "end": 55.474,
+   "beat": 11
+  },
+  {
+   "w": "monter",
+   "start": 55.474,
+   "end": 55.774,
+   "beat": 11
+  },
+  {
+   "w": "ses",
+   "start": 55.774,
+   "end": 56.034,
+   "beat": 11
+  },
+  {
+   "w": "taux",
+   "start": 56.034,
+   "end": 56.214,
+   "beat": 11
+  },
+  {
+   "w": "d'un",
+   "start": 56.314,
+   "end": 56.394,
+   "beat": 11
+  },
+  {
+   "w": "quart",
+   "start": 56.394,
+   "end": 56.534,
+   "beat": 11
+  },
+  {
+   "w": "de",
+   "start": 56.534,
+   "end": 56.674,
+   "beat": 11
+  },
+  {
+   "w": "point.",
+   "start": 56.674,
+   "end": 56.914,
+   "beat": 11
+  },
+  {
+   "w": "Et",
+   "start": 57.004,
+   "end": 57.144,
+   "beat": 12
+  },
+  {
+   "w": "pour",
+   "start": 57.144,
+   "end": 57.284,
+   "beat": 12
+  },
+  {
+   "w": "toi ?",
+   "start": 57.284,
+   "end": 57.464,
+   "beat": 12
+  },
+  {
+   "w": "Le",
+   "start": 57.624,
+   "end": 57.724,
+   "beat": 12
+  },
+  {
+   "w": "dollar",
+   "start": 57.724,
+   "end": 58.024,
+   "beat": 12
+  },
+  {
+   "w": "est",
+   "start": 58.024,
+   "end": 58.384,
+   "beat": 12
+  },
+  {
+   "w": "au",
+   "start": 58.384,
+   "end": 58.504,
+   "beat": 12
+  },
+  {
+   "w": "plus",
+   "start": 58.504,
+   "end": 58.664,
+   "beat": 12
+  },
+  {
+   "w": "haut",
+   "start": 58.664,
+   "end": 58.804,
+   "beat": 12
+  },
+  {
+   "w": "depuis",
+   "start": 58.804,
+   "end": 59.024,
+   "beat": 12
+  },
+  {
+   "w": "21",
+   "start": 59.024,
+   "end": 59.384,
+   "beat": 12
+  },
+  {
+   "w": "mois",
+   "start": 59.384,
+   "end": 59.824,
+   "beat": 12
+  },
+  {
+   "w": "face",
+   "start": 59.824,
+   "end": 60.124,
+   "beat": 12
+  },
+  {
+   "w": "à",
+   "start": 60.124,
+   "end": 60.284,
+   "beat": 12
+  },
+  {
+   "w": "l'euro.",
+   "start": 60.384,
+   "end": 60.604,
+   "beat": 12
+  },
+  {
+   "w": "Ton",
+   "start": 60.874,
+   "end": 61.134,
+   "beat": 13
+  },
+  {
+   "w": "plein",
+   "start": 61.134,
+   "end": 61.474,
+   "beat": 13
+  },
+  {
+   "w": "et",
+   "start": 61.474,
+   "end": 61.774,
+   "beat": 13
+  },
+  {
+   "w": "tes",
+   "start": 61.774,
+   "end": 61.874,
+   "beat": 13
+  },
+  {
+   "w": "actions",
+   "start": 61.874,
+   "end": 62.134,
+   "beat": 13
+  },
+  {
+   "w": "américaines",
+   "start": 62.134,
+   "end": 62.854,
+   "beat": 13
+  },
+  {
+   "w": "coûtent",
+   "start": 62.854,
+   "end": 63.154,
+   "beat": 13
+  },
+  {
+   "w": "donc",
+   "start": 63.154,
+   "end": 63.314,
+   "beat": 13
+  },
+  {
+   "w": "plus",
+   "start": 63.314,
+   "end": 63.754,
+   "beat": 13
+  },
+  {
+   "w": "cher.",
+   "start": 63.754,
+   "end": 63.994,
+   "beat": 13
+  },
+  {
+   "w": "Alors,",
+   "start": 64.294,
+   "end": 64.694,
+   "beat": 14
+  },
+  {
+   "w": "simple",
+   "start": 64.954,
+   "end": 65.314,
+   "beat": 14
+  },
+  {
+   "w": "tempête",
+   "start": 65.314,
+   "end": 65.814,
+   "beat": 14
+  },
+  {
+   "w": "pour",
+   "start": 65.814,
+   "end": 66.054,
+   "beat": 14
+  },
+  {
+   "w": "Nvidia…",
+   "start": 66.054,
+   "end": 66.594,
+   "beat": 14
+  },
+  {
+   "w": "ou",
+   "start": 66.594,
+   "end": 66.834,
+   "beat": 14
+  },
+  {
+   "w": "fin",
+   "start": 66.834,
+   "end": 67.074,
+   "beat": 14
+  },
+  {
+   "w": "de",
+   "start": 67.074,
+   "end": 67.214,
+   "beat": 14
+  },
+  {
+   "w": "règne",
+   "start": 67.214,
+   "end": 67.574,
+   "beat": 14
+  },
+  {
+   "w": "pour",
+   "start": 67.574,
+   "end": 67.774,
+   "beat": 14
+  },
+  {
+   "w": "la",
+   "start": 67.774,
+   "end": 67.914,
+   "beat": 14
+  },
+  {
+   "w": "reine",
+   "start": 67.914,
+   "end": 68.234,
+   "beat": 14
+  },
+  {
+   "w": "de",
+   "start": 68.234,
+   "end": 68.314,
+   "beat": 14
+  },
+  {
+   "w": "l'I.A. ?",
+   "start": 68.314,
+   "end": 68.574,
+   "beat": 14
+  },
+  {
+   "w": "22 000",
+   "start": 69.345,
+   "end": 69.525,
+   "beat": 15
+  },
+  {
+   "w": "personnes",
+   "start": 69.525,
+   "end": 69.985,
+   "beat": 15
+  },
+  {
+   "w": "ont",
+   "start": 69.985,
+   "end": 70.305,
+   "beat": 15
+  },
+  {
+   "w": "déjà",
+   "start": 70.305,
+   "end": 70.545,
+   "beat": 15
+  },
+  {
+   "w": "une",
+   "start": 70.545,
+   "end": 70.705,
+   "beat": 15
+  },
+  {
+   "w": "longueur",
+   "start": 70.705,
+   "end": 71.045,
+   "beat": 15
+  },
+  {
+   "w": "d'avance.",
+   "start": 71.125,
+   "end": 71.525,
+   "beat": 15
+  },
+  {
+   "w": "Il",
+   "start": 71.725,
+   "end": 71.805,
+   "beat": 15
+  },
+  {
+   "w": "ne",
+   "start": 71.805,
+   "end": 71.945,
+   "beat": 15
+  },
+  {
+   "w": "manque",
+   "start": 71.945,
+   "end": 72.185,
+   "beat": 15
+  },
+  {
+   "w": "que",
+   "start": 72.185,
+   "end": 72.485,
+   "beat": 15
+  },
+  {
+   "w": "toi.",
+   "start": 72.485,
+   "end": 72.705,
+   "beat": 15
+  },
+  {
+   "w": "Sur",
+   "start": 72.965,
+   "end": 73.025,
+   "beat": 15
+  },
+  {
+   "w": "mon",
+   "start": 73.025,
+   "end": 73.165,
+   "beat": 15
+  },
+  {
+   "w": "canal",
+   "start": 73.165,
+   "end": 73.425,
+   "beat": 15
+  },
+  {
+   "w": "Telegram",
+   "start": 73.425,
+   "end": 74.065,
+   "beat": 15
+  },
+  {
+   "w": "gratuit :",
+   "start": 74.065,
+   "end": 74.265,
+   "beat": 15
+  },
+  {
+   "w": "l'actu",
+   "start": 74.785,
+   "end": 75.065,
+   "beat": 15
+  },
+  {
+   "w": "géopolitique",
+   "start": 75.065,
+   "end": 75.885,
+   "beat": 15
+  },
+  {
+   "w": "et",
+   "start": 75.885,
+   "end": 75.965,
+   "beat": 15
+  },
+  {
+   "w": "financière",
+   "start": 75.965,
+   "end": 76.605,
+   "beat": 15
+  },
+  {
+   "w": "décortiquée,",
+   "start": 76.605,
+   "end": 77.265,
+   "beat": 15
+  },
+  {
+   "w": "mes",
+   "start": 77.505,
+   "end": 77.585,
+   "beat": 15
+  },
+  {
+   "w": "analyses",
+   "start": 77.585,
+   "end": 77.905,
+   "beat": 15
+  },
+  {
+   "w": "d'actions",
+   "start": 78.125,
+   "end": 78.345,
+   "beat": 15
+  },
+  {
+   "w": "détaillées",
+   "start": 78.345,
+   "end": 79.045,
+   "beat": 15
+  },
+  {
+   "w": "et",
+   "start": 79.045,
+   "end": 79.225,
+   "beat": 15
+  },
+  {
+   "w": "mes",
+   "start": 79.225,
+   "end": 79.325,
+   "beat": 15
+  },
+  {
+   "w": "opportunités",
+   "start": 79.325,
+   "end": 80.145,
+   "beat": 15
+  },
+  {
+   "w": "en",
+   "start": 80.145,
+   "end": 80.405,
+   "beat": 15
+  },
+  {
+   "w": "temps",
+   "start": 80.405,
+   "end": 80.585,
+   "beat": 15
+  },
+  {
+   "w": "réel.",
+   "start": 80.585,
+   "end": 81.005,
+   "beat": 15
+  },
+  {
+   "w": "Entre",
+   "start": 81.125,
+   "end": 81.385,
+   "beat": 15
+  },
+  {
+   "w": "dans",
+   "start": 81.385,
+   "end": 81.485,
+   "beat": 15
+  },
+  {
+   "w": "le",
+   "start": 81.485,
+   "end": 81.605,
+   "beat": 15
+  },
+  {
+   "w": "canal,",
+   "start": 81.605,
+   "end": 81.925,
+   "beat": 15
+  },
+  {
+   "w": "lien",
+   "start": 81.925,
+   "end": 82.385,
+   "beat": 15
+  },
+  {
+   "w": "en",
+   "start": 82.405,
+   "end": 82.505,
+   "beat": 15
+  },
+  {
+   "w": "bio.",
+   "start": 82.505,
+   "end": 82.645,
+   "beat": 15
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.2,
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "beat": 0,
+   "end": 2.02
+  },
+  {
+   "start": 2.02,
+   "lines": [
+    [
+     4,
+     5,
+     6
+    ]
+   ],
+   "beat": 0,
+   "end": 3.12
+  },
+  {
+   "start": 3.12,
+   "lines": [
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     10
+    ]
+   ],
+   "beat": 0,
+   "end": 4.08
+  },
+  {
+   "start": 4.08,
+   "lines": [
+    [
+     11,
+     12
+    ],
+    [
+     13,
+     14
+    ]
+   ],
+   "beat": 0,
+   "end": 5.401
+  },
+  {
+   "start": 5.401,
+   "lines": [
+    [
+     15,
+     16
+    ]
+   ],
+   "beat": 1,
+   "end": 6.121
+  },
+  {
+   "start": 6.121,
+   "lines": [
+    [
+     17,
+     18
+    ],
+    [
+     19
+    ]
+   ],
+   "beat": 1,
+   "end": 7.181
+  },
+  {
+   "start": 7.181,
+   "lines": [
+    [
+     20,
+     21
+    ],
+    [
+     22,
+     23
+    ]
+   ],
+   "beat": 1,
+   "end": 8.281
+  },
+  {
+   "start": 8.281,
+   "lines": [
+    [
+     24,
+     25
+    ],
+    [
+     26
+    ]
+   ],
+   "beat": 1,
+   "end": 9.361
+  },
+  {
+   "start": 9.361,
+   "lines": [
+    [
+     27
+    ]
+   ],
+   "beat": 1,
+   "end": 10.21
+  },
+  {
+   "start": 10.21,
+   "lines": [
+    [
+     28,
+     29
+    ],
+    [
+     30,
+     31
+    ]
+   ],
+   "beat": 2,
+   "end": 11.01
+  },
+  {
+   "start": 11.01,
+   "lines": [
+    [
+     32,
+     33
+    ],
+    [
+     34,
+     35
+    ]
+   ],
+   "beat": 2,
+   "end": 12.27
+  },
+  {
+   "start": 12.27,
+   "lines": [
+    [
+     36,
+     37
+    ],
+    [
+     38,
+     39
+    ]
+   ],
+   "beat": 2,
+   "end": 13.59
+  },
+  {
+   "start": 13.59,
+   "lines": [
+    [
+     40,
+     41
+    ]
+   ],
+   "beat": 2,
+   "end": 14.97
+  },
+  {
+   "start": 14.97,
+   "lines": [
+    [
+     42,
+     43
+    ],
+    [
+     44,
+     45
+    ]
+   ],
+   "beat": 2,
+   "end": 16.459
+  },
+  {
+   "start": 16.459,
+   "lines": [
+    [
+     46,
+     47,
+     48
+    ]
+   ],
+   "beat": 3,
+   "end": 17.499
+  },
+  {
+   "start": 17.499,
+   "lines": [
+    [
+     49,
+     50
+    ],
+    [
+     51,
+     52
+    ]
+   ],
+   "beat": 3,
+   "end": 18.299
+  },
+  {
+   "start": 18.299,
+   "lines": [
+    [
+     53
+    ]
+   ],
+   "beat": 3,
+   "end": 18.899
+  },
+  {
+   "start": 18.899,
+   "lines": [
+    [
+     54,
+     55
+    ],
+    [
+     56,
+     57
+    ]
+   ],
+   "beat": 3,
+   "end": 20.559
+  },
+  {
+   "start": 20.559,
+   "lines": [
+    [
+     58
+    ],
+    [
+     59,
+     60
+    ]
+   ],
+   "beat": 3,
+   "end": 22.094
+  },
+  {
+   "start": 22.094,
+   "lines": [
+    [
+     61,
+     62
+    ],
+    [
+     63,
+     64
+    ]
+   ],
+   "beat": 4,
+   "end": 23.814
+  },
+  {
+   "start": 23.814,
+   "lines": [
+    [
+     65,
+     66
+    ],
+    [
+     67
+    ]
+   ],
+   "beat": 4,
+   "end": 24.854
+  },
+  {
+   "start": 24.854,
+   "lines": [
+    [
+     68,
+     69
+    ],
+    [
+     70
+    ]
+   ],
+   "beat": 4,
+   "end": 26.354
+  },
+  {
+   "start": 26.354,
+   "lines": [
+    [
+     71,
+     72,
+     73
+    ]
+   ],
+   "beat": 4,
+   "end": 26.954
+  },
+  {
+   "start": 26.954,
+   "lines": [
+    [
+     74,
+     75
+    ]
+   ],
+   "beat": 4,
+   "end": 27.706
+  },
+  {
+   "start": 27.706,
+   "lines": [
+    [
+     76,
+     77
+    ],
+    [
+     78,
+     79
+    ]
+   ],
+   "beat": 5,
+   "end": 29.206
+  },
+  {
+   "start": 29.206,
+   "lines": [
+    [
+     80
+    ],
+    [
+     81,
+     82
+    ]
+   ],
+   "beat": 5,
+   "end": 30.327
+  },
+  {
+   "start": 30.327,
+   "lines": [
+    [
+     83,
+     84
+    ]
+   ],
+   "beat": 6,
+   "end": 31.207
+  },
+  {
+   "start": 31.207,
+   "lines": [
+    [
+     85,
+     86
+    ],
+    [
+     87,
+     88
+    ]
+   ],
+   "beat": 6,
+   "end": 31.907
+  },
+  {
+   "start": 31.907,
+   "lines": [
+    [
+     89,
+     90,
+     91
+    ]
+   ],
+   "beat": 6,
+   "end": 32.507
+  },
+  {
+   "start": 32.507,
+   "lines": [
+    [
+     92,
+     93
+    ]
+   ],
+   "beat": 6,
+   "end": 33.467
+  },
+  {
+   "start": 33.467,
+   "lines": [
+    [
+     94,
+     95,
+     96
+    ]
+   ],
+   "beat": 6,
+   "end": 34.053
+  },
+  {
+   "start": 34.053,
+   "lines": [
+    [
+     97,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "beat": 7,
+   "end": 35.193
+  },
+  {
+   "start": 35.193,
+   "lines": [
+    [
+     101
+    ],
+    [
+     102,
+     103
+    ]
+   ],
+   "beat": 7,
+   "end": 36.093
+  },
+  {
+   "start": 36.093,
+   "lines": [
+    [
+     104,
+     105
+    ],
+    [
+     106,
+     107
+    ]
+   ],
+   "beat": 7,
+   "end": 37.333
+  },
+  {
+   "start": 37.333,
+   "lines": [
+    [
+     108,
+     109
+    ],
+    [
+     110,
+     111
+    ]
+   ],
+   "beat": 7,
+   "end": 39.116
+  },
+  {
+   "start": 39.116,
+   "lines": [
+    [
+     112,
+     113
+    ]
+   ],
+   "beat": 8,
+   "end": 39.956
+  },
+  {
+   "start": 39.956,
+   "lines": [
+    [
+     114,
+     115
+    ],
+    [
+     116
+    ]
+   ],
+   "beat": 8,
+   "end": 41.156
+  },
+  {
+   "start": 41.156,
+   "lines": [
+    [
+     117,
+     118
+    ],
+    [
+     119,
+     120
+    ]
+   ],
+   "beat": 8,
+   "end": 42.036
+  },
+  {
+   "start": 42.036,
+   "lines": [
+    [
+     121,
+     122
+    ],
+    [
+     123
+    ]
+   ],
+   "beat": 8,
+   "end": 43.036
+  },
+  {
+   "start": 43.036,
+   "lines": [
+    [
+     124,
+     125
+    ]
+   ],
+   "beat": 8,
+   "end": 44.015
+  },
+  {
+   "start": 44.015,
+   "lines": [
+    [
+     126,
+     127
+    ],
+    [
+     128,
+     129
+    ]
+   ],
+   "beat": 9,
+   "end": 45.235
+  },
+  {
+   "start": 45.235,
+   "lines": [
+    [
+     130,
+     131
+    ],
+    [
+     132,
+     133
+    ]
+   ],
+   "beat": 9,
+   "end": 46.515
+  },
+  {
+   "start": 46.515,
+   "lines": [
+    [
+     134,
+     135
+    ],
+    [
+     136
+    ]
+   ],
+   "beat": 9,
+   "end": 47.955
+  },
+  {
+   "start": 47.955,
+   "lines": [
+    [
+     137,
+     138
+    ],
+    [
+     139
+    ]
+   ],
+   "beat": 9,
+   "end": 49.31
+  },
+  {
+   "start": 49.31,
+   "lines": [
+    [
+     140
+    ],
+    [
+     141,
+     142
+    ]
+   ],
+   "beat": 10,
+   "end": 50.21
+  },
+  {
+   "start": 50.21,
+   "lines": [
+    [
+     143
+    ],
+    [
+     144,
+     145
+    ]
+   ],
+   "beat": 10,
+   "end": 51.69
+  },
+  {
+   "start": 51.69,
+   "lines": [
+    [
+     146,
+     147
+    ],
+    [
+     148,
+     149
+    ]
+   ],
+   "beat": 10,
+   "end": 53.054
+  },
+  {
+   "start": 53.054,
+   "lines": [
+    [
+     150,
+     151,
+     152
+    ]
+   ],
+   "beat": 11,
+   "end": 53.934
+  },
+  {
+   "start": 53.934,
+   "lines": [
+    [
+     153,
+     154,
+     155
+    ]
+   ],
+   "beat": 11,
+   "end": 54.694
+  },
+  {
+   "start": 54.694,
+   "lines": [
+    [
+     156,
+     157
+    ],
+    [
+     158,
+     159
+    ]
+   ],
+   "beat": 11,
+   "end": 55.774
+  },
+  {
+   "start": 55.774,
+   "lines": [
+    [
+     160,
+     161
+    ],
+    [
+     162,
+     163
+    ]
+   ],
+   "beat": 11,
+   "end": 56.534
+  },
+  {
+   "start": 56.534,
+   "lines": [
+    [
+     164,
+     165
+    ]
+   ],
+   "beat": 11,
+   "end": 57.004
+  },
+  {
+   "start": 57.004,
+   "lines": [
+    [
+     166,
+     167,
+     168
+    ]
+   ],
+   "beat": 12,
+   "end": 57.624
+  },
+  {
+   "start": 57.624,
+   "lines": [
+    [
+     169,
+     170,
+     171
+    ]
+   ],
+   "beat": 12,
+   "end": 58.384
+  },
+  {
+   "start": 58.384,
+   "lines": [
+    [
+     172,
+     173
+    ],
+    [
+     174,
+     175
+    ]
+   ],
+   "beat": 12,
+   "end": 59.024
+  },
+  {
+   "start": 59.024,
+   "lines": [
+    [
+     176,
+     177,
+     178
+    ]
+   ],
+   "beat": 12,
+   "end": 60.124
+  },
+  {
+   "start": 60.124,
+   "lines": [
+    [
+     179,
+     180
+    ]
+   ],
+   "beat": 12,
+   "end": 60.874
+  },
+  {
+   "start": 60.874,
+   "lines": [
+    [
+     181,
+     182
+    ],
+    [
+     183,
+     184
+    ]
+   ],
+   "beat": 13,
+   "end": 61.874
+  },
+  {
+   "start": 61.874,
+   "lines": [
+    [
+     185
+    ],
+    [
+     186
+    ]
+   ],
+   "beat": 13,
+   "end": 62.854
+  },
+  {
+   "start": 62.854,
+   "lines": [
+    [
+     187,
+     188
+    ],
+    [
+     189,
+     190
+    ]
+   ],
+   "beat": 13,
+   "end": 64.294
+  },
+  {
+   "start": 64.294,
+   "lines": [
+    [
+     191,
+     192
+    ],
+    [
+     193
+    ]
+   ],
+   "beat": 14,
+   "end": 65.814
+  },
+  {
+   "start": 65.814,
+   "lines": [
+    [
+     194,
+     195
+    ]
+   ],
+   "beat": 14,
+   "end": 66.594
+  },
+  {
+   "start": 66.594,
+   "lines": [
+    [
+     196,
+     197
+    ],
+    [
+     198,
+     199
+    ]
+   ],
+   "beat": 14,
+   "end": 67.574
+  },
+  {
+   "start": 67.574,
+   "lines": [
+    [
+     200,
+     201,
+     202
+    ]
+   ],
+   "beat": 14,
+   "end": 68.234
+  },
+  {
+   "start": 68.234,
+   "lines": [
+    [
+     203,
+     204
+    ]
+   ],
+   "beat": 14,
+   "end": 69.345
+  },
+  {
+   "start": 69.345,
+   "lines": [
+    [
+     205,
+     206
+    ],
+    [
+     207,
+     208
+    ]
+   ],
+   "beat": 15,
+   "end": 70.545
+  },
+  {
+   "start": 70.545,
+   "lines": [
+    [
+     209,
+     210
+    ],
+    [
+     211
+    ]
+   ],
+   "beat": 15,
+   "end": 71.725
+  },
+  {
+   "start": 71.725,
+   "lines": [
+    [
+     212,
+     213,
+     214
+    ]
+   ],
+   "beat": 15,
+   "end": 72.185
+  },
+  {
+   "start": 72.185,
+   "lines": [
+    [
+     215,
+     216
+    ]
+   ],
+   "beat": 15,
+   "end": 72.965
+  },
+  {
+   "start": 72.965,
+   "lines": [
+    [
+     217,
+     218,
+     219
+    ],
+    [
+     220
+    ]
+   ],
+   "beat": 15,
+   "end": 74.065
+  },
+  {
+   "start": 74.065,
+   "lines": [
+    [
+     221
+    ]
+   ],
+   "beat": 15,
+   "end": 74.785
+  },
+  {
+   "start": 74.785,
+   "lines": [
+    [
+     222
+    ],
+    [
+     223
+    ]
+   ],
+   "beat": 15,
+   "end": 75.885
+  },
+  {
+   "start": 75.885,
+   "lines": [
+    [
+     224,
+     225
+    ],
+    [
+     226
+    ]
+   ],
+   "beat": 15,
+   "end": 77.505
+  },
+  {
+   "start": 77.505,
+   "lines": [
+    [
+     227,
+     228
+    ],
+    [
+     229
+    ]
+   ],
+   "beat": 15,
+   "end": 78.345
+  },
+  {
+   "start": 78.345,
+   "lines": [
+    [
+     230,
+     231
+    ]
+   ],
+   "beat": 15,
+   "end": 79.225
+  },
+  {
+   "start": 79.225,
+   "lines": [
+    [
+     232,
+     233
+    ],
+    [
+     234,
+     235
+    ]
+   ],
+   "beat": 15,
+   "end": 80.585
+  },
+  {
+   "start": 80.585,
+   "lines": [
+    [
+     236
+    ]
+   ],
+   "beat": 15,
+   "end": 81.125
+  },
+  {
+   "start": 81.125,
+   "lines": [
+    [
+     237,
+     238
+    ],
+    [
+     239,
+     240
+    ]
+   ],
+   "beat": 15,
+   "end": 81.925
+  },
+  {
+   "start": 81.925,
+   "lines": [
+    [
+     241,
+     242,
+     243
+    ]
+   ],
+   "beat": 15,
+   "end": 82.977
+  }
+ ],
+ "overlays": [
+  {
+   "type": "date",
+   "text": "MERCREDI 9 DÉCEMBRE 2026 · AVANT L'OUVERTURE",
+   "until_beat": 0,
+   "start": 0.0,
+   "end": 5.401
+  },
+  {
+   "type": "screen_logos",
+   "kicker": "NVIDIA · DU 2 AU 8 DÉCEMBRE",
+   "value_from": 0,
+   "value_to": 14,
+   "decimals": 0,
+   "prefix": "−",
+   "suffix": " %",
+   "color": "red",
+   "pill": "COMPTES ATTENDUS CE MERCREDI",
+   "keys": [
+    "NVDA",
+    "SSU",
+    "SKH"
+   ],
+   "desc": "Yahoo Finance · cours au 8 déc. 2026 · AFP (Boursorama) · 8 déc. 2026",
+   "start": 0.0,
+   "end": 5.401
+  },
+  {
+   "type": "news",
+   "at_word": 2,
+   "left": "JUSTICE AMÉRICAINE",
+   "right": "8 DÉC. 2026",
+   "tag": "PUCES I.A.",
+   "headline": "Un patron chinois accusé d'avoir détourné vers la Chine des serveurs équipés de puces Nvidia",
+   "highlight": "détourné vers la Chine",
+   "sub": "AP (PBS NewsHour) · 8 déc. 2026 · ABC News · 9 déc. 2026",
+   "start": 6.121,
+   "end": 10.21
+  },
+  {
+   "type": "stock",
+   "key": "NVDA",
+   "name": "Nvidia",
+   "sub": "Ses puces au cœur de l'enquête",
+   "y": 1480,
+   "at_word": 11,
+   "start": 13.15,
+   "end": 16.459
+  },
+  {
+   "type": "source",
+   "text": "AP (PBS NewsHour) · 8 déc. 2026 · ABC News · 9 déc. 2026 · AFP (Boursorama) · 8 déc. 2026",
+   "start": 10.21,
+   "end": 16.459
+  },
+  {
+   "type": "tickers",
+   "title": "ASIE · MERCREDI MATIN",
+   "rows": [
+    {
+     "name": "Samsung",
+     "pct": "≈ −2 %",
+     "at_word": 8,
+     "key": "SSU",
+     "up": false,
+     "t": 18.849
+    },
+    {
+     "name": "SK Hynix",
+     "pct": "≈ −2 %",
+     "at_word": 11,
+     "key": "SKH",
+     "up": false,
+     "t": 20.069
+    }
+   ],
+   "start": 16.459,
+   "end": 22.094
+  },
+  {
+   "type": "source",
+   "text": "Reuters (Investing.com) · 9 déc. 2026 · GazeWire · 9 déc. 2026 · Kaohoon · 9 déc. 2026",
+   "start": 16.459,
+   "end": 22.094
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "NVIDIA · CLÔTURE MER. 2/12",
+    "value_to": 151.72,
+    "decimals": 2,
+    "prefix": "",
+    "suffix": " $",
+    "color": "gold",
+    "desc": "Yahoo Finance · cours au 8 déc. 2026"
+   },
+   "b_at_word": 0,
+   "b": {
+    "kicker": "NVIDIA · CLÔTURE MAR. 8/12",
+    "value_to": 129.86,
+    "decimals": 2,
+    "prefix": "",
+    "suffix": " $",
+    "color": "red",
+    "desc": "−14 % · AFP (Boursorama) · 8 déc. 2026"
+   },
+   "start": 22.094,
+   "end": 27.706,
+   "b_t": 22.094
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "POURQUOI",
+    "CETTE PEUR ?"
+   ],
+   "at_word": 1,
+   "start": 28.086,
+   "end": 30.327
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_3435c02c_top.jpg",
+   "bio_at_word": 13,
+   "start": 30.327,
+   "end": 34.053,
+   "bio_t": 33.687
+  },
+  {
+   "type": "news",
+   "at_word": 0,
+   "left": "DÉPÔT À LA SEC",
+   "right": "4 DÉC. 2026",
+   "tag": "NVIDIA",
+   "headline": "Nvidia prévient que ses comptes du trimestre clos le 25 octobre seront publiés en retard",
+   "highlight": "en retard",
+   "sub": "SEC · formulaire NT 10-Q · 4 déc. 2026 · StockAnalysis · Yahoo Finance · 4 déc. 2026",
+   "start": 34.053,
+   "end": 39.116
+  },
+  {
+   "type": "source",
+   "text": "SEC · formulaire NT 10-Q · 4 déc. 2026",
+   "start": 39.116,
+   "end": 44.015
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "TECHNOLOGIE NVIDIA DÉTOURNÉE",
+   "value_from": 0,
+   "value_to": 2.5,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": " Md$",
+   "color": "red",
+   "pill": "SELON L'ACCUSATION · VOLET DE MARS 2026",
+   "desc": "AP (PBS NewsHour) · 8 déc. 2026 · The Register · Fortune · mars 2026",
+   "logo": "NVDA",
+   "start": 44.015,
+   "end": 49.31
+  },
+  {
+   "type": "source",
+   "text": "AP (PBS NewsHour) · 8 déc. 2026 · ABC News · 9 déc. 2026",
+   "start": 49.31,
+   "end": 53.054
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "FED · CE SOIR 20 H",
+   "value_from": 4,
+   "value_to": 4.25,
+   "decimals": 2,
+   "prefix": "",
+   "suffix": " %",
+   "color": "gold",
+   "pill": "HAUSSE DE 0,25 POINT ATTENDUE À ≈ 95 %",
+   "desc": "VistaP Global · 8 déc. 2026 · Reuters (Investing.com) · 9 déc. 2026",
+   "start": 53.054,
+   "end": 57.004
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "EURO / DOLLAR · 26 NOV.",
+    "value_to": 1.097,
+    "decimals": 3,
+    "prefix": "",
+    "suffix": " $",
+    "color": "gold",
+    "desc": "Yahoo Finance"
+   },
+   "b_at_word": 14,
+   "b": {
+    "kicker": "EURO / DOLLAR · CE MATIN",
+    "value_to": 1.086,
+    "decimals": 3,
+    "prefix": "",
+    "suffix": " $",
+    "color": "red",
+    "desc": "Dollar au plus haut depuis 21 mois · Reuters (Investing.com) · 9 déc. 2026 · GazeWire · 9 déc. 2026"
+   },
+   "start": 57.004,
+   "end": 60.874,
+   "b_t": 60.384,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "SIMPLE TEMPÊTE,",
+    "OU FIN DE RÈGNE ?"
+   ],
+   "at_word": 1,
+   "start": 64.954,
+   "end": 68.785
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Nvidia, Fed, dollar : la journée décisive décortiquée",
+   "imgs": [
+    "tg_1eaa56f0.jpg",
+    "tg_3435c02c_top.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 0,
+   "bio_at_word": 38,
+   "button": "ENTRE DANS LE CANAL",
+   "start": 68.785,
+   "end": 82.887,
+   "subs_t": 69.345,
+   "bio_t": 82.505
+  }
+ ],
+ "bg": [
+  {
+   "screen": true,
+   "under": {
+    "clip": "b0.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b0.mp4",
+   "start": 0.0,
+   "end": 5.401,
+   "beat": 0
+  },
+  {
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b1.mp4",
+   "start": 5.401,
+   "end": 7.821,
+   "beat": 1
+  },
+  {
+   "clip": "b1b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 8,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b1b.mp4",
+   "start": 7.821,
+   "end": 10.21,
+   "beat": 1
+  },
+  {
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b2.mp4",
+   "start": 10.21,
+   "end": 14.05,
+   "beat": 2
+  },
+  {
+   "clip": "b2b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 13,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b2b.mp4",
+   "start": 14.05,
+   "end": 16.459,
+   "beat": 2
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b3.mp4",
+   "start": 16.459,
+   "end": 22.094,
+   "beat": 3
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b4.mp4",
+   "start": 22.094,
+   "end": 27.706,
+   "beat": 4
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b6.mp4",
+   "start": 27.706,
+   "end": 30.327,
+   "beat": 5
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b7.mp4",
+   "start": 30.327,
+   "end": 34.053,
+   "beat": 6
+  },
+  {
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b8.mp4",
+   "start": 34.053,
+   "end": 39.116,
+   "beat": 7
+  },
+  {
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b9.mp4",
+   "start": 39.116,
+   "end": 42.416,
+   "beat": 8
+  },
+  {
+   "clip": "b9b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 11,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b9b.mp4",
+   "start": 42.416,
+   "end": 44.015,
+   "beat": 8
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b10.mp4",
+   "start": 44.015,
+   "end": 49.31,
+   "beat": 9
+  },
+  {
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b11.mp4",
+   "start": 49.31,
+   "end": 53.054,
+   "beat": 10
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b12.mp4",
+   "start": 53.054,
+   "end": 57.004,
+   "beat": 11
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b14.mp4",
+   "start": 57.004,
+   "end": 60.874,
+   "beat": 12
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b15.mp4",
+   "start": 60.874,
+   "end": 64.294,
+   "beat": 13
+  },
+  {
+   "clip": "b16.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep94_nvidia_inculpation/broll/b16.mp4",
+   "start": 64.294,
+   "end": 68.785,
+   "beat": 14
+  },
+  {
+   "blur_prev": true,
+   "start": 68.785,
+   "end": 84.687,
+   "beat": 15
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 0.1,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 0.3,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 0.39,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 0.48,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 6.121,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 7.771,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 10.16,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 13.15,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 14.0,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 16.459,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 18.849,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 20.069,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 22.034,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 22.094,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 22.144,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 22.214,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 28.086,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 30.277,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 30.327,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 33.687,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 34.003,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 34.053,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 39.066,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 42.366,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 43.955,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 44.135,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 52.994,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 53.174,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 56.974,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 57.124,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 60.384,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 60.434,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 64.244,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 64.954,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 68.735,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 68.835,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 69.135,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 69.345,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 82.287,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 82.505,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 82.887,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   82.887,
+   85.687
+  ]
+ ],
+ "endcard": {
+  "start": 82.887,
+  "button": "ENTRE DANS LE CANAL",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "9 décembre 2026"
+}

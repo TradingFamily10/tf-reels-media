@@ -1,0 +1,568 @@
+{
+ "id": "ep92_cac_banques_taux",
+ "date_label": "8 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "chip",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Les taux bougent deux fois en dix jours : je te dis ce que ça change avant ta banque",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "supertonic",
+  "voice": "sid 6",
+  "speed": 1.16,
+  "note": "Hedra : 1 crédit restant"
+ },
+ "sources": [
+  "https://www.ideal-investisseur.fr/bourse-cryptos/les-banques-en-force-a-l-ouverture-le-cac-40-frole-un-nouveau-record-a-8-404-points-34187.html",
+  "https://www.boursorama.com/bourse/actualites/l-europe-ouvre-dans-le-vert-les-banques-centrales-au-premier-plan-8b3bbee5d2fbf7fba09da77aec9a4edc",
+  "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-monte-la-fed-en-ligne-de-mire_707286",
+  "https://www.upside24.com/articles/credit-immobilier-banques-relevent-taux-avant-bce",
+  "https://www.creditnews.fr/bce-une-hausse-des-taux-en-decembre-se-profile/"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Le S&P 500 a perdu 1 % hier soir. Et pourtant, Paris grimpe.",
+   "say": "Le S. and P. cinq cents a perdu un pour cent hier soir... Et pourtant, Paris grimpe.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.33,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 8 DÉCEMBRE 2026",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "WALL STREET RECULE,",
+      "PARIS GRIMPE"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "GLE",
+     "name": "Société Générale",
+     "sub": "Bourse de Paris · ce mardi matin",
+     "pct": "+3,15 %",
+     "up": true,
+     "size": "big",
+     "y": 1520,
+     "at_word": 10
+    }
+   ]
+  },
+  {
+   "text": "Ce mardi matin, le CAC 40 touche 8 404 points : son plus haut depuis trois mois.",
+   "say": "Ce mardi matin, le CAC quarante touche son niveau le plus haut depuis trois mois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.68
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CAC 40 · EN SÉANCE",
+     "value_from": 8200,
+     "value_to": 8404,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "green",
+     "pill": "PLUS HAUT DEPUIS 3 MOIS",
+     "desc": "Idéal Investisseur · 8 déc. 2026 · Boursorama (Reuters) · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas la tech qui tire Paris. Ce sont les banques.",
+   "say": "Et ce n'est pas la tèque qui tire Paris... Ce sont les banques.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b2.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b2b.mp4",
+      "ss": 1,
+      "cx": 0.55,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CE SONT",
+      "LES BANQUES"
+     ],
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "Boursorama (Reuters) · 8 déc. 2026 · Idéal Investisseur · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Société Générale prend plus de 3 %, à 72 euros : la plus forte hausse du CAC.",
+   "say": "Société Générale prend plus de trois pour cent... la plus forte hausse du CAC.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "GLE",
+     "name": "Société Générale",
+     "sub": "72 € · plus forte hausse du CAC 40",
+     "pct": "+3,15 %",
+     "up": true,
+     "y": 1480,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Idéal Investisseur · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "BNP Paribas gagne 2 %. Crédit Agricole, près de 2 % aussi.",
+   "say": "B.N.P. Paribas gagne deux pour cent. Crédit Agricole, près de deux pour cent aussi.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES BANQUES FRANÇAISES · CE MATIN",
+     "rows": [
+      {
+       "name": "Société Générale · 72 €",
+       "pct": "+3,15 %",
+       "at_word": 0,
+       "key": "GLE",
+       "up": true
+      },
+      {
+       "name": "BNP Paribas · 96,13 €",
+       "pct": "+2,01 %",
+       "at_word": 0,
+       "key": "BNP",
+       "up": true
+      },
+      {
+       "name": "Crédit Agricole · 16,22 €",
+       "pct": "+1,72 %",
+       "at_word": 4,
+       "key": "ACA",
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Idéal Investisseur · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et sur les 40 valeurs du CAC, 33 sont dans le vert.",
+   "say": "Et sur les quarante valeurs du CAC, trente-trois sont dans le vert.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.42
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "VALEURS DU CAC 40 EN HAUSSE",
+     "value_from": 0,
+     "value_to": 33,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " / 40",
+     "color": "green",
+     "pill": "LES BANQUES EN TÊTE",
+     "keys": [
+      "GLE",
+      "BNP",
+      "ACA"
+     ],
+     "desc": "Idéal Investisseur · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi les banques font la fête pendant que la tech recule ?",
+   "say": "Alors... pourquoi les banques font la fête, pendant que la tèque recule ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.43
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI",
+      "LES BANQUES ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette séance, je la décrypte en direct sur mon Telegram. Lien en bio.",
+   "say": "Cette séance, je la décrypte en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.4
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "La réponse tient en un mot : les taux.",
+   "say": "La réponse tient en un mot... les taux.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN SEUL MOT :",
+      "LES TAUX"
+     ],
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Mercredi soir, la Fède devrait relever son taux d'un quart de point. Sa deuxième hausse de l'année.",
+   "say": "Mercredi soir, la Fède devrait relever son taux d'un quart de point... Sa deuxième hausse de l'année.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.45
+     },
+     {
+      "clip": "b9b.mp4",
+      "ss": 4,
+      "cx": 0.5,
+      "at_word": 13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "FED · RÉUNION",
+     "right": "9 DÉC. 2026",
+     "tag": "TAUX",
+     "headline": "Les marchés attendent une hausse de 0,25 point du taux de la Fed",
+     "highlight": "hausse de 0,25 point",
+     "sub": "Idéal Investisseur · 8 déc. 2026 · ABC Bourse · 8 déc. 2026 · Boursorama (Reuters) · 8 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le 17 décembre, la BCE pourrait suivre : son taux de dépôt passerait de 2,50 % à 2,75 %.",
+   "say": "Et le dix-sept décembre, la B.C.E. pourrait suivre... son taux de dépôt monterait encore d'un quart de point.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.45
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "BCE · AUJOURD'HUI",
+      "value_to": 2.5,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "Relevé en juin et en septembre 2026"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "SI HAUSSE LE 17 DÉC.",
+      "value_to": 2.75,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "Creditnews (Reuters) · 2 nov. 2026 · Upside24 (Pretto) · 6 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Quand les taux montent, une banque prête plus cher. Sa marge grossit.",
+   "say": "Avec des taux plus élevés, une banque fait payer ses crédits plus cher... Et sa marge grossit.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.55
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TAUX EN HAUSSE =",
+      "MARGES EN HAUSSE"
+     ],
+     "at_word": 10
+    }
+   ]
+  },
+  {
+   "text": "Mais pour toi, c'est l'inverse.",
+   "say": "Mais pour toi... c'est l'inverse.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.38
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ET POUR TOI ?",
+      "C'EST L'INVERSE"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Le crédit immobilier sur 20 ans approche déjà les 4 % : 3,80 % en moyenne en décembre.",
+   "say": "Le crédit immobilier, sur vingt ans, approche déjà les quatre pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CRÉDIT IMMO · 20 ANS · DÉCEMBRE",
+     "value_from": 3.0,
+     "value_to": 3.8,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "TAUX MOYEN HORS ASSURANCE",
+     "desc": "Upside24 (Pretto) · 6 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Certaines banques ont déjà monté leurs taux, comme la Caisse d'Épargne Île-de-France.",
+   "say": "Certaines banques ont déjà monté leurs taux... comme la Caisse d'Épargne Île-de-France.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "PRETTO",
+     "right": "1ER DÉC. 2026",
+     "tag": "CRÉDIT",
+     "headline": "Caisse d'Épargne Île-de-France : +0,20 point sur ses taux immobiliers",
+     "highlight": "+0,20 point",
+     "sub": "Upside24 (Pretto) · 6 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sur 250 000 euros sur 20 ans, passer de 3,80 % à 4 %, c'est 26 euros de plus chaque mois.",
+   "say": "Sur deux cent cinquante mille euros sur vingt ans, passer à quatre pour cent, c'est vingt-six euros de plus, chaque mois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b15.mp4",
+     "ss": 1,
+     "cx": 0.55
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "250 000 € SUR 20 ANS",
+     "value_from": 0,
+     "value_to": 26,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " €",
+     "color": "red",
+     "pill": "PAR MOIS · +6 292 € D'INTÉRÊTS AU TOTAL",
+     "desc": "Calcul hors assurance · Upside24 (Pretto) · 6 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : mercredi soir, la Fed. Puis la BCE, le 17.",
+   "say": "Prochain rendez-vous : mercredi soir, la Fède... Puis la B.C.E., le dix-sept décembre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.69
+     },
+     {
+      "screen": true,
+      "under": {
+       "clip": "b16b.mp4",
+       "ss": 1,
+       "cx": 0.6
+      },
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "À SURVEILLER",
+     "rows": [
+      {
+       "name": "Mercredi 9 déc. · décision de la Fed",
+       "pct": "J+1",
+       "at_word": 2,
+       "key": "BNP",
+       "up": true
+      },
+      {
+       "name": "Jeudi 17 déc. · décision de la BCE",
+       "pct": "J+9",
+       "at_word": 6,
+       "key": "ACA",
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "ABC Bourse · 8 déc. 2026 · Creditnews (Reuters) · 2 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, bonne nouvelle pour ta banque… ou mauvaise pour ton crédit ?",
+   "say": "Alors... bonne nouvelle pour ta banque... ou mauvaise pour ton crédit ?",
+   "bg": {
+    "clip": "b17.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "BONNE POUR TA BANQUE,",
+      "MAUVAISE POUR TON CRÉDIT ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Les taux vont bouger deux fois en dix jours. Sur mon Telegram, je te dis ce que ça change avant ta banque : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes, gratuitement. Entre dans le canal, lien en bio.",
+   "say": "Les taux vont bouger deux fois en dix jours. Sur mon Télégrame, je te dis ce que ça change, avant ta banque... l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes, gratuitement. Entre dans le canal, lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Fed demain, BCE le 17 : ce qui change pour ton crédit",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 39,
+     "bio_at_word": 48,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

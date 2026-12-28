@@ -1,0 +1,552 @@
+{
+ "id": "ep129_taux_5pct",
+ "date_label": "22 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "Les taux ne font jamais la une, et pourtant ils décident de tout",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://aktiencheck.de/en/artikel/us-anleihen-zehnjaehrige-5-02-prozent-20-jahres-auktion-pce",
+  "https://www.financialmarkets.com/article/asked-for-cuts-priced-for-hikes-the-10-year-treasury-is-back-above-5-two-days-be",
+  "https://tradingeconomics.com/united-states/government-bond-yield/news/611472",
+  "https://qz.com/how-the-10-year-treasury-yield-rose-from-4-15-to-back-above-5",
+  "https://www.hngn.com/articles/274203/20261222/wall-street-extends-win-streak-10-year-yield-tops-5.htm",
+  "https://www.riotimesonline.com/global-economy-briefing-december-22-2026/",
+  "https://www.foxbusiness.com/politics/trump-calls-giant-cut-federal-interest-rate-time-essence",
+  "https://www.thewealthadvisor.com/article/trump-demands-giant-rate-cut-just-fed-prepares-raise-rates"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Tout le monde regarde Wall Street enchaîner les hausses. Le vrai danger est ailleurs : 5 %.",
+   "say": "Tout le monde regarde Wall Street enchaîner les hausses. Le vrai danger est ailleurs… cinq pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 22 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 1
+    },
+    {
+     "type": "news",
+     "at_word": 10,
+     "left": "MARCHÉ OBLIGATAIRE US",
+     "right": "21 DÉC. 2026",
+     "tag": "TAUX À 10 ANS",
+     "headline": "Le taux américain à 10 ans repasse au-dessus de 5 %",
+     "highlight": "au-dessus de 5 %",
+     "sub": "AktienCheck · 22 déc. 2026 · Trading Economics · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Lundi, le taux américain à 10 ans a clôturé à 5,02 %.",
+   "say": "Lundi, le taux américain à dix ans a clôturé au-dessus de cinq pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "TAUX US À 10 ANS · CLÔTURE LUNDI",
+     "value_from": 4.5,
+     "value_to": 5.02,
+     "decimals": 2,
+     "suffix": " %",
+     "color": "red",
+     "pill": "1re CLÔTURE > 5 % DEPUIS LE 8 DÉC.",
+     "desc": "AktienCheck · 22 déc. 2026 · HNGN · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : début janvier, il était encore à 4,15 %.",
+   "say": "Et ce n'est pas le pire. Début janvier, il était encore à peine au-dessus de quatre pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "DÉBUT 2026",
+      "logo": "USD",
+      "value_to": 4.15,
+      "decimals": 2,
+      "suffix": " %",
+      "color": "gold",
+      "desc": "taux US à 10 ans · Quartz · 21 déc. 2026"
+     },
+     "b_at_word": 5,
+     "b": {
+      "kicker": "LUNDI 21 DÉC.",
+      "logo": "USD",
+      "value_to": 5.02,
+      "decimals": 2,
+      "suffix": " %",
+      "color": "red",
+      "desc": "pic de l'année : 5,13 % le 23 sept. · Quartz · 21 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Pendant ce temps, la Bourse de New York aligne une 4e hausse d'affilée.",
+   "say": "Pendant ce temps, la Bourse de New York aligne une quatrième hausse d'affilée.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · LUNDI 21 DÉC.",
+     "rows": [
+      {
+       "name": "S&P 500 · 7 349 pts",
+       "pct": "+0,7%",
+       "at_word": 4,
+       "key": "USD"
+      },
+      {
+       "name": "Dow Jones · 49 800 pts",
+       "pct": "+0,5%",
+       "at_word": 8,
+       "key": "USD"
+      },
+      {
+       "name": "Nasdaq · 25 017 pts",
+       "pct": "+0,5%",
+       "at_word": 11,
+       "key": "NDAQ"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "4e hausse d'affilée · HNGN · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pourquoi ce taux compte autant ? C'est le prix de l'argent pour toute la planète.",
+   "say": "Pourquoi ce taux compte autant ? C'est le prix de l'argent pour toute la planète.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE PRIX DE L'ARGENT",
+      "POUR TOUTE LA PLANÈTE"
+     ],
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Crédits, dettes des États, valeur des actions : tout se calcule à partir de lui.",
+   "say": "Crédits, dettes des États, valeur des actions : tout se calcule à partir de lui.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "CE QUI DÉPEND DU TAUX À 10 ANS",
+     "subtitle": "la référence mondiale du crédit",
+     "rows": [
+      [
+       "Crédits",
+       "immobilier, entreprises",
+       "USD"
+      ],
+      [
+       "Dettes des États",
+       "coût des emprunts",
+       "USD"
+      ],
+      [
+       "Actions",
+       "valeur des sociétés",
+       "NDAQ"
+      ]
+     ],
+     "total": [
+      "Taux plus haut",
+      "tout coûte plus cher"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Aux États-Unis, le crédit immobilier sur 30 ans est déjà à 7,32 %.",
+   "say": "Aux États-Unis, le crédit immobilier sur trente ans dépasse déjà sept pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b6.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "CRÉDIT IMMOBILIER US · 30 ANS",
+     "value_from": 6.0,
+     "value_to": 7.32,
+     "decimals": 2,
+     "suffix": " %",
+     "color": "red",
+     "pill": "MOYENNE DE LA SEMAINE DERNIÈRE",
+     "desc": "Mortgage Bankers Association · FinancialMarkets · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui pousse ce taux vers le haut… quand la Maison-Blanche réclame l'inverse ?",
+   "say": "Alors, qui pousse ce taux vers le haut… quand la Maison-Blanche réclame l'inverse ?",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.42,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI POUSSE",
+      "LES TAUX VERS LE HAUT ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Dimanche soir, Donald Trump a publié un visuel : baisser les taux de 3 points.",
+   "say": "Dimanche soir, Donald Trump a publié un visuel : baisser les taux de trois points.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.28,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "TRUTH SOCIAL",
+     "right": "20 DÉC. 2026",
+     "tag": "MAISON-BLANCHE",
+     "headline": "Trump publie un visuel : baisser les taux de 3 points",
+     "highlight": "3 points",
+     "sub": "visuel avec les 7 membres du conseil de la Fed · FinancialMarkets · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le 6 décembre, il écrivait déjà : pas une petite baisse, une baisse géante.",
+   "say": "Le six décembre, il écrivait déjà : pas une petite baisse… une baisse géante.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "TRUTH SOCIAL",
+     "right": "6 DÉC. 2026",
+     "tag": "CITATION",
+     "headline": "« Pas une petite baisse des taux : il nous en faut une géante »",
+     "highlight": "une géante",
+     "sub": "traduit de l'anglais · Fox Business · 6 déc. 2026 · The Wealth Advisor · 6 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais la Fed a fait l'inverse : le 9 décembre, elle a encore relevé ses taux.",
+   "say": "Mais la Fed a fait l'inverse. Le neuf décembre, elle a encore relevé ses taux.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "FED · TAUX MAX APRÈS LE 9 DÉC.",
+     "value_from": 4.0,
+     "value_to": 4.25,
+     "decimals": 2,
+     "suffix": " %",
+     "color": "gold",
+     "pill": "+0,25 POINT · FOURCHETTE 4,00-4,25 %",
+     "desc": "The Rio Times · 22 déc. 2026 · AktienCheck · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le marché parie sur la suite : 83 % de chances d'une nouvelle hausse en janvier.",
+   "say": "Et le marché parie sur la suite : quatre-vingt-trois pour cent de chances d'une nouvelle hausse en janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.62,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_gauge",
+     "kicker": "HAUSSE DE LA FED LE 27/01 ?",
+     "pill": "83 % SELON LES MARCHÉS",
+     "desc": "mars : 59 % · CME FedWatch · AktienCheck · 22 déc. 2026 · Trading Economics · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le vrai coupable, c'est l'inflation : presque le double de l'objectif de la Fed.",
+   "say": "Le vrai coupable, c'est l'inflation… presque le double de l'objectif de la Fed.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "OBJECTIF DE LA FED",
+      "logo": "USD",
+      "value_to": 2,
+      "decimals": 0,
+      "suffix": " %",
+      "color": "gold",
+      "desc": "inflation PCE visée"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "INFLATION PCE · OCTOBRE",
+      "logo": "USD",
+      "value_to": 3.8,
+      "decimals": 1,
+      "suffix": " %",
+      "color": "red",
+      "desc": "The Wealth Advisor · 6 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Même l'or recule : en route vers sa pire année depuis 2013.",
+   "say": "Même l'or, la valeur refuge, recule : il file vers sa pire année depuis deux mille treize.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.48,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "XAU",
+     "name": "Or",
+     "sub": "en 2026 · pire année depuis 2013",
+     "pct": "> −15 %",
+     "up": false,
+     "size": "big",
+     "y": 1440,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "≈ 3 637 $ l'once lundi · FinancialMarkets · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mercredi à 14 h 30, l'inflation de novembre peut tout faire basculer.",
+   "say": "Mercredi, quatorze heures trente, le chiffre d'inflation de novembre peut tout faire basculer.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "LA SEMAINE À SURVEILLER",
+     "subtitle": "heure de Paris",
+     "rows": [
+      [
+       "Mardi 22",
+       "adjudication 20 ans · 13 Md$",
+       "USD"
+      ],
+      [
+       "Mercredi 23 · 14 h 30",
+       "inflation PCE de novembre",
+       "USD"
+      ],
+      [
+       "27 janvier",
+       "réunion de la Fed",
+       "USD"
+      ]
+     ],
+     "total": [
+      "PCE attendue",
+      "3,7 % sur un an"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "AktienCheck · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui va céder en premier : la Fed… ou les marchés ?",
+   "say": "Alors, qui va céder en premier : la Fed… ou les marchés ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.3,
+      "inset": 0
+     },
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.62,
+      "inset": 0,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LA FED…",
+      "OU LES MARCHÉS ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Les taux ne font jamais la une. Et pourtant, ils décident de tout. Sur mon canal Telegram gratuit, je décortique chaque jour l'actu géopolitique et financière, mes analyses d'actions et les opportunités en temps réel. On est déjà plus de 22 000. Lien en bio.",
+   "say": "Les taux ne font jamais la une. Et pourtant, ils décident de tout. Sur mon canal Telegram gratuit, je décortique chaque jour l'actu géopolitique et financière, mes analyses d'actions et les opportunités en temps réel. On est déjà plus de vingt-deux mille. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Taux à 5 % : ce que la Fed prépare pour janvier",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 40,
+     "bio_at_word": 43,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

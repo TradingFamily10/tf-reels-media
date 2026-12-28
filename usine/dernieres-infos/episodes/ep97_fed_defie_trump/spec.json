@@ -1,0 +1,512 @@
+{
+ "id": "ep97_fed_defie_trump",
+ "date_label": "10 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "question",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Si tu veux comprendre avant les autres au lieu de subir",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.abcbourse.com/marches/la-fed-releve-ses-taux-de-25-points-de-base-et-prevoit-deux-nouvelles-hausses-en_707396",
+  "https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/",
+  "https://www.boursorama.com/bourse/actualites/wall-street-finit-stable-apres-la-hausse-attendue-des-taux-de-la-fed-29058f037b747601db6b65c34305e5f1",
+  "https://www.boursorama.com/bourse/actualites/la-fed-met-les-gaz-08efb9ebc01ebba586ec22e0dab74b32",
+  "https://www.jechange.fr/credit/news/fed-9-bce-17-banque-du-japon-18-decembre-3-hausses-taux-credit-bourse"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Trump exigeait une baisse « géante » des taux. La Fed vient de les monter.",
+   "say": "Trump exigeait une baisse géante des taux... La Fed vient de les monter.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 10 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI LA FED",
+      "DÉFIE TRUMP ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Hier soir, la Fed a relevé ses taux d'un quart de point : de 4 à 4,25 %.",
+   "say": "Hier soir, la Fed a relevé ses taux d'un quart de point... jusqu'à quatre et quart pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "TAUX DIRECTEUR DE LA FED",
+     "value_from": 4,
+     "value_to": 4.25,
+     "decimals": 2,
+     "prefix": "4 à ",
+     "suffix": " %",
+     "color": "red",
+     "pill": "+0,25 POINT · 2E HAUSSE DE L'ANNÉE",
+     "desc": "ABC Bourse · 9 déc. 2026 · Fortune · 9 déc. 2026 · Reuters (Boursorama) · 9 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : la décision a été prise à l'unanimité. 12 voix sur 12.",
+   "say": "Et ce n'est pas le pire... la décision a été prise à l'unanimité. Douze voix sur douze.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "VOTE DU COMITÉ DE LA FED",
+     "value_from": 0,
+     "value_to": 12,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " / 12",
+     "color": "gold",
+     "pill": "UNANIMITÉ",
+     "desc": "Fortune · 9 déc. 2026 · ABC Bourse · 9 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Quelques jours avant, un proche de Trump avait écrit aux gouverneurs pour réclamer une baisse « géante ».",
+   "say": "Quelques jours avant, un proche de Trump avait écrit aux gouverneurs... pour réclamer une baisse géante.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "MAISON-BLANCHE",
+     "right": "WEEK-END DU 5-6 DÉC.",
+     "tag": "PRESSION",
+     "headline": "Un courriel aux gouverneurs de la Fed réclame une baisse « géante » des taux",
+     "highlight": "baisse « géante »",
+     "sub": "Fortune · 9 déc. 2026 · ABC Bourse · 9 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La Fed n'a pas cédé. Pire : elle prévoit encore deux hausses en 2027.",
+   "say": "La Fed n'a pas cédé... Pire : elle prévoit encore deux hausses en deux mille vingt-sept.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 4,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAUX FIN 2027 · PRÉVU EN SEPT.",
+      "value_to": 4.1,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "projection médiane de la Fed"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "TAUX FIN 2027 · PRÉVU HIER",
+      "value_to": 4.6,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "2 hausses de 0,25 point · ABC Bourse · 9 déc. 2026 · Fortune · 9 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "La raison : l'inflation américaine est à 3,8 %. Presque le double de l'objectif.",
+   "say": "La raison : l'inflation américaine est à près de quatre pour cent... Presque le double de l'objectif.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "INFLATION US · OCTOBRE",
+      "value_to": 3.8,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "indice préféré de la Fed"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "OBJECTIF DE LA FED",
+      "value_to": 2,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "Fortune · 9 déc. 2026 · ABC Bourse · 9 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors… qui va payer ces taux plus hauts ?",
+   "say": "Alors... qui va payer ces taux plus hauts ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI VA PAYER",
+      "CES TAUX ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce bras de fer Trump-Fed, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce bras de fer entre Trump et la Fed, je le suis en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 15
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Wall Street a d'abord perdu 1 % en séance… avant de finir à plat.",
+   "say": "Wall Street a d'abord perdu un pour cent en séance... avant de finir à plat.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "CLÔTURE DE WALL STREET · 9 DÉC.",
+     "rows": [
+      {
+       "name": "Dow Jones",
+       "pct": "0,00 %",
+       "at_word": 10,
+       "up": true
+      },
+      {
+       "name": "S&P 500",
+       "pct": "+0,01 %",
+       "at_word": 10,
+       "up": true
+      },
+      {
+       "name": "Nasdaq",
+       "pct": "+0,16 %",
+       "at_word": 12,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters (Boursorama) · 9 déc. 2026 (2 dépêches)"
+    }
+   ]
+  },
+  {
+   "text": "Une action s'envole : Coinbase, +8,8 %, portée par le bitcoin.",
+   "say": "Une action s'envole : Coinbase, presque neuf pour cent, portée par le bitcoin.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.62
+     },
+     {
+      "clip": "b9b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "COIN",
+     "name": "Coinbase",
+     "sub": "107,39 $ · clôture du 9/12",
+     "pct": "+8,8 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "Reuters (Boursorama) · 9 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le taux américain à dix ans reste vers 5 %. Ce taux-là pèse sur tous les crédits.",
+   "say": "Et le taux américain à dix ans reste vers cinq pour cent... Ce taux-là pèse sur tous les crédits.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "TAUX AMÉRICAIN À 10 ANS",
+     "value_from": 4,
+     "value_to": 5.1,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "PÈSE SUR TOUS LES CRÉDITS",
+     "desc": "Reuters (Boursorama) · 9 déc. 2026 · Fortune · 9 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Maintenant, c'est au tour de l'Europe : jeudi 17 décembre, la BCE décide.",
+   "say": "Maintenant, c'est au tour de l'Europe... jeudi dix-sept décembre, la B.C.E. décide.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "17 DÉCEMBRE",
+      "LA BCE DÉCIDE"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "14 h 15 · JeChange · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les 71 économistes sondés par Reuters attendent une hausse : de 2,50 % à 2,75 %.",
+   "say": "Les soixante et onze économistes sondés par Reuters attendent tous une hausse... d'un quart de point.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAUX DE DÉPÔT BCE · AUJOURD'HUI",
+      "value_to": 2.5,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "depuis la dernière hausse"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "ATTENDU LE 17 DÉCEMBRE",
+      "value_to": 2.75,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "sondage Reuters · JeChange · 7 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Pour toi, ça se voit déjà : le crédit immobilier est passé à 3,66 % en moyenne.",
+   "say": "Pour toi, ça se voit déjà... le crédit immobilier dépasse trois et demi pour cent en moyenne.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CRÉDIT IMMO · TAUX MOYEN",
+     "value_from": 3.48,
+     "value_to": 3.66,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "OCTOBRE 3,48 % → NOVEMBRE 3,66 %",
+     "desc": "Observatoire Crédit Logement/CSA · JeChange · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Un quart de point de plus, sur 250 000 € et 25 ans, c'est 34 € par mois en plus.",
+   "say": "Un quart de point de plus, sur deux cent cinquante mille euros et vingt-cinq ans... c'est trente-quatre euros par mois en plus.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "EN PLUS CHAQUE MOIS",
+     "value_from": 0,
+     "value_to": 34,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " €",
+     "color": "red",
+     "pill": "+10 262 € D'INTÉRÊTS AU TOTAL",
+     "desc": "prêt de 250 000 € sur 25 ans · simulation · JeChange · 7 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, la Fed a raison de tenir bon… ou elle va casser la croissance ?",
+   "say": "Alors... la Fed a raison de tenir bon... ou elle va casser la croissance ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ELLE TIENT BON…",
+      "OU ELLE CASSE TOUT ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Si tu veux comprendre avant les autres au lieu de subir... rejoins mon canal Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Fed : +0,25 point malgré Trump. Ce que ça change pour ton crédit",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 33,
+     "bio_at_word": 42,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

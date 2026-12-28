@@ -1,0 +1,454 @@
+{
+ "id": "ep77_bitcoin_fed",
+ "date_label": "3 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Mercredi la Fed tranche : l'analyse tombe d'abord sur Telegram",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://fr.investing.com/news/cryptocurrency-news/le-bitcoin-chute-a-56-000-sous-la-pression-des-craintes-de-hausse-des-taux-3721148",
+  "https://www.xtb.com/fr/analyses-marches/bitcoin-chute-dollar-nfp-ouverture-03-12-2026",
+  "https://www.kucoin.com/fr/news/articles/crypto-daily-market-report-december-3-2026",
+  "https://fr.tradingeconomics.com/btcusd:cur/news/525542",
+  "https://www.boursorama.com/bourse/actualites/l-europe-sur-de-faibles-variations-nvidia-et-la-fed-temperent-l-optimisme-e3886832759d33c3b18be56f0c58754f"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Le bitcoin a perdu plus de la moitié de sa valeur. Voici pourquoi.",
+   "say": "Le bitcoin a perdu plus de la moitié de sa valeur... Voici pourquoi.",
+   "bg": {
+    "clip": "b0.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 50,
+     "prefix": "−",
+     "suffix": " %",
+     "unit": "BITCOIN",
+     "label": "Plus de 50 % sous son record de 2025 · jeu. 3 déc.",
+     "logos": [
+      "BTC"
+     ],
+     "reveal_at_word": 11,
+     "count_dur": 1.1
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : ce matin, il est tombé jusqu'à 56 300 dollars.",
+   "say": "Et ce n'est pas le pire... ce matin, il est tombé jusqu'à cinquante-six mille trois cents dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 3 DÉCEMBRE 2026 · MATIN",
+     "until_beat": 2
+    },
+    {
+     "type": "screen_counter",
+     "kicker": "BITCOIN · JEU. 3/12 · 7 H 18",
+     "value_from": 60000,
+     "value_to": 56300,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " $",
+     "color": "red",
+     "pill": "PLUS BAS DEPUIS SEPT. 2024",
+     "desc": "Investing.com · 3 déc. 2026 · XTB · 3 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Bitcoin, ether, solana : tout le marché crypto saigne.",
+   "say": "Bitcoin, ether, solana... tout le marché crypto saigne.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "CRYPTOS · JEU. 3/12 MATIN",
+     "rows": [
+      {
+       "name": "Bitcoin",
+       "pct": "−6 %",
+       "at_word": 0,
+       "key": "BTC"
+      },
+      {
+       "name": "Ether",
+       "pct": "−5,3 %",
+       "at_word": 1
+      },
+      {
+       "name": "Solana",
+       "pct": "−7,1 %",
+       "at_word": 2
+      },
+      {
+       "name": "XRP",
+       "pct": "−5,1 %",
+       "at_word": 4
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Investing.com · 3 déc. 2026 · XTB · 3 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "L'indice de la peur crypto est tombé à 13 sur 100.",
+   "say": "L'indice de la peur crypto est tombé à treize sur cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.55
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_gauge",
+     "kicker": "INDICE PEUR & CUPIDITÉ · 13 / 100",
+     "pill": "PEUR EXTRÊME",
+     "desc": "KuCoin · 3 déc. 2026 · relevé du 3 déc. 0 h UTC"
+    }
+   ]
+  },
+  {
+   "text": "Et pourtant, à Wall Street, le Dow Jones vient d'enchaîner sept hausses d'affilée.",
+   "say": "Et pourtant, à Wall Street, le Dow Jones vient d'enchaîner sept hausses d'affilée.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "DOW JONES · MER. 2/12",
+      "value_to": 0.63,
+      "decimals": 2,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "7e hausse d'affilée · 51 257 pts"
+     },
+     "b_at_word": 10,
+     "b": {
+      "kicker": "BITCOIN · JEU. 3/12",
+      "value_to": 6,
+      "decimals": 0,
+      "prefix": "−",
+      "suffix": " %",
+      "color": "red",
+      "desc": "XTB · 3 déc. 2026 · Investing.com · 3 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui fait plonger le bitcoin ?",
+   "say": "Alors... qui fait plonger le bitcoin ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI FAIT PLONGER",
+      "LE BITCOIN ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce plongeon, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce plongeon, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.4
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_38e4f34b.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Le coupable, c'est la Fed, la banque centrale américaine.",
+   "say": "Le coupable, c'est la Fède, la banque centrale américaine.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE COUPABLE :",
+      "LA FED"
+     ],
+     "at_word": 4
+    }
+   ]
+  },
+  {
+   "text": "Le 9 décembre, elle devrait remonter ses taux. Probabilité : plus de 90 %.",
+   "say": "Le neuf décembre, elle devrait remonter ses taux... Probabilité : plus de quatre-vingt-dix pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "HAUSSE DE TAUX DE LA FED LE 9 DÉC. ?",
+     "value_from": 0,
+     "value_to": 91,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "+0,25 POINT ATTENDU · CME FEDWATCH",
+     "desc": "XTB · 3 déc. 2026 (91 %) · Investing.com · 3 déc. 2026 (96 %)"
+    }
+   ]
+  },
+  {
+   "text": "Pourquoi ? L'inflation américaine résiste, et l'emploi tient bon.",
+   "say": "Pourquoi ? L'inflation américaine résiste... et l'emploi tient bon.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.35
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "ÉTATS-UNIS · FED",
+     "right": "3 DÉC.",
+     "tag": "TAUX",
+     "headline": "Plusieurs membres de la Fed s'inquiètent d'une inflation persistante, l'emploi reste solide",
+     "highlight": "inflation persistante",
+     "sub": "Investing.com · 3 déc. 2026 · XTB · 3 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Or quand les taux montent, l'argent fuit les placements les plus risqués.",
+   "say": "Or quand les taux montent, l'argent fuit les placements les plus risqués.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'ARGENT FUIT",
+      "LE RISQUE"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Investing.com · 3 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le taux américain à 10 ans dépasse 5 %. Et le dollar est au plus haut depuis 21 mois.",
+   "say": "Le taux américain à dix ans dépasse cinq pour cent... Et le dollar est au plus haut depuis vingt et un mois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAUX US À 10 ANS",
+      "value_to": 5.07,
+      "decimals": 2,
+      "prefix": "≈ ",
+      "suffix": " %",
+      "color": "red",
+      "desc": "2e séance au-dessus de 5 %"
+     },
+     "b_at_word": 10,
+     "b": {
+      "kicker": "INDICE DOLLAR (DXY)",
+      "value_to": 105,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "color": "gold",
+      "desc": "Plus haut depuis 21 mois · XTB · 3 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le précédent fait froid dans le dos : pendant les hausses de taux de 2022, le bitcoin avait perdu jusqu'à 68 %.",
+   "say": "Le précédent fait froid dans le dos... pendant les hausses de taux de deux mille vingt-deux, le bitcoin avait perdu jusqu'à soixante-huit pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "BITCOIN · CYCLE DE HAUSSES 2022-2023",
+     "value_from": 0,
+     "value_to": 68,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": " %",
+     "color": "red",
+     "pill": "DU SOMMET AU PLUS BAS",
+     "desc": "Investing.com · 3 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Autre nuage : un Congrès à majorité démocrate en 2027, jugé moins favorable aux cryptos.",
+   "say": "Autre nuage... un Congrès à majorité démocrate en deux mille vingt-sept, jugé moins favorable aux cryptos.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CONGRÈS 2027",
+      "MOINS FAVORABLE ?"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "Investing.com · 3 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochains rendez-vous : demain, l'emploi américain. Puis le 9 décembre, la Fed.",
+   "say": "Prochains rendez-vous : demain, l'emploi américain... Puis le neuf décembre, la Fède.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VEN. 4/12 : EMPLOI US · MER. 9/12 : DÉCISION DE LA FED",
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Et toi : simple tempête, ou changement d'époque pour le bitcoin ? Dis-le en commentaire.",
+   "say": "Et toi... simple tempête, ou changement d'époque pour le bitcoin ? Dis-le en commentaire.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "SIMPLE TEMPÊTE",
+      "OU NOUVELLE ÈRE ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Mercredi prochain, la Fed tranche. Et ce soir-là, l'analyse tombe d'abord sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Mercredi prochain, la Fède tranche... Et ce soir-là, l'analyse tombe d'abord sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà... Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Décision de la Fed : l'analyse est en ligne",
+     "imgs": [
+      "tg_4b2fa9a8.jpg",
+      "tg_38e4f34b.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 32,
+     "bio_at_word": 41,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

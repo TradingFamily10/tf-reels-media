@@ -1,0 +1,470 @@
+{
+ "id": "ep124_ormuz_brent",
+ "date_label": "20 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "Les missiles font les gros titres, les barils font les prix",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://talkmarkets.com/article/oil-price-forecast-eight-tankers-hit-brent-still-under-90",
+  "https://tilt.now/news/story/2026-12-19-iran-fires-over-130-cruise-missiles-at-hormuz-tankers-as-7hm3q435z0eelh61pgf0fkakf",
+  "https://tilt.now/news/story/2026-12-19-iran-hits-eight-oil-tankers-in-24-hours-sending-brent-near-0v2qqqi3ss1koa6363dqa9fj9",
+  "https://straits.live/briefs/2026-12-19",
+  "https://swingfolio.com/daily/us/2026-12-19/weekend",
+  "https://www.financialmarkets.com/article/financial-market-news-saturday-review-f890",
+  "https://www.abcbourse.com/marches/newsContent/707904"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "8 pétroliers frappés en 24 heures. Et pourtant, le vrai choc n'est pas là où tout le monde regarde.",
+   "say": "Huit pétroliers frappés en vingt-quatre heures… Et pourtant, le vrai choc n'est pas là où tout le monde regarde.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "DIMANCHE 20 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "8 PÉTROLIERS FRAPPÉS",
+      "EN 24 HEURES",
+      "MAIS LE VRAI CHOC…"
+     ]
+    },
+    {
+     "type": "stock",
+     "key": "BRENT",
+     "name": "Pétrole Brent",
+     "sub": "vendredi 18 déc. · clôture",
+     "pct": "90,02 $",
+     "up": true,
+     "size": "big",
+     "y": 1520,
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire. Vendredi, l'Iran a tiré au moins 130 missiles sur des tankers.",
+   "say": "Et ce n'est pas le pire. Vendredi, l'Iran a tiré au moins cent trente missiles sur des pétroliers.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "MISSILES TIRÉS",
+     "value_from": 0,
+     "value_to": 130,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "red",
+     "pill": "EN 21 HEURES · VEN. 18-19 DÉC.",
+     "desc": "au moins 130 missiles de croisière sur des pétroliers · Tilt · 19 déc. 2026 · 8 pétroliers frappés le 17 déc. · Reuters via TalkMarkets · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le plus fou ? Le baril de Brent finit la semaine à 90 dollars à peine.",
+   "say": "Le plus fou ? Le baril de Brent finit la semaine à quatre-vingt-dix dollars à peine.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "BRENT",
+     "name": "Pétrole Brent",
+     "sub": "clôture vendredi · +6 % sur la semaine",
+     "pct": "90,02 $",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Swingfolio · 19 déc. 2026 · Straits Daily Brief · 19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En avril, quand le détroit a fermé, il avait grimpé jusqu'à 126 dollars.",
+   "say": "En avril, quand le détroit a fermé, il avait grimpé jusqu'à cent vingt-six dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "BRENT · 30 AVRIL 2026",
+      "logo": "BRENT",
+      "value_to": 126.41,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "red",
+      "desc": "pic à la fermeture du détroit · Reuters via TalkMarkets · 18 déc. 2026"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "BRENT · 18 DÉC. 2026",
+      "logo": "BRENT",
+      "value_to": 90.02,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "gold",
+      "desc": "≈ −29 % depuis le pic · Swingfolio · 19 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors, comment le pétrole peut-il rester aussi calme sous les missiles ?",
+   "say": "Alors… comment le pétrole peut-il rester aussi calme sous les missiles ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CALME SOUS",
+      "LES MISSILES ?"
+     ],
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Cette guerre du pétrole, je la suis heure par heure sur mon Telegram. Lien en bio.",
+   "say": "Cette guerre du pétrole, je la suis heure par heure sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 15
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Réponse : les barils passent quand même. Près des trois quarts des exportations du Golfe continuent.",
+   "say": "Réponse : les barils passent quand même. Près des trois quarts des exportations du Golfe continuent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BRENT",
+     "kicker": "EXPORTS DU GOLFE",
+     "value_from": 0,
+     "value_to": 73,
+     "decimals": 0,
+     "suffix": " %",
+     "color": "green",
+     "pill": "DU NIVEAU D'AVANT-GUERRE",
+     "desc": "semaine au 14 déc. 2026, routes de contournement comprises · Kpler via WSJ · TalkMarkets · 18 déc. 2026 · Tilt · 19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et l'Agence de l'énergie prévoit 2,5 millions de barils par jour en trop l'an prochain.",
+   "say": "Et l'Agence de l'énergie prévoit deux millions et demi de barils par jour en trop l'an prochain.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BRENT",
+     "kicker": "SURPLUS 2027 · AIE",
+     "value_from": 0,
+     "value_to": 2.5,
+     "decimals": 1,
+     "suffix": " M",
+     "color": "cyan",
+     "pill": "BARILS PAR JOUR EN TROP",
+     "desc": "3,8 M prévus auparavant · AIE via TalkMarkets · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Assurer un pétrolier contre le risque de guerre coûte jusqu'à 10 % de sa valeur.",
+   "say": "Assurer un pétrolier contre le risque de guerre coûte jusqu'à dix pour cent de sa valeur.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "ASSURANCE GUERRE",
+     "value_from": 0,
+     "value_to": 10,
+     "decimals": 0,
+     "suffix": " %",
+     "color": "red",
+     "pill": "6 À 10 % DE LA VALEUR DU NAVIRE",
+     "desc": "cotations du marché · TalkMarkets · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le trafic s'est effondré : environ 24 passages par jour, contre 85 avant la crise.",
+   "say": "Et le trafic s'est effondré : environ vingt-quatre passages par jour, contre quatre-vingt-cinq avant la crise.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "ORMUZ · AUJOURD'HUI",
+      "value_to": 24,
+      "decimals": 0,
+      "suffix": "",
+      "color": "red",
+      "desc": "passages par jour environ · Tilt · 19 déc. 2026"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "ORMUZ · AVANT LA CRISE",
+      "value_to": 85,
+      "decimals": 0,
+      "suffix": "",
+      "color": "cyan",
+      "desc": "passages par jour · IMF PortWatch via Straits Daily Brief · 19 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Ce choc qui dure, la BCE l'a cité jeudi pour relever ses taux.",
+   "say": "Ce choc qui dure, la B.C.E. l'a cité jeudi pour relever ses taux.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "BCE",
+     "right": "17 DÉC. 2026",
+     "tag": "TAUX",
+     "headline": "La BCE relève son taux de dépôt à 2,75 % : le choc énergétique « s'est révélé plus persistant »",
+     "highlight": "plus persistant",
+     "sub": "TalkMarkets · 18 déc. 2026 · Sesamedisk · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et à Wall Street, plus de 80 % des paris misent sur une hausse de la Fed en janvier.",
+   "say": "Et à Wall Street, plus de quatre-vingts pour cent des paris misent sur une hausse de la Fed en janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "HAUSSE DE LA FED",
+     "value_from": 0,
+     "value_to": 82.7,
+     "decimals": 1,
+     "suffix": " %",
+     "color": "gold",
+     "pill": "PROBABILITÉ EN JANVIER · CME FEDWATCH",
+     "desc": "Swingfolio · 19 déc. 2026 · ≈ 83 % · TalkMarkets · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : mercredi 23 décembre, l'inflation PCE américaine.",
+   "say": "Prochain test : mercredi vingt-trois décembre, l'inflation P.C.E. américaine.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "MERCREDI 23 DÉCEMBRE",
+     "subtitle": "La semaine de Noël",
+     "rows": [
+      [
+       "Inflation PCE (États-Unis)",
+       "l'indicateur de la Fed",
+       "USD"
+      ],
+      [
+       "Mardi 22",
+       "confiance des ménages US",
+       "USD"
+      ],
+      [
+       "Jeudi 24",
+       "séance écourtée",
+       "USD"
+      ]
+     ],
+     "total": [
+      "Vendredi 25",
+      "marchés US fermés"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Swingfolio · 19 déc. 2026 · ABC Bourse · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, le pétrole à 90 dollars… calme avant la tempête, ou vraie résistance ?",
+   "say": "Alors… le pétrole à quatre-vingt-dix dollars : calme avant la tempête, ou vraie résistance ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CALME AVANT",
+      "LA TEMPÊTE ?"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Les missiles font les gros titres, les barils font les prix. Sur mon Telegram gratuit, je te montre ce qui bouge ton argent : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Lien en bio.",
+   "say": "Les missiles font les gros titres, les barils font les prix. Sur mon Télégrame gratuit, je te montre ce qui bouge ton argent : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Ormuz : ce qui fait vraiment le prix du baril",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 39,
+     "bio_at_word": 46,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "id": "ep67_espagne_verdict",
+ "date_label": "30 novembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "logowall",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Les élections passent, les marchés restent",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://www.nationpress.com/international/spains-right-wins-184-seats-sanchez-concedes",
+  "https://nilepost.co.ug/news/391685/spains-conservatives-win-election-as-sanchez-concedes-defeat",
+  "https://www.thelocal.es/20261129/live-spain-awaits-results-of-general-election-vote",
+  "https://perfil.com/economia/la-bolsa-espanola-ante-las-urnas-que-esperar-de-los-mercados-tras-las-elecciones-en-espana-aOBo55O4MiPw",
+  "https://www.ig.com/uk/news-and-trade-ideas/how-to-trade-the-spanish-election--from-banks-to-bonds-261126",
+  "https://wp.optionbeast.com/2026/11/27/spains-banks-are-priced-for-a-pp-win-what-if-polls-are-wrong/",
+  "https://kfgo.com/2026/11/29/boj-will-make-appropriate-rate-decision-including-at-next-meeting-ueda-says/"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "La droite a gagné en Espagne. Et pourtant, ce matin, la Bourse de Madrid a de quoi trembler.",
+   "say": "La droite a gagné en Espagne... Et pourtant, ce matin, la Bourse de Madrid a de quoi trembler.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b0.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "Lundi 30 novembre 2026 · Madrid",
+     "until_beat": 1
+    },
+    {
+     "type": "screen_logos",
+     "kicker": "PP + VOX · SIÈGES",
+     "value_from": 0,
+     "value_to": 184,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "gold",
+     "pill": "SUR 350 · MAJORITÉ À 176",
+     "keys": [
+      "SAN",
+      "BBVA",
+      "CABK",
+      "SAB"
+     ],
+     "desc": "Résultats à plus de 99 % dépouillés · NationPress · 30 nov. 2026 · Nile Post · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : sur les 10 dernières législatives, l'Ibex 35 n'a monté qu'une seule fois le lendemain.",
+   "say": "Et ce n'est pas le pire... sur les dix dernières législatives, l'Ibex trente-cinq n'a monté qu'une seule fois le lendemain.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "1 SEULE HAUSSE",
+      "EN 10 ÉLECTIONS"
+     ],
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "Ibex 35 au lendemain du vote, depuis 1996 · Perfil · 29 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Hier soir, le Parti populaire d'Alberto Núñez Feijóo est arrivé en tête : 132 sièges.",
+   "say": "Hier soir, le Parti populaire d'Alberto Nunez Feijoo est arrivé en tête... cent trente-deux sièges.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PARTI POPULAIRE (PP) · SIÈGES",
+     "value_from": 100,
+     "value_to": 132,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "gold",
+     "pill": "32,5 % DES VOIX",
+     "desc": "Socialistes (PSOE) : 116 sièges · NationPress · 30 nov. 2026 · Nile Post · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "L'extrême droite de Vox bondit de 33 à 52 sièges.",
+   "say": "L'extrême droite de Vox bondit de trente-trois à cinquante-deux sièges.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "VOX · JUILLET 2023",
+      "value_to": 33,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " sièges",
+      "color": "red",
+      "desc": "Législatives du 23 juillet 2023"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "VOX · 29 NOVEMBRE 2026",
+      "value_to": 52,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " sièges",
+      "color": "green",
+      "desc": "16,1 % des voix · Nile Post · 30 nov. 2026 · NationPress · 30 nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Pedro Sánchez a reconnu sa défaite : « une triste soirée pour notre pays ».",
+   "say": "Pedro Sanchez a reconnu sa défaite... une triste soirée pour notre pays.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "ESPAGNE · LÉGISLATIVES",
+     "right": "29 NOV. · 23 H",
+     "tag": "DÉFAITE",
+     "headline": "Sánchez appelle Feijóo pour le féliciter : « Ce soir est une triste soirée pour notre pays »",
+     "highlight": "triste soirée",
+     "sub": "The Local · 29 nov. 2026 · NationPress · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi la Bourse craindrait-elle une victoire qu'elle attendait ?",
+   "say": "Alors... pourquoi la Bourse craindrait-elle une victoire qu'elle attendait ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UNE VICTOIRE",
+      "DÉJÀ DANS LES PRIX ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "L'ouverture de Madrid, je la suis en direct sur mon Telegram. Lien en bio.",
+   "say": "L'ouverture de Madrid, je la suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce qu'elle a déjà pris de l'avance : vendredi, l'Ibex a fini à 19 386 points, plus 12 % depuis janvier.",
+   "say": "Parce qu'elle a déjà pris de l'avance... vendredi, l'Ibex a fini à plus de dix-neuf mille points, plus douze pour cent depuis janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "IBEX 35 · CLÔTURE VEN. 27/11",
+     "value_from": 18000,
+     "value_to": 19386.6,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": "",
+     "color": "green",
+     "pill": "+12,01 % EN 2026",
+     "desc": "+2,72 % sur la semaine · Perfil · 29 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En première ligne : Santander, BBVA, CaixaBank et Sabadell. Feijóo a promis de revoir leur taxe exceptionnelle.",
+   "say": "En première ligne... Santander, B.B.V.A., CaixaBank et Sabadell. Feijoo a promis de revoir leur taxe exceptionnelle.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES BANQUES ESPAGNOLES",
+     "rows": [
+      {
+       "key": "SAN",
+       "name": "Banco Santander",
+       "pct": "",
+       "up": true,
+       "at_word": 3
+      },
+      {
+       "key": "BBVA",
+       "name": "BBVA",
+       "pct": "",
+       "up": true,
+       "at_word": 4
+      },
+      {
+       "key": "CABK",
+       "name": "CaixaBank",
+       "pct": "",
+       "up": true,
+       "at_word": 5
+      },
+      {
+       "key": "SAB",
+       "name": "Banco Sabadell",
+       "pct": "",
+       "up": true,
+       "at_word": 7
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Promesse de revoir les taxes bancaires · IG · 26 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Cette taxe frappe à 7 % les plus grosses banques. 1,35 milliard d'euros encaissés en neuf mois.",
+   "say": "Cette taxe frappe à sept pour cent les plus grosses banques... Plus d'un milliard d'euros encaissés en neuf mois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAXE SUR LES BANQUES",
+      "value_to": 7,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "Banques au-delà de 5 Md€ d'encours"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "ENCAISSÉ JANV.-SEPT. 2026",
+      "value_to": 1.35,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " Md€",
+      "color": "gold",
+      "desc": "Agence fiscale espagnole, via Option Beast · 27 nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Mais le vrai test, c'est Vox : sans eux, Feijóo ne gouverne pas.",
+   "say": "Mais le vrai test, c'est Vox... sans eux, Feijoo ne gouverne pas.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "ESPAGNE · GOUVERNEMENT",
+     "right": "30 NOV.",
+     "tag": "NÉGOCIATIONS",
+     "headline": "Feijóo en position de former le gouvernement, mais des négociations avec Vox seront nécessaires",
+     "highlight": "négociations avec Vox",
+     "sub": "Nile Post · 30 nov. 2026 · NationPress · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et cette nuit, la Banque du Japon a ouvert la porte à une hausse de taux en décembre.",
+   "say": "Et cette nuit, la Banque du Japon a ouvert la porte à une hausse de taux en décembre.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 4,
+     "left": "JAPON · BANQUE CENTRALE",
+     "right": "30 NOV.",
+     "tag": "TAUX",
+     "headline": "Ueda : décision « appropriée » à chaque réunion, y compris la prochaine, les 17 et 18 décembre",
+     "highlight": "y compris la prochaine",
+     "sub": "Taux à 1,25 %, 1,5 % envisagé · Reuters, via KFGO · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochaine date : le Parlement se réunit le 23 décembre. Mais le premier verdict tombe à 9 h.",
+   "say": "Prochaine date... le Parlement se réunit le vingt-trois décembre. Mais le premier verdict tombe à neuf heures.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "Lun. 30/11 · 9 h : ouverture de l'Ibex 35 · 23/12 : Parlement",
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Convocation des Cortes · NationPress · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et toi : ce matin, l'Ibex monte ou décroche ? Dis-le en commentaire.",
+   "say": "Et toi... ce matin, l'Ibex monte ou décroche ? Dis-le en commentaire.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'IBEX MONTE",
+      "OU DÉCROCHE ?"
+     ],
+     "at_word": 4
+    }
+   ]
+  },
+  {
+   "text": "Les élections passent, les marchés restent. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Les élections passent... les marchés restent. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà... Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Madrid : l'ouverture décryptée en direct",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 27,
+     "bio_at_word": 36,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

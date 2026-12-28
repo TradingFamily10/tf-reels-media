@@ -1,0 +1,3392 @@
+{
+ "fps": 30,
+ "duration": 81.138,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.451,
+   "w0": 0,
+   "w1": 12,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 3.511,
+   "end": 7.801,
+   "w0": 13,
+   "w1": 26,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 7.861,
+   "end": 11.211,
+   "w0": 27,
+   "w1": 34,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 11.271,
+   "end": 14.245,
+   "w0": 35,
+   "w1": 45,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 14.305,
+   "end": 18.345,
+   "w0": 46,
+   "w1": 58,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 18.405,
+   "end": 20.035,
+   "w0": 59,
+   "w1": 64,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 20.095,
+   "end": 23.735,
+   "w0": 65,
+   "w1": 77,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 23.795,
+   "end": 26.501,
+   "w0": 78,
+   "w1": 86,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 26.561,
+   "end": 30.961,
+   "w0": 87,
+   "w1": 98,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 31.021,
+   "end": 34.811,
+   "w0": 99,
+   "w1": 106,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 34.871,
+   "end": 38.261,
+   "w0": 107,
+   "w1": 118,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 38.321,
+   "end": 43.854,
+   "w0": 119,
+   "w1": 136,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 43.914,
+   "end": 50.147,
+   "w0": 137,
+   "w1": 156,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 50.207,
+   "end": 55.659,
+   "w0": 157,
+   "w1": 170,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 55.719,
+   "end": 60.139,
+   "w0": 171,
+   "w1": 181,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 60.199,
+   "end": 64.359,
+   "w0": 182,
+   "w1": 194,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_15.wav"
+  },
+  {
+   "i": 16,
+   "start": 64.419,
+   "end": 79.228,
+   "w0": 195,
+   "w1": 236,
+   "voice": "episodes/ep77_bitcoin_fed/voice/beat_16.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "Le",
+   "start": 0.0,
+   "end": 0.14,
+   "beat": 0
+  },
+  {
+   "w": "bitcoin",
+   "start": 0.14,
+   "end": 0.4,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.4,
+   "end": 0.62,
+   "beat": 0
+  },
+  {
+   "w": "perdu",
+   "start": 0.62,
+   "end": 0.84,
+   "beat": 0
+  },
+  {
+   "w": "plus",
+   "start": 0.84,
+   "end": 1.08,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 1.08,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "la",
+   "start": 1.24,
+   "end": 1.4,
+   "beat": 0
+  },
+  {
+   "w": "moitié",
+   "start": 1.4,
+   "end": 1.78,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 1.78,
+   "end": 2.04,
+   "beat": 0
+  },
+  {
+   "w": "sa",
+   "start": 2.04,
+   "end": 2.16,
+   "beat": 0
+  },
+  {
+   "w": "valeur.",
+   "start": 2.16,
+   "end": 2.48,
+   "beat": 0
+  },
+  {
+   "w": "Voici",
+   "start": 2.76,
+   "end": 3.02,
+   "beat": 0
+  },
+  {
+   "w": "pourquoi.",
+   "start": 3.02,
+   "end": 3.28,
+   "beat": 0
+  },
+  {
+   "w": "Et",
+   "start": 3.511,
+   "end": 3.691,
+   "beat": 1
+  },
+  {
+   "w": "ce",
+   "start": 3.691,
+   "end": 3.791,
+   "beat": 1
+  },
+  {
+   "w": "n'est",
+   "start": 3.831,
+   "end": 3.891,
+   "beat": 1
+  },
+  {
+   "w": "pas",
+   "start": 3.891,
+   "end": 3.991,
+   "beat": 1
+  },
+  {
+   "w": "le",
+   "start": 3.991,
+   "end": 4.091,
+   "beat": 1
+  },
+  {
+   "w": "pire :",
+   "start": 4.091,
+   "end": 4.371,
+   "beat": 1
+  },
+  {
+   "w": "ce",
+   "start": 4.491,
+   "end": 4.591,
+   "beat": 1
+  },
+  {
+   "w": "matin,",
+   "start": 4.591,
+   "end": 4.871,
+   "beat": 1
+  },
+  {
+   "w": "il",
+   "start": 5.091,
+   "end": 5.191,
+   "beat": 1
+  },
+  {
+   "w": "est",
+   "start": 5.191,
+   "end": 5.271,
+   "beat": 1
+  },
+  {
+   "w": "tombé",
+   "start": 5.271,
+   "end": 5.571,
+   "beat": 1
+  },
+  {
+   "w": "jusqu'à",
+   "start": 5.571,
+   "end": 5.711,
+   "beat": 1
+  },
+  {
+   "w": "56 300",
+   "start": 6.471,
+   "end": 7.111,
+   "beat": 1
+  },
+  {
+   "w": "dollars.",
+   "start": 7.111,
+   "end": 7.511,
+   "beat": 1
+  },
+  {
+   "w": "Bitcoin,",
+   "start": 7.861,
+   "end": 8.221,
+   "beat": 2
+  },
+  {
+   "w": "ether,",
+   "start": 8.521,
+   "end": 8.721,
+   "beat": 2
+  },
+  {
+   "w": "solana :",
+   "start": 9.041,
+   "end": 9.421,
+   "beat": 2
+  },
+  {
+   "w": "tout",
+   "start": 9.601,
+   "end": 9.701,
+   "beat": 2
+  },
+  {
+   "w": "le",
+   "start": 9.701,
+   "end": 9.841,
+   "beat": 2
+  },
+  {
+   "w": "marché",
+   "start": 9.841,
+   "end": 10.061,
+   "beat": 2
+  },
+  {
+   "w": "crypto",
+   "start": 10.061,
+   "end": 10.521,
+   "beat": 2
+  },
+  {
+   "w": "saigne.",
+   "start": 10.521,
+   "end": 11.121,
+   "beat": 2
+  },
+  {
+   "w": "L'indice",
+   "start": 11.411,
+   "end": 11.631,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 11.631,
+   "end": 11.731,
+   "beat": 3
+  },
+  {
+   "w": "la",
+   "start": 11.731,
+   "end": 11.811,
+   "beat": 3
+  },
+  {
+   "w": "peur",
+   "start": 11.811,
+   "end": 11.971,
+   "beat": 3
+  },
+  {
+   "w": "crypto",
+   "start": 11.971,
+   "end": 12.311,
+   "beat": 3
+  },
+  {
+   "w": "est",
+   "start": 12.311,
+   "end": 12.631,
+   "beat": 3
+  },
+  {
+   "w": "tombé",
+   "start": 12.631,
+   "end": 13.011,
+   "beat": 3
+  },
+  {
+   "w": "à",
+   "start": 13.011,
+   "end": 13.171,
+   "beat": 3
+  },
+  {
+   "w": "13",
+   "start": 13.171,
+   "end": 13.531,
+   "beat": 3
+  },
+  {
+   "w": "sur",
+   "start": 13.531,
+   "end": 13.951,
+   "beat": 3
+  },
+  {
+   "w": "100.",
+   "start": 13.951,
+   "end": 14.151,
+   "beat": 3
+  },
+  {
+   "w": "Et",
+   "start": 14.305,
+   "end": 14.445,
+   "beat": 4
+  },
+  {
+   "w": "pourtant,",
+   "start": 14.445,
+   "end": 14.725,
+   "beat": 4
+  },
+  {
+   "w": "à",
+   "start": 15.005,
+   "end": 15.065,
+   "beat": 4
+  },
+  {
+   "w": "Wall",
+   "start": 15.065,
+   "end": 15.185,
+   "beat": 4
+  },
+  {
+   "w": "Street,",
+   "start": 15.185,
+   "end": 15.425,
+   "beat": 4
+  },
+  {
+   "w": "le",
+   "start": 15.725,
+   "end": 15.805,
+   "beat": 4
+  },
+  {
+   "w": "Dow",
+   "start": 15.805,
+   "end": 15.985,
+   "beat": 4
+  },
+  {
+   "w": "Jones",
+   "start": 15.985,
+   "end": 16.265,
+   "beat": 4
+  },
+  {
+   "w": "vient",
+   "start": 16.265,
+   "end": 16.445,
+   "beat": 4
+  },
+  {
+   "w": "d'enchaîner",
+   "start": 16.565,
+   "end": 16.905,
+   "beat": 4
+  },
+  {
+   "w": "sept",
+   "start": 16.905,
+   "end": 17.265,
+   "beat": 4
+  },
+  {
+   "w": "hausses",
+   "start": 17.265,
+   "end": 17.845,
+   "beat": 4
+  },
+  {
+   "w": "d'affilée.",
+   "start": 17.925,
+   "end": 18.305,
+   "beat": 4
+  },
+  {
+   "w": "Alors,",
+   "start": 18.405,
+   "end": 18.645,
+   "beat": 5
+  },
+  {
+   "w": "qui",
+   "start": 18.905,
+   "end": 19.045,
+   "beat": 5
+  },
+  {
+   "w": "fait",
+   "start": 19.045,
+   "end": 19.205,
+   "beat": 5
+  },
+  {
+   "w": "plonger",
+   "start": 19.205,
+   "end": 19.545,
+   "beat": 5
+  },
+  {
+   "w": "le",
+   "start": 19.545,
+   "end": 19.625,
+   "beat": 5
+  },
+  {
+   "w": "bitcoin ?",
+   "start": 19.625,
+   "end": 19.785,
+   "beat": 5
+  },
+  {
+   "w": "Ce",
+   "start": 20.095,
+   "end": 20.355,
+   "beat": 6
+  },
+  {
+   "w": "plongeon,",
+   "start": 20.355,
+   "end": 20.815,
+   "beat": 6
+  },
+  {
+   "w": "je",
+   "start": 20.955,
+   "end": 21.055,
+   "beat": 6
+  },
+  {
+   "w": "le",
+   "start": 21.055,
+   "end": 21.155,
+   "beat": 6
+  },
+  {
+   "w": "suis",
+   "start": 21.155,
+   "end": 21.375,
+   "beat": 6
+  },
+  {
+   "w": "en",
+   "start": 21.375,
+   "end": 21.615,
+   "beat": 6
+  },
+  {
+   "w": "direct",
+   "start": 21.615,
+   "end": 21.995,
+   "beat": 6
+  },
+  {
+   "w": "sur",
+   "start": 21.995,
+   "end": 22.375,
+   "beat": 6
+  },
+  {
+   "w": "mon",
+   "start": 22.375,
+   "end": 22.495,
+   "beat": 6
+  },
+  {
+   "w": "Telegram.",
+   "start": 22.495,
+   "end": 23.155,
+   "beat": 6
+  },
+  {
+   "w": "Lien",
+   "start": 23.175,
+   "end": 23.355,
+   "beat": 6
+  },
+  {
+   "w": "en",
+   "start": 23.355,
+   "end": 23.515,
+   "beat": 6
+  },
+  {
+   "w": "bio.",
+   "start": 23.515,
+   "end": 23.655,
+   "beat": 6
+  },
+  {
+   "w": "Le",
+   "start": 23.795,
+   "end": 23.935,
+   "beat": 7
+  },
+  {
+   "w": "coupable,",
+   "start": 23.935,
+   "end": 24.335,
+   "beat": 7
+  },
+  {
+   "w": "c'est",
+   "start": 24.615,
+   "end": 24.655,
+   "beat": 7
+  },
+  {
+   "w": "la",
+   "start": 24.655,
+   "end": 24.775,
+   "beat": 7
+  },
+  {
+   "w": "Fed,",
+   "start": 24.775,
+   "end": 24.995,
+   "beat": 7
+  },
+  {
+   "w": "la",
+   "start": 25.195,
+   "end": 25.295,
+   "beat": 7
+  },
+  {
+   "w": "banque",
+   "start": 25.295,
+   "end": 25.595,
+   "beat": 7
+  },
+  {
+   "w": "centrale",
+   "start": 25.595,
+   "end": 25.995,
+   "beat": 7
+  },
+  {
+   "w": "américaine.",
+   "start": 25.995,
+   "end": 26.475,
+   "beat": 7
+  },
+  {
+   "w": "Le",
+   "start": 26.561,
+   "end": 26.881,
+   "beat": 8
+  },
+  {
+   "w": "9",
+   "start": 26.881,
+   "end": 27.101,
+   "beat": 8
+  },
+  {
+   "w": "décembre,",
+   "start": 27.101,
+   "end": 27.641,
+   "beat": 8
+  },
+  {
+   "w": "elle",
+   "start": 27.721,
+   "end": 27.801,
+   "beat": 8
+  },
+  {
+   "w": "devrait",
+   "start": 27.801,
+   "end": 28.081,
+   "beat": 8
+  },
+  {
+   "w": "remonter",
+   "start": 28.081,
+   "end": 28.601,
+   "beat": 8
+  },
+  {
+   "w": "ses",
+   "start": 28.601,
+   "end": 28.801,
+   "beat": 8
+  },
+  {
+   "w": "taux.",
+   "start": 28.801,
+   "end": 29.021,
+   "beat": 8
+  },
+  {
+   "w": "Probabilité :",
+   "start": 29.321,
+   "end": 29.761,
+   "beat": 8
+  },
+  {
+   "w": "plus",
+   "start": 29.921,
+   "end": 30.021,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 30.021,
+   "end": 30.181,
+   "beat": 8
+  },
+  {
+   "w": "90 %.",
+   "start": 30.181,
+   "end": 30.441,
+   "beat": 8
+  },
+  {
+   "w": "Pourquoi ?",
+   "start": 31.021,
+   "end": 31.601,
+   "beat": 9
+  },
+  {
+   "w": "L'inflation",
+   "start": 31.981,
+   "end": 32.361,
+   "beat": 9
+  },
+  {
+   "w": "américaine",
+   "start": 32.361,
+   "end": 32.921,
+   "beat": 9
+  },
+  {
+   "w": "résiste,",
+   "start": 32.921,
+   "end": 33.581,
+   "beat": 9
+  },
+  {
+   "w": "et",
+   "start": 33.581,
+   "end": 33.781,
+   "beat": 9
+  },
+  {
+   "w": "l'emploi",
+   "start": 33.901,
+   "end": 34.241,
+   "beat": 9
+  },
+  {
+   "w": "tient",
+   "start": 34.241,
+   "end": 34.581,
+   "beat": 9
+  },
+  {
+   "w": "bon.",
+   "start": 34.581,
+   "end": 34.741,
+   "beat": 9
+  },
+  {
+   "w": "Or",
+   "start": 34.871,
+   "end": 35.111,
+   "beat": 10
+  },
+  {
+   "w": "quand",
+   "start": 35.251,
+   "end": 35.291,
+   "beat": 10
+  },
+  {
+   "w": "les",
+   "start": 35.291,
+   "end": 35.431,
+   "beat": 10
+  },
+  {
+   "w": "taux",
+   "start": 35.431,
+   "end": 35.671,
+   "beat": 10
+  },
+  {
+   "w": "montent,",
+   "start": 35.671,
+   "end": 35.991,
+   "beat": 10
+  },
+  {
+   "w": "l'argent",
+   "start": 36.171,
+   "end": 36.471,
+   "beat": 10
+  },
+  {
+   "w": "fuit",
+   "start": 36.471,
+   "end": 36.911,
+   "beat": 10
+  },
+  {
+   "w": "les",
+   "start": 36.911,
+   "end": 37.031,
+   "beat": 10
+  },
+  {
+   "w": "placements",
+   "start": 37.031,
+   "end": 37.451,
+   "beat": 10
+  },
+  {
+   "w": "les",
+   "start": 37.451,
+   "end": 37.571,
+   "beat": 10
+  },
+  {
+   "w": "plus",
+   "start": 37.571,
+   "end": 37.731,
+   "beat": 10
+  },
+  {
+   "w": "risqués.",
+   "start": 37.731,
+   "end": 38.231,
+   "beat": 10
+  },
+  {
+   "w": "Le",
+   "start": 38.321,
+   "end": 38.481,
+   "beat": 11
+  },
+  {
+   "w": "taux",
+   "start": 38.481,
+   "end": 38.681,
+   "beat": 11
+  },
+  {
+   "w": "américain",
+   "start": 38.681,
+   "end": 39.201,
+   "beat": 11
+  },
+  {
+   "w": "à",
+   "start": 39.201,
+   "end": 39.321,
+   "beat": 11
+  },
+  {
+   "w": "10",
+   "start": 39.321,
+   "end": 39.561,
+   "beat": 11
+  },
+  {
+   "w": "ans",
+   "start": 39.561,
+   "end": 39.741,
+   "beat": 11
+  },
+  {
+   "w": "dépasse",
+   "start": 39.741,
+   "end": 40.341,
+   "beat": 11
+  },
+  {
+   "w": "5 %.",
+   "start": 40.341,
+   "end": 40.681,
+   "beat": 11
+  },
+  {
+   "w": "Et",
+   "start": 41.061,
+   "end": 41.241,
+   "beat": 11
+  },
+  {
+   "w": "le",
+   "start": 41.241,
+   "end": 41.341,
+   "beat": 11
+  },
+  {
+   "w": "dollar",
+   "start": 41.341,
+   "end": 41.621,
+   "beat": 11
+  },
+  {
+   "w": "est",
+   "start": 41.621,
+   "end": 41.921,
+   "beat": 11
+  },
+  {
+   "w": "au",
+   "start": 41.921,
+   "end": 42.041,
+   "beat": 11
+  },
+  {
+   "w": "plus",
+   "start": 42.041,
+   "end": 42.241,
+   "beat": 11
+  },
+  {
+   "w": "haut",
+   "start": 42.241,
+   "end": 42.581,
+   "beat": 11
+  },
+  {
+   "w": "depuis",
+   "start": 42.581,
+   "end": 42.961,
+   "beat": 11
+  },
+  {
+   "w": "21",
+   "start": 42.961,
+   "end": 43.421,
+   "beat": 11
+  },
+  {
+   "w": "mois.",
+   "start": 43.421,
+   "end": 43.761,
+   "beat": 11
+  },
+  {
+   "w": "Le",
+   "start": 43.914,
+   "end": 44.074,
+   "beat": 12
+  },
+  {
+   "w": "précédent",
+   "start": 44.074,
+   "end": 44.574,
+   "beat": 12
+  },
+  {
+   "w": "fait",
+   "start": 44.574,
+   "end": 44.734,
+   "beat": 12
+  },
+  {
+   "w": "froid",
+   "start": 44.734,
+   "end": 45.074,
+   "beat": 12
+  },
+  {
+   "w": "dans",
+   "start": 45.074,
+   "end": 45.214,
+   "beat": 12
+  },
+  {
+   "w": "le",
+   "start": 45.214,
+   "end": 45.314,
+   "beat": 12
+  },
+  {
+   "w": "dos :",
+   "start": 45.314,
+   "end": 45.454,
+   "beat": 12
+  },
+  {
+   "w": "pendant",
+   "start": 45.574,
+   "end": 45.854,
+   "beat": 12
+  },
+  {
+   "w": "les",
+   "start": 45.854,
+   "end": 45.934,
+   "beat": 12
+  },
+  {
+   "w": "hausses",
+   "start": 45.934,
+   "end": 46.214,
+   "beat": 12
+  },
+  {
+   "w": "de",
+   "start": 46.214,
+   "end": 46.314,
+   "beat": 12
+  },
+  {
+   "w": "taux",
+   "start": 46.314,
+   "end": 46.554,
+   "beat": 12
+  },
+  {
+   "w": "de",
+   "start": 46.554,
+   "end": 46.654,
+   "beat": 12
+  },
+  {
+   "w": "2022,",
+   "start": 46.654,
+   "end": 47.314,
+   "beat": 12
+  },
+  {
+   "w": "le",
+   "start": 47.594,
+   "end": 47.674,
+   "beat": 12
+  },
+  {
+   "w": "bitcoin",
+   "start": 47.674,
+   "end": 47.994,
+   "beat": 12
+  },
+  {
+   "w": "avait",
+   "start": 47.994,
+   "end": 48.274,
+   "beat": 12
+  },
+  {
+   "w": "perdu",
+   "start": 48.274,
+   "end": 48.634,
+   "beat": 12
+  },
+  {
+   "w": "jusqu'à",
+   "start": 48.634,
+   "end": 48.834,
+   "beat": 12
+  },
+  {
+   "w": "68 %.",
+   "start": 49.054,
+   "end": 49.914,
+   "beat": 12
+  },
+  {
+   "w": "Autre",
+   "start": 50.207,
+   "end": 50.487,
+   "beat": 13
+  },
+  {
+   "w": "nuage :",
+   "start": 50.487,
+   "end": 50.927,
+   "beat": 13
+  },
+  {
+   "w": "un",
+   "start": 51.007,
+   "end": 51.147,
+   "beat": 13
+  },
+  {
+   "w": "Congrès",
+   "start": 51.147,
+   "end": 51.607,
+   "beat": 13
+  },
+  {
+   "w": "à",
+   "start": 51.607,
+   "end": 51.707,
+   "beat": 13
+  },
+  {
+   "w": "majorité",
+   "start": 51.707,
+   "end": 52.207,
+   "beat": 13
+  },
+  {
+   "w": "démocrate",
+   "start": 52.207,
+   "end": 52.847,
+   "beat": 13
+  },
+  {
+   "w": "en",
+   "start": 52.847,
+   "end": 52.987,
+   "beat": 13
+  },
+  {
+   "w": "2027,",
+   "start": 52.987,
+   "end": 53.687,
+   "beat": 13
+  },
+  {
+   "w": "jugé",
+   "start": 53.907,
+   "end": 54.247,
+   "beat": 13
+  },
+  {
+   "w": "moins",
+   "start": 54.247,
+   "end": 54.527,
+   "beat": 13
+  },
+  {
+   "w": "favorable",
+   "start": 54.527,
+   "end": 55.027,
+   "beat": 13
+  },
+  {
+   "w": "aux",
+   "start": 55.027,
+   "end": 55.307,
+   "beat": 13
+  },
+  {
+   "w": "cryptos.",
+   "start": 55.307,
+   "end": 55.467,
+   "beat": 13
+  },
+  {
+   "w": "Prochains",
+   "start": 55.719,
+   "end": 56.079,
+   "beat": 14
+  },
+  {
+   "w": "rendez-vous :",
+   "start": 56.079,
+   "end": 56.359,
+   "beat": 14
+  },
+  {
+   "w": "demain,",
+   "start": 56.679,
+   "end": 57.059,
+   "beat": 14
+  },
+  {
+   "w": "l'emploi",
+   "start": 57.479,
+   "end": 57.859,
+   "beat": 14
+  },
+  {
+   "w": "américain.",
+   "start": 57.859,
+   "end": 58.479,
+   "beat": 14
+  },
+  {
+   "w": "Puis",
+   "start": 58.479,
+   "end": 58.679,
+   "beat": 14
+  },
+  {
+   "w": "le",
+   "start": 58.679,
+   "end": 58.819,
+   "beat": 14
+  },
+  {
+   "w": "9",
+   "start": 58.819,
+   "end": 58.999,
+   "beat": 14
+  },
+  {
+   "w": "décembre,",
+   "start": 58.999,
+   "end": 59.559,
+   "beat": 14
+  },
+  {
+   "w": "la",
+   "start": 59.559,
+   "end": 59.779,
+   "beat": 14
+  },
+  {
+   "w": "Fed.",
+   "start": 59.779,
+   "end": 60.119,
+   "beat": 14
+  },
+  {
+   "w": "Et",
+   "start": 60.199,
+   "end": 60.419,
+   "beat": 15
+  },
+  {
+   "w": "toi :",
+   "start": 60.419,
+   "end": 60.619,
+   "beat": 15
+  },
+  {
+   "w": "simple",
+   "start": 60.899,
+   "end": 61.099,
+   "beat": 15
+  },
+  {
+   "w": "tempête,",
+   "start": 61.099,
+   "end": 61.619,
+   "beat": 15
+  },
+  {
+   "w": "ou",
+   "start": 61.619,
+   "end": 61.859,
+   "beat": 15
+  },
+  {
+   "w": "changement",
+   "start": 61.859,
+   "end": 62.259,
+   "beat": 15
+  },
+  {
+   "w": "d'époque",
+   "start": 62.339,
+   "end": 62.599,
+   "beat": 15
+  },
+  {
+   "w": "pour",
+   "start": 62.599,
+   "end": 62.819,
+   "beat": 15
+  },
+  {
+   "w": "le",
+   "start": 62.819,
+   "end": 62.919,
+   "beat": 15
+  },
+  {
+   "w": "bitcoin ?",
+   "start": 62.919,
+   "end": 63.199,
+   "beat": 15
+  },
+  {
+   "w": "Dis-le",
+   "start": 63.479,
+   "end": 63.679,
+   "beat": 15
+  },
+  {
+   "w": "en",
+   "start": 63.819,
+   "end": 63.919,
+   "beat": 15
+  },
+  {
+   "w": "commentaire.",
+   "start": 63.919,
+   "end": 64.339,
+   "beat": 15
+  },
+  {
+   "w": "Mercredi",
+   "start": 64.419,
+   "end": 65.079,
+   "beat": 16
+  },
+  {
+   "w": "prochain,",
+   "start": 65.079,
+   "end": 65.379,
+   "beat": 16
+  },
+  {
+   "w": "la",
+   "start": 65.679,
+   "end": 65.779,
+   "beat": 16
+  },
+  {
+   "w": "Fed",
+   "start": 65.779,
+   "end": 66.119,
+   "beat": 16
+  },
+  {
+   "w": "tranche.",
+   "start": 66.119,
+   "end": 66.799,
+   "beat": 16
+  },
+  {
+   "w": "Et",
+   "start": 66.939,
+   "end": 66.959,
+   "beat": 16
+  },
+  {
+   "w": "ce",
+   "start": 66.959,
+   "end": 67.099,
+   "beat": 16
+  },
+  {
+   "w": "soir-là,",
+   "start": 67.099,
+   "end": 67.319,
+   "beat": 16
+  },
+  {
+   "w": "l'analyse",
+   "start": 67.739,
+   "end": 68.139,
+   "beat": 16
+  },
+  {
+   "w": "tombe",
+   "start": 68.139,
+   "end": 68.359,
+   "beat": 16
+  },
+  {
+   "w": "d'abord",
+   "start": 68.379,
+   "end": 68.619,
+   "beat": 16
+  },
+  {
+   "w": "sur",
+   "start": 68.619,
+   "end": 68.839,
+   "beat": 16
+  },
+  {
+   "w": "mon",
+   "start": 68.839,
+   "end": 68.979,
+   "beat": 16
+  },
+  {
+   "w": "Telegram",
+   "start": 68.979,
+   "end": 69.519,
+   "beat": 16
+  },
+  {
+   "w": "gratuit :",
+   "start": 69.519,
+   "end": 69.799,
+   "beat": 16
+  },
+  {
+   "w": "l'actu",
+   "start": 70.179,
+   "end": 70.459,
+   "beat": 16
+  },
+  {
+   "w": "géopolitique",
+   "start": 70.459,
+   "end": 71.259,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 71.259,
+   "end": 71.359,
+   "beat": 16
+  },
+  {
+   "w": "financière",
+   "start": 71.359,
+   "end": 71.959,
+   "beat": 16
+  },
+  {
+   "w": "décortiquée,",
+   "start": 71.959,
+   "end": 72.579,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 72.779,
+   "end": 72.859,
+   "beat": 16
+  },
+  {
+   "w": "analyses",
+   "start": 72.859,
+   "end": 73.219,
+   "beat": 16
+  },
+  {
+   "w": "d'actions",
+   "start": 73.419,
+   "end": 73.619,
+   "beat": 16
+  },
+  {
+   "w": "détaillées",
+   "start": 73.619,
+   "end": 74.319,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 74.319,
+   "end": 74.479,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 74.479,
+   "end": 74.599,
+   "beat": 16
+  },
+  {
+   "w": "opportunités",
+   "start": 74.599,
+   "end": 75.339,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 75.339,
+   "end": 75.599,
+   "beat": 16
+  },
+  {
+   "w": "temps",
+   "start": 75.599,
+   "end": 75.819,
+   "beat": 16
+  },
+  {
+   "w": "réel.",
+   "start": 75.819,
+   "end": 76.219,
+   "beat": 16
+  },
+  {
+   "w": "Plus",
+   "start": 76.339,
+   "end": 76.459,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 76.459,
+   "end": 76.639,
+   "beat": 16
+  },
+  {
+   "w": "22 000",
+   "start": 76.979,
+   "end": 77.179,
+   "beat": 16
+  },
+  {
+   "w": "personnes",
+   "start": 77.179,
+   "end": 77.559,
+   "beat": 16
+  },
+  {
+   "w": "y",
+   "start": 77.559,
+   "end": 77.819,
+   "beat": 16
+  },
+  {
+   "w": "sont",
+   "start": 77.819,
+   "end": 77.939,
+   "beat": 16
+  },
+  {
+   "w": "déjà.",
+   "start": 77.939,
+   "end": 78.259,
+   "beat": 16
+  },
+  {
+   "w": "Le",
+   "start": 78.459,
+   "end": 78.559,
+   "beat": 16
+  },
+  {
+   "w": "lien",
+   "start": 78.559,
+   "end": 78.719,
+   "beat": 16
+  },
+  {
+   "w": "est",
+   "start": 78.719,
+   "end": 78.899,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 78.899,
+   "end": 78.999,
+   "beat": 16
+  },
+  {
+   "w": "bio.",
+   "start": 78.999,
+   "end": 79.159,
+   "beat": 16
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "beat": 0,
+   "end": 0.84
+  },
+  {
+   "start": 0.84,
+   "lines": [
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "beat": 0,
+   "end": 1.78
+  },
+  {
+   "start": 1.78,
+   "lines": [
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   "beat": 0,
+   "end": 2.76
+  },
+  {
+   "start": 2.76,
+   "lines": [
+    [
+     11,
+     12
+    ]
+   ],
+   "beat": 0,
+   "end": 3.511
+  },
+  {
+   "start": 3.511,
+   "lines": [
+    [
+     13,
+     14
+    ],
+    [
+     15,
+     16
+    ]
+   ],
+   "beat": 1,
+   "end": 3.991
+  },
+  {
+   "start": 3.991,
+   "lines": [
+    [
+     17,
+     18
+    ]
+   ],
+   "beat": 1,
+   "end": 4.491
+  },
+  {
+   "start": 4.491,
+   "lines": [
+    [
+     19,
+     20
+    ]
+   ],
+   "beat": 1,
+   "end": 5.091
+  },
+  {
+   "start": 5.091,
+   "lines": [
+    [
+     21,
+     22,
+     23
+    ],
+    [
+     24
+    ]
+   ],
+   "beat": 1,
+   "end": 6.471
+  },
+  {
+   "start": 6.471,
+   "lines": [
+    [
+     25,
+     26
+    ]
+   ],
+   "beat": 1,
+   "end": 7.861
+  },
+  {
+   "start": 7.861,
+   "lines": [
+    [
+     27,
+     28
+    ]
+   ],
+   "beat": 2,
+   "end": 9.041
+  },
+  {
+   "start": 9.041,
+   "lines": [
+    [
+     29
+    ]
+   ],
+   "beat": 2,
+   "end": 9.601
+  },
+  {
+   "start": 9.601,
+   "lines": [
+    [
+     30,
+     31
+    ],
+    [
+     32,
+     33
+    ]
+   ],
+   "beat": 2,
+   "end": 10.521
+  },
+  {
+   "start": 10.521,
+   "lines": [
+    [
+     34
+    ]
+   ],
+   "beat": 2,
+   "end": 11.411
+  },
+  {
+   "start": 11.411,
+   "lines": [
+    [
+     35
+    ],
+    [
+     36,
+     37,
+     38
+    ]
+   ],
+   "beat": 3,
+   "end": 11.971
+  },
+  {
+   "start": 11.971,
+   "lines": [
+    [
+     39
+    ],
+    [
+     40,
+     41
+    ]
+   ],
+   "beat": 3,
+   "end": 13.011
+  },
+  {
+   "start": 13.011,
+   "lines": [
+    [
+     42,
+     43,
+     44,
+     45
+    ]
+   ],
+   "beat": 3,
+   "end": 14.305
+  },
+  {
+   "start": 14.305,
+   "lines": [
+    [
+     46,
+     47
+    ]
+   ],
+   "beat": 4,
+   "end": 15.005
+  },
+  {
+   "start": 15.005,
+   "lines": [
+    [
+     48,
+     49
+    ],
+    [
+     50
+    ]
+   ],
+   "beat": 4,
+   "end": 15.725
+  },
+  {
+   "start": 15.725,
+   "lines": [
+    [
+     51,
+     52
+    ],
+    [
+     53,
+     54
+    ]
+   ],
+   "beat": 4,
+   "end": 16.565
+  },
+  {
+   "start": 16.565,
+   "lines": [
+    [
+     55
+    ],
+    [
+     56,
+     57
+    ]
+   ],
+   "beat": 4,
+   "end": 17.925
+  },
+  {
+   "start": 17.925,
+   "lines": [
+    [
+     58
+    ]
+   ],
+   "beat": 4,
+   "end": 18.405
+  },
+  {
+   "start": 18.405,
+   "lines": [
+    [
+     59,
+     60
+    ],
+    [
+     61,
+     62
+    ]
+   ],
+   "beat": 5,
+   "end": 19.545
+  },
+  {
+   "start": 19.545,
+   "lines": [
+    [
+     63,
+     64
+    ]
+   ],
+   "beat": 5,
+   "end": 20.095
+  },
+  {
+   "start": 20.095,
+   "lines": [
+    [
+     65,
+     66
+    ]
+   ],
+   "beat": 6,
+   "end": 20.955
+  },
+  {
+   "start": 20.955,
+   "lines": [
+    [
+     67,
+     68,
+     69
+    ]
+   ],
+   "beat": 6,
+   "end": 21.375
+  },
+  {
+   "start": 21.375,
+   "lines": [
+    [
+     70,
+     71,
+     72
+    ]
+   ],
+   "beat": 6,
+   "end": 22.375
+  },
+  {
+   "start": 22.375,
+   "lines": [
+    [
+     73,
+     74
+    ]
+   ],
+   "beat": 6,
+   "end": 23.175
+  },
+  {
+   "start": 23.175,
+   "lines": [
+    [
+     75,
+     76,
+     77
+    ]
+   ],
+   "beat": 6,
+   "end": 23.795
+  },
+  {
+   "start": 23.795,
+   "lines": [
+    [
+     78,
+     79
+    ]
+   ],
+   "beat": 7,
+   "end": 24.615
+  },
+  {
+   "start": 24.615,
+   "lines": [
+    [
+     80,
+     81,
+     82
+    ]
+   ],
+   "beat": 7,
+   "end": 25.195
+  },
+  {
+   "start": 25.195,
+   "lines": [
+    [
+     83,
+     84
+    ],
+    [
+     85
+    ]
+   ],
+   "beat": 7,
+   "end": 25.995
+  },
+  {
+   "start": 25.995,
+   "lines": [
+    [
+     86
+    ]
+   ],
+   "beat": 7,
+   "end": 26.561
+  },
+  {
+   "start": 26.561,
+   "lines": [
+    [
+     87,
+     88
+    ],
+    [
+     89
+    ]
+   ],
+   "beat": 8,
+   "end": 27.721
+  },
+  {
+   "start": 27.721,
+   "lines": [
+    [
+     90,
+     91
+    ],
+    [
+     92
+    ]
+   ],
+   "beat": 8,
+   "end": 28.601
+  },
+  {
+   "start": 28.601,
+   "lines": [
+    [
+     93,
+     94
+    ]
+   ],
+   "beat": 8,
+   "end": 29.321
+  },
+  {
+   "start": 29.321,
+   "lines": [
+    [
+     95
+    ]
+   ],
+   "beat": 8,
+   "end": 29.921
+  },
+  {
+   "start": 29.921,
+   "lines": [
+    [
+     96,
+     97,
+     98
+    ]
+   ],
+   "beat": 8,
+   "end": 31.021
+  },
+  {
+   "start": 31.021,
+   "lines": [
+    [
+     99
+    ]
+   ],
+   "beat": 9,
+   "end": 31.981
+  },
+  {
+   "start": 31.981,
+   "lines": [
+    [
+     100
+    ],
+    [
+     101
+    ]
+   ],
+   "beat": 9,
+   "end": 32.921
+  },
+  {
+   "start": 32.921,
+   "lines": [
+    [
+     102,
+     103
+    ],
+    [
+     104,
+     105
+    ]
+   ],
+   "beat": 9,
+   "end": 34.581
+  },
+  {
+   "start": 34.581,
+   "lines": [
+    [
+     106
+    ]
+   ],
+   "beat": 9,
+   "end": 34.871
+  },
+  {
+   "start": 34.871,
+   "lines": [
+    [
+     107,
+     108
+    ],
+    [
+     109,
+     110
+    ]
+   ],
+   "beat": 10,
+   "end": 35.671
+  },
+  {
+   "start": 35.671,
+   "lines": [
+    [
+     111
+    ],
+    [
+     112,
+     113
+    ]
+   ],
+   "beat": 10,
+   "end": 36.911
+  },
+  {
+   "start": 36.911,
+   "lines": [
+    [
+     114
+    ],
+    [
+     115,
+     116
+    ]
+   ],
+   "beat": 10,
+   "end": 37.571
+  },
+  {
+   "start": 37.571,
+   "lines": [
+    [
+     117,
+     118
+    ]
+   ],
+   "beat": 10,
+   "end": 38.321
+  },
+  {
+   "start": 38.321,
+   "lines": [
+    [
+     119,
+     120
+    ],
+    [
+     121
+    ]
+   ],
+   "beat": 11,
+   "end": 39.201
+  },
+  {
+   "start": 39.201,
+   "lines": [
+    [
+     122,
+     123,
+     124
+    ],
+    [
+     125
+    ]
+   ],
+   "beat": 11,
+   "end": 40.341
+  },
+  {
+   "start": 40.341,
+   "lines": [
+    [
+     126
+    ]
+   ],
+   "beat": 11,
+   "end": 41.061
+  },
+  {
+   "start": 41.061,
+   "lines": [
+    [
+     127,
+     128
+    ],
+    [
+     129,
+     130
+    ]
+   ],
+   "beat": 11,
+   "end": 41.921
+  },
+  {
+   "start": 41.921,
+   "lines": [
+    [
+     131,
+     132
+    ],
+    [
+     133,
+     134
+    ]
+   ],
+   "beat": 11,
+   "end": 42.961
+  },
+  {
+   "start": 42.961,
+   "lines": [
+    [
+     135,
+     136
+    ]
+   ],
+   "beat": 11,
+   "end": 43.914
+  },
+  {
+   "start": 43.914,
+   "lines": [
+    [
+     137,
+     138
+    ],
+    [
+     139,
+     140
+    ]
+   ],
+   "beat": 12,
+   "end": 45.074
+  },
+  {
+   "start": 45.074,
+   "lines": [
+    [
+     141,
+     142,
+     143
+    ]
+   ],
+   "beat": 12,
+   "end": 45.574
+  },
+  {
+   "start": 45.574,
+   "lines": [
+    [
+     144
+    ],
+    [
+     145,
+     146
+    ]
+   ],
+   "beat": 12,
+   "end": 46.214
+  },
+  {
+   "start": 46.214,
+   "lines": [
+    [
+     147,
+     148
+    ],
+    [
+     149,
+     150
+    ]
+   ],
+   "beat": 12,
+   "end": 47.594
+  },
+  {
+   "start": 47.594,
+   "lines": [
+    [
+     151,
+     152
+    ],
+    [
+     153,
+     154
+    ]
+   ],
+   "beat": 12,
+   "end": 48.634
+  },
+  {
+   "start": 48.634,
+   "lines": [
+    [
+     155,
+     156
+    ]
+   ],
+   "beat": 12,
+   "end": 50.207
+  },
+  {
+   "start": 50.207,
+   "lines": [
+    [
+     157,
+     158
+    ]
+   ],
+   "beat": 13,
+   "end": 51.007
+  },
+  {
+   "start": 51.007,
+   "lines": [
+    [
+     159,
+     160
+    ],
+    [
+     161,
+     162
+    ]
+   ],
+   "beat": 13,
+   "end": 52.207
+  },
+  {
+   "start": 52.207,
+   "lines": [
+    [
+     163
+    ],
+    [
+     164,
+     165
+    ]
+   ],
+   "beat": 13,
+   "end": 53.907
+  },
+  {
+   "start": 53.907,
+   "lines": [
+    [
+     166,
+     167
+    ],
+    [
+     168
+    ]
+   ],
+   "beat": 13,
+   "end": 55.027
+  },
+  {
+   "start": 55.027,
+   "lines": [
+    [
+     169,
+     170
+    ]
+   ],
+   "beat": 13,
+   "end": 55.719
+  },
+  {
+   "start": 55.719,
+   "lines": [
+    [
+     171
+    ],
+    [
+     172
+    ]
+   ],
+   "beat": 14,
+   "end": 56.679
+  },
+  {
+   "start": 56.679,
+   "lines": [
+    [
+     173,
+     174
+    ]
+   ],
+   "beat": 14,
+   "end": 57.859
+  },
+  {
+   "start": 57.859,
+   "lines": [
+    [
+     175
+    ]
+   ],
+   "beat": 14,
+   "end": 58.479
+  },
+  {
+   "start": 58.479,
+   "lines": [
+    [
+     176,
+     177,
+     178
+    ],
+    [
+     179
+    ]
+   ],
+   "beat": 14,
+   "end": 59.559
+  },
+  {
+   "start": 59.559,
+   "lines": [
+    [
+     180,
+     181
+    ]
+   ],
+   "beat": 14,
+   "end": 60.199
+  },
+  {
+   "start": 60.199,
+   "lines": [
+    [
+     182,
+     183
+    ]
+   ],
+   "beat": 15,
+   "end": 60.899
+  },
+  {
+   "start": 60.899,
+   "lines": [
+    [
+     184,
+     185
+    ]
+   ],
+   "beat": 15,
+   "end": 61.619
+  },
+  {
+   "start": 61.619,
+   "lines": [
+    [
+     186,
+     187
+    ],
+    [
+     188
+    ]
+   ],
+   "beat": 15,
+   "end": 62.599
+  },
+  {
+   "start": 62.599,
+   "lines": [
+    [
+     189,
+     190
+    ],
+    [
+     191
+    ]
+   ],
+   "beat": 15,
+   "end": 63.479
+  },
+  {
+   "start": 63.479,
+   "lines": [
+    [
+     192,
+     193
+    ],
+    [
+     194
+    ]
+   ],
+   "beat": 15,
+   "end": 64.419
+  },
+  {
+   "start": 64.419,
+   "lines": [
+    [
+     195,
+     196
+    ]
+   ],
+   "beat": 16,
+   "end": 65.679
+  },
+  {
+   "start": 65.679,
+   "lines": [
+    [
+     197,
+     198
+    ],
+    [
+     199
+    ]
+   ],
+   "beat": 16,
+   "end": 66.939
+  },
+  {
+   "start": 66.939,
+   "lines": [
+    [
+     200,
+     201
+    ],
+    [
+     202
+    ]
+   ],
+   "beat": 16,
+   "end": 67.739
+  },
+  {
+   "start": 67.739,
+   "lines": [
+    [
+     203
+    ],
+    [
+     204,
+     205
+    ]
+   ],
+   "beat": 16,
+   "end": 68.619
+  },
+  {
+   "start": 68.619,
+   "lines": [
+    [
+     206,
+     207,
+     208
+    ],
+    [
+     209
+    ]
+   ],
+   "beat": 16,
+   "end": 70.179
+  },
+  {
+   "start": 70.179,
+   "lines": [
+    [
+     210
+    ],
+    [
+     211
+    ]
+   ],
+   "beat": 16,
+   "end": 71.259
+  },
+  {
+   "start": 71.259,
+   "lines": [
+    [
+     212,
+     213
+    ],
+    [
+     214
+    ]
+   ],
+   "beat": 16,
+   "end": 72.779
+  },
+  {
+   "start": 72.779,
+   "lines": [
+    [
+     215,
+     216
+    ],
+    [
+     217
+    ]
+   ],
+   "beat": 16,
+   "end": 73.619
+  },
+  {
+   "start": 73.619,
+   "lines": [
+    [
+     218,
+     219
+    ]
+   ],
+   "beat": 16,
+   "end": 74.479
+  },
+  {
+   "start": 74.479,
+   "lines": [
+    [
+     220,
+     221
+    ],
+    [
+     222,
+     223
+    ]
+   ],
+   "beat": 16,
+   "end": 75.819
+  },
+  {
+   "start": 75.819,
+   "lines": [
+    [
+     224
+    ]
+   ],
+   "beat": 16,
+   "end": 76.339
+  },
+  {
+   "start": 76.339,
+   "lines": [
+    [
+     225,
+     226,
+     227
+    ],
+    [
+     228
+    ]
+   ],
+   "beat": 16,
+   "end": 77.559
+  },
+  {
+   "start": 77.559,
+   "lines": [
+    [
+     229,
+     230,
+     231
+    ]
+   ],
+   "beat": 16,
+   "end": 78.459
+  },
+  {
+   "start": 78.459,
+   "lines": [
+    [
+     232,
+     233,
+     234
+    ]
+   ],
+   "beat": 16,
+   "end": 78.899
+  },
+  {
+   "start": 78.899,
+   "lines": [
+    [
+     235,
+     236
+    ]
+   ],
+   "beat": 16,
+   "end": 79.428
+  }
+ ],
+ "overlays": [
+  {
+   "type": "hook_bignum",
+   "value_to": 50,
+   "prefix": "−",
+   "suffix": " %",
+   "unit": "BITCOIN",
+   "label": "Plus de 50 % sous son record de 2025 · jeu. 3 déc.",
+   "logos": [
+    "BTC"
+   ],
+   "reveal_at_word": 11,
+   "count_dur": 1.1,
+   "start": 0.0,
+   "end": 3.511,
+   "reveal_t": 2.76
+  },
+  {
+   "type": "date",
+   "text": "JEUDI 3 DÉCEMBRE 2026 · MATIN",
+   "until_beat": 2,
+   "start": 3.511,
+   "end": 14.305
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "BITCOIN · JEU. 3/12 · 7 H 18",
+   "value_from": 60000,
+   "value_to": 56300,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " $",
+   "color": "red",
+   "pill": "PLUS BAS DEPUIS SEPT. 2024",
+   "desc": "Investing.com · 3 déc. 2026 · XTB · 3 déc. 2026",
+   "start": 3.511,
+   "end": 7.861
+  },
+  {
+   "type": "tickers",
+   "title": "CRYPTOS · JEU. 3/12 MATIN",
+   "rows": [
+    {
+     "name": "Bitcoin",
+     "pct": "−6 %",
+     "at_word": 0,
+     "key": "BTC",
+     "t": 7.811
+    },
+    {
+     "name": "Ether",
+     "pct": "−5,3 %",
+     "at_word": 1,
+     "t": 8.471
+    },
+    {
+     "name": "Solana",
+     "pct": "−7,1 %",
+     "at_word": 2,
+     "t": 8.991
+    },
+    {
+     "name": "XRP",
+     "pct": "−5,1 %",
+     "at_word": 4,
+     "t": 9.651
+    }
+   ],
+   "start": 7.861,
+   "end": 11.271
+  },
+  {
+   "type": "source",
+   "text": "Investing.com · 3 déc. 2026 · XTB · 3 déc. 2026",
+   "start": 7.861,
+   "end": 11.271
+  },
+  {
+   "type": "screen_gauge",
+   "kicker": "INDICE PEUR & CUPIDITÉ · 13 / 100",
+   "pill": "PEUR EXTRÊME",
+   "desc": "KuCoin · 3 déc. 2026 · relevé du 3 déc. 0 h UTC",
+   "start": 11.271,
+   "end": 14.305
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "DOW JONES · MER. 2/12",
+    "value_to": 0.63,
+    "decimals": 2,
+    "prefix": "+",
+    "suffix": " %",
+    "color": "green",
+    "desc": "7e hausse d'affilée · 51 257 pts"
+   },
+   "b_at_word": 10,
+   "b": {
+    "kicker": "BITCOIN · JEU. 3/12",
+    "value_to": 6,
+    "decimals": 0,
+    "prefix": "−",
+    "suffix": " %",
+    "color": "red",
+    "desc": "XTB · 3 déc. 2026 · Investing.com · 3 déc. 2026"
+   },
+   "start": 14.305,
+   "end": 18.405,
+   "b_t": 16.905,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "QUI FAIT PLONGER",
+    "LE BITCOIN ?"
+   ],
+   "at_word": 1,
+   "start": 18.905,
+   "end": 20.095
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_38e4f34b.jpg",
+   "bio_at_word": 12,
+   "start": 20.095,
+   "end": 23.795,
+   "bio_t": 23.515
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "LE COUPABLE :",
+    "LA FED"
+   ],
+   "at_word": 4,
+   "start": 24.775,
+   "end": 26.561
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "HAUSSE DE TAUX DE LA FED LE 9 DÉC. ?",
+   "value_from": 0,
+   "value_to": 91,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " %",
+   "color": "gold",
+   "pill": "+0,25 POINT ATTENDU · CME FEDWATCH",
+   "desc": "XTB · 3 déc. 2026 (91 %) · Investing.com · 3 déc. 2026 (96 %)",
+   "start": 26.561,
+   "end": 31.021
+  },
+  {
+   "type": "news",
+   "at_word": 1,
+   "left": "ÉTATS-UNIS · FED",
+   "right": "3 DÉC.",
+   "tag": "TAUX",
+   "headline": "Plusieurs membres de la Fed s'inquiètent d'une inflation persistante, l'emploi reste solide",
+   "highlight": "inflation persistante",
+   "sub": "Investing.com · 3 déc. 2026 · XTB · 3 déc. 2026",
+   "start": 31.981,
+   "end": 34.871
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "L'ARGENT FUIT",
+    "LE RISQUE"
+   ],
+   "at_word": 6,
+   "start": 36.471,
+   "end": 38.321
+  },
+  {
+   "type": "source",
+   "text": "Investing.com · 3 déc. 2026",
+   "start": 34.871,
+   "end": 38.321
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "TAUX US À 10 ANS",
+    "value_to": 5.07,
+    "decimals": 2,
+    "prefix": "≈ ",
+    "suffix": " %",
+    "color": "red",
+    "desc": "2e séance au-dessus de 5 %"
+   },
+   "b_at_word": 10,
+   "b": {
+    "kicker": "INDICE DOLLAR (DXY)",
+    "value_to": 105,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "color": "gold",
+    "desc": "Plus haut depuis 21 mois · XTB · 3 déc. 2026"
+   },
+   "start": 38.321,
+   "end": 43.914,
+   "b_t": 41.341
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "BITCOIN · CYCLE DE HAUSSES 2022-2023",
+   "value_from": 0,
+   "value_to": 68,
+   "decimals": 0,
+   "prefix": "−",
+   "suffix": " %",
+   "color": "red",
+   "pill": "DU SOMMET AU PLUS BAS",
+   "desc": "Investing.com · 3 déc. 2026",
+   "start": 43.914,
+   "end": 50.207,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "CONGRÈS 2027",
+    "MOINS FAVORABLE ?"
+   ],
+   "at_word": 3,
+   "start": 51.147,
+   "end": 55.719
+  },
+  {
+   "type": "source",
+   "text": "Investing.com · 3 déc. 2026",
+   "start": 50.207,
+   "end": 55.719
+  },
+  {
+   "type": "date",
+   "text": "VEN. 4/12 : EMPLOI US · MER. 9/12 : DÉCISION DE LA FED",
+   "at_word": 0,
+   "start": 55.719,
+   "end": 60.199
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "SIMPLE TEMPÊTE",
+    "OU NOUVELLE ÈRE ?"
+   ],
+   "at_word": 3,
+   "start": 61.099,
+   "end": 64.419
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Décision de la Fed : l'analyse est en ligne",
+   "imgs": [
+    "tg_4b2fa9a8.jpg",
+    "tg_38e4f34b.jpg",
+    "tg_1eaa56f0.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 32,
+   "bio_at_word": 41,
+   "button": "ACCÈS GRATUIT",
+   "start": 64.419,
+   "end": 79.338,
+   "subs_t": 76.979,
+   "bio_t": 78.999
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.6,
+   "src": "episodes/ep77_bitcoin_fed/broll/b0.mp4",
+   "start": 0.0,
+   "end": 3.511,
+   "beat": 0
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep77_bitcoin_fed/broll/b1.mp4",
+   "start": 3.511,
+   "end": 7.861,
+   "beat": 1
+  },
+  {
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.55,
+   "src": "episodes/ep77_bitcoin_fed/broll/b2.mp4",
+   "start": 7.861,
+   "end": 11.271,
+   "beat": 2
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.55,
+   "blur": true,
+   "src": "episodes/ep77_bitcoin_fed/broll/b3.mp4",
+   "start": 11.271,
+   "end": 14.305,
+   "beat": 3
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep77_bitcoin_fed/broll/b4.mp4",
+   "start": 14.305,
+   "end": 18.405,
+   "beat": 4
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep77_bitcoin_fed/broll/b5.mp4",
+   "start": 18.405,
+   "end": 20.095,
+   "beat": 5
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.4,
+   "src": "episodes/ep77_bitcoin_fed/broll/b6.mp4",
+   "start": 20.095,
+   "end": 23.795,
+   "beat": 6
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep77_bitcoin_fed/broll/b7.mp4",
+   "start": 23.795,
+   "end": 26.561,
+   "beat": 7
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep77_bitcoin_fed/broll/b8.mp4",
+   "start": 26.561,
+   "end": 31.021,
+   "beat": 8
+  },
+  {
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.35,
+   "src": "episodes/ep77_bitcoin_fed/broll/b9.mp4",
+   "start": 31.021,
+   "end": 34.871,
+   "beat": 9
+  },
+  {
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep77_bitcoin_fed/broll/b10.mp4",
+   "start": 34.871,
+   "end": 38.321,
+   "beat": 10
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep77_bitcoin_fed/broll/b11.mp4",
+   "start": 38.321,
+   "end": 43.914,
+   "beat": 11
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep77_bitcoin_fed/broll/b12.mp4",
+   "start": 43.914,
+   "end": 50.207,
+   "beat": 12
+  },
+  {
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep77_bitcoin_fed/broll/b13.mp4",
+   "start": 50.207,
+   "end": 55.719,
+   "beat": 13
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep77_bitcoin_fed/broll/b14.mp4",
+   "start": 55.719,
+   "end": 60.199,
+   "beat": 14
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep77_bitcoin_fed/broll/b15.mp4",
+   "start": 60.199,
+   "end": 64.419,
+   "beat": 15
+  },
+  {
+   "blur_prev": true,
+   "start": 64.419,
+   "end": 81.138,
+   "beat": 16
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0.02,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 0.15,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 1.1,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 2.71,
+   "k": "swish",
+   "g": 0.8
+  },
+  {
+   "t": 3.451,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 3.631,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 7.811,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 7.861,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 8.471,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 8.991,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 9.651,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 11.211,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 11.421,
+   "k": "rise",
+   "g": 0.6
+  },
+  {
+   "t": 14.275,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 14.425,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 16.905,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 16.955,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 18.905,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 20.045,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 20.095,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 23.515,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 23.745,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 24.775,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 26.501,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 26.681,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 31.981,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 34.821,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 36.471,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 38.261,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 38.441,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 41.341,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 41.391,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 43.884,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 44.034,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 51.147,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 55.669,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 60.149,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 61.099,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 64.369,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 64.469,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 64.769,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 76.979,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 78.738,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 78.999,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 79.338,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   0.0,
+   3.561
+  ],
+  [
+   79.338,
+   82.13799999999999
+  ]
+ ],
+ "endcard": {
+  "start": 79.338,
+  "button": "ACCÈS GRATUIT",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "3 décembre 2026"
+}

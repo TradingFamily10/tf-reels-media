@@ -1,0 +1,476 @@
+{
+ "id": "ep146_coinbase_noel",
+ "date_label": "28 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Ce genre d'info, je la décortique avant qu'elle fasse la une",
+ "cta_type": "notif_une",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+  "https://finance.yahoo.com/markets/crypto/articles/coinbase-hit-christmas-day-hack-225126772.html",
+  "https://www.pymnts.com/cybersecurity/2026/coinbase-latest-crypto-exchange-targeted-by-hackers/",
+  "https://www.nacionale.com/en/articles/coinbase-exploit-what-happens-next-coin-stock-sec-filing-recovery",
+  "https://shattered.io/coinbase-christmas-hack-800m-rumour-86m-flagged-corporate-cash-dec-27/",
+  "https://cryptoticker.io/en/crypto-market-december-26-2026/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "86 millions de dollars. Volés à Coinbase… le matin de Noël.",
+   "say": "Quatre-vingt-six millions de dollars. Volés à Coinbase… le matin de Noël.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 28 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "COINBASE · CRYPTO",
+     "right": "25 DÉC. 2026",
+     "tag": "PIRATAGE",
+     "headline": "Plus de 86 millions de dollars pris à Coinbase le matin de Noël",
+     "highlight": "86 millions de dollars",
+     "sub": "estimation des analystes de la blockchain · The Block · 26 déc. 2026"
+    },
+    {
+     "type": "stock",
+     "key": "COIN",
+     "name": "Coinbase",
+     "sub": "piratée le 25 décembre",
+     "y": 1500,
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Pas en piratant des comptes. En exploitant un simple bug dans le traitement des dépôts.",
+   "say": "Pas en piratant des comptes. En exploitant un simple bug dans le traitement des dépôts.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN SIMPLE BUG",
+      "DANS LES DÉPÔTS"
+     ],
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "Jeff Lunglhofer, directeur de la sécurité de Coinbase, sur X · Investing.com via Yahoo Finance · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : c'est plus que tout son bénéfice d'exploitation du dernier trimestre.",
+   "say": "Et ce n'est pas le pire : c'est plus que tout son bénéfice d'exploitation du dernier trimestre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PRIS LE 25 DÉC.",
+      "logo": "COIN",
+      "value_to": 86,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " M$",
+      "color": "red",
+      "desc": "estimation · The Block · 26 déc. 2026"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "BÉNÉFICE D'EXPLOITATION T3",
+      "value_to": 61.7,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " M$",
+      "color": "gold",
+      "desc": "Coinbase, 3e trimestre 2026 · The Block · 26 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Selon The Block, 43 portefeuilles ont vidé 81 millions en USDC et 5 millions en bitcoin.",
+   "say": "Selon The Block, quarante-trois portefeuilles ont vidé quatre-vingt-un millions en U.S.D.C. et cinq millions en bitcoin.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "PORTEFEUILLES UTILISÉS",
+     "value_from": 0,
+     "value_to": 43,
+     "decimals": 0,
+     "suffix": "",
+     "color": "gold",
+     "pill": "81,4 M$ EN USDC + 5 M$ EN BITCOIN (cbBTC)",
+     "keys": [
+      "USDC",
+      "BTC",
+      "COIN"
+     ],
+     "desc": "Ethereum · Base · Arbitrum · Optimism · The Block · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La méthode : un script qui retire 99 % du solde, encore et encore, jusqu'au dernier dollar.",
+   "say": "La méthode : un script qui retire quatre-vingt-dix-neuf pour cent du solde, encore et encore, jusqu'au dernier dollar.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "À CHAQUE RETRAIT",
+     "value_from": 0,
+     "value_to": 99,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "DU SOLDE VIDÉ, ENCORE ET ENCORE",
+     "desc": "schéma relevé sur les 43 portefeuilles · The Block · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Coinbase parle d'une « petite somme » et assure que l'argent des clients n'est pas touché.",
+   "say": "Coinbase parle d'une petite somme… et assure que l'argent des clients n'est pas touché.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "COINBASE",
+     "right": "25 DÉC. 2026",
+     "tag": "RÉPONSE OFFICIELLE",
+     "headline": "« Une petite somme de notre trésorerie » : aucun impact sur les fonds des clients",
+     "highlight": "petite somme",
+     "sub": "le bug est corrigé, Coinbase veut récupérer les fonds · PYMNTS · 27 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… pourquoi cette « petite somme » inquiète-t-elle autant ?",
+   "say": "Alors… pourquoi cette petite somme inquiète-t-elle autant ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "« PETITE SOMME » ?",
+      "PAS SI SIMPLE"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Ce dossier, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce dossier, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que deux portefeuilles du vol avaient déjà retiré 550 000 $ les 20 et 23 décembre.",
+   "say": "Parce que deux portefeuilles du vol avaient déjà retiré plus d'un demi-million, les vingt et vingt-trois décembre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "20 DÉCEMBRE",
+      "value_to": 150000,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "retrait d'un portefeuille du vol · enquêteur r00k via The Block · 26 déc. 2026"
+     },
+     "b_at_word": 13,
+     "b": {
+      "kicker": "23 DÉCEMBRE",
+      "value_to": 400000,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "avant le vol de Noël · The Block · 26 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Sur un contrat qui suit l'action, Coinbase a perdu environ 5 %. Deux fois plus que le bitcoin.",
+   "say": "Sur un contrat qui suit l'action, Coinbase a perdu environ cinq pour cent. Deux fois plus que le bitcoin.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "COIN",
+     "name": "Coinbase · environ −5 %",
+     "sub": "contrat perpétuel sur Hyperliquid, après le piratage",
+     "size": "big",
+     "y": 560,
+     "at_word": 6
+    },
+    {
+     "type": "stock",
+     "key": "BTC",
+     "name": "Bitcoin · environ −2 %",
+     "sub": "sur la même période",
+     "y": 1500,
+     "at_word": 11
+    },
+    {
+     "type": "source",
+     "text": "Wall Street fermée le 25 déc. · The Block · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et 2026 bat un record : près de 9 milliards de dollars volés aux plateformes, selon Chainalysis.",
+   "say": "Et deux mille vingt-six bat un record : près de neuf milliards de dollars volés aux plateformes, selon Chainalysis.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "VOLÉS EN 2026, PRÈS DE",
+     "value_from": 0,
+     "value_to": 9,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "red",
+     "pill": "PLUS DU TRIPLE DE 2025",
+     "desc": "Chainalysis via The Block · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Dont 6,3 milliards chez Binance en octobre. Le plus gros vol de l'histoire.",
+   "say": "Dont plus de six milliards chez Binance, en octobre. Le plus gros vol de l'histoire.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 4,
+     "left": "CRYPTO",
+     "right": "OCT. 2026",
+     "tag": "RECORD",
+     "headline": "Binance : environ 6,3 milliards de dollars volés, le plus gros vol de l'histoire",
+     "highlight": "6,3 milliards de dollars",
+     "sub": "le FBI accuse des pirates nord-coréens, Pyongyang dément · PYMNTS · 27 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le tout dans un marché déjà à cran : bitcoin sous les 50 000 $.",
+   "say": "Le tout dans un marché déjà à cran : bitcoin sous les cinquante mille dollars.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "BTC",
+     "name": "Bitcoin · 49 278 $",
+     "sub": "26 déc. 2026 · indice de la peur : 15/100",
+     "size": "big",
+     "y": 1500,
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "CryptoTicker · CoinGecko · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochaine date : ce lundi à 15 h 30. Wall Street rouvre, et l'action Coinbase avec.",
+   "say": "Prochaine date : ce lundi, à quinze heures trente. Wall Street rouvre… et l'action Coinbase avec.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "15 H 30 :",
+      "WALL STREET ROUVRE"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "stock",
+     "key": "COIN",
+     "name": "Coinbase · 101,72 $",
+     "sub": "dernière clôture, jeu. 24 déc. (+3,6 %)",
+     "y": 1500,
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "Nacionale · The Block · 27 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple accroc… ou fissure dans la confiance envers la crypto ?",
+   "say": "Alors, simple accroc… ou fissure dans la confiance envers la crypto ?",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "SIMPLE ACCROC…",
+      "OU FISSURE ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Une faille à 86 millions, c'est le genre d'info que je décortique avant qu'elle fasse la une. Sur mon canal Telegram gratuit, plus de 22 000 personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio.",
+   "say": "Une faille à quatre-vingt-six millions, c'est le genre d'info que je décortique avant qu'elle fasse la une. Sur mon canal Telegram gratuit, plus de vingt-deux mille personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Coinbase : ce que le piratage de Noël change pour la crypto",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 24,
+     "bio_at_word": 44,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

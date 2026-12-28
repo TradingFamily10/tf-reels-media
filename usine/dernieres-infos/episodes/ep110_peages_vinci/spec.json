@@ -1,0 +1,561 @@
+{
+ "id": "ep110_peages_vinci",
+ "date_label": "15 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "question",
+ "hook_formula": "question directe",
+ "cta_angle": "Les décisions qui pèsent sur ton portefeuille se prennent loin de toi : 22 000 personnes les voient arriver",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.lalibre.be/dernieres-depeches/2026/12/15/autoroutes-vinci-veut-que-letat-prolonge-dun-an-ses-concessions-GABC7RCPGVGK5EU63LTQZGZDPM/",
+  "https://www.lagazettefrance.fr/article/autoroutes-vinci-veut-que-l-etat-prolonge-d-un-an-ses-concessions",
+  "https://www.moneyvox.fr/votre-argent/actualites/111720/autoroutes-vives-discussions-entre-vinci-et-le-gouvernement-sur-les-tarifs-des-peages",
+  "https://www.caradisiac.com/peages-2027-vinci-veut-il-vraiment-augmenter-les-peages-de-61-8-225554.htm",
+  "https://www.zonebourse.com/actualite-bourse/vinci-calme-le-jeu-sur-les-peages-mais-durcit-le-ton-sur-la-fiscalite-ce7850d9d18af02c",
+  "https://www.upside24.com/articles/vinci-hausse-peages-menace-etat-proces",
+  "https://www.europe1.fr/societe/autoroutes-vinci-se-dit-pret-a-batailler-en-justice-contre-letat-1257578",
+  "https://www.moneyvox.fr/bourse/actualites/111719/cac-40-la-bourse-de-paris-attendue-en-leger-recul-a-ouverture-le-15-decembre"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Ton Paris-Bordeaux à 79,50 € de péage ? Vinci l'aurait demandé.",
+   "say": "Ton Paris-Bordeaux à près de quatre-vingts euros de péage ? Vinci l'aurait demandé.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 15 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PARIS-BORDEAUX",
+      "79,50 € DE PÉAGE ?"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "grille prêtée à Vinci par Le Parisien, non confirmée par Vinci · AFP via La Libre · 15 déc. 2026 · Zonebourse · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Aujourd'hui, c'est 60,90 €. Près de 19 € de plus, pour un seul trajet.",
+   "say": "Aujourd'hui, c'est un peu moins de soixante et un euros. Près de dix-neuf euros de plus, pour un seul trajet.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PARIS-BORDEAUX",
+      "value_to": 60.9,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " €",
+      "color": "gold",
+      "desc": "péage actuel, en voiture"
+     },
+     "b_at_word": 5,
+     "b": {
+      "kicker": "GRILLE PRÊTÉE À VINCI",
+      "value_to": 79.5,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " €",
+      "color": "red",
+      "desc": "+18,60 € par trajet · AFP via La Gazette France · 15 déc. 2026 · Caradisiac · 14 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : Aix-Nice passerait de 21,20 € à 34,70 €.",
+   "say": "Et ce n'est pas le pire : Aix-Nice passerait d'environ vingt et un euros à près de trente-cinq.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b2.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b2b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "AIX-NICE · PÉAGE",
+     "rows": [
+      {
+       "name": "Tarif actuel",
+       "pct": "21,20 €",
+       "at_word": 9,
+       "up": true
+      },
+      {
+       "name": "Grille prêtée à Vinci",
+       "pct": "34,70 €",
+       "at_word": 11,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "révélé par Le Parisien · AFP via La Libre · 15 déc. 2026 · Caradisiac · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sur le réseau Escota, dans le Sud, la hausse irait jusqu'à 61,8 %.",
+   "say": "Sur le réseau Escota, dans le Sud, la hausse irait jusqu'à plus de soixante et un pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b3.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b3b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "RÉSEAU ESCOTA (SUD)",
+      "JUSQU'À +61,8 %"
+     ],
+     "at_word": 11
+    },
+    {
+     "type": "source",
+     "text": "projet de grille 2027, jamais validé · Caradisiac · 14 déc. 2026 · Zonebourse · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais l'État a dit non : ce sera 2,5 % en moyenne, au 1er février.",
+   "say": "Mais l'État a dit non : ce sera deux et demi pour cent en moyenne, au premier février.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "HAUSSE FIXÉE PAR L'ÉTAT",
+     "value_from": 0,
+     "value_to": 2.5,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "EN MOYENNE · AU 1ER FÉVRIER 2027",
+     "desc": "Philippe Tabarot, ministre des Transports · Caradisiac · 14 déc. 2026 · AFP via La Gazette France · 15 déc. 2026 · Europe 1 · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors pourquoi Vinci voulait-il autant ? Le vrai coupable, c'est un impôt.",
+   "say": "Alors... pourquoi Vinci voulait-il autant ? Le vrai coupable, c'est un impôt.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE VRAI COUPABLE :",
+      "UN IMPÔT"
+     ],
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce bras de fer, je le suis en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Dans le budget 2027, la taxe sur les autoroutes passerait de 4,6 % à 12,2 %.",
+   "say": "Dans le budget deux mille vingt-sept, la taxe sur les autoroutes passerait de moins de cinq pour cent à plus de douze pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAXE AUTOROUTES 2026",
+      "value_to": 4.6,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "des revenus au-delà de 120 M€"
+     },
+     "b_at_word": 13,
+     "b": {
+      "kicker": "BUDGET 2027",
+      "value_to": 12.2,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "taux maximal, selon la rentabilité · Upside · 14 déc. 2026 · Europe 1 · 14 déc. 2026 · Zonebourse · 14 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Environ 800 millions d'euros de plus par an pour l'État.",
+   "say": "Environ huit cents millions d'euros de plus par an pour l'État.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "EN PLUS POUR L'ÉTAT",
+     "value_from": 0,
+     "value_to": 800,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " M€",
+     "color": "green",
+     "pill": "PAR AN · ≈ 1,4 Md€ AU TOTAL",
+     "desc": "taxe sur l'exploitation des infrastructures de transport (TEITLD) · Upside · 14 déc. 2026 · Caradisiac · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sur chaque péage, la part d'impôts passerait de 45 % à plus de 50 %.",
+   "say": "Sur chaque péage, la part d'impôts passerait de quarante-cinq pour cent à plus de la moitié.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "IMPÔTS DANS UN PÉAGE",
+      "value_to": 45,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "aujourd'hui"
+     },
+     "b_at_word": 12,
+     "b": {
+      "kicker": "AVEC LA NOUVELLE TAXE",
+      "value_to": 50,
+      "decimals": 0,
+      "prefix": "+ de ",
+      "suffix": " %",
+      "color": "red",
+      "desc": "selon l'ASFA (sociétés d'autoroutes) · AFP via La Gazette France · 15 déc. 2026 · AFP via La Libre · 15 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Vinci menace d'aller en justice si cette taxe passe sans compensation.",
+   "say": "Vinci menace d'aller en justice si cette taxe passe sans compensation.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "VINCI MENACE",
+      "D'ALLER EN JUSTICE"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "Nicolas Notebaert, Vinci Autoroutes, sur RTL · Europe 1 · 14 déc. 2026 · Upside · 14 déc. 2026 · Zonebourse · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce matin, nouvelle demande : garder ses autoroutes un an de plus.",
+   "say": "Et ce matin, nouvelle demande : garder ses autoroutes un an de plus.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "left": "AFP · MARDI 15 DÉC.",
+     "right": "10h17",
+     "tag": "AUTOROUTES",
+     "headline": "Vinci veut que l'État prolonge d'un an ses concessions",
+     "highlight": "d'un an",
+     "sub": "fin prévue : Escota 2032 · Cofiroute 2034 · ASF 2036",
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "AFP via La Libre · 15 déc. 2026 · Moneyvox · 15 déc. 2026 · AFP via La Gazette France · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Réponse du gouvernement : le faire payer aux automobilistes, « c'est hors de question ».",
+   "say": "Réponse du gouvernement : le faire payer aux automobilistes... c'est hors de question.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "left": "DAVID AMIEL · TF1",
+     "right": "MARDI",
+     "tag": "GOUVERNEMENT",
+     "headline": "« Qu'on cherche à le faire payer à sa place par les automobilistes, c'est hors de question »",
+     "highlight": "hors de question",
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "ministre de l'Action et des Comptes publics · AFP via La Gazette France · 15 déc. 2026 · Moneyvox · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochaines étapes : le vote du budget 2027, puis les nouveaux tarifs le 1er février.",
+   "say": "Prochaines étapes : le vote du budget, puis les nouveaux tarifs, le premier février.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "1ER FÉVRIER 2027 · NOUVEAUX TARIFS",
+     "at_word": 0
+    },
+    {
+     "type": "tickers",
+     "title": "LES PROCHAINES ÉTAPES",
+     "rows": [
+      {
+       "name": "Vote du budget",
+       "pct": "à venir",
+       "at_word": 5,
+       "up": true
+      },
+      {
+       "name": "Tarifs homologués",
+       "pct": "fin janv.",
+       "at_word": 10,
+       "up": true
+      },
+      {
+       "name": "Péages : +2,5 % en moyenne",
+       "pct": "1er févr.",
+       "at_word": 13,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Caradisiac · 14 déc. 2026 · Europe 1 · 14 déc. 2026 · AFP via La Libre · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, l'automobiliste paiera-t-il quand même la facture… par un autre chemin ?",
+   "say": "Alors, l'automobiliste paiera-t-il quand même la facture... par un autre chemin ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PÉAGE OU IMPÔT :",
+      "QUI PAIERA ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Les décisions qui pèsent sur ton portefeuille se prennent loin de toi. Plus de 22 000 personnes les voient arriver sur mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Le lien est en bio.",
+   "say": "Les décisions qui pèsent sur ton portefeuille se prennent loin de toi. Plus de vingt-deux mille personnes les voient arriver sur mon canal Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Péages, taxe, Vinci : le bras de fer continue, je te dis tout",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 14,
+     "bio_at_word": 43,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

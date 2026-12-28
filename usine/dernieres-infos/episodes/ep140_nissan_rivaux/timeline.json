@@ -1,0 +1,3680 @@
+{
+ "fps": 30,
+ "duration": 83.154,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 4.944,
+   "w0": 0,
+   "w1": 19,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 5.004,
+   "end": 10.522,
+   "w0": 20,
+   "w1": 36,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 10.582,
+   "end": 13.919,
+   "w0": 37,
+   "w1": 46,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 13.979,
+   "end": 19.441,
+   "w0": 47,
+   "w1": 64,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 19.501,
+   "end": 24.428,
+   "w0": 65,
+   "w1": 79,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 24.488,
+   "end": 29.023,
+   "w0": 80,
+   "w1": 96,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 29.083,
+   "end": 31.377,
+   "w0": 97,
+   "w1": 105,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 31.437,
+   "end": 35.114,
+   "w0": 106,
+   "w1": 118,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 35.174,
+   "end": 39.531,
+   "w0": 119,
+   "w1": 133,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 39.591,
+   "end": 43.683,
+   "w0": 134,
+   "w1": 145,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 43.743,
+   "end": 47.805,
+   "w0": 146,
+   "w1": 154,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 47.865,
+   "end": 51.343,
+   "w0": 155,
+   "w1": 164,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 51.403,
+   "end": 55.847,
+   "w0": 165,
+   "w1": 180,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 55.907,
+   "end": 60.747,
+   "w0": 181,
+   "w1": 194,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 60.807,
+   "end": 64.188,
+   "w0": 195,
+   "w1": 204,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 64.248,
+   "end": 67.428,
+   "w0": 205,
+   "w1": 214,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_15.wav"
+  },
+  {
+   "i": 16,
+   "start": 67.488,
+   "end": 81.244,
+   "w0": 215,
+   "w1": 253,
+   "voice": "episodes/ep140_nissan_rivaux/voice/beat_16.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "Ce",
+   "start": 0.0,
+   "end": 0.16,
+   "beat": 0
+  },
+  {
+   "w": "n'est",
+   "start": 0.2,
+   "end": 0.28,
+   "beat": 0
+  },
+  {
+   "w": "pas",
+   "start": 0.28,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "un",
+   "start": 0.38,
+   "end": 0.52,
+   "beat": 0
+  },
+  {
+   "w": "sauveur",
+   "start": 0.52,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "qui",
+   "start": 1.0,
+   "end": 1.14,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 1.14,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "fait",
+   "start": 1.24,
+   "end": 1.38,
+   "beat": 0
+  },
+  {
+   "w": "bondir",
+   "start": 1.38,
+   "end": 1.72,
+   "beat": 0
+  },
+  {
+   "w": "Nissan",
+   "start": 1.72,
+   "end": 2.02,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 2.02,
+   "end": 2.24,
+   "beat": 0
+  },
+  {
+   "w": "près",
+   "start": 2.24,
+   "end": 2.42,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 2.42,
+   "end": 2.54,
+   "beat": 0
+  },
+  {
+   "w": "13 %.",
+   "start": 2.54,
+   "end": 3.22,
+   "beat": 0
+  },
+  {
+   "w": "Ce",
+   "start": 3.22,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "sont",
+   "start": 3.56,
+   "end": 3.82,
+   "beat": 0
+  },
+  {
+   "w": "ses",
+   "start": 3.82,
+   "end": 4.08,
+   "beat": 0
+  },
+  {
+   "w": "deux",
+   "start": 4.08,
+   "end": 4.32,
+   "beat": 0
+  },
+  {
+   "w": "pires",
+   "start": 4.32,
+   "end": 4.62,
+   "beat": 0
+  },
+  {
+   "w": "rivaux.",
+   "start": 4.62,
+   "end": 4.92,
+   "beat": 0
+  },
+  {
+   "w": "Jeudi",
+   "start": 5.004,
+   "end": 5.344,
+   "beat": 1
+  },
+  {
+   "w": "à",
+   "start": 5.344,
+   "end": 5.444,
+   "beat": 1
+  },
+  {
+   "w": "Tokyo,",
+   "start": 5.444,
+   "end": 5.684,
+   "beat": 1
+  },
+  {
+   "w": "l'action",
+   "start": 6.224,
+   "end": 6.444,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 6.444,
+   "end": 6.644,
+   "beat": 1
+  },
+  {
+   "w": "pris",
+   "start": 6.644,
+   "end": 6.784,
+   "beat": 1
+  },
+  {
+   "w": "jusqu'à",
+   "start": 6.784,
+   "end": 6.944,
+   "beat": 1
+  },
+  {
+   "w": "14,55 %",
+   "start": 7.404,
+   "end": 7.704,
+   "beat": 1
+  },
+  {
+   "w": "en",
+   "start": 8.124,
+   "end": 8.344,
+   "beat": 1
+  },
+  {
+   "w": "séance.",
+   "start": 8.344,
+   "end": 8.744,
+   "beat": 1
+  },
+  {
+   "w": "Sa",
+   "start": 8.844,
+   "end": 9.024,
+   "beat": 1
+  },
+  {
+   "w": "plus",
+   "start": 9.024,
+   "end": 9.224,
+   "beat": 1
+  },
+  {
+   "w": "forte",
+   "start": 9.224,
+   "end": 9.464,
+   "beat": 1
+  },
+  {
+   "w": "hausse",
+   "start": 9.464,
+   "end": 10.004,
+   "beat": 1
+  },
+  {
+   "w": "en",
+   "start": 10.004,
+   "end": 10.104,
+   "beat": 1
+  },
+  {
+   "w": "deux",
+   "start": 10.104,
+   "end": 10.344,
+   "beat": 1
+  },
+  {
+   "w": "ans.",
+   "start": 10.344,
+   "end": 10.484,
+   "beat": 1
+  },
+  {
+   "w": "Le",
+   "start": 10.582,
+   "end": 10.722,
+   "beat": 2
+  },
+  {
+   "w": "premier,",
+   "start": 10.722,
+   "end": 11.022,
+   "beat": 2
+  },
+  {
+   "w": "c'est",
+   "start": 11.302,
+   "end": 11.402,
+   "beat": 2
+  },
+  {
+   "w": "Toyota :",
+   "start": 11.402,
+   "end": 11.662,
+   "beat": 2
+  },
+  {
+   "w": "il",
+   "start": 11.942,
+   "end": 12.022,
+   "beat": 2
+  },
+  {
+   "w": "lui",
+   "start": 12.022,
+   "end": 12.122,
+   "beat": 2
+  },
+  {
+   "w": "propose",
+   "start": 12.122,
+   "end": 12.542,
+   "beat": 2
+  },
+  {
+   "w": "sa",
+   "start": 12.542,
+   "end": 12.782,
+   "beat": 2
+  },
+  {
+   "w": "technologie",
+   "start": 12.782,
+   "end": 13.342,
+   "beat": 2
+  },
+  {
+   "w": "hybride.",
+   "start": 13.342,
+   "end": 13.842,
+   "beat": 2
+  },
+  {
+   "w": "Le",
+   "start": 13.979,
+   "end": 14.139,
+   "beat": 3
+  },
+  {
+   "w": "second,",
+   "start": 14.139,
+   "end": 14.439,
+   "beat": 3
+  },
+  {
+   "w": "c'est",
+   "start": 14.719,
+   "end": 14.819,
+   "beat": 3
+  },
+  {
+   "w": "Honda.",
+   "start": 14.819,
+   "end": 15.099,
+   "beat": 3
+  },
+  {
+   "w": "Leur",
+   "start": 15.299,
+   "end": 15.419,
+   "beat": 3
+  },
+  {
+   "w": "fusion",
+   "start": 15.419,
+   "end": 15.699,
+   "beat": 3
+  },
+  {
+   "w": "avait",
+   "start": 15.699,
+   "end": 16.059,
+   "beat": 3
+  },
+  {
+   "w": "échoué",
+   "start": 16.059,
+   "end": 16.499,
+   "beat": 3
+  },
+  {
+   "w": "en",
+   "start": 16.499,
+   "end": 16.579,
+   "beat": 3
+  },
+  {
+   "w": "février",
+   "start": 16.579,
+   "end": 16.979,
+   "beat": 3
+  },
+  {
+   "w": "2025…",
+   "start": 16.979,
+   "end": 17.699,
+   "beat": 3
+  },
+  {
+   "w": "et",
+   "start": 17.699,
+   "end": 17.999,
+   "beat": 3
+  },
+  {
+   "w": "il",
+   "start": 17.999,
+   "end": 18.099,
+   "beat": 3
+  },
+  {
+   "w": "revient",
+   "start": 18.099,
+   "end": 18.479,
+   "beat": 3
+  },
+  {
+   "w": "frapper",
+   "start": 18.479,
+   "end": 18.899,
+   "beat": 3
+  },
+  {
+   "w": "à",
+   "start": 18.899,
+   "end": 18.999,
+   "beat": 3
+  },
+  {
+   "w": "la",
+   "start": 18.999,
+   "end": 19.059,
+   "beat": 3
+  },
+  {
+   "w": "porte.",
+   "start": 19.059,
+   "end": 19.259,
+   "beat": 3
+  },
+  {
+   "w": "Pourquoi",
+   "start": 19.501,
+   "end": 19.761,
+   "beat": 4
+  },
+  {
+   "w": "maintenant ?",
+   "start": 19.761,
+   "end": 20.101,
+   "beat": 4
+  },
+  {
+   "w": "Parce",
+   "start": 20.261,
+   "end": 20.361,
+   "beat": 4
+  },
+  {
+   "w": "que",
+   "start": 20.361,
+   "end": 20.501,
+   "beat": 4
+  },
+  {
+   "w": "Nissan",
+   "start": 20.501,
+   "end": 20.781,
+   "beat": 4
+  },
+  {
+   "w": "brûle",
+   "start": 20.781,
+   "end": 21.301,
+   "beat": 4
+  },
+  {
+   "w": "du",
+   "start": 21.301,
+   "end": 21.421,
+   "beat": 4
+  },
+  {
+   "w": "cash :",
+   "start": 21.421,
+   "end": 21.641,
+   "beat": 4
+  },
+  {
+   "w": "493",
+   "start": 21.861,
+   "end": 22.621,
+   "beat": 4
+  },
+  {
+   "w": "milliards",
+   "start": 22.621,
+   "end": 23.221,
+   "beat": 4
+  },
+  {
+   "w": "de",
+   "start": 23.221,
+   "end": 23.461,
+   "beat": 4
+  },
+  {
+   "w": "yens",
+   "start": 23.461,
+   "end": 23.741,
+   "beat": 4
+  },
+  {
+   "w": "en",
+   "start": 23.741,
+   "end": 23.941,
+   "beat": 4
+  },
+  {
+   "w": "six",
+   "start": 23.941,
+   "end": 24.161,
+   "beat": 4
+  },
+  {
+   "w": "mois.",
+   "start": 24.161,
+   "end": 24.361,
+   "beat": 4
+  },
+  {
+   "w": "L'an",
+   "start": 24.628,
+   "end": 24.668,
+   "beat": 5
+  },
+  {
+   "w": "prochain,",
+   "start": 24.668,
+   "end": 24.988,
+   "beat": 5
+  },
+  {
+   "w": "près",
+   "start": 25.188,
+   "end": 25.308,
+   "beat": 5
+  },
+  {
+   "w": "de",
+   "start": 25.308,
+   "end": 25.448,
+   "beat": 5
+  },
+  {
+   "w": "600",
+   "start": 25.448,
+   "end": 25.748,
+   "beat": 5
+  },
+  {
+   "w": "milliards",
+   "start": 25.748,
+   "end": 26.048,
+   "beat": 5
+  },
+  {
+   "w": "de",
+   "start": 26.048,
+   "end": 26.268,
+   "beat": 5
+  },
+  {
+   "w": "yens",
+   "start": 26.268,
+   "end": 26.508,
+   "beat": 5
+  },
+  {
+   "w": "à",
+   "start": 26.508,
+   "end": 26.688,
+   "beat": 5
+  },
+  {
+   "w": "payer",
+   "start": 26.688,
+   "end": 26.988,
+   "beat": 5
+  },
+  {
+   "w": "pour",
+   "start": 26.988,
+   "end": 27.128,
+   "beat": 5
+  },
+  {
+   "w": "sa",
+   "start": 27.128,
+   "end": 27.328,
+   "beat": 5
+  },
+  {
+   "w": "dette.",
+   "start": 27.328,
+   "end": 27.528,
+   "beat": 5
+  },
+  {
+   "w": "Et",
+   "start": 27.528,
+   "end": 27.768,
+   "beat": 5
+  },
+  {
+   "w": "20 000",
+   "start": 28.008,
+   "end": 28.168,
+   "beat": 5
+  },
+  {
+   "w": "emplois",
+   "start": 28.168,
+   "end": 28.488,
+   "beat": 5
+  },
+  {
+   "w": "supprimés.",
+   "start": 28.488,
+   "end": 28.988,
+   "beat": 5
+  },
+  {
+   "w": "Alors,",
+   "start": 29.083,
+   "end": 29.303,
+   "beat": 6
+  },
+  {
+   "w": "qui",
+   "start": 29.543,
+   "end": 29.703,
+   "beat": 6
+  },
+  {
+   "w": "va",
+   "start": 29.703,
+   "end": 29.863,
+   "beat": 6
+  },
+  {
+   "w": "vraiment",
+   "start": 29.863,
+   "end": 30.143,
+   "beat": 6
+  },
+  {
+   "w": "tendre",
+   "start": 30.143,
+   "end": 30.523,
+   "beat": 6
+  },
+  {
+   "w": "la",
+   "start": 30.523,
+   "end": 30.643,
+   "beat": 6
+  },
+  {
+   "w": "main",
+   "start": 30.643,
+   "end": 30.803,
+   "beat": 6
+  },
+  {
+   "w": "à",
+   "start": 30.803,
+   "end": 30.903,
+   "beat": 6
+  },
+  {
+   "w": "Nissan ?",
+   "start": 30.903,
+   "end": 31.043,
+   "beat": 6
+  },
+  {
+   "w": "Ce",
+   "start": 31.437,
+   "end": 31.617,
+   "beat": 7
+  },
+  {
+   "w": "feuilleton,",
+   "start": 31.617,
+   "end": 32.037,
+   "beat": 7
+  },
+  {
+   "w": "je",
+   "start": 32.037,
+   "end": 32.337,
+   "beat": 7
+  },
+  {
+   "w": "le",
+   "start": 32.337,
+   "end": 32.457,
+   "beat": 7
+  },
+  {
+   "w": "suis",
+   "start": 32.457,
+   "end": 32.617,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 32.617,
+   "end": 32.777,
+   "beat": 7
+  },
+  {
+   "w": "direct",
+   "start": 32.777,
+   "end": 33.097,
+   "beat": 7
+  },
+  {
+   "w": "sur",
+   "start": 33.097,
+   "end": 33.417,
+   "beat": 7
+  },
+  {
+   "w": "mon",
+   "start": 33.417,
+   "end": 33.417,
+   "beat": 7
+  },
+  {
+   "w": "Telegram.",
+   "start": 33.417,
+   "end": 34.237,
+   "beat": 7
+  },
+  {
+   "w": "Lien",
+   "start": 34.277,
+   "end": 34.497,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 34.497,
+   "end": 34.777,
+   "beat": 7
+  },
+  {
+   "w": "bio.",
+   "start": 34.777,
+   "end": 34.957,
+   "beat": 7
+  },
+  {
+   "w": "Selon",
+   "start": 35.174,
+   "end": 35.514,
+   "beat": 8
+  },
+  {
+   "w": "le",
+   "start": 35.514,
+   "end": 35.594,
+   "beat": 8
+  },
+  {
+   "w": "Financial",
+   "start": 35.594,
+   "end": 35.954,
+   "beat": 8
+  },
+  {
+   "w": "Times,",
+   "start": 35.954,
+   "end": 36.414,
+   "beat": 8
+  },
+  {
+   "w": "c'est",
+   "start": 36.654,
+   "end": 36.754,
+   "beat": 8
+  },
+  {
+   "w": "Nissan",
+   "start": 36.754,
+   "end": 37.034,
+   "beat": 8
+  },
+  {
+   "w": "qui",
+   "start": 37.034,
+   "end": 37.274,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 37.274,
+   "end": 37.394,
+   "beat": 8
+  },
+  {
+   "w": "relancé",
+   "start": 37.394,
+   "end": 37.834,
+   "beat": 8
+  },
+  {
+   "w": "les",
+   "start": 37.834,
+   "end": 37.894,
+   "beat": 8
+  },
+  {
+   "w": "discussions",
+   "start": 37.894,
+   "end": 38.254,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 38.254,
+   "end": 38.494,
+   "beat": 8
+  },
+  {
+   "w": "fusion",
+   "start": 38.494,
+   "end": 38.794,
+   "beat": 8
+  },
+  {
+   "w": "avec",
+   "start": 38.794,
+   "end": 39.034,
+   "beat": 8
+  },
+  {
+   "w": "Honda.",
+   "start": 39.034,
+   "end": 39.314,
+   "beat": 8
+  },
+  {
+   "w": "Toyota,",
+   "start": 39.591,
+   "end": 39.931,
+   "beat": 9
+  },
+  {
+   "w": "lui,",
+   "start": 39.931,
+   "end": 40.271,
+   "beat": 9
+  },
+  {
+   "w": "refroidit",
+   "start": 40.271,
+   "end": 41.071,
+   "beat": 9
+  },
+  {
+   "w": "tout",
+   "start": 41.071,
+   "end": 41.231,
+   "beat": 9
+  },
+  {
+   "w": "le",
+   "start": 41.231,
+   "end": 41.291,
+   "beat": 9
+  },
+  {
+   "w": "monde :",
+   "start": 41.291,
+   "end": 41.511,
+   "beat": 9
+  },
+  {
+   "w": "aucune",
+   "start": 41.631,
+   "end": 41.851,
+   "beat": 9
+  },
+  {
+   "w": "prise",
+   "start": 41.851,
+   "end": 42.151,
+   "beat": 9
+  },
+  {
+   "w": "de",
+   "start": 42.151,
+   "end": 42.311,
+   "beat": 9
+  },
+  {
+   "w": "participation",
+   "start": 42.311,
+   "end": 42.971,
+   "beat": 9
+  },
+  {
+   "w": "à",
+   "start": 42.971,
+   "end": 43.171,
+   "beat": 9
+  },
+  {
+   "w": "l'étude.",
+   "start": 43.231,
+   "end": 43.571,
+   "beat": 9
+  },
+  {
+   "w": "Et",
+   "start": 43.743,
+   "end": 43.883,
+   "beat": 10
+  },
+  {
+   "w": "vendredi,",
+   "start": 43.883,
+   "end": 44.403,
+   "beat": 10
+  },
+  {
+   "w": "Nissan",
+   "start": 44.603,
+   "end": 44.883,
+   "beat": 10
+  },
+  {
+   "w": "a",
+   "start": 44.983,
+   "end": 45.043,
+   "beat": 10
+  },
+  {
+   "w": "rendu",
+   "start": 45.043,
+   "end": 45.323,
+   "beat": 10
+  },
+  {
+   "w": "2,39 %",
+   "start": 45.323,
+   "end": 46.203,
+   "beat": 10
+  },
+  {
+   "w": "à",
+   "start": 46.203,
+   "end": 46.383,
+   "beat": 10
+  },
+  {
+   "w": "281",
+   "start": 46.383,
+   "end": 47.283,
+   "beat": 10
+  },
+  {
+   "w": "yens.",
+   "start": 47.283,
+   "end": 47.683,
+   "beat": 10
+  },
+  {
+   "w": "Au",
+   "start": 47.865,
+   "end": 47.985,
+   "beat": 11
+  },
+  {
+   "w": "23",
+   "start": 47.985,
+   "end": 48.305,
+   "beat": 11
+  },
+  {
+   "w": "décembre,",
+   "start": 48.305,
+   "end": 48.905,
+   "beat": 11
+  },
+  {
+   "w": "l'action",
+   "start": 49.125,
+   "end": 49.365,
+   "beat": 11
+  },
+  {
+   "w": "perdait",
+   "start": 49.365,
+   "end": 49.745,
+   "beat": 11
+  },
+  {
+   "w": "plus",
+   "start": 49.745,
+   "end": 49.885,
+   "beat": 11
+  },
+  {
+   "w": "de",
+   "start": 49.885,
+   "end": 50.025,
+   "beat": 11
+  },
+  {
+   "w": "30 %",
+   "start": 50.025,
+   "end": 50.305,
+   "beat": 11
+  },
+  {
+   "w": "depuis",
+   "start": 50.665,
+   "end": 50.885,
+   "beat": 11
+  },
+  {
+   "w": "janvier.",
+   "start": 50.885,
+   "end": 51.305,
+   "beat": 11
+  },
+  {
+   "w": "Et",
+   "start": 51.403,
+   "end": 51.583,
+   "beat": 12
+  },
+  {
+   "w": "le",
+   "start": 51.583,
+   "end": 51.683,
+   "beat": 12
+  },
+  {
+   "w": "vrai",
+   "start": 51.683,
+   "end": 51.863,
+   "beat": 12
+  },
+  {
+   "w": "coupable",
+   "start": 51.863,
+   "end": 52.323,
+   "beat": 12
+  },
+  {
+   "w": "est",
+   "start": 52.323,
+   "end": 52.563,
+   "beat": 12
+  },
+  {
+   "w": "chinois :",
+   "start": 52.563,
+   "end": 52.963,
+   "beat": 12
+  },
+  {
+   "w": "BYD",
+   "start": 53.203,
+   "end": 53.643,
+   "beat": 12
+  },
+  {
+   "w": "lui",
+   "start": 53.643,
+   "end": 53.823,
+   "beat": 12
+  },
+  {
+   "w": "prend",
+   "start": 53.823,
+   "end": 54.083,
+   "beat": 12
+  },
+  {
+   "w": "des",
+   "start": 54.083,
+   "end": 54.243,
+   "beat": 12
+  },
+  {
+   "w": "ventes,",
+   "start": 54.243,
+   "end": 54.623,
+   "beat": 12
+  },
+  {
+   "w": "en",
+   "start": 54.623,
+   "end": 54.743,
+   "beat": 12
+  },
+  {
+   "w": "Asie",
+   "start": 54.743,
+   "end": 55.103,
+   "beat": 12
+  },
+  {
+   "w": "comme",
+   "start": 55.103,
+   "end": 55.323,
+   "beat": 12
+  },
+  {
+   "w": "en",
+   "start": 55.323,
+   "end": 55.443,
+   "beat": 12
+  },
+  {
+   "w": "Europe.",
+   "start": 55.443,
+   "end": 55.663,
+   "beat": 12
+  },
+  {
+   "w": "Renault,",
+   "start": 55.907,
+   "end": 56.407,
+   "beat": 13
+  },
+  {
+   "w": "grand",
+   "start": 56.487,
+   "end": 56.767,
+   "beat": 13
+  },
+  {
+   "w": "actionnaire",
+   "start": 56.767,
+   "end": 57.267,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 57.267,
+   "end": 57.367,
+   "beat": 13
+  },
+  {
+   "w": "Nissan,",
+   "start": 57.367,
+   "end": 57.687,
+   "beat": 13
+  },
+  {
+   "w": "pourrait",
+   "start": 57.947,
+   "end": 58.107,
+   "beat": 13
+  },
+  {
+   "w": "freiner",
+   "start": 58.107,
+   "end": 58.547,
+   "beat": 13
+  },
+  {
+   "w": "si",
+   "start": 58.547,
+   "end": 58.747,
+   "beat": 13
+  },
+  {
+   "w": "une",
+   "start": 58.747,
+   "end": 58.907,
+   "beat": 13
+  },
+  {
+   "w": "augmentation",
+   "start": 58.907,
+   "end": 59.367,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 59.367,
+   "end": 59.547,
+   "beat": 13
+  },
+  {
+   "w": "capital",
+   "start": 59.547,
+   "end": 59.987,
+   "beat": 13
+  },
+  {
+   "w": "le",
+   "start": 59.987,
+   "end": 60.327,
+   "beat": 13
+  },
+  {
+   "w": "dilue.",
+   "start": 60.327,
+   "end": 60.687,
+   "beat": 13
+  },
+  {
+   "w": "Prochain",
+   "start": 60.807,
+   "end": 61.187,
+   "beat": 14
+  },
+  {
+   "w": "rendez-vous :",
+   "start": 61.187,
+   "end": 61.367,
+   "beat": 14
+  },
+  {
+   "w": "le",
+   "start": 61.847,
+   "end": 61.907,
+   "beat": 14
+  },
+  {
+   "w": "nouveau",
+   "start": 61.907,
+   "end": 62.107,
+   "beat": 14
+  },
+  {
+   "w": "plan",
+   "start": 62.107,
+   "end": 62.387,
+   "beat": 14
+  },
+  {
+   "w": "de",
+   "start": 62.387,
+   "end": 62.507,
+   "beat": 14
+  },
+  {
+   "w": "Nissan,",
+   "start": 62.507,
+   "end": 62.867,
+   "beat": 14
+  },
+  {
+   "w": "attendu",
+   "start": 62.867,
+   "end": 63.507,
+   "beat": 14
+  },
+  {
+   "w": "en",
+   "start": 63.507,
+   "end": 63.607,
+   "beat": 14
+  },
+  {
+   "w": "février.",
+   "start": 63.607,
+   "end": 64.087,
+   "beat": 14
+  },
+  {
+   "w": "Alors,",
+   "start": 64.248,
+   "end": 64.468,
+   "beat": 15
+  },
+  {
+   "w": "sauvetage",
+   "start": 64.728,
+   "end": 65.148,
+   "beat": 15
+  },
+  {
+   "w": "à",
+   "start": 65.148,
+   "end": 65.228,
+   "beat": 15
+  },
+  {
+   "w": "la",
+   "start": 65.228,
+   "end": 65.328,
+   "beat": 15
+  },
+  {
+   "w": "japonaise…",
+   "start": 65.328,
+   "end": 65.928,
+   "beat": 15
+  },
+  {
+   "w": "ou",
+   "start": 65.928,
+   "end": 66.108,
+   "beat": 15
+  },
+  {
+   "w": "fin",
+   "start": 66.108,
+   "end": 66.328,
+   "beat": 15
+  },
+  {
+   "w": "de",
+   "start": 66.328,
+   "end": 66.448,
+   "beat": 15
+  },
+  {
+   "w": "son",
+   "start": 66.448,
+   "end": 66.588,
+   "beat": 15
+  },
+  {
+   "w": "indépendance ?",
+   "start": 66.588,
+   "end": 67.308,
+   "beat": 15
+  },
+  {
+   "w": "Les",
+   "start": 67.488,
+   "end": 67.648,
+   "beat": 16
+  },
+  {
+   "w": "grandes",
+   "start": 67.648,
+   "end": 67.888,
+   "beat": 16
+  },
+  {
+   "w": "alliances",
+   "start": 67.888,
+   "end": 68.288,
+   "beat": 16
+  },
+  {
+   "w": "se",
+   "start": 68.288,
+   "end": 68.768,
+   "beat": 16
+  },
+  {
+   "w": "nouent",
+   "start": 68.768,
+   "end": 69.108,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 69.108,
+   "end": 69.108,
+   "beat": 16
+  },
+  {
+   "w": "coulisses.",
+   "start": 69.108,
+   "end": 69.548,
+   "beat": 16
+  },
+  {
+   "w": "Sur",
+   "start": 69.788,
+   "end": 69.868,
+   "beat": 16
+  },
+  {
+   "w": "mon",
+   "start": 69.868,
+   "end": 70.008,
+   "beat": 16
+  },
+  {
+   "w": "canal",
+   "start": 70.008,
+   "end": 70.308,
+   "beat": 16
+  },
+  {
+   "w": "Telegram",
+   "start": 70.308,
+   "end": 71.168,
+   "beat": 16
+  },
+  {
+   "w": "gratuit,",
+   "start": 71.168,
+   "end": 71.168,
+   "beat": 16
+  },
+  {
+   "w": "plus",
+   "start": 71.468,
+   "end": 71.568,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 71.568,
+   "end": 71.708,
+   "beat": 16
+  },
+  {
+   "w": "22 000",
+   "start": 72.008,
+   "end": 72.188,
+   "beat": 16
+  },
+  {
+   "w": "personnes",
+   "start": 72.188,
+   "end": 72.708,
+   "beat": 16
+  },
+  {
+   "w": "reçoivent",
+   "start": 72.708,
+   "end": 73.328,
+   "beat": 16
+  },
+  {
+   "w": "l'actu",
+   "start": 73.428,
+   "end": 73.668,
+   "beat": 16
+  },
+  {
+   "w": "géopolitique",
+   "start": 73.668,
+   "end": 74.468,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 74.468,
+   "end": 74.568,
+   "beat": 16
+  },
+  {
+   "w": "financière",
+   "start": 74.568,
+   "end": 75.148,
+   "beat": 16
+  },
+  {
+   "w": "décortiquée,",
+   "start": 75.148,
+   "end": 75.748,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 75.968,
+   "end": 76.068,
+   "beat": 16
+  },
+  {
+   "w": "analyses",
+   "start": 76.068,
+   "end": 76.388,
+   "beat": 16
+  },
+  {
+   "w": "d'actions",
+   "start": 76.628,
+   "end": 76.808,
+   "beat": 16
+  },
+  {
+   "w": "détaillées",
+   "start": 76.808,
+   "end": 77.428,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 77.428,
+   "end": 77.628,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 77.628,
+   "end": 77.748,
+   "beat": 16
+  },
+  {
+   "w": "opportunités",
+   "start": 77.748,
+   "end": 78.528,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 78.528,
+   "end": 78.748,
+   "beat": 16
+  },
+  {
+   "w": "temps",
+   "start": 78.748,
+   "end": 78.888,
+   "beat": 16
+  },
+  {
+   "w": "réel.",
+   "start": 78.888,
+   "end": 79.308,
+   "beat": 16
+  },
+  {
+   "w": "Viens",
+   "start": 79.408,
+   "end": 79.608,
+   "beat": 16
+  },
+  {
+   "w": "voir",
+   "start": 79.608,
+   "end": 79.748,
+   "beat": 16
+  },
+  {
+   "w": "les",
+   "start": 79.748,
+   "end": 79.908,
+   "beat": 16
+  },
+  {
+   "w": "coulisses :",
+   "start": 79.908,
+   "end": 80.348,
+   "beat": 16
+  },
+  {
+   "w": "lien",
+   "start": 80.468,
+   "end": 80.748,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 80.748,
+   "end": 80.908,
+   "beat": 16
+  },
+  {
+   "w": "bio.",
+   "start": 80.908,
+   "end": 81.108,
+   "beat": 16
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "beat": 0,
+   "end": 0.38
+  },
+  {
+   "start": 0.38,
+   "lines": [
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "beat": 0,
+   "end": 1.24
+  },
+  {
+   "start": 1.24,
+   "lines": [
+    [
+     7,
+     8
+    ],
+    [
+     9
+    ]
+   ],
+   "beat": 0,
+   "end": 2.02
+  },
+  {
+   "start": 2.02,
+   "lines": [
+    [
+     10,
+     11
+    ],
+    [
+     12,
+     13
+    ]
+   ],
+   "beat": 0,
+   "end": 3.22
+  },
+  {
+   "start": 3.22,
+   "lines": [
+    [
+     14,
+     15
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "beat": 0,
+   "end": 4.32
+  },
+  {
+   "start": 4.32,
+   "lines": [
+    [
+     18,
+     19
+    ]
+   ],
+   "beat": 0,
+   "end": 5.004
+  },
+  {
+   "start": 5.004,
+   "lines": [
+    [
+     20,
+     21
+    ],
+    [
+     22
+    ]
+   ],
+   "beat": 1,
+   "end": 6.224
+  },
+  {
+   "start": 6.224,
+   "lines": [
+    [
+     23,
+     24
+    ],
+    [
+     25,
+     26
+    ]
+   ],
+   "beat": 1,
+   "end": 7.404
+  },
+  {
+   "start": 7.404,
+   "lines": [
+    [
+     27
+    ],
+    [
+     28,
+     29
+    ]
+   ],
+   "beat": 1,
+   "end": 8.844
+  },
+  {
+   "start": 8.844,
+   "lines": [
+    [
+     30,
+     31
+    ],
+    [
+     32,
+     33
+    ]
+   ],
+   "beat": 1,
+   "end": 10.004
+  },
+  {
+   "start": 10.004,
+   "lines": [
+    [
+     34,
+     35,
+     36
+    ]
+   ],
+   "beat": 1,
+   "end": 10.582
+  },
+  {
+   "start": 10.582,
+   "lines": [
+    [
+     37,
+     38
+    ]
+   ],
+   "beat": 2,
+   "end": 11.302
+  },
+  {
+   "start": 11.302,
+   "lines": [
+    [
+     39,
+     40
+    ]
+   ],
+   "beat": 2,
+   "end": 11.942
+  },
+  {
+   "start": 11.942,
+   "lines": [
+    [
+     41,
+     42
+    ],
+    [
+     43
+    ]
+   ],
+   "beat": 2,
+   "end": 12.542
+  },
+  {
+   "start": 12.542,
+   "lines": [
+    [
+     44,
+     45
+    ],
+    [
+     46
+    ]
+   ],
+   "beat": 2,
+   "end": 13.979
+  },
+  {
+   "start": 13.979,
+   "lines": [
+    [
+     47,
+     48
+    ]
+   ],
+   "beat": 3,
+   "end": 14.719
+  },
+  {
+   "start": 14.719,
+   "lines": [
+    [
+     49,
+     50
+    ]
+   ],
+   "beat": 3,
+   "end": 15.299
+  },
+  {
+   "start": 15.299,
+   "lines": [
+    [
+     51,
+     52
+    ],
+    [
+     53,
+     54
+    ]
+   ],
+   "beat": 3,
+   "end": 16.499
+  },
+  {
+   "start": 16.499,
+   "lines": [
+    [
+     55,
+     56
+    ],
+    [
+     57
+    ]
+   ],
+   "beat": 3,
+   "end": 17.699
+  },
+  {
+   "start": 17.699,
+   "lines": [
+    [
+     58,
+     59,
+     60
+    ],
+    [
+     61
+    ]
+   ],
+   "beat": 3,
+   "end": 18.899
+  },
+  {
+   "start": 18.899,
+   "lines": [
+    [
+     62,
+     63,
+     64
+    ]
+   ],
+   "beat": 3,
+   "end": 19.501
+  },
+  {
+   "start": 19.501,
+   "lines": [
+    [
+     65
+    ],
+    [
+     66
+    ]
+   ],
+   "beat": 4,
+   "end": 20.261
+  },
+  {
+   "start": 20.261,
+   "lines": [
+    [
+     67,
+     68
+    ],
+    [
+     69,
+     70
+    ]
+   ],
+   "beat": 4,
+   "end": 21.301
+  },
+  {
+   "start": 21.301,
+   "lines": [
+    [
+     71,
+     72
+    ]
+   ],
+   "beat": 4,
+   "end": 21.861
+  },
+  {
+   "start": 21.861,
+   "lines": [
+    [
+     73,
+     74
+    ],
+    [
+     75,
+     76
+    ]
+   ],
+   "beat": 4,
+   "end": 23.741
+  },
+  {
+   "start": 23.741,
+   "lines": [
+    [
+     77,
+     78,
+     79
+    ]
+   ],
+   "beat": 4,
+   "end": 24.628
+  },
+  {
+   "start": 24.628,
+   "lines": [
+    [
+     80,
+     81
+    ]
+   ],
+   "beat": 5,
+   "end": 25.188
+  },
+  {
+   "start": 25.188,
+   "lines": [
+    [
+     82,
+     83,
+     84
+    ],
+    [
+     85
+    ]
+   ],
+   "beat": 5,
+   "end": 26.048
+  },
+  {
+   "start": 26.048,
+   "lines": [
+    [
+     86,
+     87
+    ],
+    [
+     88,
+     89
+    ]
+   ],
+   "beat": 5,
+   "end": 26.988
+  },
+  {
+   "start": 26.988,
+   "lines": [
+    [
+     90,
+     91
+    ],
+    [
+     92
+    ]
+   ],
+   "beat": 5,
+   "end": 27.528
+  },
+  {
+   "start": 27.528,
+   "lines": [
+    [
+     93,
+     94
+    ],
+    [
+     95
+    ]
+   ],
+   "beat": 5,
+   "end": 28.488
+  },
+  {
+   "start": 28.488,
+   "lines": [
+    [
+     96
+    ]
+   ],
+   "beat": 5,
+   "end": 29.083
+  },
+  {
+   "start": 29.083,
+   "lines": [
+    [
+     97,
+     98
+    ],
+    [
+     99,
+     100
+    ]
+   ],
+   "beat": 6,
+   "end": 30.143
+  },
+  {
+   "start": 30.143,
+   "lines": [
+    [
+     101
+    ],
+    [
+     102,
+     103
+    ]
+   ],
+   "beat": 6,
+   "end": 30.803
+  },
+  {
+   "start": 30.803,
+   "lines": [
+    [
+     104,
+     105
+    ]
+   ],
+   "beat": 6,
+   "end": 31.437
+  },
+  {
+   "start": 31.437,
+   "lines": [
+    [
+     106,
+     107
+    ]
+   ],
+   "beat": 7,
+   "end": 32.037
+  },
+  {
+   "start": 32.037,
+   "lines": [
+    [
+     108,
+     109,
+     110
+    ]
+   ],
+   "beat": 7,
+   "end": 32.617
+  },
+  {
+   "start": 32.617,
+   "lines": [
+    [
+     111,
+     112,
+     113
+    ]
+   ],
+   "beat": 7,
+   "end": 33.417
+  },
+  {
+   "start": 33.417,
+   "lines": [
+    [
+     114,
+     115
+    ]
+   ],
+   "beat": 7,
+   "end": 34.277
+  },
+  {
+   "start": 34.277,
+   "lines": [
+    [
+     116,
+     117,
+     118
+    ]
+   ],
+   "beat": 7,
+   "end": 35.174
+  },
+  {
+   "start": 35.174,
+   "lines": [
+    [
+     119,
+     120
+    ],
+    [
+     121,
+     122
+    ]
+   ],
+   "beat": 8,
+   "end": 36.654
+  },
+  {
+   "start": 36.654,
+   "lines": [
+    [
+     123
+    ],
+    [
+     124,
+     125,
+     126
+    ]
+   ],
+   "beat": 8,
+   "end": 37.394
+  },
+  {
+   "start": 37.394,
+   "lines": [
+    [
+     127,
+     128
+    ],
+    [
+     129
+    ]
+   ],
+   "beat": 8,
+   "end": 38.254
+  },
+  {
+   "start": 38.254,
+   "lines": [
+    [
+     130,
+     131
+    ],
+    [
+     132,
+     133
+    ]
+   ],
+   "beat": 8,
+   "end": 39.591
+  },
+  {
+   "start": 39.591,
+   "lines": [
+    [
+     134,
+     135
+    ]
+   ],
+   "beat": 9,
+   "end": 40.271
+  },
+  {
+   "start": 40.271,
+   "lines": [
+    [
+     136,
+     137
+    ],
+    [
+     138,
+     139
+    ]
+   ],
+   "beat": 9,
+   "end": 41.631
+  },
+  {
+   "start": 41.631,
+   "lines": [
+    [
+     140,
+     141
+    ]
+   ],
+   "beat": 9,
+   "end": 42.151
+  },
+  {
+   "start": 42.151,
+   "lines": [
+    [
+     142,
+     143
+    ]
+   ],
+   "beat": 9,
+   "end": 42.971
+  },
+  {
+   "start": 42.971,
+   "lines": [
+    [
+     144,
+     145
+    ]
+   ],
+   "beat": 9,
+   "end": 43.743
+  },
+  {
+   "start": 43.743,
+   "lines": [
+    [
+     146,
+     147
+    ]
+   ],
+   "beat": 10,
+   "end": 44.603
+  },
+  {
+   "start": 44.603,
+   "lines": [
+    [
+     148,
+     149
+    ],
+    [
+     150,
+     151
+    ]
+   ],
+   "beat": 10,
+   "end": 46.203
+  },
+  {
+   "start": 46.203,
+   "lines": [
+    [
+     152,
+     153,
+     154
+    ]
+   ],
+   "beat": 10,
+   "end": 47.865
+  },
+  {
+   "start": 47.865,
+   "lines": [
+    [
+     155,
+     156
+    ],
+    [
+     157
+    ]
+   ],
+   "beat": 11,
+   "end": 49.125
+  },
+  {
+   "start": 49.125,
+   "lines": [
+    [
+     158,
+     159
+    ]
+   ],
+   "beat": 11,
+   "end": 49.745
+  },
+  {
+   "start": 49.745,
+   "lines": [
+    [
+     160,
+     161
+    ],
+    [
+     162,
+     163
+    ]
+   ],
+   "beat": 11,
+   "end": 50.885
+  },
+  {
+   "start": 50.885,
+   "lines": [
+    [
+     164
+    ]
+   ],
+   "beat": 11,
+   "end": 51.403
+  },
+  {
+   "start": 51.403,
+   "lines": [
+    [
+     165,
+     166,
+     167
+    ],
+    [
+     168
+    ]
+   ],
+   "beat": 12,
+   "end": 52.323
+  },
+  {
+   "start": 52.323,
+   "lines": [
+    [
+     169,
+     170
+    ]
+   ],
+   "beat": 12,
+   "end": 53.203
+  },
+  {
+   "start": 53.203,
+   "lines": [
+    [
+     171,
+     172,
+     173
+    ]
+   ],
+   "beat": 12,
+   "end": 54.083
+  },
+  {
+   "start": 54.083,
+   "lines": [
+    [
+     174,
+     175
+    ]
+   ],
+   "beat": 12,
+   "end": 54.623
+  },
+  {
+   "start": 54.623,
+   "lines": [
+    [
+     176,
+     177,
+     178
+    ]
+   ],
+   "beat": 12,
+   "end": 55.323
+  },
+  {
+   "start": 55.323,
+   "lines": [
+    [
+     179,
+     180
+    ]
+   ],
+   "beat": 12,
+   "end": 55.907
+  },
+  {
+   "start": 55.907,
+   "lines": [
+    [
+     181,
+     182
+    ],
+    [
+     183
+    ]
+   ],
+   "beat": 13,
+   "end": 57.267
+  },
+  {
+   "start": 57.267,
+   "lines": [
+    [
+     184,
+     185
+    ]
+   ],
+   "beat": 13,
+   "end": 57.947
+  },
+  {
+   "start": 57.947,
+   "lines": [
+    [
+     186
+    ],
+    [
+     187,
+     188
+    ]
+   ],
+   "beat": 13,
+   "end": 58.747
+  },
+  {
+   "start": 58.747,
+   "lines": [
+    [
+     189,
+     190
+    ]
+   ],
+   "beat": 13,
+   "end": 59.367
+  },
+  {
+   "start": 59.367,
+   "lines": [
+    [
+     191,
+     192
+    ],
+    [
+     193,
+     194
+    ]
+   ],
+   "beat": 13,
+   "end": 60.807
+  },
+  {
+   "start": 60.807,
+   "lines": [
+    [
+     195
+    ],
+    [
+     196
+    ]
+   ],
+   "beat": 14,
+   "end": 61.847
+  },
+  {
+   "start": 61.847,
+   "lines": [
+    [
+     197,
+     198
+    ],
+    [
+     199
+    ]
+   ],
+   "beat": 14,
+   "end": 62.387
+  },
+  {
+   "start": 62.387,
+   "lines": [
+    [
+     200,
+     201
+    ]
+   ],
+   "beat": 14,
+   "end": 62.867
+  },
+  {
+   "start": 62.867,
+   "lines": [
+    [
+     202,
+     203
+    ],
+    [
+     204
+    ]
+   ],
+   "beat": 14,
+   "end": 64.248
+  },
+  {
+   "start": 64.248,
+   "lines": [
+    [
+     205
+    ],
+    [
+     206,
+     207
+    ]
+   ],
+   "beat": 15,
+   "end": 65.228
+  },
+  {
+   "start": 65.228,
+   "lines": [
+    [
+     208,
+     209
+    ]
+   ],
+   "beat": 15,
+   "end": 65.928
+  },
+  {
+   "start": 65.928,
+   "lines": [
+    [
+     210,
+     211,
+     212
+    ]
+   ],
+   "beat": 15,
+   "end": 66.448
+  },
+  {
+   "start": 66.448,
+   "lines": [
+    [
+     213,
+     214
+    ]
+   ],
+   "beat": 15,
+   "end": 67.488
+  },
+  {
+   "start": 67.488,
+   "lines": [
+    [
+     215,
+     216
+    ],
+    [
+     217
+    ]
+   ],
+   "beat": 16,
+   "end": 68.288
+  },
+  {
+   "start": 68.288,
+   "lines": [
+    [
+     218,
+     219,
+     220
+    ],
+    [
+     221
+    ]
+   ],
+   "beat": 16,
+   "end": 69.788
+  },
+  {
+   "start": 69.788,
+   "lines": [
+    [
+     222,
+     223,
+     224
+    ],
+    [
+     225
+    ]
+   ],
+   "beat": 16,
+   "end": 71.168
+  },
+  {
+   "start": 71.168,
+   "lines": [
+    [
+     226,
+     227
+    ],
+    [
+     228,
+     229
+    ]
+   ],
+   "beat": 16,
+   "end": 72.188
+  },
+  {
+   "start": 72.188,
+   "lines": [
+    [
+     230
+    ],
+    [
+     231,
+     232
+    ]
+   ],
+   "beat": 16,
+   "end": 73.668
+  },
+  {
+   "start": 73.668,
+   "lines": [
+    [
+     233
+    ],
+    [
+     234,
+     235
+    ]
+   ],
+   "beat": 16,
+   "end": 75.148
+  },
+  {
+   "start": 75.148,
+   "lines": [
+    [
+     236
+    ],
+    [
+     237,
+     238
+    ]
+   ],
+   "beat": 16,
+   "end": 76.628
+  },
+  {
+   "start": 76.628,
+   "lines": [
+    [
+     239
+    ],
+    [
+     240
+    ]
+   ],
+   "beat": 16,
+   "end": 77.428
+  },
+  {
+   "start": 77.428,
+   "lines": [
+    [
+     241,
+     242
+    ],
+    [
+     243
+    ]
+   ],
+   "beat": 16,
+   "end": 78.528
+  },
+  {
+   "start": 78.528,
+   "lines": [
+    [
+     244,
+     245
+    ],
+    [
+     246
+    ]
+   ],
+   "beat": 16,
+   "end": 79.408
+  },
+  {
+   "start": 79.408,
+   "lines": [
+    [
+     247,
+     248,
+     249
+    ],
+    [
+     250
+    ]
+   ],
+   "beat": 16,
+   "end": 80.468
+  },
+  {
+   "start": 80.468,
+   "lines": [
+    [
+     251,
+     252,
+     253
+    ]
+   ],
+   "beat": 16,
+   "end": 81.444
+  }
+ ],
+ "overlays": [
+  {
+   "type": "date",
+   "text": "SAMEDI 26 DÉCEMBRE 2026 · TOKYO",
+   "until_beat": 0,
+   "start": 0.0,
+   "end": 5.004
+  },
+  {
+   "type": "screen_logos",
+   "kicker": "NISSAN · JEU. 24 DÉC.",
+   "value_from": 0,
+   "value_to": 12.75,
+   "decimals": 2,
+   "prefix": "+",
+   "suffix": " %",
+   "color": "green",
+   "pill": "TOYOTA ET HONDA À LA MANŒUVRE",
+   "keys": [
+    "NSANY",
+    "TM",
+    "HMC"
+   ],
+   "desc": "NeroSignal · 25 déc. 2026 · Investing.com via Yahoo Finance · 24 déc. 2026",
+   "start": 0.0,
+   "end": 5.004
+  },
+  {
+   "type": "stock",
+   "key": "NSANY",
+   "name": "Nissan",
+   "sub": "plus haut en séance · 292,8 ¥ · jeu. 24 déc.",
+   "pct": "+14,55 %",
+   "up": true,
+   "size": "big",
+   "y": 1500,
+   "at_word": 0,
+   "start": 5.004,
+   "end": 10.582
+  },
+  {
+   "type": "source",
+   "text": "Investing.com via Yahoo Finance · 24 déc. 2026 · StockAnalysis · 24 déc. 2026",
+   "start": 5.004,
+   "end": 10.582
+  },
+  {
+   "type": "news",
+   "at_word": 3,
+   "left": "REUTERS",
+   "right": "23 DÉC. 2026",
+   "tag": "RIVAL N°1",
+   "headline": "Toyota propose à Nissan sa technologie hybride et une coopération sur les moteurs",
+   "highlight": "technologie hybride",
+   "sub": "selon une source de Reuters · Investing.com via Yahoo Finance · 24 déc. 2026",
+   "start": 11.402,
+   "end": 13.979
+  },
+  {
+   "type": "stock",
+   "key": "TM",
+   "name": "Toyota",
+   "sub": "jeu. 24 déc. · Tokyo",
+   "pct": "−1,3 %",
+   "up": false,
+   "y": 1500,
+   "at_word": 9,
+   "start": 13.342,
+   "end": 13.979
+  },
+  {
+   "type": "stock",
+   "key": "HMC",
+   "name": "Honda",
+   "sub": "NHK : rapprochement, y compris au capital",
+   "pct": "−2,9 %",
+   "up": false,
+   "size": "big",
+   "y": 1500,
+   "at_word": 3,
+   "start": 14.819,
+   "end": 19.501
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "FUSION RATÉE",
+    "EN FÉVRIER 2025"
+   ],
+   "at_word": 5,
+   "until_word": 13,
+   "start": 15.419,
+   "end": 18.099
+  },
+  {
+   "type": "source",
+   "text": "UrduPoint (Reuters, NHK) · 24 déc. 2026 · StockAnalysis · 24 déc. 2026",
+   "start": 13.979,
+   "end": 19.501
+  },
+  {
+   "type": "screen_counter",
+   "logo": "NSANY",
+   "kicker": "NISSAN · CASH BRÛLÉ",
+   "value_from": 0,
+   "value_to": 493,
+   "decimals": 0,
+   "suffix": "",
+   "color": "red",
+   "pill": "MILLIARDS DE YENS · EN 6 MOIS",
+   "desc": "branche auto, avril → sept. · Investing.com via Yahoo Finance · 24 déc. 2026 · Seoul Economic Daily · 25 déc. 2026",
+   "start": 19.501,
+   "end": 24.488
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "DETTE · À PAYER EN 2027",
+    "logo": "JPY",
+    "value_to": 600,
+    "decimals": 0,
+    "prefix": "≈ ",
+    "suffix": "",
+    "color": "red",
+    "desc": "milliards de yens, dont 405 d'échéances · LSEG via Seoul Economic Daily · 25 déc. 2026"
+   },
+   "b_at_word": 14,
+   "b": {
+    "kicker": "EMPLOIS SUPPRIMÉS",
+    "logo": "NSANY",
+    "value_to": 20000,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": "",
+    "color": "red",
+    "desc": "et 7 usines fermées · Seoul Economic Daily · 25 déc. 2026"
+   },
+   "start": 24.488,
+   "end": 29.083,
+   "b_t": 28.008,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "QUI VA TENDRE",
+    "LA MAIN À NISSAN ?"
+   ],
+   "at_word": 1,
+   "start": 29.543,
+   "end": 31.437
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_3435c02c_top.jpg",
+   "bio_at_word": 12,
+   "start": 31.437,
+   "end": 35.174,
+   "bio_t": 34.777
+  },
+  {
+   "type": "news",
+   "at_word": 0,
+   "left": "FINANCIAL TIMES",
+   "right": "23 DÉC. 2026",
+   "tag": "RÉVÉLATION",
+   "headline": "Nissan a relancé des discussions de fusion avec Honda, près de deux ans après l'échec",
+   "highlight": "relancé",
+   "sub": "Nissan : « nous étudions diverses possibilités » · The Next Web · 24 déc. 2026",
+   "start": 35.174,
+   "end": 39.591
+  },
+  {
+   "type": "stock",
+   "key": "HMC",
+   "name": "Honda",
+   "sub": "partenaire de fusion ?",
+   "pct": "FUSION ?",
+   "up": true,
+   "y": 1500,
+   "at_word": 14,
+   "start": 39.034,
+   "end": 39.591
+  },
+  {
+   "type": "stock",
+   "key": "TM",
+   "name": "Toyota",
+   "sub": "« pas d'alliance au capital pour l'instant »",
+   "pct": "NON",
+   "up": false,
+   "y": 1500,
+   "at_word": 0,
+   "start": 39.591,
+   "end": 43.743
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "PAS DE PRISE",
+    "DE PARTICIPATION"
+   ],
+   "at_word": 6,
+   "start": 41.631,
+   "end": 43.743
+  },
+  {
+   "type": "source",
+   "text": "UrduPoint (Reuters, NHK) · 24 déc. 2026",
+   "start": 39.591,
+   "end": 43.743
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "JEU. 24 DÉC. · CLÔTURE",
+    "logo": "NSANY",
+    "value_to": 288.2,
+    "decimals": 1,
+    "suffix": " ¥",
+    "color": "green",
+    "desc": "+12,75 % · NeroSignal · 25 déc. 2026"
+   },
+   "b_at_word": 4,
+   "b": {
+    "kicker": "VEN. 25 DÉC. · CLÔTURE",
+    "logo": "NSANY",
+    "value_to": 281.3,
+    "decimals": 1,
+    "suffix": " ¥",
+    "color": "red",
+    "desc": "−2,39 % · NeroSignal · 25 déc. 2026"
+   },
+   "start": 43.743,
+   "end": 47.865,
+   "b_t": 45.043
+  },
+  {
+   "type": "tickers",
+   "title": "NISSAN EN BOURSE · AU 23/12",
+   "rows": [
+    {
+     "name": "Depuis janvier",
+     "pct": "> −30 %",
+     "at_word": 7,
+     "up": false,
+     "key": "NSANY",
+     "t": 49.975
+    },
+    {
+     "name": "Valeur boursière",
+     "pct": "949 Md¥",
+     "at_word": 9,
+     "up": false,
+     "key": "JPY",
+     "t": 50.835
+    }
+   ],
+   "start": 47.865,
+   "end": 51.403
+  },
+  {
+   "type": "source",
+   "text": "Seoul Economic Daily · 25 déc. 2026 · Bloomberg via Investing.com via Yahoo Finance · 24 déc. 2026",
+   "start": 47.865,
+   "end": 51.403
+  },
+  {
+   "type": "tickers",
+   "title": "LA PRESSION CHINOISE",
+   "rows": [
+    {
+     "name": "Asie du Sud-Est",
+     "pct": "VENTES",
+     "at_word": 12,
+     "up": false,
+     "key": "BYD",
+     "t": 54.693
+    },
+    {
+     "name": "Europe",
+     "pct": "VENTES",
+     "at_word": 15,
+     "up": false,
+     "key": "BYD",
+     "t": 55.393
+    }
+   ],
+   "start": 51.403,
+   "end": 55.907
+  },
+  {
+   "type": "source",
+   "text": "Reuters via The Next Web · 24 déc. 2026",
+   "start": 51.403,
+   "end": 55.907
+  },
+  {
+   "type": "stock",
+   "key": "RNO",
+   "name": "Renault",
+   "sub": "grand actionnaire de Nissan",
+   "pct": "DILUTION ?",
+   "up": false,
+   "size": "big",
+   "y": 1500,
+   "at_word": 0,
+   "start": 55.907,
+   "end": 60.807
+  },
+  {
+   "type": "source",
+   "text": "Nikkei via Seoul Economic Daily · 25 déc. 2026",
+   "start": 55.907,
+   "end": 60.807
+  },
+  {
+   "type": "ticket",
+   "at_word": 0,
+   "title": "À SURVEILLER",
+   "subtitle": "le dossier Nissan",
+   "rows": [
+    [
+     "Février 2027",
+     "nouveau plan",
+     "NSANY"
+    ],
+    [
+     "Honda",
+     "fusion relancée ?",
+     "HMC"
+    ],
+    [
+     "Toyota",
+     "hybrides, sans capital",
+     "TM"
+    ]
+   ],
+   "total": [
+    "Dette 2027",
+    "≈ 600 Md¥"
+   ],
+   "start": 60.807,
+   "end": 64.248
+  },
+  {
+   "type": "source",
+   "text": "The Next Web · 24 déc. 2026 · Seoul Economic Daily · 25 déc. 2026",
+   "start": 60.807,
+   "end": 64.248
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "SAUVETAGE…",
+    "OU ABSORPTION ?"
+   ],
+   "at_word": 0,
+   "start": 64.248,
+   "end": 67.488
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Nissan, Toyota, Honda : les coulisses décryptées",
+   "imgs": [
+    "tg_1eaa56f0.jpg",
+    "tg_3435c02c_top.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 14,
+   "bio_at_word": 38,
+   "button": "ACCÈS GRATUIT",
+   "start": 67.488,
+   "end": 81.354,
+   "subs_t": 72.008,
+   "bio_t": 80.908
+  }
+ ],
+ "bg": [
+  {
+   "screen": true,
+   "under": {
+    "clip": "b0.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep140_nissan_rivaux/broll/b0.mp4",
+   "start": 0.0,
+   "end": 5.004,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b0b.mp4",
+   "start": 5.004,
+   "end": 8.984,
+   "beat": 1
+  },
+  {
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "at_word": 11,
+   "src": "episodes/ep140_nissan_rivaux/broll/b1.mp4",
+   "start": 8.984,
+   "end": 10.582,
+   "beat": 1
+  },
+  {
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b2.mp4",
+   "start": 10.582,
+   "end": 13.979,
+   "beat": 2
+  },
+  {
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b3.mp4",
+   "start": 13.979,
+   "end": 19.501,
+   "beat": 3
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep140_nissan_rivaux/broll/b4.mp4",
+   "start": 19.501,
+   "end": 24.488,
+   "beat": 4
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep140_nissan_rivaux/broll/b5.mp4",
+   "start": 24.488,
+   "end": 29.083,
+   "beat": 5
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b6.mp4",
+   "start": 29.083,
+   "end": 31.437,
+   "beat": 6
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b7.mp4",
+   "start": 31.437,
+   "end": 35.174,
+   "beat": 7
+  },
+  {
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b8.mp4",
+   "start": 35.174,
+   "end": 39.591,
+   "beat": 8
+  },
+  {
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b9.mp4",
+   "start": 39.591,
+   "end": 43.743,
+   "beat": 9
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep140_nissan_rivaux/broll/b10.mp4",
+   "start": 43.743,
+   "end": 47.865,
+   "beat": 10
+  },
+  {
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b11.mp4",
+   "start": 47.865,
+   "end": 51.403,
+   "beat": 11
+  },
+  {
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b12.mp4",
+   "start": 51.403,
+   "end": 55.907,
+   "beat": 12
+  },
+  {
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b13.mp4",
+   "start": 55.907,
+   "end": 60.807,
+   "beat": 13
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b14.mp4",
+   "start": 60.807,
+   "end": 64.248,
+   "beat": 14
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.35,
+   "inset": 0,
+   "src": "episodes/ep140_nissan_rivaux/broll/b15.mp4",
+   "start": 64.248,
+   "end": 67.488,
+   "beat": 15
+  },
+  {
+   "blur_prev": true,
+   "start": 67.488,
+   "end": 83.154,
+   "beat": 16
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 0.1,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 0.3,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 0.39,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 0.48,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 5.004,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 8.934,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 10.532,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 11.402,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 13.342,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 13.929,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 14.819,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 15.419,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 19.441,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 19.621,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 24.458,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 24.608,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 28.008,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 28.058,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 29.543,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 31.387,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 31.437,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 34.777,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 35.124,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 35.174,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 39.034,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 39.541,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 39.591,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 41.631,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 43.683,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 43.863,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 45.043,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 45.093,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 47.865,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 49.975,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 50.835,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 51.353,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 51.403,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 54.693,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 55.393,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 55.857,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 55.907,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 60.757,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 60.807,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 64.198,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 64.248,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 67.438,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 67.538,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 67.838,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 72.008,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 80.754,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 80.908,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 81.354,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   81.354,
+   84.154
+  ]
+ ],
+ "endcard": {
+  "start": 81.354,
+  "button": "ACCÈS GRATUIT",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "26 décembre 2026"
+}

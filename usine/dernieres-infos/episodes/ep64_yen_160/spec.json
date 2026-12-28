@@ -1,0 +1,400 @@
+{
+ "id": "ep64_yen_160",
+ "date_label": "29 novembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "Chaque nuit, je fais le tri dans le bruit pour toi",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://startupfortune.com/tokyo-inflation-backs-a-bank-of-japan-hike-that-may-not-rescue-the-yen/",
+  "https://fattail.ai/global-tightening-wave-tokyo-cpi-boj-dec-18-ecb-bok-fed/",
+  "https://finance.biggo.com/news/e93be02c-7bc3-4c1b-942a-287a7745ed23",
+  "https://www.asiae.co.kr/en/article/2026112714481942303",
+  "https://www.xtb.com/fr/analyses-marches/sp-500-petrole-yen-marches-a-surveiller",
+  "https://admiralmarkets.com/fr/analyses/actualite-marches/bourse-lundi-30-novembre-2026-apercu-week-end"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Tout le monde regarde l'OPEP ce dimanche. Le vrai danger, lui, est au Japon.",
+   "say": "Tout le monde regarde l'OPEP ce dimanche... Le vrai danger, lui, est au Japon.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.33
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "Dimanche 29 novembre 2026 · Tokyo",
+     "until_beat": 0
+    },
+    {
+     "type": "news",
+     "at_word": 8,
+     "left": "YEN · BANQUE DU JAPON",
+     "right": "27 NOV.",
+     "tag": "PERSONNE N'EN PARLE",
+     "headline": "Le yen frôle les 160 pour un dollar, la Banque du Japon envisage une hausse de taux en décembre",
+     "highlight": "160 pour un dollar",
+     "sub": "Startup Fortune · 27 nov. 2026 · BigGo Finance · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : il faut désormais près de 160 yens pour un seul dollar.",
+   "say": "Et ce n'est pas le pire... il faut désormais près de cent soixante yens pour un seul dollar.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "DOLLAR / YEN · VEN. 27 NOV.",
+     "value_from": 140,
+     "value_to": 159.3,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " ¥",
+     "color": "red",
+     "pill": "AU-DESSUS DE 160 LES 12 ET 13 NOV.",
+     "desc": "1 dollar ≈ 159,3 yens · Startup Fortune · 27 nov. 2026 · FatTail · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Cette barre, Tokyo la connaît : cet été, le Japon a dépensé plus de 15 000 milliards de yens pour défendre sa monnaie.",
+   "say": "Cette barre, Tokyo la connaît... cet été, le Japon a dépensé plus de quinze mille milliards de yens pour défendre sa monnaie.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "TOKYO DÉFEND LE YEN · ÉTÉ 2026",
+     "value_from": 0,
+     "value_to": 96,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " MDS $",
+     "color": "gold",
+     "pill": "15 400 MDS DE YENS",
+     "desc": "Record · 30 juil.–26 août · opération conjointe avec les États-Unis, le yen à près de 164 · AFP via Startup Fortune · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et à Tokyo, les prix repartent : l'inflation hors produits frais grimpe à 2,9 %, contre 2,6 % en octobre.",
+   "say": "Et à Tokyo, les prix repartent... l'inflation hors produits frais grimpe à près de trois pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "INFLATION TOKYO · OCTOBRE",
+      "value_to": 2.6,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "Hors produits frais, sur un an"
+     },
+     "b_at_word": 12,
+     "b": {
+      "kicker": "INFLATION TOKYO · NOVEMBRE",
+      "value_to": 2.9,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "Estimation provisoire · FatTail · 27 nov. 2026 · Startup Fortune · 27 nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Résultat : à la Banque du Japon, un membre du conseil, Tamura, veut accélérer les hausses de taux.",
+   "say": "Résultat... à la Banque du Japon, un membre du conseil, Tamura, veut accélérer les hausses de taux.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 10,
+     "left": "BANQUE DU JAPON · YAMANASHI",
+     "right": "26 NOV.",
+     "tag": "CITATION",
+     "headline": "« Répondre rapidement aux signes de dérapage des prix, y compris en accélérant le rythme des hausses de taux »",
+     "highlight": "accélérant le rythme",
+     "sub": "Naoki Tamura, membre du conseil · FatTail · 27 nov. 2026 · Asia Business Daily · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi ça te concerne, toi ?",
+   "say": "Alors... pourquoi ça te concerne, toi ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.48
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ALORS, POURQUOI",
+      "ÇA TE CONCERNE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Le discours de lundi, je le décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Le discours de lundi, je le décortique en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.55
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Pendant des années, la planète a emprunté en yens pour presque rien, et placé cet argent ailleurs.",
+   "say": "Pendant des années, la planète a emprunté en yens pour presque rien... et placé cet argent ailleurs.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE CARRY TRADE",
+      "EMPRUNTER EN YENS"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Le jour où ce mécanisme s'est grippé, le 5 août 2024, la Bourse de Tokyo a chuté de 12 % en une seule séance.",
+   "say": "Le jour où ce mécanisme s'est grippé, le cinq août deux mille vingt-quatre, la Bourse de Tokyo a chuté de douze pour cent... en une seule séance.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "TOPIX · 5 AOÛT 2024",
+     "value_from": 0,
+     "value_to": 12,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": " %",
+     "color": "red",
+     "pill": "EN UNE SÉANCE",
+     "desc": "Débouclage du carry trade · Startup Fortune · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Toyota, Nissan, SoftBank : à 160, les géants japonais voient leurs bénéfices bouger.",
+   "say": "Toyota, Nissan, SoftBank... à cent soixante, les géants japonais voient leurs bénéfices bouger.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "LE SEUIL DES 160 YENS",
+     "value_from": 140,
+     "value_to": 160,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " ¥",
+     "color": "red",
+     "pill": "PRIX IMPORTÉS & BÉNÉFICES",
+     "keys": [
+      "TM",
+      "NSANY",
+      "SFTBY"
+     ],
+     "desc": "Fourchette attendue 158–161 cette semaine · BigGo Finance · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En face, la Fed : les marchés voient à 94 % une hausse de ses taux le 9 décembre.",
+   "say": "En face, la Fed... les marchés voient à plus de neuf chances sur dix une hausse de ses taux, le neuf décembre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.42
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_gauge",
+     "kicker": "HAUSSE DE LA FED LE 9 DÉC. ?",
+     "pill": "94,4 % SELON RATEWATCH",
+     "desc": "27 nov., 9 h 05 (New York) · FatTail · 27 nov. 2026 · 97-98 % selon le CME FedWatch · Startup Fortune · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et pour une hausse de la Banque du Japon le 18 décembre, les paris dépassent déjà 70 %.",
+   "say": "Et pour une hausse de la Banque du Japon le dix-huit décembre, les paris dépassent déjà soixante-dix pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "HAUSSE DE LA BANQUE DU JAPON · 18 DÉC.",
+     "value_from": 0,
+     "value_to": 70,
+     "decimals": 0,
+     "prefix": "> ",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "TAUX : 1,25 % → 1,50 % ?",
+     "desc": "BigGo Finance · 27 nov. 2026 · près de 80 % selon le Nikkei · Asia Business Daily · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : lundi, 2 h 05 heure de Paris. Kazuo Ueda parle à Nagoya.",
+   "say": "Prochain rendez-vous... lundi, deux heures cinq, heure de Paris. Kazuo Ueda parle à Nagoya.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "AGENDA · JAPON",
+     "right": "LUN. 30 NOV. · 2 H 05",
+     "tag": "UEDA",
+     "headline": "Le gouverneur de la Banque du Japon s'exprime à Nagoya, trois semaines avant la décision du 18 décembre",
+     "highlight": "18 décembre",
+     "sub": "10 h 05 à Tokyo · FatTail · 27 nov. 2026 · Admirals · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et toi : le yen peut-il refaire trembler les marchés mondiaux ? Dis-le en commentaire.",
+   "say": "Et toi... le yen peut-il refaire trembler les marchés mondiaux ? Dis-le en commentaire.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE YEN VA-T-IL",
+      "REFAIRE TREMBLER ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Chaque nuit, je fais le tri dans le bruit pour toi. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Chaque nuit, je fais le tri dans le bruit pour toi... Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà... Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Yen à 160 : ce qu'Ueda peut changer lundi",
+     "imgs": [
+      "tg_4b2fa9a8.jpg",
+      "tg_1eaa56f0.jpg",
+      "tg_38e4f34b.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 32,
+     "bio_at_word": 41,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

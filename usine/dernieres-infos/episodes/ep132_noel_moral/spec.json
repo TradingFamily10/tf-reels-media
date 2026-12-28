@@ -1,0 +1,527 @@
+{
+ "id": "ep132_noel_moral",
+ "date_label": "23 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "question",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Les tickets de caisse disent une chose, le moral en dit une autre",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html",
+  "https://qz.com/us-consumer-confidence-drops-december-conference-board-122226",
+  "https://www.advisorperspectives.com/dshort/updates/2026/12/22/consumer-confidence-conference-board-december-2026",
+  "https://stockanalysis.com/news/conference-board-consumer-confidence-december-2026/",
+  "https://www.marketscreener.com/news/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-ce7959dad989f32d",
+  "https://newsable.asianetnews.com/markets/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows-articleshow-qrb5co6",
+  "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/",
+  "https://babypips.com/news/daily-financial-forex-market-recap-2026-12-22"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Noël en fanfare aux États-Unis. Et pourtant, le moral des Américains s'effondre.",
+   "say": "Noël en fanfare aux États-Unis. Et pourtant… le moral des Américains s'effondre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 23 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ILS DÉPENSENT…",
+      "MAIS ILS ONT PEUR ?"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "USD",
+     "name": "Moral des ménages US",
+     "sub": "Conference Board · décembre",
+     "pct": "−10,2 pts",
+     "up": false,
+     "y": 1500,
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "text": "Selon Mastercard, les ventes des fêtes grimpent de 5,7 % : la meilleure année depuis 2022.",
+   "say": "Selon Mastercard, les ventes des fêtes grimpent de plus de cinq pour cent : la meilleure année depuis deux mille vingt-deux.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "VENTES DES FÊTES · ÉTATS-UNIS",
+     "value_from": 0,
+     "value_to": 5.7,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "MEILLEURE ANNÉE DEPUIS 2022",
+     "desc": "sur un an · Mastercard SpendingPulse via Stocktwits · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En ligne, c'est même +13,7 %.",
+   "say": "En ligne, c'est même près de quatorze pour cent.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "EN LIGNE : +13,7 %",
+      "EN MAGASIN : +2,9 %"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Mastercard SpendingPulse via Stocktwits · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire. Mardi, la confiance des ménages a plongé de 10 points.",
+   "say": "Et ce n'est pas le pire. Mardi, la confiance des ménages a plongé de dix points.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 6,
+     "left": "CONFERENCE BOARD",
+     "right": "22 DÉC. 2026",
+     "tag": "CONFIANCE DES MÉNAGES",
+     "headline": "La confiance des consommateurs américains chute de 10,2 points en décembre",
+     "highlight": "chute de 10,2 points",
+     "sub": "Conference Board · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "De 102,4 à 92,2. Les économistes attendaient 102.",
+   "say": "De cent deux… à quatre-vingt-douze. Les économistes attendaient cent deux.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "CONFIANCE · NOVEMBRE",
+      "logo": "USD",
+      "value_to": 102.4,
+      "decimals": 1,
+      "color": "gold",
+      "desc": "révisé (103,3 publié)"
+     },
+     "b_at_word": 3,
+     "b": {
+      "kicker": "CONFIANCE · DÉCEMBRE",
+      "logo": "USD",
+      "value_to": 92.2,
+      "decimals": 1,
+      "color": "red",
+      "desc": "attendu : 102 · Quartz · 22 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "La pire chute depuis avril 2020, en plein confinement.",
+   "say": "La pire chute depuis avril deux mille vingt, en plein confinement.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PIRE CHUTE",
+      "DEPUIS AVRIL 2020"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Advisor Perspectives · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les attentes à six mois tombent à 73,8, sous 80 : un signal de récession, selon le Conference Board.",
+   "say": "Les attentes à six mois tombent sous quatre-vingts : un signal de récession, selon le Conference Board.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b6.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "ATTENTES À 6 MOIS",
+     "value_from": 83.0,
+     "value_to": 73.8,
+     "decimals": 1,
+     "color": "red",
+     "pill": "SOUS 80 : SIGNAL DE RÉCESSION",
+     "desc": "83,0 en novembre · Conference Board via StockAnalysis · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi ont-ils si peur ?",
+   "say": "Alors… pourquoi ont-ils si peur ?",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI",
+      "ONT-ILS SI PEUR ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ce grand écart, je le décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce grand écart, je le décortique en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "D'abord les prix : ils attendent encore 5,4 % d'inflation sur un an.",
+   "say": "D'abord, les prix : ils attendent encore plus de cinq pour cent d'inflation sur un an.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "USD",
+     "name": "Inflation attendue à 1 an",
+     "sub": "ménages américains · décembre",
+     "pct": "5,4 %",
+     "up": false,
+     "size": "big",
+     "y": 1440,
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "Conference Board · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ensuite l'emploi : 26,3 % jugent les offres abondantes, contre 30,1 % en novembre.",
+   "say": "Ensuite, l'emploi : vingt-six pour cent jugent les offres abondantes, contre trente en novembre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "EMPLOIS ABONDANTS · NOV.",
+      "logo": "USD",
+      "value_to": 30.1,
+      "decimals": 1,
+      "suffix": " %",
+      "color": "gold",
+      "desc": "part des ménages"
+     },
+     "b_at_word": 2,
+     "b": {
+      "kicker": "EMPLOIS ABONDANTS · DÉC.",
+      "logo": "USD",
+      "value_to": 26.3,
+      "decimals": 1,
+      "suffix": " %",
+      "color": "red",
+      "desc": "Conference Board · 22 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "En Bourse, Walmart, Costco et Target filent vers un mois de décembre en baisse.",
+   "say": "En Bourse, Walmart, Costco et Target filent vers un mois de décembre en baisse.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "CAP SUR FIN DÉCEMBRE",
+     "rows": [
+      {
+       "name": "Walmart",
+       "pct": "décembre",
+       "at_word": 2,
+       "key": "WMT"
+      },
+      {
+       "name": "Costco",
+       "pct": "décembre",
+       "at_word": 3,
+       "key": "COST"
+      },
+      {
+       "name": "Target",
+       "pct": "décembre",
+       "at_word": 5,
+       "key": "TGT"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Stocktwits via Asianet Newsable · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Seul Amazon vise un deuxième mois de hausse.",
+   "say": "Seul Amazon vise un deuxième mois de hausse.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "AMZN",
+     "name": "Amazon",
+     "sub": "vers un 2e mois de hausse",
+     "pct": "+17 % en 2026",
+     "up": true,
+     "size": "big",
+     "y": 1440,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "Stocktwits via Asianet Newsable · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et la Fed ne lâche rien : hausse de taux le 9 décembre, deux autres signalées pour 2027.",
+   "say": "Et la Fed ne lâche rien : hausse de taux le neuf décembre… et deux autres signalées pour deux mille vingt-sept.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "RÉSERVE FÉDÉRALE",
+     "right": "9 DÉC. 2026",
+     "tag": "TAUX DIRECTEURS",
+     "headline": "La Fed relève ses taux d'un quart de point et signale deux hausses de plus en 2027",
+     "highlight": "deux hausses de plus en 2027",
+     "sub": "investingLive · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Verdict ce mercredi à 14 h 30 : l'inflation PCE, attendue à 3,7 %.",
+   "say": "Verdict ce mercredi, quatorze heures trente : l'inflation P.C.E., attendue sous les quatre pour cent.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "MERCREDI 23 DÉCEMBRE",
+     "subtitle": "heure de Paris",
+     "rows": [
+      [
+       "14 h 30",
+       "Inflation PCE (nov.)",
+       "USD"
+      ],
+      [
+       "14 h 30",
+       "PIB US T3 (final)",
+       "USD"
+      ],
+      [
+       "Attendu",
+       "PCE ≈ 3,7 % sur un an",
+       "USD"
+      ]
+     ],
+     "total": [
+      "Sous-jacent",
+      "≈ 3,3 % attendu"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "investingLive · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui craque en premier : le consommateur… ou la Fed ?",
+   "say": "Alors, qui craque en premier ? Le consommateur… ou la Fed ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE CONSOMMATEUR…",
+      "OU LA FED ?"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Les tickets de caisse disent une chose, le moral en dit une autre. Ce décalage, je le décrypte chaque jour sur mon Telegram gratuit : actu géopolitique et financière, analyses d'actions détaillées, opportunités en temps réel. Déjà plus de 22 000 personnes. Lien en bio.",
+   "say": "Les tickets de caisse disent une chose… le moral en dit une autre. Ce décalage, je le décrypte chaque jour sur mon Telegram gratuit : actu géopolitique et financière, analyses d'actions détaillées, opportunités en temps réel. Déjà plus de vingt-deux mille personnes. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Noël en fanfare, moral en chute : mon décryptage",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 38,
+     "bio_at_word": 42,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

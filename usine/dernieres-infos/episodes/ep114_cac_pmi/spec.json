@@ -1,0 +1,521 @@
+{
+ "id": "ep114_cac_pmi",
+ "date_label": "16 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "question",
+ "hook_formula": "question directe",
+ "cta_angle": "Si tu veux comprendre avant les autres au lieu de subir",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-evolue-en-nette-baisse-apres-le-nouveau-recul-de-wall-street-ce7850dfde8df721",
+  "https://actucrypto.info/finance/cac-40-bourse-paris-16-decembre-2026/",
+  "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-en-baisse-avant-la-bce-516d477acad1da88ba272c03380da74e",
+  "https://fr.investing.com/news/economic-indicators/le-secteur-prive-francais-se-contracte-au-rythme-le-plus-rapide-depuis-mai-93CH-3737918",
+  "https://investinglive.com/news/french-economy-stumbles-further-in-december-as-services-activity-deteriorates-pmi-data/",
+  "https://www.xtb.com/fr/analyses-marches/sp-500-plus-bas-avril-ouverture-16-12-2026"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Le CAC 40 a perdu près de 4 % en cinq séances. Et ton PEA ?",
+   "say": "Le CAC quarante a perdu près de quatre pour cent en cinq séances. Et ton P.E.A. ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 16 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "−3,9 % EN 5 SÉANCES",
+      "ET TON PEA ?"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "name": "CAC 40",
+     "sub": "sur 5 séances · 16 déc. mi-journée",
+     "pct": "−3,9 %",
+     "up": false,
+     "size": "big",
+     "y": 1520,
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ce mercredi, il recule encore : 8 049 points à la mi-journée.",
+   "say": "Ce mercredi, il recule encore : huit mille quarante-neuf points à la mi-journée.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "CAC 40 · CE MERCREDI",
+     "rows": [
+      {
+       "name": "Vers 12 h 30",
+       "pct": "8 049 pts",
+       "at_word": 5,
+       "up": false
+      },
+      {
+       "name": "Sur la séance",
+       "pct": "−0,92 %",
+       "at_word": 9,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Zonebourse · 16 déc. 12h33 · Boursorama · 16 déc. 10h30"
+    }
+   ]
+  },
+  {
+   "text": "Sur l'année 2026, l'indice est repassé dans le rouge.",
+   "say": "Sur l'année deux mille vingt-six, l'indice est repassé dans le rouge.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CAC 40 · DEPUIS LE 1ER JANVIER",
+     "value_from": 0,
+     "value_to": 1.2,
+     "decimals": 1,
+     "prefix": "−",
+     "suffix": " %",
+     "color": "red",
+     "pill": "16 DÉC. 2026 · MI-JOURNÉE",
+     "desc": "hors dividendes · Zonebourse · 16 déc. 12h33 · ActuCrypto Finance · 16 déc. 09h19"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui fait plier la Bourse de Paris ?",
+   "say": "Alors… qui fait plier la Bourse de Paris ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI FAIT PLIER",
+      "LA BOURSE DE PARIS ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette glissade, je la suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Cette glissade, je la suis en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier coupable, tombé ce matin à 9 h 15 : l'économie française.",
+   "say": "Premier coupable, tombé ce matin à neuf heures quinze : l'économie française.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b6b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUPABLE N°1 :",
+      "L'ÉCONOMIE FRANÇAISE"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "En décembre, l'activité du secteur privé a reculé à son rythme le plus fort depuis mai.",
+   "say": "En décembre, l'activité du secteur privé a reculé à son rythme le plus fort depuis mai.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b7.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b7b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "S&P GLOBAL",
+     "right": "16 DÉC. 2026",
+     "tag": "PMI FLASH FRANCE",
+     "headline": "Le secteur privé français recule à son rythme le plus fort depuis mai",
+     "highlight": "le plus fort depuis mai",
+     "sub": "Investing.com · 16 déc. 09h34 · InvestingLive · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "L'indice PMI tombe à 46. Sous 50, l'activité se contracte.",
+   "say": "L'indice P.M.I. tombe à quarante-six. Sous cinquante, l'activité se contracte.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PMI COMPOSITE · NOVEMBRE",
+      "value_to": 47.1,
+      "decimals": 1,
+      "color": "gold",
+      "desc": "sous 50 = activité en recul"
+     },
+     "b_at_word": 2,
+     "b": {
+      "kicker": "PMI COMPOSITE · DÉCEMBRE",
+      "value_to": 46.0,
+      "decimals": 1,
+      "color": "red",
+      "desc": "47,7 attendu · Investing.com · 16 déc. 09h34 · InvestingLive · 16 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Selon S&P Global, les entreprises freinent avant la présidentielle de 2027.",
+   "say": "Selon l'institut qui publie l'indice, les entreprises freinent avant la présidentielle de deux mille vingt-sept.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LES PATRONS FREINENT",
+      "AVANT 2027"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "Joe Hayes, S&P Global Market Intelligence · Investing.com · 16 déc. 09h34 · Boursorama · 16 déc. 10h30"
+    }
+   ]
+  },
+  {
+   "text": "Deuxième coupable : le luxe. EssilorLuxottica et Kering perdent plus de 3 %.",
+   "say": "Deuxième coupable : le luxe. Essilor Luxottica et Kering perdent plus de trois pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LUXE · CE MERCREDI",
+     "rows": [
+      {
+       "name": "Essilor",
+       "key": "EL",
+       "pct": "−4,1 %",
+       "at_word": 4,
+       "up": false
+      },
+      {
+       "name": "Kering",
+       "key": "KER",
+       "pct": "−3,2 %",
+       "at_word": 6,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "vers 12 h 30 · Zonebourse · 16 déc. 12h33 · ActuCrypto Finance · 16 déc. 09h19"
+    }
+   ]
+  },
+  {
+   "text": "Une seule star résiste : STMicroelectronics bondit de près de 6 %, grâce à un contrat de plusieurs milliards avec Amazon.",
+   "say": "Une seule star résiste : S.T. Microelectronics bondit de près de six pour cent, grâce à un contrat de plusieurs milliards avec Amazon.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "STM",
+     "name": "STMicro",
+     "sub": "contrat pluriannuel avec AWS",
+     "pct": "+6 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "« plusieurs milliards de dollars » · Boursorama · 16 déc. 10h30 · Zonebourse · 16 déc. 12h33"
+    }
+   ]
+  },
+  {
+   "text": "Et Wall Street n'aide pas : mardi, le Dow Jones a perdu 1,6 %, sa cinquième baisse d'affilée.",
+   "say": "Et Wall Street n'aide pas : mardi, le Dow Jones a perdu plus d'un et demi pour cent, sa cinquième baisse d'affilée.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "name": "Dow Jones",
+     "sub": "mardi 15 déc. · 5e baisse d'affilée",
+     "pct": "−1,6 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "XTB · 16 déc. 2026 · Reuters via Boursorama · 15 déc."
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : jeudi à 14 h 15, la BCE, avec une hausse des taux attendue.",
+   "say": "Prochain rendez-vous : jeudi à quatorze heures quinze, la B.C.E., avec une hausse des taux attendue.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 17 DÉCEMBRE · 14 H 15",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DÉCISION DE LA BCE",
+      "HAUSSE ATTENDUE"
+     ],
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "Boursorama · 16 déc. 10h30 · ActuCrypto Finance · 16 déc. 09h19"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple coup de froid… ou début d'un vrai hiver pour la Bourse de Paris ?",
+   "say": "Alors… simple coup de froid, ou début d'un vrai hiver pour la Bourse de Paris ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUP DE FROID…",
+      "OU VRAI HIVER ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Lien en bio.",
+   "say": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Comprendre avant les autres, au lieu de subir",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 31,
+     "bio_at_word": 38,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

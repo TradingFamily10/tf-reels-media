@@ -1,0 +1,54 @@
+<style>
+/* GÉNÉRIQUE D'ENTRÉE HAUTE PRÉCISION — module autonome (tout est préfixé gen-).
+   Porte : logo + nom de l'outil + bouton Entrer (le clic lance le plein écran et autorise le son).
+   1re visite : générique complet (~5,5 s). Visites suivantes : flash (~2 s). Passer / Échap à tout moment. */
+.gen{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(120% 90% at 50% 45%,#121008 0%,#070707 55%,#030303 100%);color:#f2f2f2;overflow:hidden;clip-path:inset(0 0 0 0);transition:clip-path .6s cubic-bezier(.75,0,.2,1)}
+.gen.ouvre{clip-path:inset(50% 0 50% 0)}
+.gen.vite{transition-duration:.35s}
+.gen canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.gen-porte{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;transition:opacity .35s,transform .35s}
+.gen-porte.part{opacity:0;transform:scale(.97);pointer-events:none}
+.gen-porte img{width:clamp(76px,11vw,108px);height:auto;filter:drop-shadow(0 0 28px rgba(245,195,59,.28))}
+.gen-porte h1{font:800 clamp(36px,6vw,58px)/1.05 Montserrat,Inter,sans-serif;margin:8px 0 0;letter-spacing:-.01em;color:#f2f2f2}
+.gen-porte p{margin:0;color:#a9a9a9;font:400 16px/1.5 Inter,sans-serif;max-width:36ch}
+.gen-entrer{margin-top:16px;position:relative;overflow:hidden;background:linear-gradient(180deg,#ffd862,#f5c33b 55%,#d6a42a);color:#111;border:0;border-radius:999px;padding:0 40px;min-height:52px;font:700 17px Inter,sans-serif;cursor:pointer;box-shadow:0 0 0 1px rgba(255,216,98,.45),0 10px 34px rgba(245,195,59,.22);transition:transform .15s}
+.gen-entrer:hover{transform:translateY(-1px)}
+.gen-entrer:focus-visible,.gen-son:focus-visible,.gen-passer:focus-visible,.gen-ecran:focus-visible{outline:2px solid #f5c33b;outline-offset:3px}
+.gen-entrer::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.6) 50%,transparent 65%);transform:translateX(-130%);animation:gen-reflet 3.4s ease-in-out 1.2s infinite}
+@keyframes gen-reflet{0%,62%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.gen-son{background:none;border:0;color:#8f8f8f;font:500 14px Inter,sans-serif;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;cursor:pointer}
+.gen-son:hover{color:#d8d8d8}
+.gen-son svg{width:18px;height:18px;flex:none}
+.gen-titre{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;pointer-events:none}
+.gen-titre img{width:clamp(68px,9vw,96px);height:auto;opacity:0}
+.gen-titre h2{font:800 clamp(42px,7.6vw,86px)/1 Montserrat,Inter,sans-serif;margin:0;letter-spacing:-.015em;color:#f4f1ea;opacity:0}
+.gen-titre p{margin:0;color:#f5c33b;font:600 clamp(15px,1.8vw,19px) Inter,sans-serif;opacity:0}
+.gen-trait{width:min(340px,62vw);height:2px;background:linear-gradient(90deg,transparent,#f5c33b,transparent);transform:scaleX(0)}
+.gen-passer{position:absolute;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));background:rgba(18,18,18,.75);border:1px solid #333;color:#d0d0d0;border-radius:999px;padding:0 18px;min-height:44px;font:500 14px Inter,sans-serif;cursor:pointer}
+.gen-passer:hover{border-color:#b8902a;color:#fff}
+.gen-ecran{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:2147482000;background:rgba(17,17,17,.92);border:1px solid #2e2e2e;color:#d8d8d8;border-radius:999px;padding:0 14px;min-height:40px;font:500 13.5px Inter,sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.gen-ecran:hover{border-color:#b8902a;color:#fff}
+.gen-ecran svg{width:16px;height:16px}
+@media(max-width:600px){.gen-ecran{width:44px;min-height:44px;padding:0;justify-content:center}.gen-ecran span{display:none}}
+body.gen-actif{overflow:hidden}
+#gen[hidden],#gen [hidden],#gen-ecran[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){.gen,.gen-porte{transition:opacity .3s!important}.gen.ouvre{clip-path:none;opacity:0}.gen-entrer::after{animation:none}}
+</style>
+<div class="gen" id="gen" role="dialog" aria-modal="true" aria-labelledby="gen-nom">
+  <canvas id="gen-cv" aria-hidden="true"></canvas>
+  <div class="gen-porte" id="gen-porte">
+    <img class="gen-logo" alt="Trading Family">
+    <h1 id="gen-nom">Le Détecteur</h1>
+    <p>Les figures chartistes de haute qualité repérées sur les marchés, du D1 au M15.</p>
+    <button class="gen-entrer" id="gen-entrer" type="button">Entrer</button>
+    <button class="gen-son" id="gen-son" type="button" aria-pressed="true"></button>
+  </div>
+  <div class="gen-titre" id="gen-titre" aria-hidden="true">
+    <img class="gen-logo" alt="">
+    <h2>Le Détecteur</h2>
+    <div class="gen-trait" id="gen-trait"></div>
+    <p>Haute Précision · Trading Family</p>
+  </div>
+  <button class="gen-passer" id="gen-passer" type="button" hidden>Passer</button>
+</div>
+<button class="gen-ecran" id="gen-ecran" type="button" hidden></button>

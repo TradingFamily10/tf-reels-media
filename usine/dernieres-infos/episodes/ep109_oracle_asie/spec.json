@@ -1,0 +1,575 @@
+{
+ "id": "ep109_oracle_asie",
+ "date_label": "15 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "La prochaine secousse, tu veux l'apprendre ici ou la voir venir ?",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://fr.investing.com/news/stock-market-news/laction-oracle-grimpe-apres-des-resultats-trimestriels-superieurs-aux-attentes-3735776",
+  "https://fr.investing.com/news/stock-market-news/mouvements-aprescloture--orcl-net-rlay-play-432SI-3735811",
+  "https://www.boursorama.com/bourse/actualites/le-cloud-d-oracle-tourne-a-plein-regime-befc3b440be20cd1f54d3c393b354059",
+  "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-oracle-s-ai-revenue-surges-146-but-massive-spending-raises-questions/",
+  "https://www.boursorama.com/bourse/actualites/les-marches-boursiers-asiatiques-frolent-leur-plus-bas-niveau-depuis-trois-semaines-oracle-n-apportant-guere-de-repit-face-aux-inquietudes-liees-a-l-ia-3a6e9bfcd258589a6f6fcdbe61242619",
+  "https://fr.investing.com/news/stock-market-news/les-marches-asiatiques-chutent-les-fabricants-de-puces-plombent-les-indices-3735908",
+  "https://www.boursorama.com/bourse/actualites/wall-street-termine-en-recul-toujours-minee-par-une-accumulation-d-inquietudes-3f787b6933da3b44509e152e5fb54337"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Oracle : 22 milliards de ventes, mieux que prévu. Et pourtant, l'Asie plonge.",
+   "say": "Oracle : vingt-deux milliards de dollars de ventes, mieux que prévu... Et pourtant, l'Asie plonge.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 15 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "ORACLE RASSURE…",
+      "L'ASIE PLONGE",
+      "VOICI POURQUOI"
+     ]
+    },
+    {
+     "type": "stock",
+     "key": "ORCL",
+     "name": "Oracle",
+     "sub": "après Bourse · ventes 22,1 Md$ vs 21,3 attendus",
+     "pct": "+3 %",
+     "up": true,
+     "size": "big",
+     "y": 1520,
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ce matin, Séoul perd près de 3 %, Taïwan plus de 2 %.",
+   "say": "Ce matin, Séoul perd près de trois pour cent, Taïwan plus de deux pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "ASIE · CE MARDI MATIN",
+     "rows": [
+      {
+       "name": "Kospi · Séoul",
+       "pct": "≈ −3 %",
+       "at_word": 2,
+       "up": false
+      },
+      {
+       "name": "Taïex · Taïwan",
+       "pct": "−2,1 %",
+       "at_word": 7,
+       "up": false
+      },
+      {
+       "name": "Nikkei · Tokyo",
+       "pct": "−0,8 %",
+       "at_word": 9,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Investing.com · 15 déc. 2026 (04h01) · Reuters via Boursorama · 15 déc. 2026 (02h56)"
+    }
+   ]
+  },
+  {
+   "text": "Les fabricants de puces trinquent : SK Hynix chute de 4,5 %, TSMC de plus de 2 %.",
+   "say": "Les fabricants de puces trinquent : S.K. Hynix chute de plus de quatre pour cent, T.S.M.C. de plus de deux pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b2.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b2b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES PUCES TRINQUENT",
+     "rows": [
+      {
+       "key": "SKH",
+       "name": "SK hynix",
+       "pct": "−4,5 %",
+       "at_word": 6,
+       "up": false
+      },
+      {
+       "key": "TSM",
+       "name": "TSMC",
+       "pct": "−2,3 %",
+       "at_word": 10,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Investing.com · 15 déc. 2026 · Reuters via Boursorama · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Hier soir, verdict : 22,1 milliards de dollars de chiffre d'affaires, +38 % en un an.",
+   "say": "Hier soir, verdict : vingt-deux milliards de dollars de chiffre d'affaires, plus trente-huit pour cent en un an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "ORACLE · CHIFFRE D'AFFAIRES T2",
+     "logo": "ORCL",
+     "value_from": 0,
+     "value_to": 22.1,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "green",
+     "pill": "+38 % EN UN AN · 21,3 Md$ ATTENDUS",
+     "desc": "publié lun. 14 déc. après la clôture · Investing.com · 14 déc. 2026 · Reuters via Boursorama · 14 déc. 2026 · The Motley Fool · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Son cloud pour l'IA explose : +146 %, à 10 milliards.",
+   "say": "Son cloud pour l'I.A. explose : plus cent quarante-six pour cent, à dix milliards.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CLOUD POUR L'IA",
+      "+146 % EN UN AN"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "infrastructure cloud : 10 Md$ au T2 · The Motley Fool · 14 déc. 2026 · Investing.com · 14 déc. 2026 · Reuters via Boursorama · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "L'action prend plus de 3 % après la clôture. Alors, pourquoi personne ne fait la fête ?",
+   "say": "L'action prend plus de trois pour cent après la clôture. Alors... pourquoi personne ne fait la fête ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ORCL",
+     "name": "Oracle",
+     "sub": "après la clôture de Wall Street · lun. 14 déc.",
+     "pct": "+3 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI",
+      "PAS DE FÊTE ?"
+     ],
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "+3 % à +3,5 % après Bourse · Investing.com · 14 déc. 2026 · Reuters via Boursorama · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La suite de ce feuilleton, je la publie en temps réel sur mon Telegram. Lien en bio.",
+   "say": "La suite de ce feuilleton, je la publie en temps réel sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 16
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier problème : son carnet de commandes recule. 638 milliards, contre 692 attendus.",
+   "say": "Premier problème : son carnet de commandes recule. Six cent trente-huit milliards, contre six cent quatre-vingt-douze attendus.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "CARNET ATTENDU",
+      "logo": "ORCL",
+      "value_to": 692,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "consensus des analystes"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "CARNET PUBLIÉ",
+      "value_to": 638,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " Md$",
+      "color": "red",
+      "desc": "−4 % sur un trimestre · Reuters via Boursorama · 14 déc. 2026 · The Motley Fool · 14 déc. 2026 · Investing.com · 14 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "En cause : de nouvelles règles américaines sur l'accès à distance aux puces d'IA.",
+   "say": "En cause : de nouvelles règles américaines sur l'accès à distance aux puces d'I.A.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b8.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b8b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "NOUVELLES RÈGLES US",
+      "SUR LES PUCES D'IA"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "accès à distance aux puces d'IA avancées · Reuters via Boursorama · 15 déc. 2026 · Investing.com · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Deuxième problème : en un trimestre, Oracle a brûlé plus de 24 milliards de dollars.",
+   "say": "Deuxième problème : en un trimestre, Oracle a brûlé plus de vingt-quatre milliards de dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "TRÉSORERIE DISPONIBLE · T2",
+     "logo": "ORCL",
+     "value_from": 0,
+     "value_to": -24,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "red",
+     "pill": "INVESTISSEMENTS 2027 : 90 À 95 Md$",
+     "desc": "−24,4 Md$ · flux de trésorerie disponible du trimestre · The Motley Fool · 14 déc. 2026 · Investing.com · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Nvidia a encore perdu 3 % hier, retombée sous son niveau du 20 novembre.",
+   "say": "Et Nvidia a encore perdu trois pour cent hier, retombée sous son niveau du vingt novembre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "123,62 $ · clôture lun. 14 déc. · sous son niveau du 20 nov.",
+     "pct": "−3,1 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "AFP via Boursorama · 14 déc. 2026 · Reuters via Boursorama · 15 déc. 2026 · Investing.com · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Wall Street a fini lundi en baisse de plus de 1 %. Paris est attendue dans le rouge.",
+   "say": "Wall Street a fini lundi en baisse de plus d'un pour cent. Paris est attendue dans le rouge.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LUNDI SOIR · CE MATIN",
+     "rows": [
+      {
+       "name": "S&P 500 · lundi",
+       "pct": "−1,15 %",
+       "at_word": 0,
+       "up": false
+      },
+      {
+       "name": "Nasdaq · lundi",
+       "pct": "−1,18 %",
+       "at_word": 6,
+       "up": false
+      },
+      {
+       "name": "CAC 40 · à terme",
+       "pct": "−0,35 %",
+       "at_word": 11,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "AFP via Boursorama · 14 déc. 2026 · Reuters via Boursorama · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Jeudi, la BCE décide de ses taux, Micron publie, et Washington s'explique sur les puces.",
+   "say": "Jeudi, la B.C.E. décide de ses taux, Micron publie, et Washington s'explique sur les puces.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 17 DÉCEMBRE · JOURNÉE À HAUT RISQUE",
+     "at_word": 0
+    },
+    {
+     "type": "tickers",
+     "title": "JEUDI",
+     "rows": [
+      {
+       "name": "BCE · décision sur les taux",
+       "pct": "jeu. 17 déc.",
+       "at_word": 2,
+       "up": true
+      },
+      {
+       "key": "MU",
+       "name": "Micron · résultats",
+       "pct": "jeu. 17 déc.",
+       "at_word": 7,
+       "up": true
+      },
+      {
+       "name": "Sénat US · puces d'IA et Chine",
+       "pct": "jeu. 17 déc.",
+       "at_word": 10,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters via Boursorama · 15 déc. 2026 · Investing.com · 15 déc. 2026 · AFP via Boursorama · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, Oracle a-t-il sauvé l'IA… ou juste gagné du temps ?",
+   "say": "Alors, Oracle a-t-il sauvé l'I.A... ou juste gagné du temps ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'IA SAUVÉE…",
+      "OU DU TEMPS GAGNÉ ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "La prochaine secousse, tu veux l'apprendre ici, ou la voir venir ? Plus de 22 000 personnes la voient venir sur mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Le lien est en bio.",
+   "say": "La prochaine secousse, tu veux l'apprendre ici, ou la voir venir ? Plus de vingt-deux mille personnes la voient venir sur mon canal Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Oracle, Asie, BCE : la semaine qui peut tout changer",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 13,
+     "bio_at_word": 42,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "id": "ep65_espagne_vote",
+ "date_label": "29 novembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "Ce soir, pendant que l'Espagne dépouille, ma famille sur Telegram aura l'analyse en premier",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://admiralmarkets.com/analytics/traders-blog/spain-election-29-november-2026-markets-ibex-35",
+  "https://admiralmarkets.com/fr/analyses/actualite-marches/bourse-lundi-30-novembre-2026-apercu-week-end",
+  "https://www.riotimesonline.com/spain-election-2026/",
+  "https://www.ntd.com/spain-votes-in-snap-election-that-could-end-sanchezs-8-years-in-power_1188015.html"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Ce soir à 20 h, l'Espagne vote. Et 10 fois sur 11, la Bourse de Madrid a reculé le lendemain.",
+   "say": "Ce soir à vingt heures, l'Espagne vote... Et dix fois sur onze, la Bourse de Madrid a reculé le lendemain.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 10,
+     "prefix": "",
+     "suffix": " / 11",
+     "unit": "ÉLECTIONS DEPUIS 1993",
+     "label": "L'Ibex 35 a reculé le lendemain du vote",
+     "logos": [
+      "SAN",
+      "BBVA"
+     ],
+     "reveal_at_word": 13,
+     "count_dur": 1.1
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : ce vote peut mettre fin à huit ans de Pedro Sánchez au pouvoir.",
+   "say": "Et ce n'est pas le pire... ce vote peut mettre fin à huit ans de Pedro Sanchez au pouvoir.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "8 ANS DE SÁNCHEZ",
+      "EN JEU CE SOIR"
+     ],
+     "at_word": 10
+    },
+    {
+     "type": "date",
+     "text": "Dimanche 29 novembre 2026 · Madrid",
+     "until_beat": 1
+    },
+    {
+     "type": "source",
+     "text": "Législatives anticipées · NTD · 29 nov. 2026 · The Rio Times · 29 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Dans le dernier sondage 40dB, la droite mène : 31,8 % pour le Parti populaire, 30,9 % pour les socialistes.",
+   "say": "Dans le dernier sondage, la droite mène... près de trente-deux pour cent pour le Parti populaire, près de trente-et-un pour les socialistes.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PARTI POPULAIRE (PP)",
+      "value_to": 31.8,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "127 à 136 sièges · Vox 17,3 %"
+     },
+     "b_at_word": 13,
+     "b": {
+      "kicker": "SOCIALISTES (PSOE)",
+      "value_to": 30.9,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "116 à 127 sièges · sondage 40dB · Admirals · 27 nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Mais pour gouverner, il faut 176 sièges sur 350. Aucun parti ne les a seul.",
+   "say": "Mais pour gouverner, il faut cent soixante-seize sièges sur trois cent cinquante... Aucun parti ne les a seul.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CONGRÈS · 350 SIÈGES",
+     "value_from": 0,
+     "value_to": 176,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "gold",
+     "pill": "LA MAJORITÉ ABSOLUE",
+     "desc": "Aucun parti seul au-dessus dans les sondages · Admirals · 27 nov. 2026 · Admirals (FR) · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui va vraiment tenir Madrid ?",
+   "say": "Alors... qui va vraiment tenir Madrid ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ALORS, QUI VA",
+      "TENIR MADRID ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Les résultats de ce soir, je les commente en direct sur mon Telegram. Lien en bio.",
+   "say": "Les résultats de ce soir, je les commente en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 15
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Sur les marchés de prédiction, Alberto Núñez Feijóo est donné Premier ministre à 90 %.",
+   "say": "Sur les marchés de prédiction, Alberto Nunez Feijoo est donné Premier ministre... à neuf chances sur dix.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_gauge",
+     "kicker": "FEIJÓO (PP) PREMIER MINISTRE ?",
+     "pill": "90,5 % SUR POLYMARKET",
+     "desc": "Sánchez 8,6 % · Kalshi : 89 % · 29 nov., 7 h 04 · The Rio Times · 29 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Premières concernées : les banques. Santander, BBVA... leur taxe sur les profits pourrait être revue en cas d'alternance.",
+   "say": "Premières concernées... les banques. Santander, B.B.V.A.... leur taxe sur les profits pourrait être revue en cas d'alternance.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "BANQUES",
+     "value_from": 0,
+     "value_to": 2,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " GÉANTS",
+     "color": "gold",
+     "pill": "TAXE EXCEPTIONNELLE EN JEU",
+     "keys": [
+      "SAN",
+      "BBVA"
+     ],
+     "desc": "Revue possible si changement de gouvernement, selon Jefferies · Admirals · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais le vrai danger, c'est le blocage : sans majorité, la prime de risque espagnole peut grimper.",
+   "say": "Mais le vrai danger, c'est le blocage... sans majorité, la prime de risque espagnole peut grimper.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 6,
+     "left": "ESPAGNE · DETTE",
+     "right": "27 NOV.",
+     "tag": "SCÉNARIO À RISQUE",
+     "headline": "Parlement sans majorité : budget 2027 déjà prorogé, et une prime de risque qui pourrait s'élargir",
+     "highlight": "prime de risque",
+     "sub": "Investing.com via Admirals · 27 nov. 2026 · Admirals (FR) · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le taux d'emprunt espagnol à 10 ans est déjà à 3,86 %.",
+   "say": "Le taux d'emprunt espagnol à dix ans est déjà... à près de quatre pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "ESPAGNE · TAUX À 10 ANS",
+     "value_from": 3.0,
+     "value_to": 3.86,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "VEN. 27 NOV. · 9 H 31",
+     "desc": "3,864 % (Pressdigital via Admirals · 27 nov. 2026) · 3,88 % le 26 nov. · Admirals (FR) · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : 20 h ce soir pour les premières estimations, puis demain 9 h, l'ouverture de l'Ibex 35.",
+   "say": "Prochain rendez-vous... vingt heures ce soir pour les premières estimations, puis demain neuf heures, l'ouverture de l'Ibex trente-cinq.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "AGENDA · ESPAGNE",
+     "right": "DIM. 20 H · LUN. 9 H",
+     "tag": "À SURVEILLER",
+     "headline": "Fermeture des bureaux à 20 h, majorité des voix dépouillées vers 22 h 30, puis première réaction de l'Ibex 35 lundi",
+     "highlight": "Ibex 35 lundi",
+     "sub": "Heure de Paris · Admirals · 27 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et toi : l'Espagne va-t-elle basculer à droite ce soir ? Dis-le en commentaire.",
+   "say": "Et toi... l'Espagne va-t-elle basculer à droite ce soir ? Dis-le en commentaire.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'ESPAGNE VA-T-ELLE",
+      "BASCULER CE SOIR ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Ce soir, pendant que l'Espagne dépouille, ma famille sur Telegram aura l'analyse en premier. Sur ce canal gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Ce soir, pendant que l'Espagne dépouille, ma famille sur Telegram aura l'analyse en premier... Sur ce canal gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà... Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Espagne : le résultat décrypté dès ce soir",
+     "imgs": [
+      "tg_38e4f34b.jpg",
+      "tg_4b2fa9a8.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 35,
+     "bio_at_word": 44,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

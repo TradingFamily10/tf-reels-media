@@ -1,0 +1,3286 @@
+{
+ "fps": 30,
+ "duration": 86.216,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.017,
+   "w0": 0,
+   "w1": 11,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 5.077,
+   "end": 9.801,
+   "w0": 12,
+   "w1": 26,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 9.861,
+   "end": 14.597,
+   "w0": 27,
+   "w1": 36,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 14.657,
+   "end": 18.343,
+   "w0": 37,
+   "w1": 50,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 18.403,
+   "end": 22.952,
+   "w0": 51,
+   "w1": 62,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 23.012,
+   "end": 25.749,
+   "w0": 63,
+   "w1": 72,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 25.809,
+   "end": 29.667,
+   "w0": 73,
+   "w1": 86,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 29.727,
+   "end": 33.584,
+   "w0": 87,
+   "w1": 99,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 33.644,
+   "end": 37.937,
+   "w0": 100,
+   "w1": 112,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 37.997,
+   "end": 44.182,
+   "w0": 113,
+   "w1": 125,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 44.242,
+   "end": 49.358,
+   "w0": 126,
+   "w1": 140,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 49.418,
+   "end": 53.485,
+   "w0": 141,
+   "w1": 151,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 53.545,
+   "end": 59.409,
+   "w0": 152,
+   "w1": 163,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 59.469,
+   "end": 65.334,
+   "w0": 164,
+   "w1": 180,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 65.394,
+   "end": 70.551,
+   "w0": 181,
+   "w1": 194,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 70.611,
+   "end": 84.306,
+   "w0": 195,
+   "w1": 232,
+   "voice": "episodes/ep69_tesla_spacex/voice/beat_15.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "3 400",
+   "start": 0.7,
+   "end": 1.22,
+   "beat": 0
+  },
+  {
+   "w": "milliards",
+   "start": 1.22,
+   "end": 1.74,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 1.74,
+   "end": 2.0,
+   "beat": 0
+  },
+  {
+   "w": "dollars.",
+   "start": 2.0,
+   "end": 2.34,
+   "beat": 0
+  },
+  {
+   "w": "La",
+   "start": 2.6,
+   "end": 2.74,
+   "beat": 0
+  },
+  {
+   "w": "plus",
+   "start": 2.74,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "grosse",
+   "start": 2.92,
+   "end": 3.16,
+   "beat": 0
+  },
+  {
+   "w": "fusion",
+   "start": 3.16,
+   "end": 3.56,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 3.56,
+   "end": 3.74,
+   "beat": 0
+  },
+  {
+   "w": "l'histoire",
+   "start": 3.8,
+   "end": 4.14,
+   "beat": 0
+  },
+  {
+   "w": "se",
+   "start": 4.14,
+   "end": 4.34,
+   "beat": 0
+  },
+  {
+   "w": "prépare.",
+   "start": 4.34,
+   "end": 4.86,
+   "beat": 0
+  },
+  {
+   "w": "Et",
+   "start": 5.077,
+   "end": 5.317,
+   "beat": 1
+  },
+  {
+   "w": "ce",
+   "start": 5.317,
+   "end": 5.437,
+   "beat": 1
+  },
+  {
+   "w": "n'est",
+   "start": 5.477,
+   "end": 5.557,
+   "beat": 1
+  },
+  {
+   "w": "pas",
+   "start": 5.557,
+   "end": 5.677,
+   "beat": 1
+  },
+  {
+   "w": "un",
+   "start": 5.677,
+   "end": 5.857,
+   "beat": 1
+  },
+  {
+   "w": "rachat :",
+   "start": 5.857,
+   "end": 6.257,
+   "beat": 1
+  },
+  {
+   "w": "Tesla",
+   "start": 6.397,
+   "end": 6.697,
+   "beat": 1
+  },
+  {
+   "w": "et",
+   "start": 6.697,
+   "end": 6.997,
+   "beat": 1
+  },
+  {
+   "w": "SpaceX",
+   "start": 6.997,
+   "end": 7.517,
+   "beat": 1
+  },
+  {
+   "w": "pourraient",
+   "start": 7.517,
+   "end": 7.957,
+   "beat": 1
+  },
+  {
+   "w": "fusionner",
+   "start": 7.957,
+   "end": 8.477,
+   "beat": 1
+  },
+  {
+   "w": "en",
+   "start": 8.477,
+   "end": 8.697,
+   "beat": 1
+  },
+  {
+   "w": "échangeant",
+   "start": 8.697,
+   "end": 9.217,
+   "beat": 1
+  },
+  {
+   "w": "leurs",
+   "start": 9.217,
+   "end": 9.337,
+   "beat": 1
+  },
+  {
+   "w": "actions.",
+   "start": 9.337,
+   "end": 9.637,
+   "beat": 1
+  },
+  {
+   "w": "SpaceX",
+   "start": 9.861,
+   "end": 10.401,
+   "beat": 2
+  },
+  {
+   "w": "pèse",
+   "start": 10.401,
+   "end": 10.761,
+   "beat": 2
+  },
+  {
+   "w": "environ",
+   "start": 10.761,
+   "end": 11.081,
+   "beat": 2
+  },
+  {
+   "w": "1 800",
+   "start": 11.081,
+   "end": 11.661,
+   "beat": 2
+  },
+  {
+   "w": "milliards",
+   "start": 11.661,
+   "end": 12.181,
+   "beat": 2
+  },
+  {
+   "w": "de",
+   "start": 12.181,
+   "end": 12.401,
+   "beat": 2
+  },
+  {
+   "w": "dollars,",
+   "start": 12.401,
+   "end": 12.681,
+   "beat": 2
+  },
+  {
+   "w": "Tesla",
+   "start": 12.941,
+   "end": 13.201,
+   "beat": 2
+  },
+  {
+   "w": "environ",
+   "start": 13.201,
+   "end": 13.721,
+   "beat": 2
+  },
+  {
+   "w": "1 600.",
+   "start": 13.721,
+   "end": 14.321,
+   "beat": 2
+  },
+  {
+   "w": "Selon",
+   "start": 14.657,
+   "end": 15.097,
+   "beat": 3
+  },
+  {
+   "w": "le",
+   "start": 15.097,
+   "end": 15.177,
+   "beat": 3
+  },
+  {
+   "w": "Wall",
+   "start": 15.177,
+   "end": 15.357,
+   "beat": 3
+  },
+  {
+   "w": "Street",
+   "start": 15.357,
+   "end": 15.577,
+   "beat": 3
+  },
+  {
+   "w": "Journal,",
+   "start": 15.577,
+   "end": 15.877,
+   "beat": 3
+  },
+  {
+   "w": "un",
+   "start": 16.217,
+   "end": 16.357,
+   "beat": 3
+  },
+  {
+   "w": "accord",
+   "start": 16.357,
+   "end": 16.637,
+   "beat": 3
+  },
+  {
+   "w": "pourrait",
+   "start": 16.637,
+   "end": 16.917,
+   "beat": 3
+  },
+  {
+   "w": "tomber",
+   "start": 16.917,
+   "end": 17.277,
+   "beat": 3
+  },
+  {
+   "w": "d'ici",
+   "start": 17.417,
+   "end": 17.577,
+   "beat": 3
+  },
+  {
+   "w": "la",
+   "start": 17.577,
+   "end": 17.737,
+   "beat": 3
+  },
+  {
+   "w": "fin",
+   "start": 17.737,
+   "end": 17.917,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 17.917,
+   "end": 18.037,
+   "beat": 3
+  },
+  {
+   "w": "l'année.",
+   "start": 18.077,
+   "end": 18.217,
+   "beat": 3
+  },
+  {
+   "w": "Vendredi,",
+   "start": 18.403,
+   "end": 19.063,
+   "beat": 4
+  },
+  {
+   "w": "l'action",
+   "start": 19.323,
+   "end": 19.503,
+   "beat": 4
+  },
+  {
+   "w": "Tesla",
+   "start": 19.503,
+   "end": 19.963,
+   "beat": 4
+  },
+  {
+   "w": "a",
+   "start": 19.963,
+   "end": 20.243,
+   "beat": 4
+  },
+  {
+   "w": "bondi",
+   "start": 20.243,
+   "end": 20.523,
+   "beat": 4
+  },
+  {
+   "w": "de",
+   "start": 20.523,
+   "end": 20.623,
+   "beat": 4
+  },
+  {
+   "w": "plus",
+   "start": 20.623,
+   "end": 20.803,
+   "beat": 4
+  },
+  {
+   "w": "de",
+   "start": 20.803,
+   "end": 20.943,
+   "beat": 4
+  },
+  {
+   "w": "5 %,",
+   "start": 20.943,
+   "end": 21.243,
+   "beat": 4
+  },
+  {
+   "w": "à",
+   "start": 21.643,
+   "end": 21.923,
+   "beat": 4
+  },
+  {
+   "w": "400",
+   "start": 21.923,
+   "end": 22.403,
+   "beat": 4
+  },
+  {
+   "w": "dollars.",
+   "start": 22.403,
+   "end": 22.703,
+   "beat": 4
+  },
+  {
+   "w": "Alors,",
+   "start": 23.012,
+   "end": 23.352,
+   "beat": 5
+  },
+  {
+   "w": "qui",
+   "start": 23.592,
+   "end": 23.792,
+   "beat": 5
+  },
+  {
+   "w": "va",
+   "start": 23.792,
+   "end": 23.932,
+   "beat": 5
+  },
+  {
+   "w": "vraiment",
+   "start": 23.932,
+   "end": 24.252,
+   "beat": 5
+  },
+  {
+   "w": "payer",
+   "start": 24.252,
+   "end": 24.512,
+   "beat": 5
+  },
+  {
+   "w": "la",
+   "start": 24.512,
+   "end": 24.712,
+   "beat": 5
+  },
+  {
+   "w": "note",
+   "start": 24.712,
+   "end": 24.912,
+   "beat": 5
+  },
+  {
+   "w": "de",
+   "start": 24.912,
+   "end": 25.112,
+   "beat": 5
+  },
+  {
+   "w": "cette",
+   "start": 25.112,
+   "end": 25.252,
+   "beat": 5
+  },
+  {
+   "w": "fusion ?",
+   "start": 25.252,
+   "end": 25.552,
+   "beat": 5
+  },
+  {
+   "w": "Ce",
+   "start": 25.809,
+   "end": 26.009,
+   "beat": 6
+  },
+  {
+   "w": "dossier,",
+   "start": 26.009,
+   "end": 26.469,
+   "beat": 6
+  },
+  {
+   "w": "je",
+   "start": 26.629,
+   "end": 26.849,
+   "beat": 6
+  },
+  {
+   "w": "le",
+   "start": 26.849,
+   "end": 26.989,
+   "beat": 6
+  },
+  {
+   "w": "suis",
+   "start": 26.989,
+   "end": 27.189,
+   "beat": 6
+  },
+  {
+   "w": "en",
+   "start": 27.189,
+   "end": 27.369,
+   "beat": 6
+  },
+  {
+   "w": "temps",
+   "start": 27.369,
+   "end": 27.509,
+   "beat": 6
+  },
+  {
+   "w": "réel",
+   "start": 27.509,
+   "end": 27.869,
+   "beat": 6
+  },
+  {
+   "w": "sur",
+   "start": 27.869,
+   "end": 28.029,
+   "beat": 6
+  },
+  {
+   "w": "mon",
+   "start": 28.029,
+   "end": 28.189,
+   "beat": 6
+  },
+  {
+   "w": "Telegram.",
+   "start": 28.189,
+   "end": 28.869,
+   "beat": 6
+  },
+  {
+   "w": "Lien",
+   "start": 28.949,
+   "end": 29.149,
+   "beat": 6
+  },
+  {
+   "w": "en",
+   "start": 29.149,
+   "end": 29.369,
+   "beat": 6
+  },
+  {
+   "w": "bio.",
+   "start": 29.369,
+   "end": 29.529,
+   "beat": 6
+  },
+  {
+   "w": "Tout",
+   "start": 29.727,
+   "end": 29.867,
+   "beat": 7
+  },
+  {
+   "w": "se",
+   "start": 29.867,
+   "end": 30.067,
+   "beat": 7
+  },
+  {
+   "w": "joue",
+   "start": 30.067,
+   "end": 30.247,
+   "beat": 7
+  },
+  {
+   "w": "sur",
+   "start": 30.247,
+   "end": 30.427,
+   "beat": 7
+  },
+  {
+   "w": "un",
+   "start": 30.427,
+   "end": 30.567,
+   "beat": 7
+  },
+  {
+   "w": "chiffre :",
+   "start": 30.567,
+   "end": 31.007,
+   "beat": 7
+  },
+  {
+   "w": "combien",
+   "start": 31.087,
+   "end": 31.447,
+   "beat": 7
+  },
+  {
+   "w": "d'actions",
+   "start": 31.527,
+   "end": 31.727,
+   "beat": 7
+  },
+  {
+   "w": "SpaceX",
+   "start": 31.727,
+   "end": 32.367,
+   "beat": 7
+  },
+  {
+   "w": "pour",
+   "start": 32.367,
+   "end": 32.667,
+   "beat": 7
+  },
+  {
+   "w": "une",
+   "start": 32.667,
+   "end": 32.807,
+   "beat": 7
+  },
+  {
+   "w": "action",
+   "start": 32.807,
+   "end": 33.027,
+   "beat": 7
+  },
+  {
+   "w": "Tesla.",
+   "start": 33.027,
+   "end": 33.307,
+   "beat": 7
+  },
+  {
+   "w": "Les",
+   "start": 33.644,
+   "end": 33.804,
+   "beat": 8
+  },
+  {
+   "w": "investisseurs",
+   "start": 33.804,
+   "end": 34.564,
+   "beat": 8
+  },
+  {
+   "w": "attendent",
+   "start": 34.564,
+   "end": 35.004,
+   "beat": 8
+  },
+  {
+   "w": "une",
+   "start": 35.004,
+   "end": 35.104,
+   "beat": 8
+  },
+  {
+   "w": "prime",
+   "start": 35.104,
+   "end": 35.364,
+   "beat": 8
+  },
+  {
+   "w": "d'au",
+   "start": 35.524,
+   "end": 35.584,
+   "beat": 8
+  },
+  {
+   "w": "moins",
+   "start": 35.584,
+   "end": 35.744,
+   "beat": 8
+  },
+  {
+   "w": "20 %",
+   "start": 35.744,
+   "end": 36.024,
+   "beat": 8
+  },
+  {
+   "w": "pour",
+   "start": 36.404,
+   "end": 36.724,
+   "beat": 8
+  },
+  {
+   "w": "les",
+   "start": 36.724,
+   "end": 36.844,
+   "beat": 8
+  },
+  {
+   "w": "actionnaires",
+   "start": 36.844,
+   "end": 37.364,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 37.364,
+   "end": 37.464,
+   "beat": 8
+  },
+  {
+   "w": "Tesla.",
+   "start": 37.464,
+   "end": 37.684,
+   "beat": 8
+  },
+  {
+   "w": "Des",
+   "start": 37.997,
+   "end": 38.157,
+   "beat": 9
+  },
+  {
+   "w": "comités",
+   "start": 38.157,
+   "end": 38.557,
+   "beat": 9
+  },
+  {
+   "w": "d'administrateurs",
+   "start": 38.657,
+   "end": 39.457,
+   "beat": 9
+  },
+  {
+   "w": "indépendants",
+   "start": 39.457,
+   "end": 40.077,
+   "beat": 9
+  },
+  {
+   "w": "négocient,",
+   "start": 40.077,
+   "end": 40.857,
+   "beat": 9
+  },
+  {
+   "w": "épaulés",
+   "start": 40.857,
+   "end": 41.237,
+   "beat": 9
+  },
+  {
+   "w": "par",
+   "start": 41.237,
+   "end": 41.397,
+   "beat": 9
+  },
+  {
+   "w": "Goldman",
+   "start": 41.397,
+   "end": 41.737,
+   "beat": 9
+  },
+  {
+   "w": "Sachs,",
+   "start": 41.737,
+   "end": 42.337,
+   "beat": 9
+  },
+  {
+   "w": "Morgan",
+   "start": 42.397,
+   "end": 42.617,
+   "beat": 9
+  },
+  {
+   "w": "Stanley",
+   "start": 42.617,
+   "end": 43.057,
+   "beat": 9
+  },
+  {
+   "w": "et",
+   "start": 43.057,
+   "end": 43.417,
+   "beat": 9
+  },
+  {
+   "w": "Evercore.",
+   "start": 43.417,
+   "end": 44.017,
+   "beat": 9
+  },
+  {
+   "w": "Et",
+   "start": 44.242,
+   "end": 44.382,
+   "beat": 10
+  },
+  {
+   "w": "il",
+   "start": 44.382,
+   "end": 44.462,
+   "beat": 10
+  },
+  {
+   "w": "faudra",
+   "start": 44.462,
+   "end": 44.782,
+   "beat": 10
+  },
+  {
+   "w": "convaincre",
+   "start": 44.782,
+   "end": 45.282,
+   "beat": 10
+  },
+  {
+   "w": "les",
+   "start": 45.282,
+   "end": 45.442,
+   "beat": 10
+  },
+  {
+   "w": "actionnaires",
+   "start": 45.442,
+   "end": 45.922,
+   "beat": 10
+  },
+  {
+   "w": "de",
+   "start": 45.922,
+   "end": 46.042,
+   "beat": 10
+  },
+  {
+   "w": "Tesla :",
+   "start": 46.042,
+   "end": 46.362,
+   "beat": 10
+  },
+  {
+   "w": "Musk",
+   "start": 46.662,
+   "end": 46.882,
+   "beat": 10
+  },
+  {
+   "w": "lui-même",
+   "start": 47.202,
+   "end": 47.502,
+   "beat": 10
+  },
+  {
+   "w": "parle",
+   "start": 47.502,
+   "end": 47.842,
+   "beat": 10
+  },
+  {
+   "w": "d'un",
+   "start": 48.022,
+   "end": 48.082,
+   "beat": 10
+  },
+  {
+   "w": "obstacle",
+   "start": 48.082,
+   "end": 48.502,
+   "beat": 10
+  },
+  {
+   "w": "« assez",
+   "start": 48.502,
+   "end": 48.882,
+   "beat": 10
+  },
+  {
+   "w": "élevé ».",
+   "start": 48.882,
+   "end": 49.262,
+   "beat": 10
+  },
+  {
+   "w": "Autre",
+   "start": 49.418,
+   "end": 49.698,
+   "beat": 11
+  },
+  {
+   "w": "obstacle :",
+   "start": 49.698,
+   "end": 50.058,
+   "beat": 11
+  },
+  {
+   "w": "les",
+   "start": 50.398,
+   "end": 50.498,
+   "beat": 11
+  },
+  {
+   "w": "régulateurs",
+   "start": 50.498,
+   "end": 51.118,
+   "beat": 11
+  },
+  {
+   "w": "du",
+   "start": 51.118,
+   "end": 51.258,
+   "beat": 11
+  },
+  {
+   "w": "monde",
+   "start": 51.258,
+   "end": 51.458,
+   "beat": 11
+  },
+  {
+   "w": "entier",
+   "start": 51.458,
+   "end": 51.858,
+   "beat": 11
+  },
+  {
+   "w": "devront",
+   "start": 51.858,
+   "end": 52.398,
+   "beat": 11
+  },
+  {
+   "w": "valider",
+   "start": 52.398,
+   "end": 52.858,
+   "beat": 11
+  },
+  {
+   "w": "ce",
+   "start": 52.858,
+   "end": 52.998,
+   "beat": 11
+  },
+  {
+   "w": "mariage.",
+   "start": 52.998,
+   "end": 53.458,
+   "beat": 11
+  },
+  {
+   "w": "Ce",
+   "start": 53.545,
+   "end": 53.865,
+   "beat": 12
+  },
+  {
+   "w": "matin",
+   "start": 53.865,
+   "end": 54.165,
+   "beat": 12
+  },
+  {
+   "w": "avant",
+   "start": 54.465,
+   "end": 54.485,
+   "beat": 12
+  },
+  {
+   "w": "l'ouverture,",
+   "start": 54.625,
+   "end": 55.125,
+   "beat": 12
+  },
+  {
+   "w": "Tesla",
+   "start": 55.305,
+   "end": 55.525,
+   "beat": 12
+  },
+  {
+   "w": "gagne",
+   "start": 55.525,
+   "end": 55.925,
+   "beat": 12
+  },
+  {
+   "w": "1,6 %",
+   "start": 55.925,
+   "end": 56.905,
+   "beat": 12
+  },
+  {
+   "w": "et",
+   "start": 56.905,
+   "end": 57.165,
+   "beat": 12
+  },
+  {
+   "w": "SpaceX",
+   "start": 57.165,
+   "end": 57.645,
+   "beat": 12
+  },
+  {
+   "w": "recule",
+   "start": 57.645,
+   "end": 58.245,
+   "beat": 12
+  },
+  {
+   "w": "d'environ",
+   "start": 58.325,
+   "end": 58.625,
+   "beat": 12
+  },
+  {
+   "w": "1 %.",
+   "start": 58.625,
+   "end": 59.245,
+   "beat": 12
+  },
+  {
+   "w": "Prochain",
+   "start": 59.469,
+   "end": 59.849,
+   "beat": 13
+  },
+  {
+   "w": "rendez-vous :",
+   "start": 59.849,
+   "end": 60.069,
+   "beat": 13
+  },
+  {
+   "w": "l'ouverture",
+   "start": 60.689,
+   "end": 61.109,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 61.109,
+   "end": 61.229,
+   "beat": 13
+  },
+  {
+   "w": "Wall",
+   "start": 61.229,
+   "end": 61.409,
+   "beat": 13
+  },
+  {
+   "w": "Street",
+   "start": 61.409,
+   "end": 61.689,
+   "beat": 13
+  },
+  {
+   "w": "à",
+   "start": 61.689,
+   "end": 61.969,
+   "beat": 13
+  },
+  {
+   "w": "15",
+   "start": 61.969,
+   "end": 62.269,
+   "beat": 13
+  },
+  {
+   "w": "h",
+   "start": 62.269,
+   "end": 62.419,
+   "beat": 13
+  },
+  {
+   "w": "30,",
+   "start": 62.419,
+   "end": 62.869,
+   "beat": 13
+  },
+  {
+   "w": "puis",
+   "start": 62.869,
+   "end": 62.989,
+   "beat": 13
+  },
+  {
+   "w": "l'assemblée",
+   "start": 63.149,
+   "end": 63.549,
+   "beat": 13
+  },
+  {
+   "w": "des",
+   "start": 63.549,
+   "end": 63.669,
+   "beat": 13
+  },
+  {
+   "w": "actionnaires",
+   "start": 63.669,
+   "end": 64.129,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 64.129,
+   "end": 64.269,
+   "beat": 13
+  },
+  {
+   "w": "Tesla,",
+   "start": 64.269,
+   "end": 64.589,
+   "beat": 13
+  },
+  {
+   "w": "jeudi.",
+   "start": 64.589,
+   "end": 65.229,
+   "beat": 13
+  },
+  {
+   "w": "Et",
+   "start": 65.394,
+   "end": 65.574,
+   "beat": 14
+  },
+  {
+   "w": "toi :",
+   "start": 65.574,
+   "end": 65.734,
+   "beat": 14
+  },
+  {
+   "w": "Tesla",
+   "start": 65.974,
+   "end": 66.234,
+   "beat": 14
+  },
+  {
+   "w": "et",
+   "start": 66.234,
+   "end": 66.534,
+   "beat": 14
+  },
+  {
+   "w": "SpaceX",
+   "start": 66.534,
+   "end": 66.954,
+   "beat": 14
+  },
+  {
+   "w": "ensemble,",
+   "start": 66.954,
+   "end": 67.454,
+   "beat": 14
+  },
+  {
+   "w": "bonne",
+   "start": 67.894,
+   "end": 68.014,
+   "beat": 14
+  },
+  {
+   "w": "idée",
+   "start": 68.014,
+   "end": 68.294,
+   "beat": 14
+  },
+  {
+   "w": "ou",
+   "start": 68.294,
+   "end": 68.534,
+   "beat": 14
+  },
+  {
+   "w": "pari",
+   "start": 68.534,
+   "end": 68.814,
+   "beat": 14
+  },
+  {
+   "w": "risqué ?",
+   "start": 68.814,
+   "end": 69.254,
+   "beat": 14
+  },
+  {
+   "w": "Dis-le",
+   "start": 69.434,
+   "end": 69.614,
+   "beat": 14
+  },
+  {
+   "w": "en",
+   "start": 69.734,
+   "end": 69.854,
+   "beat": 14
+  },
+  {
+   "w": "commentaire.",
+   "start": 69.854,
+   "end": 70.454,
+   "beat": 14
+  },
+  {
+   "w": "Plus",
+   "start": 70.611,
+   "end": 70.771,
+   "beat": 15
+  },
+  {
+   "w": "de",
+   "start": 70.771,
+   "end": 70.931,
+   "beat": 15
+  },
+  {
+   "w": "22 000",
+   "start": 71.231,
+   "end": 71.451,
+   "beat": 15
+  },
+  {
+   "w": "personnes",
+   "start": 71.451,
+   "end": 71.831,
+   "beat": 15
+  },
+  {
+   "w": "suivent",
+   "start": 71.831,
+   "end": 72.291,
+   "beat": 15
+  },
+  {
+   "w": "déjà",
+   "start": 72.291,
+   "end": 72.491,
+   "beat": 15
+  },
+  {
+   "w": "ce",
+   "start": 72.491,
+   "end": 72.691,
+   "beat": 15
+  },
+  {
+   "w": "dossier",
+   "start": 72.691,
+   "end": 73.131,
+   "beat": 15
+  },
+  {
+   "w": "avec",
+   "start": 73.131,
+   "end": 73.391,
+   "beat": 15
+  },
+  {
+   "w": "une",
+   "start": 73.391,
+   "end": 73.631,
+   "beat": 15
+  },
+  {
+   "w": "longueur",
+   "start": 73.631,
+   "end": 74.011,
+   "beat": 15
+  },
+  {
+   "w": "d'avance.",
+   "start": 74.111,
+   "end": 74.471,
+   "beat": 15
+  },
+  {
+   "w": "Il",
+   "start": 74.691,
+   "end": 74.751,
+   "beat": 15
+  },
+  {
+   "w": "ne",
+   "start": 74.751,
+   "end": 74.891,
+   "beat": 15
+  },
+  {
+   "w": "manque",
+   "start": 74.891,
+   "end": 75.131,
+   "beat": 15
+  },
+  {
+   "w": "que",
+   "start": 75.131,
+   "end": 75.391,
+   "beat": 15
+  },
+  {
+   "w": "toi.",
+   "start": 75.391,
+   "end": 75.591,
+   "beat": 15
+  },
+  {
+   "w": "Mon",
+   "start": 75.791,
+   "end": 75.911,
+   "beat": 15
+  },
+  {
+   "w": "Telegram",
+   "start": 75.911,
+   "end": 76.531,
+   "beat": 15
+  },
+  {
+   "w": "est",
+   "start": 76.531,
+   "end": 76.611,
+   "beat": 15
+  },
+  {
+   "w": "gratuit :",
+   "start": 76.611,
+   "end": 76.971,
+   "beat": 15
+  },
+  {
+   "w": "l'actu",
+   "start": 77.391,
+   "end": 77.671,
+   "beat": 15
+  },
+  {
+   "w": "géopolitique",
+   "start": 77.671,
+   "end": 78.491,
+   "beat": 15
+  },
+  {
+   "w": "et",
+   "start": 78.491,
+   "end": 78.611,
+   "beat": 15
+  },
+  {
+   "w": "financière",
+   "start": 78.611,
+   "end": 79.151,
+   "beat": 15
+  },
+  {
+   "w": "décortiquée,",
+   "start": 79.151,
+   "end": 79.771,
+   "beat": 15
+  },
+  {
+   "w": "mes",
+   "start": 80.031,
+   "end": 80.151,
+   "beat": 15
+  },
+  {
+   "w": "analyses",
+   "start": 80.151,
+   "end": 80.491,
+   "beat": 15
+  },
+  {
+   "w": "d'actions",
+   "start": 80.691,
+   "end": 80.891,
+   "beat": 15
+  },
+  {
+   "w": "détaillées,",
+   "start": 80.891,
+   "end": 81.531,
+   "beat": 15
+  },
+  {
+   "w": "mes",
+   "start": 81.731,
+   "end": 81.811,
+   "beat": 15
+  },
+  {
+   "w": "opportunités",
+   "start": 81.811,
+   "end": 82.511,
+   "beat": 15
+  },
+  {
+   "w": "en",
+   "start": 82.511,
+   "end": 82.731,
+   "beat": 15
+  },
+  {
+   "w": "temps",
+   "start": 82.731,
+   "end": 82.871,
+   "beat": 15
+  },
+  {
+   "w": "réel.",
+   "start": 82.871,
+   "end": 83.291,
+   "beat": 15
+  },
+  {
+   "w": "Lien",
+   "start": 83.411,
+   "end": 83.731,
+   "beat": 15
+  },
+  {
+   "w": "en",
+   "start": 83.731,
+   "end": 83.951,
+   "beat": 15
+  },
+  {
+   "w": "bio.",
+   "start": 83.951,
+   "end": 84.131,
+   "beat": 15
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.7,
+   "lines": [
+    [
+     0,
+     1
+    ]
+   ],
+   "beat": 0,
+   "end": 1.74
+  },
+  {
+   "start": 1.74,
+   "lines": [
+    [
+     2,
+     3
+    ]
+   ],
+   "beat": 0,
+   "end": 2.6
+  },
+  {
+   "start": 2.6,
+   "lines": [
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "beat": 0,
+   "end": 3.56
+  },
+  {
+   "start": 3.56,
+   "lines": [
+    [
+     8,
+     9
+    ],
+    [
+     10,
+     11
+    ]
+   ],
+   "beat": 0,
+   "end": 5.077
+  },
+  {
+   "start": 5.077,
+   "lines": [
+    [
+     12,
+     13
+    ],
+    [
+     14,
+     15
+    ]
+   ],
+   "beat": 1,
+   "end": 5.677
+  },
+  {
+   "start": 5.677,
+   "lines": [
+    [
+     16,
+     17
+    ]
+   ],
+   "beat": 1,
+   "end": 6.397
+  },
+  {
+   "start": 6.397,
+   "lines": [
+    [
+     18,
+     19,
+     20
+    ],
+    [
+     21
+    ]
+   ],
+   "beat": 1,
+   "end": 7.957
+  },
+  {
+   "start": 7.957,
+   "lines": [
+    [
+     22,
+     23
+    ],
+    [
+     24
+    ]
+   ],
+   "beat": 1,
+   "end": 9.217
+  },
+  {
+   "start": 9.217,
+   "lines": [
+    [
+     25,
+     26
+    ]
+   ],
+   "beat": 1,
+   "end": 9.861
+  },
+  {
+   "start": 9.861,
+   "lines": [
+    [
+     27,
+     28
+    ],
+    [
+     29,
+     30
+    ]
+   ],
+   "beat": 2,
+   "end": 11.661
+  },
+  {
+   "start": 11.661,
+   "lines": [
+    [
+     31
+    ],
+    [
+     32,
+     33
+    ]
+   ],
+   "beat": 2,
+   "end": 12.941
+  },
+  {
+   "start": 12.941,
+   "lines": [
+    [
+     34,
+     35
+    ],
+    [
+     36
+    ]
+   ],
+   "beat": 2,
+   "end": 14.657
+  },
+  {
+   "start": 14.657,
+   "lines": [
+    [
+     37,
+     38
+    ],
+    [
+     39,
+     40
+    ]
+   ],
+   "beat": 3,
+   "end": 15.577
+  },
+  {
+   "start": 15.577,
+   "lines": [
+    [
+     41
+    ],
+    [
+     42,
+     43
+    ]
+   ],
+   "beat": 3,
+   "end": 16.637
+  },
+  {
+   "start": 16.637,
+   "lines": [
+    [
+     44
+    ],
+    [
+     45,
+     46
+    ]
+   ],
+   "beat": 3,
+   "end": 17.577
+  },
+  {
+   "start": 17.577,
+   "lines": [
+    [
+     47,
+     48,
+     49
+    ],
+    [
+     50
+    ]
+   ],
+   "beat": 3,
+   "end": 18.403
+  },
+  {
+   "start": 18.403,
+   "lines": [
+    [
+     51
+    ],
+    [
+     52,
+     53
+    ]
+   ],
+   "beat": 4,
+   "end": 19.963
+  },
+  {
+   "start": 19.963,
+   "lines": [
+    [
+     54,
+     55,
+     56
+    ]
+   ],
+   "beat": 4,
+   "end": 20.623
+  },
+  {
+   "start": 20.623,
+   "lines": [
+    [
+     57,
+     58,
+     59
+    ]
+   ],
+   "beat": 4,
+   "end": 21.643
+  },
+  {
+   "start": 21.643,
+   "lines": [
+    [
+     60,
+     61
+    ],
+    [
+     62
+    ]
+   ],
+   "beat": 4,
+   "end": 23.012
+  },
+  {
+   "start": 23.012,
+   "lines": [
+    [
+     63,
+     64
+    ],
+    [
+     65,
+     66
+    ]
+   ],
+   "beat": 5,
+   "end": 24.252
+  },
+  {
+   "start": 24.252,
+   "lines": [
+    [
+     67,
+     68,
+     69
+    ]
+   ],
+   "beat": 5,
+   "end": 24.912
+  },
+  {
+   "start": 24.912,
+   "lines": [
+    [
+     70,
+     71
+    ],
+    [
+     72
+    ]
+   ],
+   "beat": 5,
+   "end": 25.809
+  },
+  {
+   "start": 25.809,
+   "lines": [
+    [
+     73,
+     74
+    ]
+   ],
+   "beat": 6,
+   "end": 26.629
+  },
+  {
+   "start": 26.629,
+   "lines": [
+    [
+     75,
+     76,
+     77
+    ]
+   ],
+   "beat": 6,
+   "end": 27.189
+  },
+  {
+   "start": 27.189,
+   "lines": [
+    [
+     78,
+     79,
+     80
+    ]
+   ],
+   "beat": 6,
+   "end": 27.869
+  },
+  {
+   "start": 27.869,
+   "lines": [
+    [
+     81,
+     82
+    ],
+    [
+     83
+    ]
+   ],
+   "beat": 6,
+   "end": 28.949
+  },
+  {
+   "start": 28.949,
+   "lines": [
+    [
+     84,
+     85,
+     86
+    ]
+   ],
+   "beat": 6,
+   "end": 29.727
+  },
+  {
+   "start": 29.727,
+   "lines": [
+    [
+     87,
+     88,
+     89
+    ]
+   ],
+   "beat": 7,
+   "end": 30.247
+  },
+  {
+   "start": 30.247,
+   "lines": [
+    [
+     90,
+     91
+    ],
+    [
+     92
+    ]
+   ],
+   "beat": 7,
+   "end": 31.087
+  },
+  {
+   "start": 31.087,
+   "lines": [
+    [
+     93
+    ],
+    [
+     94,
+     95
+    ]
+   ],
+   "beat": 7,
+   "end": 32.367
+  },
+  {
+   "start": 32.367,
+   "lines": [
+    [
+     96,
+     97
+    ],
+    [
+     98,
+     99
+    ]
+   ],
+   "beat": 7,
+   "end": 33.644
+  },
+  {
+   "start": 33.644,
+   "lines": [
+    [
+     100,
+     101
+    ]
+   ],
+   "beat": 8,
+   "end": 34.564
+  },
+  {
+   "start": 34.564,
+   "lines": [
+    [
+     102,
+     103
+    ],
+    [
+     104,
+     105
+    ]
+   ],
+   "beat": 8,
+   "end": 35.584
+  },
+  {
+   "start": 35.584,
+   "lines": [
+    [
+     106
+    ],
+    [
+     107,
+     108
+    ]
+   ],
+   "beat": 8,
+   "end": 36.724
+  },
+  {
+   "start": 36.724,
+   "lines": [
+    [
+     109,
+     110
+    ],
+    [
+     111,
+     112
+    ]
+   ],
+   "beat": 8,
+   "end": 37.997
+  },
+  {
+   "start": 37.997,
+   "lines": [
+    [
+     113,
+     114
+    ]
+   ],
+   "beat": 9,
+   "end": 38.657
+  },
+  {
+   "start": 38.657,
+   "lines": [
+    [
+     115
+    ]
+   ],
+   "beat": 9,
+   "end": 39.457
+  },
+  {
+   "start": 39.457,
+   "lines": [
+    [
+     116
+    ],
+    [
+     117
+    ]
+   ],
+   "beat": 9,
+   "end": 40.857
+  },
+  {
+   "start": 40.857,
+   "lines": [
+    [
+     118,
+     119
+    ],
+    [
+     120,
+     121
+    ]
+   ],
+   "beat": 9,
+   "end": 42.397
+  },
+  {
+   "start": 42.397,
+   "lines": [
+    [
+     122,
+     123
+    ]
+   ],
+   "beat": 9,
+   "end": 43.057
+  },
+  {
+   "start": 43.057,
+   "lines": [
+    [
+     124,
+     125
+    ]
+   ],
+   "beat": 9,
+   "end": 44.242
+  },
+  {
+   "start": 44.242,
+   "lines": [
+    [
+     126,
+     127,
+     128
+    ],
+    [
+     129
+    ]
+   ],
+   "beat": 10,
+   "end": 45.282
+  },
+  {
+   "start": 45.282,
+   "lines": [
+    [
+     130,
+     131
+    ]
+   ],
+   "beat": 10,
+   "end": 45.922
+  },
+  {
+   "start": 45.922,
+   "lines": [
+    [
+     132,
+     133
+    ]
+   ],
+   "beat": 10,
+   "end": 46.662
+  },
+  {
+   "start": 46.662,
+   "lines": [
+    [
+     134,
+     135
+    ],
+    [
+     136,
+     137
+    ]
+   ],
+   "beat": 10,
+   "end": 48.082
+  },
+  {
+   "start": 48.082,
+   "lines": [
+    [
+     138
+    ],
+    [
+     139,
+     140
+    ]
+   ],
+   "beat": 10,
+   "end": 49.418
+  },
+  {
+   "start": 49.418,
+   "lines": [
+    [
+     141,
+     142
+    ]
+   ],
+   "beat": 11,
+   "end": 50.398
+  },
+  {
+   "start": 50.398,
+   "lines": [
+    [
+     143,
+     144
+    ],
+    [
+     145,
+     146
+    ]
+   ],
+   "beat": 11,
+   "end": 51.458
+  },
+  {
+   "start": 51.458,
+   "lines": [
+    [
+     147,
+     148
+    ],
+    [
+     149
+    ]
+   ],
+   "beat": 11,
+   "end": 52.858
+  },
+  {
+   "start": 52.858,
+   "lines": [
+    [
+     150,
+     151
+    ]
+   ],
+   "beat": 11,
+   "end": 53.545
+  },
+  {
+   "start": 53.545,
+   "lines": [
+    [
+     152,
+     153
+    ],
+    [
+     154
+    ]
+   ],
+   "beat": 12,
+   "end": 54.625
+  },
+  {
+   "start": 54.625,
+   "lines": [
+    [
+     155
+    ],
+    [
+     156,
+     157
+    ]
+   ],
+   "beat": 12,
+   "end": 55.925
+  },
+  {
+   "start": 55.925,
+   "lines": [
+    [
+     158,
+     159
+    ],
+    [
+     160,
+     161
+    ]
+   ],
+   "beat": 12,
+   "end": 58.325
+  },
+  {
+   "start": 58.325,
+   "lines": [
+    [
+     162,
+     163
+    ]
+   ],
+   "beat": 12,
+   "end": 59.469
+  },
+  {
+   "start": 59.469,
+   "lines": [
+    [
+     164
+    ],
+    [
+     165
+    ]
+   ],
+   "beat": 13,
+   "end": 60.689
+  },
+  {
+   "start": 60.689,
+   "lines": [
+    [
+     166
+    ],
+    [
+     167,
+     168,
+     169
+    ]
+   ],
+   "beat": 13,
+   "end": 61.689
+  },
+  {
+   "start": 61.689,
+   "lines": [
+    [
+     170,
+     171,
+     172,
+     173
+    ]
+   ],
+   "beat": 13,
+   "end": 62.869
+  },
+  {
+   "start": 62.869,
+   "lines": [
+    [
+     174,
+     175
+    ]
+   ],
+   "beat": 13,
+   "end": 63.549
+  },
+  {
+   "start": 63.549,
+   "lines": [
+    [
+     176,
+     177
+    ],
+    [
+     178,
+     179
+    ]
+   ],
+   "beat": 13,
+   "end": 64.589
+  },
+  {
+   "start": 64.589,
+   "lines": [
+    [
+     180
+    ]
+   ],
+   "beat": 13,
+   "end": 65.394
+  },
+  {
+   "start": 65.394,
+   "lines": [
+    [
+     181,
+     182
+    ]
+   ],
+   "beat": 14,
+   "end": 65.974
+  },
+  {
+   "start": 65.974,
+   "lines": [
+    [
+     183,
+     184,
+     185
+    ],
+    [
+     186
+    ]
+   ],
+   "beat": 14,
+   "end": 67.894
+  },
+  {
+   "start": 67.894,
+   "lines": [
+    [
+     187,
+     188
+    ],
+    [
+     189,
+     190
+    ]
+   ],
+   "beat": 14,
+   "end": 68.814
+  },
+  {
+   "start": 68.814,
+   "lines": [
+    [
+     191
+    ]
+   ],
+   "beat": 14,
+   "end": 69.434
+  },
+  {
+   "start": 69.434,
+   "lines": [
+    [
+     192,
+     193
+    ],
+    [
+     194
+    ]
+   ],
+   "beat": 14,
+   "end": 70.611
+  },
+  {
+   "start": 70.611,
+   "lines": [
+    [
+     195,
+     196,
+     197
+    ],
+    [
+     198
+    ]
+   ],
+   "beat": 15,
+   "end": 71.831
+  },
+  {
+   "start": 71.831,
+   "lines": [
+    [
+     199,
+     200
+    ],
+    [
+     201,
+     202
+    ]
+   ],
+   "beat": 15,
+   "end": 73.131
+  },
+  {
+   "start": 73.131,
+   "lines": [
+    [
+     203,
+     204
+    ],
+    [
+     205
+    ]
+   ],
+   "beat": 15,
+   "end": 74.111
+  },
+  {
+   "start": 74.111,
+   "lines": [
+    [
+     206
+    ]
+   ],
+   "beat": 15,
+   "end": 74.691
+  },
+  {
+   "start": 74.691,
+   "lines": [
+    [
+     207,
+     208,
+     209
+    ]
+   ],
+   "beat": 15,
+   "end": 75.131
+  },
+  {
+   "start": 75.131,
+   "lines": [
+    [
+     210,
+     211
+    ]
+   ],
+   "beat": 15,
+   "end": 75.791
+  },
+  {
+   "start": 75.791,
+   "lines": [
+    [
+     212,
+     213
+    ],
+    [
+     214,
+     215
+    ]
+   ],
+   "beat": 15,
+   "end": 77.391
+  },
+  {
+   "start": 77.391,
+   "lines": [
+    [
+     216
+    ],
+    [
+     217
+    ]
+   ],
+   "beat": 15,
+   "end": 78.491
+  },
+  {
+   "start": 78.491,
+   "lines": [
+    [
+     218,
+     219
+    ],
+    [
+     220
+    ]
+   ],
+   "beat": 15,
+   "end": 80.031
+  },
+  {
+   "start": 80.031,
+   "lines": [
+    [
+     221,
+     222
+    ],
+    [
+     223
+    ]
+   ],
+   "beat": 15,
+   "end": 80.891
+  },
+  {
+   "start": 80.891,
+   "lines": [
+    [
+     224,
+     225
+    ]
+   ],
+   "beat": 15,
+   "end": 81.811
+  },
+  {
+   "start": 81.811,
+   "lines": [
+    [
+     226
+    ],
+    [
+     227,
+     228
+    ]
+   ],
+   "beat": 15,
+   "end": 82.871
+  },
+  {
+   "start": 82.871,
+   "lines": [
+    [
+     229
+    ]
+   ],
+   "beat": 15,
+   "end": 83.411
+  },
+  {
+   "start": 83.411,
+   "lines": [
+    [
+     230,
+     231,
+     232
+    ]
+   ],
+   "beat": 15,
+   "end": 84.506
+  }
+ ],
+ "overlays": [
+  {
+   "type": "hook_bignum",
+   "value_to": 3400,
+   "prefix": "",
+   "suffix": " Md$",
+   "unit": "VALEUR COMBINÉE",
+   "label": "Tesla + SpaceX, en une seule société",
+   "logos": [
+    "TSLA",
+    "SPCX"
+   ],
+   "reveal_at_word": 7,
+   "count_dur": 1.1,
+   "start": 0.0,
+   "end": 5.077,
+   "reveal_t": 3.16
+  },
+  {
+   "type": "date",
+   "text": "LUNDI 30 NOVEMBRE 2026 · AVANT WALL STREET",
+   "until_beat": 1,
+   "start": 5.077,
+   "end": 14.657
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "UNE FUSION",
+    "100 % EN ACTIONS"
+   ],
+   "at_word": 6,
+   "start": 6.397,
+   "end": 9.861
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "SPACEX · EN MILLIARDS DE $",
+    "value_to": 1800,
+    "decimals": 0,
+    "prefix": "≈ ",
+    "suffix": "",
+    "color": "gold",
+    "desc": "Fusées, satellites Starlink"
+   },
+   "b_at_word": 7,
+   "b": {
+    "kicker": "TESLA · EN MILLIARDS DE $",
+    "value_to": 1600,
+    "decimals": 0,
+    "prefix": "≈ ",
+    "suffix": "",
+    "color": "gold",
+    "desc": "BigGo Finance · 30 nov. 2026 · AFP, via Insider Paper · 30 nov. 2026"
+   },
+   "start": 9.861,
+   "end": 14.657,
+   "b_t": 12.941
+  },
+  {
+   "type": "news",
+   "at_word": 1,
+   "left": "FUSION · TESLA × SPACEX",
+   "right": "29 NOV.",
+   "tag": "WSJ",
+   "headline": "SpaceX et Tesla se rapprochent d'une fusion par échange d'actions, accord possible avant la fin de l'année ou juste après",
+   "highlight": "avant la fin de l'année",
+   "sub": "Investing.com · 29 nov. 2026 · AFP, via Insider Paper · 30 nov. 2026 · Finimize · 30 nov. 2026",
+   "start": 15.097,
+   "end": 18.403
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "TESLA · CLÔTURE VEN. 27/11",
+   "value_from": 380,
+   "value_to": 400,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " $",
+   "color": "green",
+   "pill": "+5,22 % SUR LA SÉANCE",
+   "desc": "SpaceX +4,83 % à 133,59 $ · BigGo Finance · 30 nov. 2026 · Investing.com · 29 nov. 2026",
+   "start": 18.403,
+   "end": 23.012
+  },
+  {
+   "type": "stock",
+   "key": "TSLA",
+   "name": "Tesla",
+   "sub": "TSLA · vendredi 27/11",
+   "pct": "+5,22 %",
+   "up": true,
+   "y": 1400,
+   "at_word": 2,
+   "start": 19.503,
+   "end": 23.012
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "QUI VA PAYER",
+    "LA NOTE ?"
+   ],
+   "at_word": 1,
+   "start": 23.592,
+   "end": 25.809
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_3435c02c_top.jpg",
+   "bio_at_word": 13,
+   "start": 25.809,
+   "end": 29.727,
+   "bio_t": 29.369
+  },
+  {
+   "type": "screen_logos",
+   "kicker": "LA PARITÉ D'ÉCHANGE",
+   "value_from": 0,
+   "value_to": 2,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " GÉANTS",
+   "color": "gold",
+   "pill": "PARITÉ : PAS ENCORE FIXÉE",
+   "keys": [
+    "SPCX",
+    "TSLA"
+   ],
+   "desc": "Principal point de blocage · BigGo Finance · 30 nov. 2026 · Finimize · 30 nov. 2026",
+   "start": 29.727,
+   "end": 33.644
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "PRIME ATTENDUE · ACTIONNAIRES TESLA",
+   "value_from": 0,
+   "value_to": 20,
+   "decimals": 0,
+   "prefix": "+",
+   "suffix": " %",
+   "color": "gold",
+   "pill": "AU MOINS",
+   "desc": "Selon investisseurs et conseillers · BigGo Finance · 30 nov. 2026 · Finimize · 30 nov. 2026",
+   "start": 33.644,
+   "end": 37.997,
+   "cut_in": true
+  },
+  {
+   "type": "news",
+   "at_word": 3,
+   "left": "NÉGOCIATIONS",
+   "right": "30 NOV.",
+   "tag": "COMITÉS SPÉCIAUX",
+   "headline": "Goldman Sachs et Morgan Stanley conseillent SpaceX, Evercore conseille Tesla",
+   "highlight": "Evercore conseille Tesla",
+   "sub": "BigGo Finance · 30 nov. 2026 · Finimize · 30 nov. 2026",
+   "start": 39.457,
+   "end": 44.242
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "UN VOTE",
+    "« ASSEZ ÉLEVÉ »"
+   ],
+   "at_word": 12,
+   "start": 48.082,
+   "end": 49.418
+  },
+  {
+   "type": "source",
+   "text": "Majorité des actions Tesla requise · BigGo Finance · 30 nov. 2026 · AFP, via Insider Paper · 30 nov. 2026",
+   "start": 44.242,
+   "end": 49.418
+  },
+  {
+   "type": "news",
+   "at_word": 2,
+   "left": "RÉGULATION",
+   "right": "30 NOV.",
+   "tag": "RISQUE",
+   "headline": "Les autorités du monde entier pourraient examiner l'opération, qui peut encore traîner ou échouer",
+   "highlight": "traîner ou échouer",
+   "sub": "AFP, via Insider Paper · 30 nov. 2026 · BigGo Finance · 30 nov. 2026",
+   "start": 50.398,
+   "end": 53.545
+  },
+  {
+   "type": "tickers",
+   "title": "AVANT-BOURSE · LUNDI",
+   "rows": [
+    {
+     "key": "TSLA",
+     "name": "Tesla · 406 $",
+     "pct": "+1,6 %",
+     "up": true,
+     "at_word": 4,
+     "t": 55.255
+    },
+    {
+     "key": "SPCX",
+     "name": "SpaceX · 132 $",
+     "pct": "≈ −1 %",
+     "up": false,
+     "at_word": 8,
+     "t": 57.115
+    }
+   ],
+   "at_word": 0,
+   "start": 53.545,
+   "end": 59.469
+  },
+  {
+   "type": "source",
+   "text": "Avant l'ouverture de Wall Street · Forbes · 30 nov. 2026",
+   "start": 53.545,
+   "end": 59.469
+  },
+  {
+   "type": "date",
+   "text": "LUN. 15 H 30 : WALL STREET · JEU. 3/12 : AG DE TESLA",
+   "at_word": 0,
+   "start": 59.469,
+   "end": 65.394
+  },
+  {
+   "type": "source",
+   "text": "Assemblée jeudi selon le site de Tesla · AFP, via Insider Paper · 30 nov. 2026",
+   "start": 59.469,
+   "end": 65.394
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "BONNE IDÉE",
+    "OU PARI RISQUÉ ?"
+   ],
+   "at_word": 2,
+   "start": 65.974,
+   "end": 70.611
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Tesla × SpaceX : ce que la fusion change, en 3 points",
+   "imgs": [
+    "tg_1eaa56f0.jpg",
+    "tg_3435c02c_top.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 2,
+   "bio_at_word": 37,
+   "button": "ACCÈS GRATUIT",
+   "start": 70.611,
+   "end": 84.416,
+   "subs_t": 71.231,
+   "bio_t": 83.951
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.45,
+   "src": "episodes/ep69_tesla_spacex/broll/b0.mp4",
+   "start": 0.0,
+   "end": 1.96,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.48,
+   "at_word": 3,
+   "src": "episodes/ep69_tesla_spacex/broll/b0b.mp4",
+   "start": 1.96,
+   "end": 5.077,
+   "beat": 0
+  },
+  {
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.62,
+   "src": "episodes/ep69_tesla_spacex/broll/b1.mp4",
+   "start": 5.077,
+   "end": 9.861,
+   "beat": 1
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep69_tesla_spacex/broll/b2.mp4",
+   "start": 9.861,
+   "end": 14.657,
+   "beat": 2
+  },
+  {
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep69_tesla_spacex/broll/b3.mp4",
+   "start": 14.657,
+   "end": 18.403,
+   "beat": 3
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep69_tesla_spacex/broll/b4.mp4",
+   "start": 18.403,
+   "end": 23.012,
+   "beat": 4
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep69_tesla_spacex/broll/b5.mp4",
+   "start": 23.012,
+   "end": 25.809,
+   "beat": 5
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep69_tesla_spacex/broll/b6.mp4",
+   "start": 25.809,
+   "end": 29.727,
+   "beat": 6
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep69_tesla_spacex/broll/b7.mp4",
+   "start": 29.727,
+   "end": 33.644,
+   "beat": 7
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep69_tesla_spacex/broll/b8.mp4",
+   "start": 33.644,
+   "end": 37.997,
+   "beat": 8
+  },
+  {
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.45,
+   "src": "episodes/ep69_tesla_spacex/broll/b10.mp4",
+   "start": 37.997,
+   "end": 40.817,
+   "beat": 9
+  },
+  {
+   "clip": "b10b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 5,
+   "src": "episodes/ep69_tesla_spacex/broll/b10b.mp4",
+   "start": 40.817,
+   "end": 44.242,
+   "beat": 9
+  },
+  {
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.44,
+   "src": "episodes/ep69_tesla_spacex/broll/b11.mp4",
+   "start": 44.242,
+   "end": 49.418,
+   "beat": 10
+  },
+  {
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep69_tesla_spacex/broll/b12.mp4",
+   "start": 49.418,
+   "end": 53.545,
+   "beat": 11
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep69_tesla_spacex/broll/b13.mp4",
+   "start": 53.545,
+   "end": 59.469,
+   "beat": 12
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep69_tesla_spacex/broll/b14.mp4",
+   "start": 59.469,
+   "end": 65.394,
+   "beat": 13
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep69_tesla_spacex/broll/b15.mp4",
+   "start": 65.394,
+   "end": 70.611,
+   "beat": 14
+  },
+  {
+   "blur_prev": true,
+   "start": 70.611,
+   "end": 86.216,
+   "beat": 15
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0.02,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 0.15,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 0.22,
+   "k": "tick",
+   "g": 0.6
+  },
+  {
+   "t": 1.1,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 1.91,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 3.11,
+   "k": "swish",
+   "g": 0.8
+  },
+  {
+   "t": 5.027,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 6.397,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 9.801,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 9.981,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 12.941,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 12.991,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 15.097,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 18.343,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 18.523,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 19.503,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 23.592,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 25.759,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 25.809,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 29.369,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 29.677,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 29.827,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 30.027,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 30.117,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 33.614,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 33.764,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 39.457,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 40.767,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 44.192,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 48.082,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 49.368,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 50.398,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 53.545,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 55.255,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 57.115,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 65.344,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 65.974,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 70.561,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 70.661,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 70.961,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 71.231,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 83.816,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 83.951,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 84.416,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   0.0,
+   5.127
+  ],
+  [
+   84.416,
+   87.216
+  ]
+ ],
+ "endcard": {
+  "start": 84.416,
+  "button": "ACCÈS GRATUIT",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "30 novembre 2026"
+}

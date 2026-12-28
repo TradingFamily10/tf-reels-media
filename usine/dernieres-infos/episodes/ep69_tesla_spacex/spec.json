@@ -1,0 +1,452 @@
+{
+ "id": "ep69_tesla_spacex",
+ "date_label": "30 novembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "22 000 personnes ont déjà la longueur d'avance, il ne manque que toi",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://finance.biggo.com/news/5cb99b27-29af-4d1d-a95f-3eb530b09974",
+  "https://www.investing.com/news/stock-market-news/spacex-and-tesla-near-allstock-merger-deal-wsj-reports-5054864",
+  "https://insiderpaper.com/spacex-and-tesla-near-merger-deal-wsj/",
+  "https://finimize.com/content/spacex-and-tesla-explore-an-all-stock-merger",
+  "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "3 400 milliards de dollars. La plus grosse fusion de l'histoire se prépare.",
+   "say": "Trois mille quatre cents milliards de dollars... La plus grosse fusion de l'histoire se prépare.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.45
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.48,
+      "at_word": 3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 3400,
+     "prefix": "",
+     "suffix": " Md$",
+     "unit": "VALEUR COMBINÉE",
+     "label": "Tesla + SpaceX, en une seule société",
+     "logos": [
+      "TSLA",
+      "SPCX"
+     ],
+     "reveal_at_word": 7,
+     "count_dur": 1.1
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas un rachat : Tesla et SpaceX pourraient fusionner en échangeant leurs actions.",
+   "say": "Et ce n'est pas un rachat... Tesla et SpaceX pourraient fusionner en échangeant leurs actions.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.62
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 30 NOVEMBRE 2026 · AVANT WALL STREET",
+     "until_beat": 1
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UNE FUSION",
+      "100 % EN ACTIONS"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "SpaceX pèse environ 1 800 milliards de dollars, Tesla environ 1 600.",
+   "say": "SpaceX pèse environ mille huit cents milliards de dollars... Tesla, environ mille six cents.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "SPACEX · EN MILLIARDS DE $",
+      "value_to": 1800,
+      "decimals": 0,
+      "prefix": "≈ ",
+      "suffix": "",
+      "color": "gold",
+      "desc": "Fusées, satellites Starlink"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "TESLA · EN MILLIARDS DE $",
+      "value_to": 1600,
+      "decimals": 0,
+      "prefix": "≈ ",
+      "suffix": "",
+      "color": "gold",
+      "desc": "BigGo Finance · 30 nov. 2026 · AFP, via Insider Paper · 30 nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Selon le Wall Street Journal, un accord pourrait tomber d'ici la fin de l'année.",
+   "say": "Selon le Wall Street Journal, un accord pourrait tomber d'ici la fin de l'année.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "FUSION · TESLA × SPACEX",
+     "right": "29 NOV.",
+     "tag": "WSJ",
+     "headline": "SpaceX et Tesla se rapprochent d'une fusion par échange d'actions, accord possible avant la fin de l'année ou juste après",
+     "highlight": "avant la fin de l'année",
+     "sub": "Investing.com · 29 nov. 2026 · AFP, via Insider Paper · 30 nov. 2026 · Finimize · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Vendredi, l'action Tesla a bondi de plus de 5 %, à 400 dollars.",
+   "say": "Vendredi, l'action Tesla a bondi de plus de cinq pour cent... à quatre cents dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "TESLA · CLÔTURE VEN. 27/11",
+     "value_from": 380,
+     "value_to": 400,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " $",
+     "color": "green",
+     "pill": "+5,22 % SUR LA SÉANCE",
+     "desc": "SpaceX +4,83 % à 133,59 $ · BigGo Finance · 30 nov. 2026 · Investing.com · 29 nov. 2026"
+    },
+    {
+     "type": "stock",
+     "key": "TSLA",
+     "name": "Tesla",
+     "sub": "TSLA · vendredi 27/11",
+     "pct": "+5,22 %",
+     "up": true,
+     "y": 1400,
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui va vraiment payer la note de cette fusion ?",
+   "say": "Alors... qui va vraiment payer la note de cette fusion ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI VA PAYER",
+      "LA NOTE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce dossier, je le suis en temps réel sur mon Telegram. Lien en bio.",
+   "say": "Ce dossier, je le suis en temps réel sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Tout se joue sur un chiffre : combien d'actions SpaceX pour une action Tesla.",
+   "say": "Tout se joue sur un chiffre... combien d'actions SpaceX pour une action Tesla.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "LA PARITÉ D'ÉCHANGE",
+     "value_from": 0,
+     "value_to": 2,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " GÉANTS",
+     "color": "gold",
+     "pill": "PARITÉ : PAS ENCORE FIXÉE",
+     "keys": [
+      "SPCX",
+      "TSLA"
+     ],
+     "desc": "Principal point de blocage · BigGo Finance · 30 nov. 2026 · Finimize · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les investisseurs attendent une prime d'au moins 20 % pour les actionnaires de Tesla.",
+   "say": "Les investisseurs attendent une prime d'au moins vingt pour cent pour les actionnaires de Tesla.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PRIME ATTENDUE · ACTIONNAIRES TESLA",
+     "value_from": 0,
+     "value_to": 20,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "AU MOINS",
+     "desc": "Selon investisseurs et conseillers · BigGo Finance · 30 nov. 2026 · Finimize · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Des comités d'administrateurs indépendants négocient, épaulés par Goldman Sachs, Morgan Stanley et Evercore.",
+   "say": "Des comités d'administrateurs indépendants négocient... épaulés par Goldman Sachs, Morgan Stanley et Evercore.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.45
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "NÉGOCIATIONS",
+     "right": "30 NOV.",
+     "tag": "COMITÉS SPÉCIAUX",
+     "headline": "Goldman Sachs et Morgan Stanley conseillent SpaceX, Evercore conseille Tesla",
+     "highlight": "Evercore conseille Tesla",
+     "sub": "BigGo Finance · 30 nov. 2026 · Finimize · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et il faudra convaincre les actionnaires de Tesla : Musk lui-même parle d'un obstacle « assez élevé ».",
+   "say": "Et il faudra convaincre les actionnaires de Tesla... Musk lui-même parle d'un obstacle assez élevé.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.44
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN VOTE",
+      "« ASSEZ ÉLEVÉ »"
+     ],
+     "at_word": 12
+    },
+    {
+     "type": "source",
+     "text": "Majorité des actions Tesla requise · BigGo Finance · 30 nov. 2026 · AFP, via Insider Paper · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Autre obstacle : les régulateurs du monde entier devront valider ce mariage.",
+   "say": "Autre obstacle... les régulateurs du monde entier devront valider ce mariage.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "RÉGULATION",
+     "right": "30 NOV.",
+     "tag": "RISQUE",
+     "headline": "Les autorités du monde entier pourraient examiner l'opération, qui peut encore traîner ou échouer",
+     "highlight": "traîner ou échouer",
+     "sub": "AFP, via Insider Paper · 30 nov. 2026 · BigGo Finance · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce matin avant l'ouverture, Tesla gagne 1,6 % et SpaceX recule d'environ 1 %.",
+   "say": "Ce matin avant l'ouverture, Tesla gagne près de deux pour cent... et SpaceX recule d'environ un pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "AVANT-BOURSE · LUNDI",
+     "rows": [
+      {
+       "key": "TSLA",
+       "name": "Tesla · 406 $",
+       "pct": "+1,6 %",
+       "up": true,
+       "at_word": 4
+      },
+      {
+       "key": "SPCX",
+       "name": "SpaceX · 132 $",
+       "pct": "≈ −1 %",
+       "up": false,
+       "at_word": 8
+      }
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Avant l'ouverture de Wall Street · Forbes · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : l'ouverture de Wall Street à 15 h 30, puis l'assemblée des actionnaires de Tesla, jeudi.",
+   "say": "Prochain rendez-vous... l'ouverture de Wall Street à quinze heures trente, puis l'assemblée des actionnaires de Tesla, jeudi.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUN. 15 H 30 : WALL STREET · JEU. 3/12 : AG DE TESLA",
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Assemblée jeudi selon le site de Tesla · AFP, via Insider Paper · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et toi : Tesla et SpaceX ensemble, bonne idée ou pari risqué ? Dis-le en commentaire.",
+   "say": "Et toi... Tesla et SpaceX ensemble, bonne idée ou pari risqué ? Dis-le en commentaire.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "BONNE IDÉE",
+      "OU PARI RISQUÉ ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Plus de 22 000 personnes suivent déjà ce dossier avec une longueur d'avance. Il ne manque que toi. Mon Telegram est gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Lien en bio.",
+   "say": "Plus de vingt-deux mille personnes suivent déjà ce dossier avec une longueur d'avance... Il ne manque que toi. Mon Telegram est gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Tesla × SpaceX : ce que la fusion change, en 3 points",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 2,
+     "bio_at_word": 37,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

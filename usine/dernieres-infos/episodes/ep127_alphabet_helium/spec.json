@@ -1,0 +1,500 @@
+{
+ "id": "ep127_alphabet_helium",
+ "date_label": "21 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Une IA moins chère, une action boudée, un pari caché sur un rival : ce puzzle, je le reconstitue chaque jour",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://globaleye24.com/news/google-launches-gemini-helium-shares-rise-3-8-pct-premarket-6395",
+  "https://www.marketscreener.com/news/google-launches-gemini-helium-ai-model-ce7850d2da8cfe23",
+  "https://financefeeds.com/alphabet-goog-stock-278-sunday-gemini-helium-undercuts-rivals-christmas-week-bull-290-bear-259/",
+  "https://finance.yahoo.com/markets/stocks/articles/alphabet-stock-30-off-high-124737463.html",
+  "https://www.tipranks.com/news/stock-market-today-dec-21-holiday-shortened-week-kicks-off-with-pce-data-ahead",
+  "https://thecompanychronicle.com/story/before-the-bell-december-21-2026"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Près de 30 % sous son record. Et pourtant, Alphabet grimpe de près de 4 % avant l'ouverture.",
+   "say": "Près de trente pour cent sous son record. Et pourtant, Alphabet grimpe de près de quatre pour cent… avant l'ouverture.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 21 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "hook_bignum",
+     "value_to": 30,
+     "prefix": "≈ −",
+     "suffix": " %",
+     "unit": "ALPHABET SOUS SON RECORD DE MAI",
+     "label": "402,62 $ → 282,49 $ (clôtures)",
+     "logos": [
+      "GOOGL"
+     ],
+     "reveal_at_word": 8,
+     "count_dur": 1.0
+    },
+    {
+     "type": "stock",
+     "key": "GOOGL",
+     "name": "Alphabet",
+     "sub": "préouverture · lundi 21 déc.",
+     "pct": "+3,8 %",
+     "up": true,
+     "y": 1500,
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "24/7 Wall St. via Yahoo Finance · 19 déc. 2026 · GlobalEye24 · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le déclencheur : Gemini Helium, la nouvelle IA de Google, lancée vendredi.",
+   "say": "Le déclencheur : Gémini Hélium, la nouvelle I.A. de Google, lancée vendredi.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "GOOGLE",
+     "right": "18 DÉC. 2026",
+     "tag": "NOUVELLE IA",
+     "headline": "Google lance Gemini Helium, son nouveau modèle d'IA pour le code",
+     "highlight": "Gemini Helium",
+     "sub": "MarketScreener · 18 déc. 2026 · GlobalEye24 · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Un modèle taillé pour coder. Et environ 25 % moins cher que ceux d'OpenAI et d'Anthropic, selon CNBC.",
+   "say": "Un modèle taillé pour coder. Et environ vingt-cinq pour cent moins cher que ceux d'Open A.I. et d'Anthropic, selon C.N.B.C.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "GEMINI HELIUM",
+     "subtitle": "prix par million de tokens",
+     "rows": [
+      [
+       "Entrée",
+       "1,50 $",
+       "GOOGL"
+      ],
+      [
+       "Sortie",
+       "7,50 $",
+       "GOOGL"
+      ],
+      [
+       "Rivaux",
+       "OpenAI, Anthropic",
+       "ANT"
+      ]
+     ],
+     "total": [
+      "Selon CNBC",
+      "≈ −25 %"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "FinanceFeeds · 20 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mieux : il égale le meilleur modèle d'Anthropic… pour trois fois moins cher.",
+   "say": "Mieux : il égale le meilleur modèle d'Anthropic… pour trois fois moins cher.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.6,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "HELIUM · PAR TÂCHE",
+      "logo": "GOOGL",
+      "value_to": 3.8,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "green",
+      "desc": "score 55 · Artificial Analysis"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "ANTHROPIC · PAR TÂCHE",
+      "logo": "ANT",
+      "value_to": 11.99,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "red",
+      "desc": "même score 55 · FinanceFeeds · 20 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le problème ? L'action reste coincée à 282 dollars, loin de son record de mai.",
+   "say": "Le problème ? L'action reste coincée à deux cent quatre-vingt-deux dollars, loin de son record de mai.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "GOOGL",
+     "name": "Alphabet",
+     "sub": "clôture ven. 18 déc. · 282,49 $",
+     "pct": "≈ −30 %",
+     "up": false,
+     "size": "big",
+     "y": 1440,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "record de clôture 402,62 $ en mai · 24/7 Wall St. via Yahoo Finance · 19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pourquoi ? 51 milliards de dollars d'investissements en un seul trimestre.",
+   "say": "Pourquoi ? Cinquante et un milliards de dollars d'investissements en un seul trimestre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "GOOGL",
+     "kicker": "INVESTISSEMENTS · T3",
+     "value_from": 0,
+     "value_to": 51,
+     "decimals": 0,
+     "suffix": " Md$",
+     "color": "gold",
+     "pill": "51,36 MD$ DE CAPEX",
+     "desc": "data centers, puces, IA · 24/7 Wall St. via Yahoo Finance · 19 déc. 2026 · FinanceFeeds · 20 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : plus de 9 milliards de dollars de cash brûlés cet été. Le marché a pris peur.",
+   "say": "Résultat : plus de neuf milliards de dollars de cash brûlés cet été. Le marché a pris peur.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b6.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "GOOGL",
+     "kicker": "CASH FLOW LIBRE · T3",
+     "value_from": 0,
+     "value_to": 9,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": " Md$",
+     "color": "red",
+     "pill": "−9,07 MD$ · 2E TRIMESTRE NÉGATIF",
+     "desc": "capex 51,36 Md$ > cash opérationnel 42,29 Md$ · 24/7 Wall St. via Yahoo Finance · 19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, cette chute, c'est un vrai danger… ou une anomalie ?",
+   "say": "Alors… cette chute, c'est un vrai danger… ou une anomalie ?",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "VRAI DANGER…",
+      "OU ANOMALIE ?"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Ce dossier, je le décortique en temps réel sur mon Telegram. Lien en bio.",
+   "say": "Ce dossier, je le décortique en temps réel sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Regarde : Alphabet vaut 15 fois ses bénéfices. Presque son plus bas en dix ans.",
+   "say": "Regarde : Alphabet vaut quinze fois ses bénéfices. Presque son plus bas en dix ans.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.68,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "GOOGL",
+     "kicker": "PRIX / BÉNÉFICES (PER)",
+     "value_from": 27,
+     "value_to": 15,
+     "decimals": 0,
+     "suffix": "",
+     "color": "gold",
+     "pill": "HORS GAINS EXCEPTIONNELS : ≈ 24",
+     "desc": "médiane 10 ans : 27 · plus bas : 14 · au 18 déc. 2026 · 24/7 Wall St. via Yahoo Finance · 19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le vrai twist : Alphabet détient environ 13 % d'Anthropic. Son propre rival.",
+   "say": "Le vrai twist : Alphabet détient environ treize pour cent d'Anthropic. Son propre rival.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.45,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "PART DANS ANTHROPIC",
+     "value_from": 0,
+     "value_to": 13.3,
+     "decimals": 1,
+     "prefix": "≈ ",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "≈ 1,77 MILLIARD D'ACTIONS",
+     "keys": [
+      "GOOGL",
+      "ANT"
+     ],
+     "desc": "24/7 Wall St. via Yahoo Finance · 19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Une part d'environ 275 milliards. Et Anthropic entre au Nasdaq-100 aujourd'hui.",
+   "say": "Une part d'environ deux cent soixante-quinze milliards. Et Anthropic entre au Nasdaq cent aujourd'hui.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ANT",
+     "name": "Anthropic",
+     "sub": "entre au Nasdaq-100 ce lundi 21 déc.",
+     "pct": "≈ 275 Md$",
+     "up": true,
+     "size": "big",
+     "y": 1440,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "valeur de la part d'Alphabet au cours de 155,07 $ · 24/7 Wall St. via Yahoo Finance · 19 déc. 2026 · The Company Chronicle · 21 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test mercredi : l'inflation PCE. Puis les résultats, début février.",
+   "say": "Prochain test mercredi : l'inflation P.C.E. Puis les résultats, début février.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.3,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "LA SUITE POUR ALPHABET",
+     "subtitle": "semaine de Noël écourtée",
+     "rows": [
+      [
+       "Mercredi 23",
+       "inflation PCE + PIB US",
+       "USD"
+      ],
+      [
+       "Jeudi 24",
+       "clôture à 19 h (Paris)",
+       "NDAQ"
+      ],
+      [
+       "Vendredi 25",
+       "Wall Street fermée",
+       "NDAQ"
+      ]
+     ],
+     "total": [
+      "Résultats",
+      "≈ 3 février 2027"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "FinanceFeeds · 20 déc. 2026 · The Company Chronicle · 21 déc. 2026 · 24/7 Wall St. via Yahoo Finance · 19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, Gemini Helium va-t-il rallumer Alphabet… ou le marché veut-il d'abord revoir le cash ?",
+   "say": "Alors… Gémini Hélium va-t-il rallumer Alphabet… ou le marché veut-il d'abord revoir le cash ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'IA QUI RALLUME…",
+      "OU LE CASH D'ABORD ?"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "stock",
+     "key": "GOOGL",
+     "name": "Alphabet",
+     "sub": "Gemini Helium · lancé le 18 déc.",
+     "pct": "+3,8 % préouv.",
+     "up": true,
+     "y": 1500,
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Une IA moins chère, une action boudée, un pari caché sur un rival : ce puzzle, je le reconstitue chaque jour sur mon Telegram gratuit. L'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Lien en bio.",
+   "say": "Une I.A. moins chère, une action boudée, un pari caché sur un rival : ce puzzle, je le reconstitue chaque jour sur mon Télégrame gratuit. L'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Alphabet : le puzzle Gemini + Anthropic décortiqué",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 40,
+     "bio_at_word": 47,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

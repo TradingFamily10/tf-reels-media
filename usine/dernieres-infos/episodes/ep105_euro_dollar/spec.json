@@ -1,0 +1,513 @@
+{
+ "id": "ep105_euro_dollar",
+ "date_label": "13 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "question",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Ce que je viens de te montrer, mes abonnés l'ont lu avant tout le monde",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.mediaterranee.com/1042026-un-achat-de-1-000-dollars-coute-68-euros-de-plus-quau-debut-de-lannee.html",
+  "https://www.exchange-rates.org/fr/historique/eur-usd-2026",
+  "https://continuumeconomics.com/a/0043151d/chart-eurusd-update-break-to-fresh-year-low",
+  "https://wisevoter.com/world/2026/12/11/euro-rebounds-against-dollar-dec-2026",
+  "https://finscans.com/fr/news/2026/12/11/le-dollar-americain-se-maintient-pres-dun-plus-haut-de-21-2",
+  "https://tradingeconomics.com/euro-area/currency/news/600806",
+  "https://lalibre.be/economie/placements/2026/12/11/revue-boursiere-les-grandes-bourses-ont-abandonne-leurs-gains-de-2026-USW73VOQQRGK7LDSIWJFIO3ZRY"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "1 000 dollars te coûtent aujourd'hui 68 euros de plus qu'en janvier.",
+   "say": "Mille dollars te coûtent aujourd'hui... soixante-huit euros de plus qu'en janvier.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "DIMANCHE 13 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TON EURO",
+      "A-T-IL FONDU ?"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "ticket",
+     "title": "1 000 $ EN EUROS",
+     "subtitle": "au taux de la BCE",
+     "rows": [
+      [
+       "2 janvier 2026",
+       "853 €"
+      ],
+      [
+       "10 décembre 2026",
+       "921 €"
+      ]
+     ],
+     "total": [
+      "Tu paies en plus",
+      "+68 €"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "L'euro a perdu plus de 7 % face au dollar depuis le 2 janvier.",
+   "say": "L'euro a perdu plus de sept pour cent face au dollar depuis le deux janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "1 EURO LE 2 JANVIER",
+      "value_to": 1.1721,
+      "decimals": 4,
+      "prefix": "",
+      "suffix": " $",
+      "color": "gold",
+      "desc": "taux BCE · Médiaterranée · 10 déc. 2026"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "1 EURO LE 10 DÉCEMBRE",
+      "value_to": 1.0855,
+      "decimals": 4,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "−7,4 % depuis janvier"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et cette semaine, il est tombé à 1,075 dollar, au plus bas depuis 20 mois.",
+   "say": "Et cette semaine, il est tombé... à son plus bas niveau depuis vingt mois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "1 EURO EN DOLLARS",
+     "value_from": 1.17,
+     "value_to": 1.075,
+     "decimals": 3,
+     "prefix": "",
+     "suffix": " $",
+     "color": "red",
+     "pill": "PLUS BAS DEPUIS 20 MOIS",
+     "desc": "plus bas de l'année : 1,0754 $ · Continuum Economics · 11 déc. 2026 · Wisevoter · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En face, le dollar n'a plus été aussi fort depuis mars 2025.",
+   "say": "En face, le dollar n'a plus été aussi fort depuis mars deux mille vingt-cinq.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b3.mp4",
+      "ss": 1,
+      "cx": 0.55
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DOLLAR : PLUS HAUT",
+      "DEPUIS MARS 2025"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "indice du dollar ≈ 105,5 · FinScans / FXStreet · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le coupable ? La Fed : elle a monté ses taux mercredi, et prévoit 2 hausses de plus en 2027.",
+   "say": "Le coupable ? La Fed : elle a monté ses taux mercredi... et prévoit deux hausses de plus en deux mille vingt-sept.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LA FED SERRE LA VIS",
+     "rows": [
+      {
+       "name": "Taux Fed · 9 déc.",
+       "pct": "+0,25 pt",
+       "at_word": 6,
+       "up": true
+      },
+      {
+       "name": "Prévu en 2027",
+       "pct": "+2 hausses",
+       "at_word": 11,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Fed 4-4,25 % · ABC Bourse / Fortune · 9 déc. 2026 · FinScans / FXStreet · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Parce que l'inflation américaine résiste : 2,9 % hors énergie et alimentation, au plus haut depuis 5 mois.",
+   "say": "Parce que l'inflation américaine résiste : presque trois pour cent hors énergie et alimentation, au plus haut depuis cinq mois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INFLATION US SOUS-JACENTE",
+     "value_from": 0,
+     "value_to": 2.9,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "PLUS HAUT DEPUIS 5 MOIS",
+     "desc": "hors énergie et alimentation, novembre, sur un an · Trading Economics · 11 déc. 2026 · FinScans / FXStreet · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… qu'est-ce que ça change, concrètement, pour toi ?",
+   "say": "Alors... qu'est-ce que ça change, concrètement, pour toi ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b6b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CONCRÈTEMENT,",
+      "POUR TOI ?"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "L'euro et le dollar, je les suis chaque jour sur mon Telegram. Lien en bio.",
+   "say": "L'euro et le dollar, je les suis chaque jour sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_38e4f34b.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Un voyage à New York, un achat payé en dollars : environ 8 % plus cher qu'en janvier.",
+   "say": "Un voyage à New York, un achat payé en dollars : environ huit pour cent plus cher qu'en janvier.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b8.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b8b.mp4",
+      "ss": 1,
+      "cx": 0.45,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "+8 %",
+      "SUR TES ACHATS EN $"
+     ],
+     "at_word": 11
+    },
+    {
+     "type": "source",
+     "text": "1 000 $ : 853 € → 921 € · taux BCE · Médiaterranée · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le pétrole se paie aussi en dollars : une partie de la baisse du baril s'évapore avant la pompe.",
+   "say": "Le pétrole se paie aussi en dollars : une partie de la baisse du baril... s'évapore avant la pompe.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b9b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 17
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE BARIL SE PAIE",
+      "EN DOLLARS"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "À l'inverse, Safran ou TotalEnergies, qui vendent en dollars, encaissent plus d'euros.",
+   "say": "À l'inverse, Safran ou TotalÉnergies, qui vendent en dollars, encaissent plus d'euros.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "ILS VENDENT EN DOLLARS",
+     "rows": [
+      {
+       "name": "Safran",
+       "key": "SAF",
+       "pct": "$ → €",
+       "up": true,
+       "at_word": 2
+      },
+      {
+       "name": "TotalEnergies",
+       "key": "TTE",
+       "pct": "$ → €",
+       "up": true,
+       "at_word": 4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Et si tu as un ETF monde, le dollar fort a amorti la chute de Wall Street.",
+   "say": "Et si tu as un E.T.F. monde, le dollar fort a amorti la chute de Wall Street.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0.mp4",
+      "ss": 5,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "WALL STREET CHUTE,",
+      "LE DOLLAR AMORTIT"
+     ],
+     "at_word": 11
+    },
+    {
+     "type": "source",
+     "text": "S&P 500 à plus de 10 % sous son record · La Libre · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : jeudi 17 décembre. La BCE peut monter ses taux pour la 3e fois de l'année.",
+   "say": "Prochain rendez-vous : jeudi dix-sept décembre. La B.C.E. peut monter ses taux pour la troisième fois de l'année.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.62
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 17 DÉCEMBRE · DÉCISION DE LA BCE",
+     "at_word": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "3E HAUSSE",
+      "DE L'ANNÉE ?"
+     ],
+     "at_word": 13
+    },
+    {
+     "type": "source",
+     "text": "hausse attendue jeudi · Trading Economics · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple coup de froid… ou le début d'une longue glissade pour l'euro ?",
+   "say": "Alors, simple coup de froid... ou le début d'une longue glissade pour l'euro ?",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUP DE FROID…",
+      "OU GLISSADE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce que je viens de te montrer, mes abonnés l'ont lu avant tout le monde. Sur mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes ont déjà une longueur d'avance. Le lien est en bio.",
+   "say": "Ce que je viens de te montrer, mes abonnés l'ont lu avant tout le monde. Sur mon canal Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes ont déjà une longueur d'avance. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Euro / dollar : nouveau plus bas, mon analyse",
+     "imgs": [
+      "tg_4b2fa9a8.jpg",
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 37,
+     "bio_at_word": 48,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

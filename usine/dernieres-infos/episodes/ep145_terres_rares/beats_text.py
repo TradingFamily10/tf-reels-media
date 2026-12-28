@@ -1,0 +1,18 @@
+T = [
+('Et si la Chine coupait le robinet des terres rares ? Pékin y pense.', 'Et si la Chine coupait le robinet des terres rares ? Pékin y pense.'),
+('Selon Reuters, la Chine étudie une interdiction pure et simple de leurs exportations.', 'Selon Reuters, la Chine étudie une interdiction pure et simple de leurs exportations.'),
+("Et ce n'est pas le pire : elle viserait aussi les machines à puces qui en contiennent.", "Et ce n'est pas le pire : elle viserait aussi les machines à puces qui en contiennent."),
+("La cause ? Une loi américaine qui bloque les puces d'I.A. vers la Chine.", "La cause ? Une loi américaine qui bloque les puces d'I.A. vers la Chine."),
+('Votée 331 voix contre 0. Trump promet de la signer, Pékin promet de riposter.', 'Votée trois cent trente et une voix contre zéro. Trump promet de la signer, Pékin promet de riposter.'),
+('Alors… pourquoi ces métaux font-ils si peur à Washington ?', 'Alors… pourquoi ces métaux font-ils si peur à Washington ?'),
+('Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.', 'Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.'),
+("Parce que sans eux, pas d'aimants : ni voitures électriques, ni armes, ni électronique.", "Parce que sans eux, pas d'aimants : ni voitures électriques, ni armes, ni électronique."),
+('La Chine raffine 91 % des terres rares des aimants. Et fabrique 94 % des aimants haut de gamme.', 'La Chine raffine quatre-vingt-onze pour cent des terres rares des aimants. Et fabrique quatre-vingt-quatorze pour cent des aimants haut de gamme.'),
+('En avril 2025, ses premières restrictions avaient déjà divisé certaines exportations par deux.', 'En avril deux mille vingt-cinq, ses premières restrictions avaient déjà divisé certaines exportations par deux.'),
+("Résultat cette semaine : MP Materials, champion américain, s'envole de 23 % en deux séances.", "Résultat cette semaine : M.P. Materials, champion américain, s'envole de plus de vingt pour cent en deux séances."),
+('Mais attention : en octobre 2025, MP avait bondi de 21 %… puis rendu 31 % en dix séances.', 'Mais attention : en octobre deux mille vingt-cinq, M.P. avait bondi de plus de vingt pour cent… puis rendu trente et un pour cent en dix séances.'),
+('Prochaine date : le 1er janvier, dernier jour pour la signature de Trump.', 'Prochaine date : le premier janvier, dernier jour pour la signature de Trump.'),
+('Le même jour, le Pentagone bannit de ses commandes les aimants à métaux chinois.', 'Le même jour, le Pentagone bannit de ses commandes les aimants à métaux chinois.'),
+("Alors, simple menace… ou nouveau choc pour la tech et l'auto ?", "Alors, simple menace… ou nouveau choc pour la tech et l'auto ?"),
+("Chaque matin, je fais le tri dans le bruit pour toi. Sur mon canal Telegram gratuit, plus de 22 000 personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio.", "Chaque matin, je fais le tri dans le bruit pour toi. Sur mon canal Telegram gratuit, plus de vingt-deux mille personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio."),
+]

@@ -1,0 +1,433 @@
+{
+ "id": "ep102_nvidia_moitie",
+ "date_label": "11 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "question directe",
+ "cta_angle": "Pendant que le marché panique, sur mon Telegram on garde la tête froide",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://fr.investing.com/news/stock-market-news/nvidia-a-125---warrenai-voit-une-grosse-decote-mais-le-graphique-reste-baissier-3733037",
+  "https://www.trendingtopics.eu/nvidia-losses-since-huang-return/",
+  "https://ingefii.fr/action-nvidia/",
+  "https://fr.euronews.com/2026/12/11/bourses-mondiales-en-chute-europe-et-valeurs-ia-reculent-brent-perd-5",
+  "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html",
+  "https://www.boursorama.com/bourse/actualites/paris-replonge-dans-le-sillage-de-wall-street-l-ia-sous-pression-4e807ab1f257db73d4f84ec9bde8f33c",
+  "https://www.everhint.com/stock-market-news-december-11-2026-pre-market-last-10-hours-pacific-time/",
+  "https://bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Nvidia a-t-elle perdu la moitié de sa valeur ? Presque : −47 % depuis octobre.",
+   "say": "Nvidia a-t-elle perdu la moitié de sa valeur ? Presque... moins quarante-sept pour cent depuis octobre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.55
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 11 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "hook_bignum",
+     "value_to": 47,
+     "prefix": "−",
+     "suffix": " %",
+     "unit": "DEPUIS LE RECORD D'OCTOBRE",
+     "label": "Nvidia · clôture du 10 déc.",
+     "logos": [
+      "NVDA",
+      "NVDA",
+      "NVDA",
+      "NVDA"
+     ],
+     "reveal_at_word": 8,
+     "count_dur": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Record à 239 dollars le 6 octobre. Jeudi soir : 125,57 dollars.",
+   "say": "Record à deux cent trente-neuf dollars le six octobre... Jeudi soir, à peine plus de cent vingt-cinq dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "RECORD · 6 OCT.",
+      "value_to": 239,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " $",
+      "color": "gold",
+      "desc": "239,24 $ · Trending Topics · 11 déc. 2026 · Ingefii · 26 nov. 2026"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "CLÔTURE · JEU. 10 DÉC.",
+      "value_to": 125.57,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "−47,5 % (calcul) · Investing.com · 11 déc. 2026 · Trending Topics · 11 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Jeudi, encore −5,5 % en une séance, dans un Wall Street en recul de 3 %.",
+   "say": "Jeudi, encore plus de cinq pour cent de chute, dans un Wall Street en recul de trois pour cent.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "WALL STREET · JEU. 10/12",
+     "subtitle": "À la clôture",
+     "rows": [
+      [
+       "Nvidia",
+       "−5,46 %",
+       "NVDA"
+      ],
+      [
+       "Nasdaq",
+       "−3,03 %",
+       "NDAQ"
+      ],
+      [
+       "S&P 500",
+       "−2,91 %"
+      ]
+     ],
+     "total": [
+      "Dow Jones",
+      "−3,13 %"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Investing.com · 11 déc. 2026 · Euronews (AFP) · 11 déc. 2026 · Yahoo Finance · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : elle n'est plus qu'à 1 % de son plus bas de l'année.",
+   "say": "Et ce n'est pas le pire... elle n'est plus qu'à un pour cent de son plus bas de l'année.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.68
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "NVIDIA · PLUS BAS 52 SEM.",
+     "value_from": 160,
+     "value_to": 124.5,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " $",
+     "color": "red",
+     "pill": "À MOINS DE 1 %",
+     "desc": "Clôture 125,57 $ · Investing.com · 11 déc. 2026 · plus bas depuis mai 2025 selon Everhint"
+    }
+   ]
+  },
+  {
+   "text": "Le 23 novembre, le retour de Jensen Huang l'avait fait bondir de 31,5 %.",
+   "say": "Le vingt-trois novembre, le retour de Jensen Huang l'avait fait bondir de plus de trente pour cent.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.75
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "SANTA CLARA",
+     "right": "23 NOV.",
+     "tag": "LE GRAND RETOUR",
+     "headline": "Jensen Huang réintégré : Nvidia bondit de 31,5 % à 165 $ en une séance",
+     "highlight": "bondit de 31,5 %",
+     "sub": "Ingefii · 26 nov. 2026 · Trending Topics · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce rebond est effacé. Près de 1 000 milliards de dollars envolés depuis.",
+   "say": "Ce rebond est effacé... Près de mille milliards de dollars envolés depuis.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "EFFACÉS DEPUIS LE 23 NOV.",
+     "value_from": 0,
+     "value_to": 952,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "red",
+     "pill": "LE REBOND EST EFFACÉ",
+     "desc": "Bloomberg (10 déc.) · ≈ 1 000 Md$ et −24 % selon Trending Topics · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… qui fait tomber le géant de l'IA ?",
+   "say": "Alors... qui fait tomber le géant de l'I.A. ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI FAIT TOMBER",
+      "LE GÉANT DE L'IA ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette chute, je la suis séance par séance sur mon Telegram. Lien en bio.",
+   "say": "Cette chute, je la suis séance par séance sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier coupable : ses comptes. Rapport trimestriel déposé en retard, enquêtes de la SEC, de la Justice et du Commerce.",
+   "say": "Premier coupable : ses comptes. Rapport trimestriel déposé en retard... enquêtes de la S.E.C., de la Justice et du Commerce.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.62
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "COUPABLE N°1",
+     "right": "DÉCEMBRE 2026",
+     "tag": "SES COMPTES",
+     "headline": "Rapport trimestriel en retard : SEC, Justice et Commerce enquêtent",
+     "highlight": "en retard",
+     "sub": "Faiblesses de contrôle interne · Investing.com · 11 déc. 2026 · Trending Topics · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Deuxième coupable : l'argent de l'IA. Nscale a mis en pause un data center géant, faute de financement.",
+   "say": "Deuxième coupable : l'argent de l'I.A. Nscale a mis en pause un data center géant, faute de financement.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "COUPABLE N°2",
+     "right": "10-11 DÉC.",
+     "tag": "L'ARGENT DE L'IA",
+     "headline": "Nscale met en pause un data center géant, faute de financement",
+     "highlight": "faute de financement",
+     "sub": "Zonebourse (Boursorama) · 11 déc. 2026 · Investing.com · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Troisième coupable : la Fed. Elle a relevé ses taux mercredi, et prévoit encore deux hausses en 2027.",
+   "say": "Troisième coupable : la Fed. Elle a relevé ses taux mercredi... et prévoit encore deux hausses en deux mille vingt-sept.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "COUPABLE N°3 · LA FED",
+     "value_from": 4,
+     "value_to": 4.25,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "+2 HAUSSES PRÉVUES EN 2027",
+     "desc": "Hausse du mer. 9 déc. : 4-4,25 % · Euronews (AFP) · 11 déc. 2026 · Trending Topics · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pour toi, ça compte : Nvidia pèse lourd dans les ETF Nasdaq et Monde de beaucoup de PEA.",
+   "say": "Pour toi, ça compte : Nvidia pèse lourd dans les E.T.F. Nasdaq et Monde de beaucoup de P.E.A.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.75
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "NVIDIA · CLÔTURE DU 10/12",
+     "rows": [
+      {
+       "key": "NVDA",
+       "name": "Sur 1 semaine",
+       "pct": "−9,5 %",
+       "at_word": 0
+      },
+      {
+       "key": "NVDA",
+       "name": "Sur 1 mois",
+       "pct": "−27,7 %",
+       "at_word": 6
+      },
+      {
+       "key": "NVDA",
+       "name": "Sur 3 mois",
+       "pct": "−42,5 %",
+       "at_word": 12
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Investing.com · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : Wall Street ouvre à 15 h 30, et les contrats sur le Nasdaq reculaient encore ce matin.",
+   "say": "Prochain test : Wall Street ouvre à quinze heures trente... et les contrats sur le Nasdaq reculaient encore ce matin.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "WALL STREET",
+      "OUVRE À 15 H 30"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Contrats Nasdaq 100 ≈ −1 % ce matin · Yahoo Finance · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors : simple purge… ou fin de règne pour le géant de l'IA ?",
+   "say": "Alors... simple purge... ou fin de règne pour le géant de l'I.A. ?",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "SIMPLE PURGE…",
+      "OU FIN DE RÈGNE ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Pendant que le marché panique, sur mon canal Telegram gratuit, on garde la tête froide : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes nous ont déjà rejoints. Le lien est en bio.",
+   "say": "Pendant que le marché panique, sur mon canal Télégrame gratuit, on garde la tête froide : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes nous ont déjà rejoints. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Nvidia −47 % : ce qui se passe vraiment",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 32,
+     "bio_at_word": 42,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

@@ -1,0 +1,600 @@
+{
+ "id": "ep108_oracle_verdict",
+ "date_label": "14 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "chip",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "22 000 personnes ont déjà une longueur d'avance, il ne manque que toi",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://ancstockinvestments.com/blog/2026/12/14/oracle-earnings-ai-credit-fears/",
+  "https://www.tradingkey.com/analysis/stocks/us-stocks/262347560-oracle-earnings-tonight-orcl-102-29-trendline-15-percent-implied-move-december-14-2026-tradingkey",
+  "https://chipdispatch.com/articles/oracle-braces-for-biggest-earnings-swing",
+  "https://finwire.io/news/stock-markets-news/oracle-options-signal-13-move-ahead-of-dec-14-earnings",
+  "https://www.xtb.com/fr/analyses-marches/avant-l-ouverture-le-petrole-rebondit-apres-les-attaques-dans-le-golfe-les-actions-se-redressent-avant-la-publication-des-resultats-d-oracle",
+  "https://www.swissinfo.ch/eng/us-stock-futures-rise-as-fragile-recovery-holds:-markets-wrap/92535621"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Oracle a perdu 60 % depuis juin. Et ce soir, tout peut basculer.",
+   "say": "Oracle a perdu soixante pour cent depuis juin... Et ce soir, tout peut basculer.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.72
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 14 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CE SOIR,",
+      "TOUT PEUT BASCULER"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "stock",
+     "key": "ORCL",
+     "name": "Oracle",
+     "sub": "depuis son record de juin",
+     "pct": "−60 %",
+     "up": false,
+     "size": "big",
+     "y": 1520,
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Vendredi, l'action a fini à 97,18 dollars, tout près de son plus bas de l'année.",
+   "say": "Vendredi, l'action a fini à quatre-vingt-dix-sept dollars, tout près de son plus bas de l'année.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CLÔTURE VEN. 11 DÉC.",
+     "logo": "ORCL",
+     "value_from": 160,
+     "value_to": 97.18,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " $",
+     "color": "red",
+     "pill": "PLUS BAS SUR UN AN : 92,27 $ (7 DÉC.)",
+     "desc": "TradingKey · 14 déc. 2026 · ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026 · Chip Dispatch · 13 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce soir, après la clôture de Wall Street, Oracle publie ses résultats.",
+   "say": "Ce soir, après la clôture de Wall Street, Oracle publie ses résultats.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b2.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b2b.mp4",
+      "ss": 1,
+      "cx": 0.3,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "CE SOIR · APRÈS LA CLÔTURE DE WALL STREET",
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "ORCL",
+     "name": "Oracle",
+     "sub": "résultats du 2e trimestre ce lundi soir",
+     "size": "big",
+     "y": 1480,
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "résultats après la clôture du 14 déc. · ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026 · Bloomberg via Swissinfo · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les options parient sur un mouvement de 15 %, à la hausse comme à la baisse.",
+   "say": "Les options parient sur un mouvement de quinze pour cent... à la hausse comme à la baisse.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "SI ÇA MONTE DE 15 %",
+      "logo": "ORCL",
+      "value_to": 111.76,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " $",
+      "color": "green",
+      "desc": "mouvement attendu par les options"
+     },
+     "b_at_word": 14,
+     "b": {
+      "kicker": "SI ÇA BAISSE DE 15 %",
+      "value_to": 82.6,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "TradingKey · 14 déc. 2026 · ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Du jamais vu pour Oracle depuis 2011. Alors, comment ce géant a-t-il pu fondre à ce point ?",
+   "say": "Du jamais vu pour Oracle depuis deux mille onze. Alors, comment ce géant a-t-il pu fondre à ce point ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DU JAMAIS VU",
+      "DEPUIS 2011"
+     ],
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "plus fort mouvement attendu par les options · Cboe LiveVol via CNBC · ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026 · Chip Dispatch · 13 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce verdict, je le suivrai en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce verdict, je le suivrai en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "La réponse : Oracle construit des data centers géants pour l'intelligence artificielle.",
+   "say": "La réponse : Oracle construit des data centers géants pour l'intelligence artificielle.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b6b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DATA CENTERS",
+      "POUR L'IA"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Ça coûte si cher qu'au dernier trimestre, il a brûlé 5 milliards de dollars de trésorerie.",
+   "say": "Ça coûte si cher qu'au dernier trimestre, il a brûlé cinq milliards de dollars de trésorerie.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "TRÉSORERIE DISPONIBLE",
+     "logo": "ORCL",
+     "value_from": 0,
+     "value_to": -5,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "red",
+     "pill": "AU DERNIER TRIMESTRE",
+     "desc": "flux de trésorerie disponible négatif · TradingKey · 14 déc. 2026 · ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sur le papier, son carnet de commandes est énorme : 664 milliards de dollars.",
+   "say": "Sur le papier, son carnet de commandes est énorme : six cent soixante-quatre milliards de dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CARNET DE COMMANDES",
+     "logo": "ORCL",
+     "value_from": 0,
+     "value_to": 664,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "gold",
+     "pill": "FIN AOÛT 2026",
+     "desc": "obligations de performance restantes (RPO) · TradingKey · 14 déc. 2026 · ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais une grosse partie repose sur un contrat géant avec OpenAI.",
+   "say": "Mais une grosse partie repose sur un contrat géant... avec Open A.I.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b9b.mp4",
+      "ss": 1,
+      "cx": 0.45,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN CONTRAT GÉANT",
+      "AVEC OPENAI"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "financement du contrat OpenAI « en place » selon Oracle (fin nov.) · Chip Dispatch · 13 déc. 2026 · ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : le prix pour s'assurer contre un défaut d'Oracle a touché un record le 4 décembre.",
+   "say": "Résultat : le prix pour s'assurer contre un défaut d'Oracle a touché un record, le quatre décembre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CDS 5 ANS · ORACLE",
+     "logo": "ORCL",
+     "value_from": 100,
+     "value_to": 385,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " pb",
+     "color": "red",
+     "pill": "RECORD LE 4 DÉCEMBRE",
+     "desc": "384,87 pb · obligation 2031 à 8,47 % · Reuters / Markit via ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026 · Chip Dispatch · 13 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le piège ? Les deux dernières fois, l'action a bougé bien moins que ce que les options annonçaient.",
+   "say": "Le piège ? Les deux dernières fois, l'action a bougé bien moins que ce que les options annonçaient.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.4,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ANNONCÉ : 12 % ET 13 %",
+      "RÉEL : 2 % ET 8,5 %"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "deux derniers trimestres · ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026 · TradingKey · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Oracle n'est pas seul : Nvidia a perdu près de la moitié de sa valeur depuis octobre.",
+   "say": "Et Oracle n'est pas seul : Nvidia a perdu près de la moitié de sa valeur depuis octobre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES GÉANTS DE L'IA SOUS PRESSION",
+     "rows": [
+      {
+       "key": "ORCL",
+       "name": "Oracle · depuis juin",
+       "pct": "≈ −60 %",
+       "at_word": 1,
+       "up": false
+      },
+      {
+       "key": "NVDA",
+       "name": "Nvidia · depuis oct.",
+       "pct": "≈ −50 %",
+       "at_word": 5,
+       "up": false
+      },
+      {
+       "key": "SFTBY",
+       "name": "SoftBank · depuis juin",
+       "pct": "≈ −60 %",
+       "at_word": 14,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "XTB · 14 déc. 2026 · Chip Dispatch · 13 déc. 2026 (GlobalEye24) · ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Si tu as un ETF monde, ces géants sont dedans. Et le S&P 500 est déjà à près de 10 % de son record.",
+   "say": "Si tu as un E.T.F. monde, ces géants sont dedans. Et le S. and P. cinq cents est déjà à près de dix pour cent de son record.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.6
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TON ETF MONDE ?",
+      "ILS SONT DEDANS"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "tickers",
+     "title": "WALL STREET",
+     "rows": [
+      {
+       "name": "S&P 500 · vs record",
+       "pct": "≈ −10 %",
+       "at_word": 12,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Bloomberg via Swissinfo · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce soir Oracle, demain les prix à la production américains, jeudi Micron.",
+   "say": "Ce soir Oracle, demain les prix à la production américains, jeudi Micron.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LA SEMAINE DE VÉRITÉ POUR L'IA",
+     "at_word": 0
+    },
+    {
+     "type": "tickers",
+     "title": "LE CALENDRIER",
+     "rows": [
+      {
+       "key": "ORCL",
+       "name": "Oracle · résultats",
+       "pct": "lun. 14 déc.",
+       "at_word": 2,
+       "up": true
+      },
+      {
+       "name": "Prix à la production US",
+       "pct": "mar. 15 déc.",
+       "at_word": 3,
+       "up": true
+      },
+      {
+       "key": "MU",
+       "name": "Micron · résultats",
+       "pct": "jeu. 17 déc.",
+       "at_word": 11,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "ANC Stock Investments (Cboe/CNBC, Reuters) · 14 déc. 2026 · Bloomberg via Swissinfo · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple trou d'air… ou première fissure dans la folie de l'IA ?",
+   "say": "Alors, simple trou d'air... ou première fissure dans la folie de l'I.A. ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TROU D'AIR…",
+      "OU PREMIÈRE FISSURE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Plus de 22 000 personnes ont déjà une longueur d'avance. Il ne manque que toi. Sur mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Le lien est en bio.",
+   "say": "Plus de vingt-deux mille personnes ont déjà une longueur d'avance. Il ne manque que toi. Sur mon canal Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Oracle : le verdict de ce soir, décrypté",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 2,
+     "bio_at_word": 38,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

@@ -1,0 +1,558 @@
+{
+ "id": "ep107_meta_panne",
+ "date_label": "14 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "Si tu veux comprendre avant les autres au lieu de subir",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://selectra.info/telecom/actualites/marche/panne-instagram-whatsapp-2026-facebook-meta",
+  "https://thenextweb.com/news/meta-outage-down-worldwide",
+  "https://www.investing.com/news/stock-market-news/metas-instagram-facebook-and-whatsapp-hit-by-widespread-outage-5084505",
+  "https://www.gurufocus.com/news/9254325/meta-meta-outage-disrupts-instagram-facebook-whatsapp-and-muse-ai",
+  "https://www.kingofgeek.com/2026/12/panne-instagram-whatsapp-facebook-meta-14-decembre-2026-retablissement/",
+  "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Fourth-Quarter-and-Full-Year-2025-Results/default.aspx",
+  "https://fr.euronews.com/2026/11/13/panne-mondiale-de-microsoft-outlook-et-teams-inaccessibles-dans-74-pays",
+  "https://www.boursorama.com/bourse/actualites/vers-une-fin-d-annee-compliquee-pour-les-marches-3a3154bb0c0acce903c0678686e90bda",
+  "https://fr.euronews.com/2026/12/14/les-bourses-europeennes-repartent-en-legere-hausse-tirees-par-les-banques-et-lauto",
+  "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-en-hausse-la-tech-reste-sous-surveillance_707566"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Instagram, WhatsApp, Facebook : tout a planté cette nuit, dans le monde entier.",
+   "say": "Instagram, WhatsApp, Facebook... tout a planté cette nuit, dans le monde entier.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 14 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 1
+    },
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "PANNE MONDIALE",
+     "right": "14 DÉC. 2026",
+     "tag": "META",
+     "headline": "Instagram, WhatsApp et Facebook coupés dans le monde entier",
+     "highlight": "coupés dans le monde entier",
+     "sub": "Selectra · 14 déc. 2026 · The Next Web · 14 déc. 2026 · Investing.com · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Plus de 32 900 signalements aux États-Unis, en seulement 36 minutes.",
+   "say": "Plus de trente-deux mille signalements aux États-Unis... en seulement trente-six minutes.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "SIGNALEMENTS · INSTAGRAM · USA",
+     "logo": "META",
+     "value_from": 0,
+     "value_to": 32900,
+     "decimals": 0,
+     "prefix": "+ ",
+     "suffix": "",
+     "color": "red",
+     "pill": "EN 36 MINUTES · DOWNDETECTOR",
+     "desc": "pic vers 5 h 36, heure de Paris · Selectra · 14 déc. 2026 · The Next Web · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Tout le monde parle de la panne. Mais le vrai sujet est ailleurs.",
+   "say": "Tout le monde parle de la panne. Mais le vrai sujet... est ailleurs.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b2.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b2b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE VRAI SUJET",
+      "EST AILLEURS"
+     ],
+     "at_word": 9
+    }
+   ]
+  },
+  {
+   "text": "En France aussi : plus de 1 000 signalements pour Instagram, dès 5 heures du matin.",
+   "say": "En France aussi : plus de mille signalements pour Instagram, dès cinq heures du matin.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b3.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b3b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "FRANCE : + DE 1 000",
+      "SIGNALEMENTS"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "Instagram, dès 5 h du matin · Downdetector via Selectra · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et surtout, l'outil qui gère les publicités de Meta est tombé lui aussi.",
+   "say": "Et surtout, l'outil qui gère les publicités de Méta est tombé lui aussi.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "META",
+     "name": "Meta",
+     "sub": "outils publicitaires en panne",
+     "size": "big",
+     "y": 1480,
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Ads Manager et API marketing « en panne sévère » · Investing.com · 14 déc. 2026 · GuruFocus · 14 déc. 2026 · The Next Web · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors pourquoi c'est ce détail qui compte pour ton argent ?",
+   "say": "Alors pourquoi c'est ce détail... qui compte pour ton argent ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ET TON ARGENT",
+      "DANS TOUT ÇA ?"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Ces pannes géantes, je les décrypte en direct sur mon Telegram. Lien en bio.",
+   "say": "Ces pannes géantes, je les décrypte en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que Meta vit de la pub : 196 milliards de dollars sur 201 l'an dernier.",
+   "say": "Parce que Méta vit de la pub : cent quatre-vingt-seize milliards de dollars sur deux cent un, l'an dernier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PUBLICITÉ",
+      "logo": "META",
+      "value_to": 196,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "revenus publicitaires 2025"
+     },
+     "b_at_word": 12,
+     "b": {
+      "kicker": "CHIFFRE D'AFFAIRES TOTAL",
+      "value_to": 201,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "Meta, résultats annuels 2025 (janv. 2026)"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Ça fait près de 23 millions de dollars de chiffre d'affaires par heure, en moyenne.",
+   "say": "Ça fait près de vingt-trois millions de dollars de chiffre d'affaires... par heure, en moyenne.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CHIFFRE D'AFFAIRES DE META",
+     "value_from": 0,
+     "value_to": 23,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " M$",
+     "color": "gold",
+     "pill": "PAR HEURE, EN MOYENNE",
+     "desc": "calcul : 201 Md$ ÷ 8 760 heures · Meta, résultats annuels 2025 (janv. 2026)"
+    }
+   ]
+  },
+  {
+   "text": "Et chaque jour, 3,58 milliards de personnes utilisent ses applis.",
+   "say": "Et chaque jour, plus de trois milliards et demi de personnes utilisent ses applis.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b9b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "3,58 MILLIARDS",
+      "D'UTILISATEURS / JOUR"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "moyenne de décembre 2025 · Meta, résultats annuels 2025 (janv. 2026)"
+    }
+   ]
+  },
+  {
+   "text": "Le mois dernier, c'était Microsoft : Outlook et Teams coupés dans 74 pays.",
+   "say": "Le mois dernier, c'était Microsoft : Outlook et Teams coupés dans soixante-quatorze pays.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MSFT",
+     "name": "Microsoft",
+     "sub": "panne mondiale le 13 novembre",
+     "size": "big",
+     "y": 1480,
+     "at_word": 4
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "74 PAYS",
+      "SANS OUTLOOK NI TEAMS"
+     ],
+     "at_word": 10
+    },
+    {
+     "type": "source",
+     "text": "Euronews · 13 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le vrai danger est là : des milliards de clients suspendus à une poignée de géants.",
+   "say": "Le vrai danger est là : des milliards de clients... suspendus à une poignée de géants.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "UN MOIS, DEUX PANNES GÉANTES",
+     "rows": [
+      {
+       "key": "MSFT",
+       "name": "Microsoft",
+       "pct": "13 nov.",
+       "at_word": 2,
+       "up": false
+      },
+      {
+       "key": "META",
+       "name": "Meta",
+       "pct": "14 déc.",
+       "at_word": 6,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Euronews · 13 nov. 2026 · Selectra · 14 déc. 2026 · The Next Web · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et si tu as un ETF Monde, tu possèdes déjà un petit morceau de ces géants.",
+   "say": "Et si tu as un E.T.F. Monde, tu possèdes déjà un petit morceau de ces géants.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TON ETF MONDE ?",
+      "ILS SONT DEDANS"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "Meta et Microsoft font partie des plus grosses capitalisations des indices mondiaux"
+    }
+   ]
+  },
+  {
+   "text": "Ce matin, les signalements sont retombés. Mais Meta n'a toujours pas donné la cause.",
+   "say": "Ce matin, les signalements sont retombés. Mais Méta n'a toujours pas donné la cause.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "SIGNALEMENTS · INSTAGRAM · USA",
+     "logo": "META",
+     "value_from": 34000,
+     "value_to": 400,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "gold",
+     "pill": "À 8 H 31 · CAUSE TOUJOURS INCONNUE",
+     "desc": "≈ 34 000 au pic · Reuters via KingOfGeek · 14 déc. 2026 · Selectra · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test pour la tech : ce soir, les résultats d'Oracle.",
+   "say": "Prochain test pour la tech : ce soir, les résultats d'Oracle.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "CE SOIR · RÉSULTATS D'ORACLE",
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "ORCL",
+     "name": "Oracle",
+     "sub": "résultats trimestriels ce lundi soir",
+     "size": "big",
+     "y": 1480,
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "« la tech reste sous surveillance » · Zonebourse / Boursorama · 14 déc. 2026 · Euronews · 14 déc. 2026 · ABC Bourse · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple panne… ou talon d'Achille des géants de la tech ?",
+   "say": "Alors, simple panne... ou talon d'Achille des géants de la tech ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "SIMPLE PANNE…",
+      "OU TALON D'ACHILLE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes l'apprennent déjà avant tout le monde. Le lien est en bio.",
+   "say": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon canal Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes l'apprennent déjà avant tout le monde. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Panne mondiale chez Meta : ce que ça révèle",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 33,
+     "bio_at_word": 45,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

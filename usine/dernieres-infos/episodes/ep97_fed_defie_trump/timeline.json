@@ -1,0 +1,3674 @@
+{
+ "fps": 30,
+ "duration": 87.127,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.746,
+   "w0": 0,
+   "w1": 12,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 3.806,
+   "end": 7.758,
+   "w0": 13,
+   "w1": 28,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 7.818,
+   "end": 12.321,
+   "w0": 29,
+   "w1": 45,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 12.381,
+   "end": 17.167,
+   "w0": 46,
+   "w1": 61,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 17.227,
+   "end": 21.484,
+   "w0": 62,
+   "w1": 74,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 21.544,
+   "end": 26.156,
+   "w0": 75,
+   "w1": 86,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 26.216,
+   "end": 28.318,
+   "w0": 87,
+   "w1": 94,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 28.378,
+   "end": 33.466,
+   "w0": 95,
+   "w1": 110,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 33.526,
+   "end": 37.168,
+   "w0": 111,
+   "w1": 123,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 37.228,
+   "end": 41.485,
+   "w0": 124,
+   "w1": 132,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 41.545,
+   "end": 46.731,
+   "w0": 133,
+   "w1": 149,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 46.791,
+   "end": 51.224,
+   "w0": 150,
+   "w1": 161,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 51.284,
+   "end": 56.649,
+   "w0": 162,
+   "w1": 174,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 56.709,
+   "end": 61.582,
+   "w0": 175,
+   "w1": 189,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 61.642,
+   "end": 67.035,
+   "w0": 190,
+   "w1": 206,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 67.095,
+   "end": 70.739,
+   "w0": 207,
+   "w1": 220,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_15.wav"
+  },
+  {
+   "i": 16,
+   "start": 70.799,
+   "end": 85.217,
+   "w0": 221,
+   "w1": 263,
+   "voice": "episodes/ep97_fed_defie_trump/voice/beat_16.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "Trump",
+   "start": 0.0,
+   "end": 0.24,
+   "beat": 0
+  },
+  {
+   "w": "exigeait",
+   "start": 0.24,
+   "end": 0.86,
+   "beat": 0
+  },
+  {
+   "w": "une",
+   "start": 0.86,
+   "end": 0.96,
+   "beat": 0
+  },
+  {
+   "w": "baisse",
+   "start": 0.96,
+   "end": 1.24,
+   "beat": 0
+  },
+  {
+   "w": "« géante »",
+   "start": 1.24,
+   "end": 1.7,
+   "beat": 0
+  },
+  {
+   "w": "des",
+   "start": 1.7,
+   "end": 1.84,
+   "beat": 0
+  },
+  {
+   "w": "taux.",
+   "start": 1.84,
+   "end": 2.1,
+   "beat": 0
+  },
+  {
+   "w": "La",
+   "start": 2.28,
+   "end": 2.4,
+   "beat": 0
+  },
+  {
+   "w": "Fed",
+   "start": 2.4,
+   "end": 2.72,
+   "beat": 0
+  },
+  {
+   "w": "vient",
+   "start": 2.72,
+   "end": 3.06,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 3.06,
+   "end": 3.18,
+   "beat": 0
+  },
+  {
+   "w": "les",
+   "start": 3.18,
+   "end": 3.28,
+   "beat": 0
+  },
+  {
+   "w": "monter.",
+   "start": 3.28,
+   "end": 3.54,
+   "beat": 0
+  },
+  {
+   "w": "Hier",
+   "start": 3.806,
+   "end": 4.006,
+   "beat": 1
+  },
+  {
+   "w": "soir,",
+   "start": 4.006,
+   "end": 4.266,
+   "beat": 1
+  },
+  {
+   "w": "la",
+   "start": 4.566,
+   "end": 4.626,
+   "beat": 1
+  },
+  {
+   "w": "Fed",
+   "start": 4.626,
+   "end": 4.846,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 4.846,
+   "end": 4.926,
+   "beat": 1
+  },
+  {
+   "w": "relevé",
+   "start": 4.926,
+   "end": 5.246,
+   "beat": 1
+  },
+  {
+   "w": "ses",
+   "start": 5.246,
+   "end": 5.366,
+   "beat": 1
+  },
+  {
+   "w": "taux",
+   "start": 5.366,
+   "end": 5.526,
+   "beat": 1
+  },
+  {
+   "w": "d'un",
+   "start": 5.666,
+   "end": 5.746,
+   "beat": 1
+  },
+  {
+   "w": "quart",
+   "start": 5.746,
+   "end": 5.886,
+   "beat": 1
+  },
+  {
+   "w": "de",
+   "start": 5.886,
+   "end": 6.046,
+   "beat": 1
+  },
+  {
+   "w": "point :",
+   "start": 6.046,
+   "end": 6.326,
+   "beat": 1
+  },
+  {
+   "w": "de",
+   "start": 6.326,
+   "end": 6.846,
+   "beat": 1
+  },
+  {
+   "w": "4",
+   "start": 6.846,
+   "end": 7.046,
+   "beat": 1
+  },
+  {
+   "w": "à",
+   "start": 7.046,
+   "end": 7.116,
+   "beat": 1
+  },
+  {
+   "w": "4,25 %.",
+   "start": 7.116,
+   "end": 7.606,
+   "beat": 1
+  },
+  {
+   "w": "Et",
+   "start": 7.818,
+   "end": 7.958,
+   "beat": 2
+  },
+  {
+   "w": "ce",
+   "start": 7.958,
+   "end": 8.078,
+   "beat": 2
+  },
+  {
+   "w": "n'est",
+   "start": 8.118,
+   "end": 8.198,
+   "beat": 2
+  },
+  {
+   "w": "pas",
+   "start": 8.198,
+   "end": 8.298,
+   "beat": 2
+  },
+  {
+   "w": "le",
+   "start": 8.298,
+   "end": 8.438,
+   "beat": 2
+  },
+  {
+   "w": "pire :",
+   "start": 8.438,
+   "end": 8.778,
+   "beat": 2
+  },
+  {
+   "w": "la",
+   "start": 8.978,
+   "end": 9.098,
+   "beat": 2
+  },
+  {
+   "w": "décision",
+   "start": 9.098,
+   "end": 9.598,
+   "beat": 2
+  },
+  {
+   "w": "a",
+   "start": 9.598,
+   "end": 9.698,
+   "beat": 2
+  },
+  {
+   "w": "été",
+   "start": 9.698,
+   "end": 9.838,
+   "beat": 2
+  },
+  {
+   "w": "prise",
+   "start": 9.838,
+   "end": 10.138,
+   "beat": 2
+  },
+  {
+   "w": "à",
+   "start": 10.138,
+   "end": 10.258,
+   "beat": 2
+  },
+  {
+   "w": "l'unanimité.",
+   "start": 10.378,
+   "end": 10.998,
+   "beat": 2
+  },
+  {
+   "w": "12",
+   "start": 11.138,
+   "end": 11.398,
+   "beat": 2
+  },
+  {
+   "w": "voix",
+   "start": 11.398,
+   "end": 11.678,
+   "beat": 2
+  },
+  {
+   "w": "sur",
+   "start": 11.678,
+   "end": 11.898,
+   "beat": 2
+  },
+  {
+   "w": "12.",
+   "start": 11.898,
+   "end": 12.138,
+   "beat": 2
+  },
+  {
+   "w": "Quelques",
+   "start": 12.381,
+   "end": 12.661,
+   "beat": 3
+  },
+  {
+   "w": "jours",
+   "start": 12.661,
+   "end": 12.781,
+   "beat": 3
+  },
+  {
+   "w": "avant,",
+   "start": 12.781,
+   "end": 13.101,
+   "beat": 3
+  },
+  {
+   "w": "un",
+   "start": 13.401,
+   "end": 13.501,
+   "beat": 3
+  },
+  {
+   "w": "proche",
+   "start": 13.501,
+   "end": 13.801,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 13.801,
+   "end": 13.881,
+   "beat": 3
+  },
+  {
+   "w": "Trump",
+   "start": 13.881,
+   "end": 14.121,
+   "beat": 3
+  },
+  {
+   "w": "avait",
+   "start": 14.121,
+   "end": 14.341,
+   "beat": 3
+  },
+  {
+   "w": "écrit",
+   "start": 14.341,
+   "end": 14.641,
+   "beat": 3
+  },
+  {
+   "w": "aux",
+   "start": 14.641,
+   "end": 14.781,
+   "beat": 3
+  },
+  {
+   "w": "gouverneurs",
+   "start": 14.781,
+   "end": 15.401,
+   "beat": 3
+  },
+  {
+   "w": "pour",
+   "start": 15.401,
+   "end": 15.621,
+   "beat": 3
+  },
+  {
+   "w": "réclamer",
+   "start": 15.621,
+   "end": 16.121,
+   "beat": 3
+  },
+  {
+   "w": "une",
+   "start": 16.121,
+   "end": 16.261,
+   "beat": 3
+  },
+  {
+   "w": "baisse",
+   "start": 16.261,
+   "end": 16.521,
+   "beat": 3
+  },
+  {
+   "w": "« géante ».",
+   "start": 16.521,
+   "end": 17.041,
+   "beat": 3
+  },
+  {
+   "w": "La",
+   "start": 17.227,
+   "end": 17.387,
+   "beat": 4
+  },
+  {
+   "w": "Fed",
+   "start": 17.387,
+   "end": 17.647,
+   "beat": 4
+  },
+  {
+   "w": "n'a",
+   "start": 17.647,
+   "end": 17.767,
+   "beat": 4
+  },
+  {
+   "w": "pas",
+   "start": 17.827,
+   "end": 17.967,
+   "beat": 4
+  },
+  {
+   "w": "cédé.",
+   "start": 17.967,
+   "end": 18.367,
+   "beat": 4
+  },
+  {
+   "w": "Pire :",
+   "start": 18.507,
+   "end": 18.827,
+   "beat": 4
+  },
+  {
+   "w": "elle",
+   "start": 19.027,
+   "end": 19.107,
+   "beat": 4
+  },
+  {
+   "w": "prévoit",
+   "start": 19.107,
+   "end": 19.487,
+   "beat": 4
+  },
+  {
+   "w": "encore",
+   "start": 19.487,
+   "end": 19.647,
+   "beat": 4
+  },
+  {
+   "w": "deux",
+   "start": 19.647,
+   "end": 20.047,
+   "beat": 4
+  },
+  {
+   "w": "hausses",
+   "start": 20.047,
+   "end": 20.547,
+   "beat": 4
+  },
+  {
+   "w": "en",
+   "start": 20.547,
+   "end": 20.627,
+   "beat": 4
+  },
+  {
+   "w": "2027.",
+   "start": 20.627,
+   "end": 21.287,
+   "beat": 4
+  },
+  {
+   "w": "La",
+   "start": 21.544,
+   "end": 21.724,
+   "beat": 5
+  },
+  {
+   "w": "raison :",
+   "start": 21.724,
+   "end": 22.044,
+   "beat": 5
+  },
+  {
+   "w": "l'inflation",
+   "start": 22.384,
+   "end": 22.744,
+   "beat": 5
+  },
+  {
+   "w": "américaine",
+   "start": 22.744,
+   "end": 23.304,
+   "beat": 5
+  },
+  {
+   "w": "est",
+   "start": 23.304,
+   "end": 23.424,
+   "beat": 5
+  },
+  {
+   "w": "à",
+   "start": 23.424,
+   "end": 23.524,
+   "beat": 5
+  },
+  {
+   "w": "3,8 %.",
+   "start": 23.524,
+   "end": 24.544,
+   "beat": 5
+  },
+  {
+   "w": "Presque",
+   "start": 24.544,
+   "end": 24.884,
+   "beat": 5
+  },
+  {
+   "w": "le",
+   "start": 24.884,
+   "end": 25.124,
+   "beat": 5
+  },
+  {
+   "w": "double",
+   "start": 25.124,
+   "end": 25.444,
+   "beat": 5
+  },
+  {
+   "w": "de",
+   "start": 25.444,
+   "end": 25.584,
+   "beat": 5
+  },
+  {
+   "w": "l'objectif.",
+   "start": 25.664,
+   "end": 26.124,
+   "beat": 5
+  },
+  {
+   "w": "Alors…",
+   "start": 26.216,
+   "end": 26.596,
+   "beat": 6
+  },
+  {
+   "w": "qui",
+   "start": 26.916,
+   "end": 27.096,
+   "beat": 6
+  },
+  {
+   "w": "va",
+   "start": 27.096,
+   "end": 27.236,
+   "beat": 6
+  },
+  {
+   "w": "payer",
+   "start": 27.236,
+   "end": 27.476,
+   "beat": 6
+  },
+  {
+   "w": "ces",
+   "start": 27.476,
+   "end": 27.656,
+   "beat": 6
+  },
+  {
+   "w": "taux",
+   "start": 27.656,
+   "end": 27.876,
+   "beat": 6
+  },
+  {
+   "w": "plus",
+   "start": 27.876,
+   "end": 28.036,
+   "beat": 6
+  },
+  {
+   "w": "hauts ?",
+   "start": 28.036,
+   "end": 28.196,
+   "beat": 6
+  },
+  {
+   "w": "Ce",
+   "start": 28.378,
+   "end": 28.578,
+   "beat": 7
+  },
+  {
+   "w": "bras",
+   "start": 28.578,
+   "end": 28.778,
+   "beat": 7
+  },
+  {
+   "w": "de",
+   "start": 28.778,
+   "end": 28.898,
+   "beat": 7
+  },
+  {
+   "w": "fer",
+   "start": 28.898,
+   "end": 29.078,
+   "beat": 7
+  },
+  {
+   "w": "Trump-Fed,",
+   "start": 29.298,
+   "end": 29.638,
+   "beat": 7
+  },
+  {
+   "w": "je",
+   "start": 30.438,
+   "end": 30.698,
+   "beat": 7
+  },
+  {
+   "w": "le",
+   "start": 30.698,
+   "end": 30.818,
+   "beat": 7
+  },
+  {
+   "w": "suis",
+   "start": 30.818,
+   "end": 31.018,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 31.018,
+   "end": 31.178,
+   "beat": 7
+  },
+  {
+   "w": "direct",
+   "start": 31.178,
+   "end": 31.478,
+   "beat": 7
+  },
+  {
+   "w": "sur",
+   "start": 31.478,
+   "end": 31.818,
+   "beat": 7
+  },
+  {
+   "w": "mon",
+   "start": 31.818,
+   "end": 31.958,
+   "beat": 7
+  },
+  {
+   "w": "Telegram.",
+   "start": 31.958,
+   "end": 32.798,
+   "beat": 7
+  },
+  {
+   "w": "Lien",
+   "start": 32.818,
+   "end": 32.958,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 32.958,
+   "end": 33.138,
+   "beat": 7
+  },
+  {
+   "w": "bio.",
+   "start": 33.138,
+   "end": 33.318,
+   "beat": 7
+  },
+  {
+   "w": "Wall",
+   "start": 33.526,
+   "end": 33.726,
+   "beat": 8
+  },
+  {
+   "w": "Street",
+   "start": 33.726,
+   "end": 33.986,
+   "beat": 8
+  },
+  {
+   "w": "a",
+   "start": 33.986,
+   "end": 34.166,
+   "beat": 8
+  },
+  {
+   "w": "d'abord",
+   "start": 34.166,
+   "end": 34.366,
+   "beat": 8
+  },
+  {
+   "w": "perdu",
+   "start": 34.366,
+   "end": 34.726,
+   "beat": 8
+  },
+  {
+   "w": "1 %",
+   "start": 34.726,
+   "end": 34.966,
+   "beat": 8
+  },
+  {
+   "w": "en",
+   "start": 35.306,
+   "end": 35.546,
+   "beat": 8
+  },
+  {
+   "w": "séance…",
+   "start": 35.546,
+   "end": 35.966,
+   "beat": 8
+  },
+  {
+   "w": "avant",
+   "start": 35.966,
+   "end": 36.306,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 36.306,
+   "end": 36.466,
+   "beat": 8
+  },
+  {
+   "w": "finir",
+   "start": 36.466,
+   "end": 36.806,
+   "beat": 8
+  },
+  {
+   "w": "à",
+   "start": 36.806,
+   "end": 36.906,
+   "beat": 8
+  },
+  {
+   "w": "plat.",
+   "start": 36.906,
+   "end": 37.046,
+   "beat": 8
+  },
+  {
+   "w": "Une",
+   "start": 37.228,
+   "end": 37.408,
+   "beat": 9
+  },
+  {
+   "w": "action",
+   "start": 37.408,
+   "end": 37.708,
+   "beat": 9
+  },
+  {
+   "w": "s'envole :",
+   "start": 37.948,
+   "end": 38.188,
+   "beat": 9
+  },
+  {
+   "w": "Coinbase,",
+   "start": 38.428,
+   "end": 38.988,
+   "beat": 9
+  },
+  {
+   "w": "+8,8 %,",
+   "start": 38.988,
+   "end": 40.228,
+   "beat": 9
+  },
+  {
+   "w": "portée",
+   "start": 40.228,
+   "end": 40.708,
+   "beat": 9
+  },
+  {
+   "w": "par",
+   "start": 40.708,
+   "end": 40.868,
+   "beat": 9
+  },
+  {
+   "w": "le",
+   "start": 40.868,
+   "end": 40.948,
+   "beat": 9
+  },
+  {
+   "w": "bitcoin.",
+   "start": 40.948,
+   "end": 41.148,
+   "beat": 9
+  },
+  {
+   "w": "Et",
+   "start": 41.545,
+   "end": 41.785,
+   "beat": 10
+  },
+  {
+   "w": "le",
+   "start": 41.785,
+   "end": 41.885,
+   "beat": 10
+  },
+  {
+   "w": "taux",
+   "start": 41.885,
+   "end": 42.085,
+   "beat": 10
+  },
+  {
+   "w": "américain",
+   "start": 42.085,
+   "end": 42.645,
+   "beat": 10
+  },
+  {
+   "w": "à",
+   "start": 42.645,
+   "end": 42.765,
+   "beat": 10
+  },
+  {
+   "w": "dix",
+   "start": 42.765,
+   "end": 43.005,
+   "beat": 10
+  },
+  {
+   "w": "ans",
+   "start": 43.005,
+   "end": 43.205,
+   "beat": 10
+  },
+  {
+   "w": "reste",
+   "start": 43.205,
+   "end": 43.625,
+   "beat": 10
+  },
+  {
+   "w": "vers",
+   "start": 43.625,
+   "end": 43.885,
+   "beat": 10
+  },
+  {
+   "w": "5 %.",
+   "start": 43.885,
+   "end": 44.605,
+   "beat": 10
+  },
+  {
+   "w": "Ce",
+   "start": 44.605,
+   "end": 44.905,
+   "beat": 10
+  },
+  {
+   "w": "taux-là",
+   "start": 44.905,
+   "end": 45.125,
+   "beat": 10
+  },
+  {
+   "w": "pèse",
+   "start": 45.245,
+   "end": 45.765,
+   "beat": 10
+  },
+  {
+   "w": "sur",
+   "start": 45.765,
+   "end": 45.985,
+   "beat": 10
+  },
+  {
+   "w": "tous",
+   "start": 45.985,
+   "end": 46.165,
+   "beat": 10
+  },
+  {
+   "w": "les",
+   "start": 46.165,
+   "end": 46.285,
+   "beat": 10
+  },
+  {
+   "w": "crédits.",
+   "start": 46.285,
+   "end": 46.705,
+   "beat": 10
+  },
+  {
+   "w": "Maintenant,",
+   "start": 46.791,
+   "end": 47.231,
+   "beat": 11
+  },
+  {
+   "w": "c'est",
+   "start": 47.651,
+   "end": 47.731,
+   "beat": 11
+  },
+  {
+   "w": "au",
+   "start": 47.731,
+   "end": 47.851,
+   "beat": 11
+  },
+  {
+   "w": "tour",
+   "start": 47.851,
+   "end": 47.991,
+   "beat": 11
+  },
+  {
+   "w": "de",
+   "start": 47.991,
+   "end": 48.111,
+   "beat": 11
+  },
+  {
+   "w": "l'Europe :",
+   "start": 48.211,
+   "end": 48.471,
+   "beat": 11
+  },
+  {
+   "w": "jeudi",
+   "start": 48.711,
+   "end": 49.051,
+   "beat": 11
+  },
+  {
+   "w": "17",
+   "start": 49.051,
+   "end": 49.391,
+   "beat": 11
+  },
+  {
+   "w": "décembre,",
+   "start": 49.391,
+   "end": 49.951,
+   "beat": 11
+  },
+  {
+   "w": "la",
+   "start": 50.211,
+   "end": 50.271,
+   "beat": 11
+  },
+  {
+   "w": "BCE",
+   "start": 50.271,
+   "end": 50.611,
+   "beat": 11
+  },
+  {
+   "w": "décide.",
+   "start": 50.611,
+   "end": 51.191,
+   "beat": 11
+  },
+  {
+   "w": "Les",
+   "start": 51.284,
+   "end": 51.584,
+   "beat": 12
+  },
+  {
+   "w": "71",
+   "start": 51.584,
+   "end": 52.024,
+   "beat": 12
+  },
+  {
+   "w": "économistes",
+   "start": 52.024,
+   "end": 52.824,
+   "beat": 12
+  },
+  {
+   "w": "sondés",
+   "start": 52.824,
+   "end": 53.244,
+   "beat": 12
+  },
+  {
+   "w": "par",
+   "start": 53.244,
+   "end": 53.404,
+   "beat": 12
+  },
+  {
+   "w": "Reuters",
+   "start": 53.404,
+   "end": 53.964,
+   "beat": 12
+  },
+  {
+   "w": "attendent",
+   "start": 53.964,
+   "end": 54.584,
+   "beat": 12
+  },
+  {
+   "w": "une",
+   "start": 54.744,
+   "end": 55.144,
+   "beat": 12
+  },
+  {
+   "w": "hausse :",
+   "start": 55.144,
+   "end": 55.824,
+   "beat": 12
+  },
+  {
+   "w": "de",
+   "start": 56.184,
+   "end": 56.324,
+   "beat": 12
+  },
+  {
+   "w": "2,50 %",
+   "start": 56.324,
+   "end": 56.427,
+   "beat": 12
+  },
+  {
+   "w": "à",
+   "start": 56.427,
+   "end": 56.444,
+   "beat": 12
+  },
+  {
+   "w": "2,75 %.",
+   "start": 56.444,
+   "end": 56.564,
+   "beat": 12
+  },
+  {
+   "w": "Pour",
+   "start": 56.709,
+   "end": 56.849,
+   "beat": 13
+  },
+  {
+   "w": "toi,",
+   "start": 56.849,
+   "end": 57.049,
+   "beat": 13
+  },
+  {
+   "w": "ça",
+   "start": 57.389,
+   "end": 57.469,
+   "beat": 13
+  },
+  {
+   "w": "se",
+   "start": 57.469,
+   "end": 57.629,
+   "beat": 13
+  },
+  {
+   "w": "voit",
+   "start": 57.629,
+   "end": 57.789,
+   "beat": 13
+  },
+  {
+   "w": "déjà :",
+   "start": 57.789,
+   "end": 58.049,
+   "beat": 13
+  },
+  {
+   "w": "le",
+   "start": 58.469,
+   "end": 58.549,
+   "beat": 13
+  },
+  {
+   "w": "crédit",
+   "start": 58.549,
+   "end": 58.909,
+   "beat": 13
+  },
+  {
+   "w": "immobilier",
+   "start": 58.909,
+   "end": 59.389,
+   "beat": 13
+  },
+  {
+   "w": "est",
+   "start": 59.389,
+   "end": 59.389,
+   "beat": 13
+  },
+  {
+   "w": "passé",
+   "start": 59.389,
+   "end": 59.749,
+   "beat": 13
+  },
+  {
+   "w": "à",
+   "start": 59.749,
+   "end": 59.895,
+   "beat": 13
+  },
+  {
+   "w": "3,66 %",
+   "start": 59.895,
+   "end": 60.769,
+   "beat": 13
+  },
+  {
+   "w": "en",
+   "start": 60.769,
+   "end": 61.029,
+   "beat": 13
+  },
+  {
+   "w": "moyenne.",
+   "start": 61.029,
+   "end": 61.489,
+   "beat": 13
+  },
+  {
+   "w": "Un",
+   "start": 61.642,
+   "end": 61.782,
+   "beat": 14
+  },
+  {
+   "w": "quart",
+   "start": 61.782,
+   "end": 61.942,
+   "beat": 14
+  },
+  {
+   "w": "de",
+   "start": 61.942,
+   "end": 62.082,
+   "beat": 14
+  },
+  {
+   "w": "point",
+   "start": 62.082,
+   "end": 62.262,
+   "beat": 14
+  },
+  {
+   "w": "de",
+   "start": 62.262,
+   "end": 62.382,
+   "beat": 14
+  },
+  {
+   "w": "plus,",
+   "start": 62.382,
+   "end": 62.682,
+   "beat": 14
+  },
+  {
+   "w": "sur",
+   "start": 62.682,
+   "end": 63.102,
+   "beat": 14
+  },
+  {
+   "w": "250 000 €",
+   "start": 63.102,
+   "end": 63.542,
+   "beat": 14
+  },
+  {
+   "w": "et",
+   "start": 64.162,
+   "end": 64.442,
+   "beat": 14
+  },
+  {
+   "w": "25",
+   "start": 64.442,
+   "end": 64.682,
+   "beat": 14
+  },
+  {
+   "w": "ans,",
+   "start": 64.682,
+   "end": 65.082,
+   "beat": 14
+  },
+  {
+   "w": "c'est",
+   "start": 65.382,
+   "end": 65.442,
+   "beat": 14
+  },
+  {
+   "w": "34 €",
+   "start": 65.442,
+   "end": 65.782,
+   "beat": 14
+  },
+  {
+   "w": "par",
+   "start": 66.062,
+   "end": 66.242,
+   "beat": 14
+  },
+  {
+   "w": "mois",
+   "start": 66.242,
+   "end": 66.442,
+   "beat": 14
+  },
+  {
+   "w": "en",
+   "start": 66.442,
+   "end": 66.562,
+   "beat": 14
+  },
+  {
+   "w": "plus.",
+   "start": 66.562,
+   "end": 66.762,
+   "beat": 14
+  },
+  {
+   "w": "Alors,",
+   "start": 67.095,
+   "end": 67.335,
+   "beat": 15
+  },
+  {
+   "w": "la",
+   "start": 67.675,
+   "end": 67.855,
+   "beat": 15
+  },
+  {
+   "w": "Fed",
+   "start": 67.855,
+   "end": 68.115,
+   "beat": 15
+  },
+  {
+   "w": "a",
+   "start": 68.115,
+   "end": 68.195,
+   "beat": 15
+  },
+  {
+   "w": "raison",
+   "start": 68.195,
+   "end": 68.415,
+   "beat": 15
+  },
+  {
+   "w": "de",
+   "start": 68.415,
+   "end": 68.595,
+   "beat": 15
+  },
+  {
+   "w": "tenir",
+   "start": 68.595,
+   "end": 68.815,
+   "beat": 15
+  },
+  {
+   "w": "bon…",
+   "start": 68.815,
+   "end": 69.135,
+   "beat": 15
+  },
+  {
+   "w": "ou",
+   "start": 69.135,
+   "end": 69.415,
+   "beat": 15
+  },
+  {
+   "w": "elle",
+   "start": 69.415,
+   "end": 69.555,
+   "beat": 15
+  },
+  {
+   "w": "va",
+   "start": 69.555,
+   "end": 69.675,
+   "beat": 15
+  },
+  {
+   "w": "casser",
+   "start": 69.675,
+   "end": 69.995,
+   "beat": 15
+  },
+  {
+   "w": "la",
+   "start": 69.995,
+   "end": 70.115,
+   "beat": 15
+  },
+  {
+   "w": "croissance ?",
+   "start": 70.115,
+   "end": 70.515,
+   "beat": 15
+  },
+  {
+   "w": "Si",
+   "start": 70.799,
+   "end": 71.119,
+   "beat": 16
+  },
+  {
+   "w": "tu",
+   "start": 71.119,
+   "end": 71.239,
+   "beat": 16
+  },
+  {
+   "w": "veux",
+   "start": 71.239,
+   "end": 71.359,
+   "beat": 16
+  },
+  {
+   "w": "comprendre",
+   "start": 71.359,
+   "end": 71.779,
+   "beat": 16
+  },
+  {
+   "w": "avant",
+   "start": 71.779,
+   "end": 72.079,
+   "beat": 16
+  },
+  {
+   "w": "les",
+   "start": 72.079,
+   "end": 72.279,
+   "beat": 16
+  },
+  {
+   "w": "autres",
+   "start": 72.279,
+   "end": 72.559,
+   "beat": 16
+  },
+  {
+   "w": "au",
+   "start": 72.559,
+   "end": 72.779,
+   "beat": 16
+  },
+  {
+   "w": "lieu",
+   "start": 72.779,
+   "end": 72.919,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 72.919,
+   "end": 73.059,
+   "beat": 16
+  },
+  {
+   "w": "subir,",
+   "start": 73.059,
+   "end": 73.379,
+   "beat": 16
+  },
+  {
+   "w": "rejoins",
+   "start": 73.819,
+   "end": 74.179,
+   "beat": 16
+  },
+  {
+   "w": "mon",
+   "start": 74.179,
+   "end": 74.279,
+   "beat": 16
+  },
+  {
+   "w": "canal",
+   "start": 74.279,
+   "end": 74.559,
+   "beat": 16
+  },
+  {
+   "w": "Telegram",
+   "start": 74.559,
+   "end": 75.079,
+   "beat": 16
+  },
+  {
+   "w": "gratuit :",
+   "start": 75.079,
+   "end": 75.559,
+   "beat": 16
+  },
+  {
+   "w": "l'actu",
+   "start": 75.959,
+   "end": 76.239,
+   "beat": 16
+  },
+  {
+   "w": "géopolitique",
+   "start": 76.239,
+   "end": 77.019,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 77.019,
+   "end": 77.139,
+   "beat": 16
+  },
+  {
+   "w": "financière",
+   "start": 77.139,
+   "end": 77.719,
+   "beat": 16
+  },
+  {
+   "w": "décortiquée,",
+   "start": 77.719,
+   "end": 78.379,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 78.639,
+   "end": 78.739,
+   "beat": 16
+  },
+  {
+   "w": "analyses",
+   "start": 78.739,
+   "end": 79.059,
+   "beat": 16
+  },
+  {
+   "w": "d'actions",
+   "start": 79.259,
+   "end": 79.499,
+   "beat": 16
+  },
+  {
+   "w": "détaillées",
+   "start": 79.499,
+   "end": 80.159,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 80.159,
+   "end": 80.379,
+   "beat": 16
+  },
+  {
+   "w": "mes",
+   "start": 80.379,
+   "end": 80.519,
+   "beat": 16
+  },
+  {
+   "w": "opportunités",
+   "start": 80.519,
+   "end": 81.239,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 81.239,
+   "end": 81.439,
+   "beat": 16
+  },
+  {
+   "w": "temps",
+   "start": 81.439,
+   "end": 81.619,
+   "beat": 16
+  },
+  {
+   "w": "réel.",
+   "start": 81.619,
+   "end": 82.059,
+   "beat": 16
+  },
+  {
+   "w": "Plus",
+   "start": 82.199,
+   "end": 82.339,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 82.339,
+   "end": 82.499,
+   "beat": 16
+  },
+  {
+   "w": "22 000",
+   "start": 82.759,
+   "end": 82.919,
+   "beat": 16
+  },
+  {
+   "w": "personnes",
+   "start": 82.919,
+   "end": 83.359,
+   "beat": 16
+  },
+  {
+   "w": "y",
+   "start": 83.359,
+   "end": 83.579,
+   "beat": 16
+  },
+  {
+   "w": "sont",
+   "start": 83.579,
+   "end": 83.739,
+   "beat": 16
+  },
+  {
+   "w": "déjà.",
+   "start": 83.739,
+   "end": 84.059,
+   "beat": 16
+  },
+  {
+   "w": "Le",
+   "start": 84.279,
+   "end": 84.399,
+   "beat": 16
+  },
+  {
+   "w": "lien",
+   "start": 84.399,
+   "end": 84.599,
+   "beat": 16
+  },
+  {
+   "w": "est",
+   "start": 84.599,
+   "end": 84.779,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 84.779,
+   "end": 84.899,
+   "beat": 16
+  },
+  {
+   "w": "bio.",
+   "start": 84.899,
+   "end": 85.079,
+   "beat": 16
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "beat": 0,
+   "end": 1.24
+  },
+  {
+   "start": 1.24,
+   "lines": [
+    [
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "beat": 0,
+   "end": 2.28
+  },
+  {
+   "start": 2.28,
+   "lines": [
+    [
+     7,
+     8,
+     9
+    ]
+   ],
+   "beat": 0,
+   "end": 3.06
+  },
+  {
+   "start": 3.06,
+   "lines": [
+    [
+     10,
+     11
+    ],
+    [
+     12
+    ]
+   ],
+   "beat": 0,
+   "end": 3.806
+  },
+  {
+   "start": 3.806,
+   "lines": [
+    [
+     13,
+     14
+    ]
+   ],
+   "beat": 1,
+   "end": 4.566
+  },
+  {
+   "start": 4.566,
+   "lines": [
+    [
+     15,
+     16
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "beat": 1,
+   "end": 5.246
+  },
+  {
+   "start": 5.246,
+   "lines": [
+    [
+     19,
+     20
+    ],
+    [
+     21,
+     22
+    ]
+   ],
+   "beat": 1,
+   "end": 5.886
+  },
+  {
+   "start": 5.886,
+   "lines": [
+    [
+     23,
+     24
+    ]
+   ],
+   "beat": 1,
+   "end": 6.326
+  },
+  {
+   "start": 6.326,
+   "lines": [
+    [
+     25,
+     26,
+     27
+    ],
+    [
+     28
+    ]
+   ],
+   "beat": 1,
+   "end": 7.818
+  },
+  {
+   "start": 7.818,
+   "lines": [
+    [
+     29,
+     30
+    ],
+    [
+     31,
+     32
+    ]
+   ],
+   "beat": 2,
+   "end": 8.298
+  },
+  {
+   "start": 8.298,
+   "lines": [
+    [
+     33,
+     34
+    ]
+   ],
+   "beat": 2,
+   "end": 8.978
+  },
+  {
+   "start": 8.978,
+   "lines": [
+    [
+     35,
+     36
+    ],
+    [
+     37,
+     38
+    ]
+   ],
+   "beat": 2,
+   "end": 9.838
+  },
+  {
+   "start": 9.838,
+   "lines": [
+    [
+     39,
+     40
+    ],
+    [
+     41
+    ]
+   ],
+   "beat": 2,
+   "end": 11.138
+  },
+  {
+   "start": 11.138,
+   "lines": [
+    [
+     42,
+     43
+    ],
+    [
+     44,
+     45
+    ]
+   ],
+   "beat": 2,
+   "end": 12.381
+  },
+  {
+   "start": 12.381,
+   "lines": [
+    [
+     46
+    ],
+    [
+     47,
+     48
+    ]
+   ],
+   "beat": 3,
+   "end": 13.401
+  },
+  {
+   "start": 13.401,
+   "lines": [
+    [
+     49,
+     50
+    ],
+    [
+     51,
+     52
+    ]
+   ],
+   "beat": 3,
+   "end": 14.121
+  },
+  {
+   "start": 14.121,
+   "lines": [
+    [
+     53,
+     54
+    ]
+   ],
+   "beat": 3,
+   "end": 14.641
+  },
+  {
+   "start": 14.641,
+   "lines": [
+    [
+     55,
+     56
+    ]
+   ],
+   "beat": 3,
+   "end": 15.401
+  },
+  {
+   "start": 15.401,
+   "lines": [
+    [
+     57,
+     58
+    ],
+    [
+     59,
+     60
+    ]
+   ],
+   "beat": 3,
+   "end": 16.521
+  },
+  {
+   "start": 16.521,
+   "lines": [
+    [
+     61
+    ]
+   ],
+   "beat": 3,
+   "end": 17.227
+  },
+  {
+   "start": 17.227,
+   "lines": [
+    [
+     62,
+     63
+    ],
+    [
+     64,
+     65
+    ]
+   ],
+   "beat": 4,
+   "end": 17.967
+  },
+  {
+   "start": 17.967,
+   "lines": [
+    [
+     66
+    ]
+   ],
+   "beat": 4,
+   "end": 18.507
+  },
+  {
+   "start": 18.507,
+   "lines": [
+    [
+     67
+    ]
+   ],
+   "beat": 4,
+   "end": 19.027
+  },
+  {
+   "start": 19.027,
+   "lines": [
+    [
+     68,
+     69
+    ],
+    [
+     70,
+     71
+    ]
+   ],
+   "beat": 4,
+   "end": 20.047
+  },
+  {
+   "start": 20.047,
+   "lines": [
+    [
+     72
+    ],
+    [
+     73,
+     74
+    ]
+   ],
+   "beat": 4,
+   "end": 21.544
+  },
+  {
+   "start": 21.544,
+   "lines": [
+    [
+     75,
+     76
+    ]
+   ],
+   "beat": 5,
+   "end": 22.384
+  },
+  {
+   "start": 22.384,
+   "lines": [
+    [
+     77
+    ],
+    [
+     78
+    ]
+   ],
+   "beat": 5,
+   "end": 23.304
+  },
+  {
+   "start": 23.304,
+   "lines": [
+    [
+     79,
+     80,
+     81
+    ]
+   ],
+   "beat": 5,
+   "end": 24.544
+  },
+  {
+   "start": 24.544,
+   "lines": [
+    [
+     82
+    ],
+    [
+     83,
+     84
+    ]
+   ],
+   "beat": 5,
+   "end": 25.444
+  },
+  {
+   "start": 25.444,
+   "lines": [
+    [
+     85,
+     86
+    ]
+   ],
+   "beat": 5,
+   "end": 26.216
+  },
+  {
+   "start": 26.216,
+   "lines": [
+    [
+     87
+    ]
+   ],
+   "beat": 6,
+   "end": 26.916
+  },
+  {
+   "start": 26.916,
+   "lines": [
+    [
+     88,
+     89
+    ],
+    [
+     90,
+     91
+    ]
+   ],
+   "beat": 6,
+   "end": 27.656
+  },
+  {
+   "start": 27.656,
+   "lines": [
+    [
+     92,
+     93
+    ],
+    [
+     94
+    ]
+   ],
+   "beat": 6,
+   "end": 28.378
+  },
+  {
+   "start": 28.378,
+   "lines": [
+    [
+     95,
+     96
+    ],
+    [
+     97,
+     98
+    ]
+   ],
+   "beat": 7,
+   "end": 29.298
+  },
+  {
+   "start": 29.298,
+   "lines": [
+    [
+     99
+    ],
+    [
+     100,
+     101,
+     102
+    ]
+   ],
+   "beat": 7,
+   "end": 31.018
+  },
+  {
+   "start": 31.018,
+   "lines": [
+    [
+     103,
+     104,
+     105
+    ]
+   ],
+   "beat": 7,
+   "end": 31.818
+  },
+  {
+   "start": 31.818,
+   "lines": [
+    [
+     106,
+     107
+    ]
+   ],
+   "beat": 7,
+   "end": 32.818
+  },
+  {
+   "start": 32.818,
+   "lines": [
+    [
+     108,
+     109,
+     110
+    ]
+   ],
+   "beat": 7,
+   "end": 33.526
+  },
+  {
+   "start": 33.526,
+   "lines": [
+    [
+     111,
+     112
+    ],
+    [
+     113,
+     114
+    ]
+   ],
+   "beat": 8,
+   "end": 34.366
+  },
+  {
+   "start": 34.366,
+   "lines": [
+    [
+     115,
+     116
+    ],
+    [
+     117,
+     118
+    ]
+   ],
+   "beat": 8,
+   "end": 35.966
+  },
+  {
+   "start": 35.966,
+   "lines": [
+    [
+     119
+    ],
+    [
+     120,
+     121
+    ]
+   ],
+   "beat": 8,
+   "end": 36.806
+  },
+  {
+   "start": 36.806,
+   "lines": [
+    [
+     122,
+     123
+    ]
+   ],
+   "beat": 8,
+   "end": 37.228
+  },
+  {
+   "start": 37.228,
+   "lines": [
+    [
+     124,
+     125
+    ],
+    [
+     126
+    ]
+   ],
+   "beat": 9,
+   "end": 38.428
+  },
+  {
+   "start": 38.428,
+   "lines": [
+    [
+     127,
+     128
+    ]
+   ],
+   "beat": 9,
+   "end": 40.228
+  },
+  {
+   "start": 40.228,
+   "lines": [
+    [
+     129,
+     130
+    ],
+    [
+     131,
+     132
+    ]
+   ],
+   "beat": 9,
+   "end": 41.545
+  },
+  {
+   "start": 41.545,
+   "lines": [
+    [
+     133,
+     134,
+     135
+    ],
+    [
+     136
+    ]
+   ],
+   "beat": 10,
+   "end": 42.645
+  },
+  {
+   "start": 42.645,
+   "lines": [
+    [
+     137,
+     138
+    ],
+    [
+     139,
+     140
+    ]
+   ],
+   "beat": 10,
+   "end": 43.625
+  },
+  {
+   "start": 43.625,
+   "lines": [
+    [
+     141,
+     142
+    ]
+   ],
+   "beat": 10,
+   "end": 44.605
+  },
+  {
+   "start": 44.605,
+   "lines": [
+    [
+     143,
+     144
+    ],
+    [
+     145
+    ]
+   ],
+   "beat": 10,
+   "end": 45.765
+  },
+  {
+   "start": 45.765,
+   "lines": [
+    [
+     146,
+     147
+    ],
+    [
+     148,
+     149
+    ]
+   ],
+   "beat": 10,
+   "end": 46.791
+  },
+  {
+   "start": 46.791,
+   "lines": [
+    [
+     150
+    ],
+    [
+     151,
+     152,
+     153
+    ]
+   ],
+   "beat": 11,
+   "end": 47.991
+  },
+  {
+   "start": 47.991,
+   "lines": [
+    [
+     154,
+     155
+    ]
+   ],
+   "beat": 11,
+   "end": 48.711
+  },
+  {
+   "start": 48.711,
+   "lines": [
+    [
+     156,
+     157
+    ],
+    [
+     158
+    ]
+   ],
+   "beat": 11,
+   "end": 50.211
+  },
+  {
+   "start": 50.211,
+   "lines": [
+    [
+     159,
+     160
+    ],
+    [
+     161
+    ]
+   ],
+   "beat": 11,
+   "end": 51.284
+  },
+  {
+   "start": 51.284,
+   "lines": [
+    [
+     162,
+     163
+    ],
+    [
+     164,
+     165
+    ]
+   ],
+   "beat": 12,
+   "end": 53.244
+  },
+  {
+   "start": 53.244,
+   "lines": [
+    [
+     166,
+     167
+    ],
+    [
+     168
+    ]
+   ],
+   "beat": 12,
+   "end": 54.744
+  },
+  {
+   "start": 54.744,
+   "lines": [
+    [
+     169,
+     170
+    ]
+   ],
+   "beat": 12,
+   "end": 56.184
+  },
+  {
+   "start": 56.184,
+   "lines": [
+    [
+     171,
+     172
+    ],
+    [
+     173,
+     174
+    ]
+   ],
+   "beat": 12,
+   "end": 56.709
+  },
+  {
+   "start": 56.709,
+   "lines": [
+    [
+     175,
+     176
+    ]
+   ],
+   "beat": 13,
+   "end": 57.389
+  },
+  {
+   "start": 57.389,
+   "lines": [
+    [
+     177,
+     178,
+     179
+    ],
+    [
+     180
+    ]
+   ],
+   "beat": 13,
+   "end": 58.469
+  },
+  {
+   "start": 58.469,
+   "lines": [
+    [
+     181,
+     182
+    ],
+    [
+     183,
+     184
+    ]
+   ],
+   "beat": 13,
+   "end": 59.389
+  },
+  {
+   "start": 59.389,
+   "lines": [
+    [
+     185,
+     186
+    ],
+    [
+     187
+    ]
+   ],
+   "beat": 13,
+   "end": 60.769
+  },
+  {
+   "start": 60.769,
+   "lines": [
+    [
+     188,
+     189
+    ]
+   ],
+   "beat": 13,
+   "end": 61.642
+  },
+  {
+   "start": 61.642,
+   "lines": [
+    [
+     190,
+     191
+    ],
+    [
+     192,
+     193
+    ]
+   ],
+   "beat": 14,
+   "end": 62.262
+  },
+  {
+   "start": 62.262,
+   "lines": [
+    [
+     194,
+     195
+    ]
+   ],
+   "beat": 14,
+   "end": 62.682
+  },
+  {
+   "start": 62.682,
+   "lines": [
+    [
+     196,
+     197
+    ],
+    [
+     198,
+     199
+    ]
+   ],
+   "beat": 14,
+   "end": 64.682
+  },
+  {
+   "start": 64.682,
+   "lines": [
+    [
+     200
+    ],
+    [
+     201,
+     202
+    ]
+   ],
+   "beat": 14,
+   "end": 66.062
+  },
+  {
+   "start": 66.062,
+   "lines": [
+    [
+     203,
+     204
+    ],
+    [
+     205,
+     206
+    ]
+   ],
+   "beat": 14,
+   "end": 67.095
+  },
+  {
+   "start": 67.095,
+   "lines": [
+    [
+     207
+    ],
+    [
+     208,
+     209,
+     210
+    ]
+   ],
+   "beat": 15,
+   "end": 68.195
+  },
+  {
+   "start": 68.195,
+   "lines": [
+    [
+     211,
+     212
+    ],
+    [
+     213,
+     214
+    ]
+   ],
+   "beat": 15,
+   "end": 69.135
+  },
+  {
+   "start": 69.135,
+   "lines": [
+    [
+     215,
+     216
+    ],
+    [
+     217,
+     218
+    ]
+   ],
+   "beat": 15,
+   "end": 69.995
+  },
+  {
+   "start": 69.995,
+   "lines": [
+    [
+     219,
+     220
+    ]
+   ],
+   "beat": 15,
+   "end": 70.799
+  },
+  {
+   "start": 70.799,
+   "lines": [
+    [
+     221,
+     222,
+     223
+    ],
+    [
+     224
+    ]
+   ],
+   "beat": 16,
+   "end": 71.779
+  },
+  {
+   "start": 71.779,
+   "lines": [
+    [
+     225,
+     226
+    ],
+    [
+     227
+    ]
+   ],
+   "beat": 16,
+   "end": 72.559
+  },
+  {
+   "start": 72.559,
+   "lines": [
+    [
+     228,
+     229
+    ],
+    [
+     230,
+     231
+    ]
+   ],
+   "beat": 16,
+   "end": 73.819
+  },
+  {
+   "start": 73.819,
+   "lines": [
+    [
+     232,
+     233
+    ],
+    [
+     234,
+     235
+    ]
+   ],
+   "beat": 16,
+   "end": 75.079
+  },
+  {
+   "start": 75.079,
+   "lines": [
+    [
+     236
+    ]
+   ],
+   "beat": 16,
+   "end": 75.959
+  },
+  {
+   "start": 75.959,
+   "lines": [
+    [
+     237
+    ],
+    [
+     238
+    ]
+   ],
+   "beat": 16,
+   "end": 77.019
+  },
+  {
+   "start": 77.019,
+   "lines": [
+    [
+     239,
+     240
+    ],
+    [
+     241
+    ]
+   ],
+   "beat": 16,
+   "end": 78.639
+  },
+  {
+   "start": 78.639,
+   "lines": [
+    [
+     242,
+     243
+    ],
+    [
+     244
+    ]
+   ],
+   "beat": 16,
+   "end": 79.499
+  },
+  {
+   "start": 79.499,
+   "lines": [
+    [
+     245,
+     246
+    ]
+   ],
+   "beat": 16,
+   "end": 80.379
+  },
+  {
+   "start": 80.379,
+   "lines": [
+    [
+     247,
+     248
+    ],
+    [
+     249,
+     250
+    ]
+   ],
+   "beat": 16,
+   "end": 81.619
+  },
+  {
+   "start": 81.619,
+   "lines": [
+    [
+     251
+    ]
+   ],
+   "beat": 16,
+   "end": 82.199
+  },
+  {
+   "start": 82.199,
+   "lines": [
+    [
+     252,
+     253,
+     254
+    ],
+    [
+     255
+    ]
+   ],
+   "beat": 16,
+   "end": 83.359
+  },
+  {
+   "start": 83.359,
+   "lines": [
+    [
+     256,
+     257,
+     258
+    ]
+   ],
+   "beat": 16,
+   "end": 84.279
+  },
+  {
+   "start": 84.279,
+   "lines": [
+    [
+     259,
+     260,
+     261
+    ]
+   ],
+   "beat": 16,
+   "end": 84.779
+  },
+  {
+   "start": 84.779,
+   "lines": [
+    [
+     262,
+     263
+    ]
+   ],
+   "beat": 16,
+   "end": 85.417
+  }
+ ],
+ "overlays": [
+  {
+   "type": "date",
+   "text": "JEUDI 10 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+   "until_beat": 0,
+   "start": 0.0,
+   "end": 3.806
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "POURQUOI LA FED",
+    "DÉFIE TRUMP ?"
+   ],
+   "at_word": 0,
+   "start": 0.0,
+   "end": 3.806
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "TAUX DIRECTEUR DE LA FED",
+   "value_from": 4,
+   "value_to": 4.25,
+   "decimals": 2,
+   "prefix": "4 à ",
+   "suffix": " %",
+   "color": "red",
+   "pill": "+0,25 POINT · 2E HAUSSE DE L'ANNÉE",
+   "desc": "ABC Bourse · 9 déc. 2026 · Fortune · 9 déc. 2026 · Reuters (Boursorama) · 9 déc. 2026",
+   "start": 3.806,
+   "end": 7.818
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "VOTE DU COMITÉ DE LA FED",
+   "value_from": 0,
+   "value_to": 12,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " / 12",
+   "color": "gold",
+   "pill": "UNANIMITÉ",
+   "desc": "Fortune · 9 déc. 2026 · ABC Bourse · 9 déc. 2026",
+   "start": 7.818,
+   "end": 12.381,
+   "cut_in": true
+  },
+  {
+   "type": "news",
+   "at_word": 0,
+   "left": "MAISON-BLANCHE",
+   "right": "WEEK-END DU 5-6 DÉC.",
+   "tag": "PRESSION",
+   "headline": "Un courriel aux gouverneurs de la Fed réclame une baisse « géante » des taux",
+   "highlight": "baisse « géante »",
+   "sub": "Fortune · 9 déc. 2026 · ABC Bourse · 9 déc. 2026",
+   "start": 12.381,
+   "end": 17.227
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "TAUX FIN 2027 · PRÉVU EN SEPT.",
+    "value_to": 4.1,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": " %",
+    "color": "gold",
+    "desc": "projection médiane de la Fed"
+   },
+   "b_at_word": 9,
+   "b": {
+    "kicker": "TAUX FIN 2027 · PRÉVU HIER",
+    "value_to": 4.6,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": " %",
+    "color": "red",
+    "desc": "2 hausses de 0,25 point · ABC Bourse · 9 déc. 2026 · Fortune · 9 déc. 2026"
+   },
+   "start": 17.227,
+   "end": 21.544,
+   "b_t": 19.647
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "INFLATION US · OCTOBRE",
+    "value_to": 3.8,
+    "decimals": 1,
+    "prefix": "",
+    "suffix": " %",
+    "color": "red",
+    "desc": "indice préféré de la Fed"
+   },
+   "b_at_word": 9,
+   "b": {
+    "kicker": "OBJECTIF DE LA FED",
+    "value_to": 2,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " %",
+    "color": "gold",
+    "desc": "Fortune · 9 déc. 2026 · ABC Bourse · 9 déc. 2026"
+   },
+   "start": 21.544,
+   "end": 26.216,
+   "b_t": 25.124,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "QUI VA PAYER",
+    "CES TAUX ?"
+   ],
+   "at_word": 1,
+   "start": 26.916,
+   "end": 28.378
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_3435c02c_top.jpg",
+   "bio_at_word": 15,
+   "start": 28.378,
+   "end": 33.526,
+   "bio_t": 33.138
+  },
+  {
+   "type": "tickers",
+   "title": "CLÔTURE DE WALL STREET · 9 DÉC.",
+   "rows": [
+    {
+     "name": "Dow Jones",
+     "pct": "0,00 %",
+     "at_word": 10,
+     "up": true,
+     "t": 36.416
+    },
+    {
+     "name": "S&P 500",
+     "pct": "+0,01 %",
+     "at_word": 10,
+     "up": true,
+     "t": 36.416
+    },
+    {
+     "name": "Nasdaq",
+     "pct": "+0,16 %",
+     "at_word": 12,
+     "up": true,
+     "t": 36.856
+    }
+   ],
+   "start": 33.526,
+   "end": 37.228
+  },
+  {
+   "type": "source",
+   "text": "Reuters (Boursorama) · 9 déc. 2026 (2 dépêches)",
+   "start": 33.526,
+   "end": 37.228
+  },
+  {
+   "type": "stock",
+   "key": "COIN",
+   "name": "Coinbase",
+   "sub": "107,39 $ · clôture du 9/12",
+   "pct": "+8,8 %",
+   "up": true,
+   "size": "big",
+   "y": 1480,
+   "at_word": 3,
+   "start": 38.428,
+   "end": 41.545
+  },
+  {
+   "type": "source",
+   "text": "Reuters (Boursorama) · 9 déc. 2026",
+   "start": 37.228,
+   "end": 41.545
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "TAUX AMÉRICAIN À 10 ANS",
+   "value_from": 4,
+   "value_to": 5.1,
+   "decimals": 1,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "pill": "PÈSE SUR TOUS LES CRÉDITS",
+   "desc": "Reuters (Boursorama) · 9 déc. 2026 · Fortune · 9 déc. 2026",
+   "start": 41.545,
+   "end": 46.791
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "17 DÉCEMBRE",
+    "LA BCE DÉCIDE"
+   ],
+   "at_word": 6,
+   "start": 48.711,
+   "end": 51.284
+  },
+  {
+   "type": "source",
+   "text": "14 h 15 · JeChange · 7 déc. 2026",
+   "start": 46.791,
+   "end": 51.284
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "TAUX DE DÉPÔT BCE · AUJOURD'HUI",
+    "value_to": 2.5,
+    "decimals": 2,
+    "prefix": "",
+    "suffix": " %",
+    "color": "gold",
+    "desc": "depuis la dernière hausse"
+   },
+   "b_at_word": 8,
+   "b": {
+    "kicker": "ATTENDU LE 17 DÉCEMBRE",
+    "value_to": 2.75,
+    "decimals": 2,
+    "prefix": "",
+    "suffix": " %",
+    "color": "red",
+    "desc": "sondage Reuters · JeChange · 7 déc. 2026"
+   },
+   "start": 51.284,
+   "end": 56.709,
+   "b_t": 55.144
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "CRÉDIT IMMO · TAUX MOYEN",
+   "value_from": 3.48,
+   "value_to": 3.66,
+   "decimals": 2,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "pill": "OCTOBRE 3,48 % → NOVEMBRE 3,66 %",
+   "desc": "Observatoire Crédit Logement/CSA · JeChange · 7 déc. 2026",
+   "start": 56.709,
+   "end": 61.642,
+   "cut_in": true
+  },
+  {
+   "type": "screen_counter",
+   "kicker": "EN PLUS CHAQUE MOIS",
+   "value_from": 0,
+   "value_to": 34,
+   "decimals": 0,
+   "prefix": "+",
+   "suffix": " €",
+   "color": "red",
+   "pill": "+10 262 € D'INTÉRÊTS AU TOTAL",
+   "desc": "prêt de 250 000 € sur 25 ans · simulation · JeChange · 7 déc. 2026",
+   "start": 61.642,
+   "end": 67.095,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "ELLE TIENT BON…",
+    "OU ELLE CASSE TOUT ?"
+   ],
+   "at_word": 2,
+   "start": 67.855,
+   "end": 70.799
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Fed : +0,25 point malgré Trump. Ce que ça change pour ton crédit",
+   "imgs": [
+    "tg_3435c02c_top.jpg",
+    "tg_1eaa56f0.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 33,
+   "bio_at_word": 42,
+   "button": "REJOINS LA FAMILLE",
+   "start": 70.799,
+   "end": 85.327,
+   "subs_t": 82.759,
+   "bio_t": 84.899
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep97_fed_defie_trump/broll/b0.mp4",
+   "start": 0.0,
+   "end": 2.36,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 8,
+   "src": "episodes/ep97_fed_defie_trump/broll/b0b.mp4",
+   "start": 2.36,
+   "end": 3.806,
+   "beat": 0
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep97_fed_defie_trump/broll/b1.mp4",
+   "start": 3.806,
+   "end": 7.818,
+   "beat": 1
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep97_fed_defie_trump/broll/b2.mp4",
+   "start": 7.818,
+   "end": 12.381,
+   "beat": 2
+  },
+  {
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep97_fed_defie_trump/broll/b3.mp4",
+   "start": 12.381,
+   "end": 17.227,
+   "beat": 3
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b4.mp4",
+    "ss": 4,
+    "cx": 0.5
+   },
+   "clip": "b4.mp4",
+   "ss": 4,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep97_fed_defie_trump/broll/b4.mp4",
+   "start": 17.227,
+   "end": 21.544,
+   "beat": 4
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep97_fed_defie_trump/broll/b5.mp4",
+   "start": 21.544,
+   "end": 26.216,
+   "beat": 5
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep97_fed_defie_trump/broll/b6.mp4",
+   "start": 26.216,
+   "end": 28.378,
+   "beat": 6
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep97_fed_defie_trump/broll/b7.mp4",
+   "start": 28.378,
+   "end": 33.526,
+   "beat": 7
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep97_fed_defie_trump/broll/b8.mp4",
+   "start": 33.526,
+   "end": 37.228,
+   "beat": 8
+  },
+  {
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.62,
+   "src": "episodes/ep97_fed_defie_trump/broll/b9.mp4",
+   "start": 37.228,
+   "end": 40.908,
+   "beat": 9
+  },
+  {
+   "clip": "b9b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 8,
+   "src": "episodes/ep97_fed_defie_trump/broll/b9b.mp4",
+   "start": 40.908,
+   "end": 41.545,
+   "beat": 9
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep97_fed_defie_trump/broll/b10.mp4",
+   "start": 41.545,
+   "end": 46.791,
+   "beat": 10
+  },
+  {
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep97_fed_defie_trump/broll/b11.mp4",
+   "start": 46.791,
+   "end": 48.671,
+   "beat": 11
+  },
+  {
+   "clip": "b11b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "at_word": 6,
+   "src": "episodes/ep97_fed_defie_trump/broll/b11b.mp4",
+   "start": 48.671,
+   "end": 51.284,
+   "beat": 11
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep97_fed_defie_trump/broll/b12.mp4",
+   "start": 51.284,
+   "end": 56.709,
+   "beat": 12
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep97_fed_defie_trump/broll/b13.mp4",
+   "start": 56.709,
+   "end": 61.642,
+   "beat": 13
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "blur": true,
+   "src": "episodes/ep97_fed_defie_trump/broll/b14.mp4",
+   "start": 61.642,
+   "end": 67.095,
+   "beat": 14
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "src": "episodes/ep97_fed_defie_trump/broll/b15.mp4",
+   "start": 67.095,
+   "end": 70.799,
+   "beat": 15
+  },
+  {
+   "blur_prev": true,
+   "start": 70.799,
+   "end": 87.127,
+   "beat": 16
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 2.31,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 3.746,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 3.926,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 7.788,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 7.938,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 12.381,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 17.167,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 17.347,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 19.647,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 19.697,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 21.514,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 21.664,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 25.124,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 25.174,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 26.916,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 28.328,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 28.378,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 33.138,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 33.526,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 36.416,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 36.416,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 36.856,
+   "k": "tick",
+   "g": 0.9
+  },
+  {
+   "t": 38.428,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 40.858,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 41.485,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 41.665,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 48.621,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 48.711,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 51.224,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 51.404,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 55.144,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 55.194,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 56.679,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 56.829,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 61.612,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 61.762,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 67.855,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 70.749,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 70.849,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 71.149,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 82.759,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 84.727,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 84.899,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 85.327,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   85.327,
+   88.127
+  ]
+ ],
+ "endcard": {
+  "start": 85.327,
+  "button": "REJOINS LA FAMILLE",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "10 décembre 2026"
+}

@@ -1,0 +1,454 @@
+{
+ "id": "ep143_finlande_missile",
+ "date_label": "27 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "le jour où",
+ "cta_angle": "Les alertes qui comptent, la plupart les apprennent par hasard",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://thedefensepost.com/2026/12/24/finland-shoots-down-drone/",
+  "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile",
+  "https://complexdiscovery.com/finland-summons-russias-ambassador-again-after-suspected-an-124-incursion-off-porvoo/",
+  "https://breakingdefense.com/2026/10/over-the-finnish-line-helsinki-welcomes-home-first-two-f-35-jets/",
+  "https://gilaver.com/research/defence-stocks-valuation-december-2026",
+  "https://admiralmarkets.com/fr/analyses/actualite-marches/chine-chaos-loi-americaine-puces-nvidia-asml"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Le jour où un pays de l'OTAN a dû abattre un missile russe… capable d'emporter 450 kg d'explosifs.",
+   "say": "Le jour où un pays de l'OTAN a dû abattre un missile russe… capable d'emporter quatre cent cinquante kilos d'explosifs.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "DIMANCHE 27 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "UN MISSILE RUSSE",
+      "ABATTU DANS LE CIEL",
+      "DE L'OTAN"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Mercredi 23 décembre, 11 h 18 : un objet sans pilote franchit la frontière est de la Finlande.",
+   "say": "Mercredi vingt-trois décembre, onze heures dix-huit : un objet sans pilote franchit la frontière est de la Finlande.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 7,
+     "left": "FINLANDE",
+     "right": "23 DÉC. 2026 · 11 H 18",
+     "tag": "ALERTE RADAR",
+     "headline": "Un objet sans pilote franchit la frontière orientale de la Finlande",
+     "highlight": "frontière orientale",
+     "sub": "The Defense Post · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Il vole environ 35 minutes dans le ciel finlandais.",
+   "say": "Il vole environ trente-cinq minutes dans le ciel finlandais.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "DANS LE CIEL FINLANDAIS",
+     "value_from": 0,
+     "value_to": 35,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " min",
+     "color": "red",
+     "pill": "AVANT L'INTERCEPTION",
+     "desc": "AP via Al Jazeera · 25 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Puis un chasseur Hornet tire, et l'abat au-dessus d'une forêt du centre du pays.",
+   "say": "Puis un chasseur Hornet tire, et l'abat au-dessus d'une forêt du centre du pays.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "BA",
+     "name": "F/A-18 Hornet",
+     "sub": "chasseur de Boeing · missile AIM-120",
+     "pct": "TIR",
+     "up": false,
+     "size": "big",
+     "y": 1500,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "The Defense Post · 24 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : une première pour la Finlande depuis la Seconde Guerre mondiale.",
+   "say": "Et ce n'est pas le pire : une première pour la Finlande depuis la Seconde Guerre mondiale.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PREMIÈRE FOIS",
+      "DEPUIS 39-45"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Timo Herranen, armée de l'air finlandaise · AP via Al Jazeera · 25 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le président finlandais parle d'un Kh-101, le missile qui frappe les villes ukrainiennes.",
+   "say": "Le président finlandais parle d'un K.H. cent un, le missile qui frappe les villes ukrainiennes.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "KH-101 · CHARGE MAXIMALE",
+     "value_from": 0,
+     "value_to": 450,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " kg",
+     "color": "red",
+     "pill": "D'EXPLOSIFS · MISSILE DE CROISIÈRE",
+     "desc": "président Alexander Stubb · AP via Al Jazeera · 25 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… simple erreur de trajectoire, ou message envoyé à l'OTAN ?",
+   "say": "Alors… simple erreur de trajectoire, ou message envoyé à l'OTAN ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ERREUR…",
+      "OU MESSAGE ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Cette crise, je la suis en temps réel sur mon Telegram. Lien en bio.",
+   "say": "Cette crise, je la suis en temps réel sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Helsinki l'assure : rien ne prouve une cible délibérée. Le pays n'est pas menacé.",
+   "say": "Helsinki l'assure : rien ne prouve une cible délibérée. Le pays n'est pas menacé.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "PRÉSIDENCE FINLANDAISE",
+     "right": "25 DÉC. 2026",
+     "tag": "HELSINKI",
+     "headline": "Aucune preuve d'une cible délibérée, pas de menace militaire directe",
+     "highlight": "Aucune preuve",
+     "sub": "AP via Al Jazeera · 25 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais le soir de Noël, un avion militaire russe viole encore son espace aérien.",
+   "say": "Mais le soir de Noël, un avion militaire russe viole encore son espace aérien.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 25 DÉC. · SOIR DE NOËL",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "NOËL :",
+      "NOUVELLE VIOLATION"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Antonov AN-124 au large de Porvoo · ComplexDiscovery · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La Finlande, c'est 1 340 km de frontière avec la Russie. Et l'OTAN depuis 2023.",
+   "say": "La Finlande, c'est mille trois cent quarante kilomètres de frontière avec la Russie. Et l'OTAN depuis deux mille vingt-trois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "FRONTIÈRE AVEC LA RUSSIE",
+     "value_from": 0,
+     "value_to": 1340,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " km",
+     "color": "gold",
+     "pill": "MEMBRE DE L'OTAN DEPUIS 2023",
+     "desc": "AP via Al Jazeera · 25 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le Hornet qui a tiré va être remplacé : 64 F-35 de Lockheed Martin, commandés pour 9,4 milliards de dollars.",
+   "say": "Le Hornet qui a tiré va être remplacé : soixante-quatre F-35 de Lockheed Martin, commandés pour plus de neuf milliards de dollars.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "LE REMPLAÇANT DU HORNET",
+     "subtitle": "commande de 2021",
+     "rows": [
+      [
+       "F-35A",
+       "64 avions",
+       "LMT"
+      ],
+      [
+       "Contrat",
+       "9,4 Md$",
+       "USD"
+      ],
+      [
+       "Opérationnel",
+       "début 2028",
+       "LMT"
+      ]
+     ],
+     "total": [
+      "Livraisons",
+      "fin 2030",
+      "LMT"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Breaking Defense · oct. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et l'OTAN vise désormais 5 % du PIB pour la défense d'ici 2035.",
+   "say": "Et l'OTAN vise désormais cinq pour cent du P.I.B. pour la défense d'ici deux mille trente-cinq.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "OBJECTIF OTAN · DÉFENSE",
+     "value_from": 0,
+     "value_to": 5,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "DU PIB D'ICI 2035",
+     "desc": "sommet de La Haye, 25 juin 2025 · Gilaver · 9 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Lundi 28 décembre, les Bourses européennes rouvrent. Et le Parlement finlandais demande des comptes.",
+   "say": "Lundi vingt-huit décembre, les Bourses européennes rouvrent. Et le Parlement finlandais demande des comptes.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 28 DÉCEMBRE · RÉOUVERTURE",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LUNDI,",
+      "L'HEURE DES COMPTES"
+     ],
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "Admiral Markets · ComplexDiscovery · 26 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, accident de guerre… ou test grandeur nature ?",
+   "say": "Alors, accident de guerre… ou test grandeur nature ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ACCIDENT…",
+      "OU TEST ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Un missile abattu en Europe, et la plupart l'ont appris par hasard. Sur mon canal Telegram gratuit, plus de 22 000 personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Pour ne plus rien apprendre trop tard : lien en bio.",
+   "say": "Un missile abattu en Europe, et la plupart l'ont appris par hasard. Sur mon canal Telegram gratuit, plus de vingt-deux mille personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Pour ne plus rien apprendre trop tard : lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Missile abattu en Finlande : ce que ça change pour l'Europe",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 19,
+     "bio_at_word": 46,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

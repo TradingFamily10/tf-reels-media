@@ -1,0 +1,545 @@
+{
+ "id": "ep111_tesla_europe",
+ "date_label": "15 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Chaque jour, je trie le bruit pour garder ce qui compte pour ton argent",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.bevolt.com/fr-fr/automobile/actualites/voiture-autonome/356995-officiel-la-conduite-assistee-de-tesla-est-enfin-autorisee-en-france/",
+  "https://www.tesla-mag.com/fsd-europe-vote-approuve-conduite-assistee-tesla-15-decembre/",
+  "https://finance.yahoo.com/technology/articles/eu-countries-approve-tesla-assisted-104022482.html",
+  "https://eletric-vehicles.com/tesla/tesla-fsd-wins-eu-countries-approval-tesla-says-rollout-awaits-commission/",
+  "https://www.boursorama.com/bourse/actualites/usa-les-valeurs-a-suivre-a-wall-street-actualise-7bd716d950249af3fcc93a83943507c2",
+  "https://www.caroom.fr/blog/tesla-fsd-la-france-soutiendra-la-conduite-assistee-lors-du-vote-europeen-du-15-decembre-44051.html",
+  "https://www.leblogauto.com/actualites/tesla-fsd-leurope-pourrait-voter-le-15-decembre/",
+  "https://teslahubs.com/fr/blogs/conseils/rdw-approves-tesla-tad-update-hands-on-wheel-above-130-km-h",
+  "https://teslanorth.com/2026/11/17/tesla-assisted-driving-update-hands-on-130-kmh/",
+  "https://www.tesla-mag.com/tesla-europe-novembre-2026-allemagne-royaume-uni-france-norvege/",
+  "https://lautomobiliste.fr/01/12/2026/tesla-ventes-france-novembre-2026-model-y/"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "99 € par mois, pour que ta Tesla tienne le volant à ta place.",
+   "say": "Quatre-vingt-dix-neuf euros par mois… pour que ta Tesla tienne le volant à ta place.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 15 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "hook_bignum",
+     "value_to": 99,
+     "prefix": "",
+     "suffix": " €",
+     "unit": "PAR MOIS",
+     "label": "La conduite assistée de Tesla",
+     "logos": [
+      "TSLA",
+      "TSLA",
+      "TSLA",
+      "TSLA"
+     ],
+     "reveal_at_word": 6,
+     "count_dur": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Ce mardi, les pays de l'Union européenne viennent de lui dire oui.",
+   "say": "Ce mardi, les pays de l'Union européenne viennent de lui dire oui.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'EUROPE",
+      "DIT OUI"
+     ],
+     "at_word": 11
+    },
+    {
+     "type": "stock",
+     "key": "TSLA",
+     "name": "Tesla",
+     "sub": "conduite assistée « FSD (supervisée) »",
+     "size": "big",
+     "y": 1480,
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "vote des États membres au comité technique (TCMV) · Bevolt · 15 déc. 2026 · Tesla Mag · 15 déc. 2026 · Reuters via Boursorama · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Il fallait au moins 15 pays sur 27, et 65 % des Européens.",
+   "say": "Il fallait au moins quinze pays sur vingt-sept… et soixante-cinq pour cent des Européens.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PAYS NÉCESSAIRES",
+      "value_to": 15,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " / 27",
+      "color": "gold",
+      "desc": "au minimum"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "POPULATION DE L'UE",
+      "value_to": 65,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " %",
+      "color": "green",
+      "desc": "au minimum · Bevolt · 15 déc. 2026 · Electric Vehicles · 15 déc. 2026 · Le Blog Auto · 4 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "La France avait annoncé son soutien dès le 4 décembre.",
+   "say": "La France avait annoncé son soutien dès le quatre décembre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "left": "PHILIPPE TABAROT",
+     "right": "4 DÉC.",
+     "tag": "TRANSPORTS",
+     "headline": "La France votera pour la conduite assistée de Tesla",
+     "highlight": "votera pour",
+     "sub": "après des essais des services du ministère",
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Bevolt · 15 déc. 2026 · Caroom · 4 déc. 2026 · Tesla Mag · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qu'est-ce qui change vraiment pour un conducteur français ?",
+   "say": "Alors… qu'est-ce qui change vraiment pour un conducteur français ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ET POUR TOI,",
+      "AU VOLANT ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Cette bataille, je la suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Cette bataille, je la suis en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "D'abord, ce n'est pas une voiture autonome : c'est toi qui restes responsable.",
+   "say": "D'abord, ce n'est pas une voiture autonome : c'est toi qui restes responsable.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b7.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b7b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PAS AUTONOME :",
+      "TU ES RESPONSABLE"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "aide à la conduite de niveau 2 · Bevolt · 15 déc. 2026 · Tesla Mag · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Au-delà de 130 km/h, les mains doivent rester sur le volant.",
+   "say": "Au-delà de cent trente kilomètres heure, les mains doivent rester sur le volant.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b8.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b8b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "AU-DELÀ DE 130 KM/H",
+      "MAINS SUR LE VOLANT"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "règle validée en novembre · Bevolt · 15 déc. 2026 · Tesla Hubs · nov. 2026 · Tesla North · 17 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Aux Pays-Bas, premier pays à l'autoriser en avril, c'est 99 € par mois, sans achat possible.",
+   "say": "Aux Pays-Bas, premier pays à l'autoriser en avril, c'est quatre-vingt-dix-neuf euros par mois, sans achat possible.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PRIX AUX PAYS-BAS",
+     "value_from": 0,
+     "value_to": 99,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " €",
+     "color": "gold",
+     "pill": "PAR MOIS · ABONNEMENT SEULEMENT",
+     "desc": "1er pays à l'autoriser (RDW, 10 avril 2026) · Tesla Mag · 15 déc. 2026 · Reuters via Yahoo Finance · 15 déc. 2026 · Electric Vehicles · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Tesla revendique 226 millions de km en Europe, avec un système trois fois plus sûr qu'un humain. Un chiffre maison.",
+   "say": "Tesla revendique deux cent vingt-six millions de kilomètres en Europe, avec un système trois fois plus sûr qu'un humain. Un chiffre maison.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "MILLIONS DE KM EN EUROPE",
+     "value_from": 0,
+     "value_to": 226,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " M",
+     "color": "gold",
+     "pill": "« 3 FOIS PLUS SÛR » · CHIFFRE DE TESLA",
+     "desc": "non vérifié de façon indépendante · Tesla Mag · 15 déc. 2026 · Electric Vehicles · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le timing est parfait : en novembre, ses ventes en France ont été multipliées par près de six.",
+   "say": "Et le timing est parfait : en novembre, ses ventes en France ont été multipliées par près de six.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TESLA EN FRANCE · NOV. 2025",
+      "value_to": 1591,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "color": "gold",
+      "desc": "immatriculations"
+     },
+     "b_at_word": 13,
+     "b": {
+      "kicker": "NOV. 2026",
+      "value_to": 9211,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "color": "green",
+      "desc": "+479 % · Tesla Mag · 11 déc. 2026 (PFA / AAA Data) · L'Automobiliste · 1er déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "En Bourse, Tesla a pris près de 4 % lundi, et monte encore avant Wall Street.",
+   "say": "En Bourse, Tesla a pris près de quatre pour cent lundi… et monte encore avant Wall Street.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "TSLA",
+     "name": "Tesla",
+     "sub": "Nasdaq · avant l'ouverture",
+     "size": "big",
+     "y": 1480,
+     "at_word": 2
+    },
+    {
+     "type": "tickers",
+     "title": "TESLA EN BOURSE",
+     "rows": [
+      {
+       "name": "Clôture lundi",
+       "pct": "+3,8 %",
+       "at_word": 8,
+       "up": true
+      },
+      {
+       "name": "Avant-Bourse",
+       "pct": "≈ +2 %",
+       "at_word": 10,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Electric Vehicles · 15 déc. 2026 · Reuters via Boursorama · 15 déc. 2026 · Reuters via Yahoo Finance · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochaine étape : la Commission européenne doit publier sa décision. Ensuite, une simple mise à jour à distance.",
+   "say": "Prochaine étape : la Commission européenne doit publier sa décision. Ensuite, une simple mise à jour à distance.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES PROCHAINES ÉTAPES",
+     "rows": [
+      {
+       "name": "Commission européenne",
+       "pct": "bientôt",
+       "at_word": 3,
+       "up": true
+      },
+      {
+       "name": "Mise à jour à distance",
+       "pct": "après",
+       "at_word": 12,
+       "up": true
+      },
+      {
+       "name": "Prix en France",
+       "pct": "?",
+       "at_word": 16,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "seulement les Tesla équipées du calculateur HW4 · Bevolt · 15 déc. 2026 · Tesla Mag · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, tu ferais confiance à ce système… ou jamais ?",
+   "say": "Alors, tu ferais confiance à ce système… ou jamais ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TU LUI FERAIS",
+      "CONFIANCE ?"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Chaque jour, je trie le bruit pour garder ce qui compte pour ton argent : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes sont déjà sur mon canal Telegram gratuit. Le lien est en bio.",
+   "say": "Chaque jour, je trie le bruit pour garder ce qui compte pour ton argent : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes sont déjà sur mon canal Télégrame gratuit. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Tesla, Europe, Bourse : ce qui compte pour ton argent, trié pour toi",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 30,
+     "bio_at_word": 43,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ],
+ "dropped_beats": "FSD (nom du système) et prix français non annoncé, retirés pour la durée"
+}

@@ -1,0 +1,631 @@
+{
+ "id": "ep116_super_jeudi_taux",
+ "date_label": "17 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "La prochaine décision qui touche ton argent, tu veux la subir ou la voir venir ?",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.boursorama.com/bourse/actualites/l-europe-rebondit-avant-la-bce-et-la-boe-52b3cbe0d6474d42467a9c6f2d4e5c20",
+  "https://www.xtb.com/fr/analyses-marches/bce-hausse-taux-17-decembre-2026",
+  "https://www.xtb.com/fr/analyses-marches/inflation-zone-euro-novembre-2026",
+  "https://www.francetransactions.com/actus/news-taux/jeudi-17-decembre-2026-jour-de-bce.html",
+  "https://www.francetransactions.com/actus/news-taux/vague-hausses-taux-directeurs-decembre-2026.html",
+  "https://www.meilleurtaux.com/credit-immobilier/actualites/2026-decembre/credit-immobilier-les-taux-montent-encore-en-decembre.html",
+  "https://www.pretto.fr/taux-immobilier/historique-taux-immobilier/2026/analyse-taux-immobilier-decembre-2026/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "En 48 heures, trois banques centrales peuvent relever leurs taux.",
+   "say": "En quarante-huit heures… trois banques centrales peuvent relever leurs taux.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 17 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 1
+    },
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "REUTERS",
+     "right": "17 DÉC. 2026",
+     "tag": "BANQUES CENTRALES",
+     "headline": "BCE et Banque d'Angleterre : hausse de taux attendue ce jeudi, le Japon vendredi",
+     "highlight": "hausse de taux",
+     "sub": "+0,25 point attendu pour chacune · Reuters via Boursorama · 17 déc. 09h42"
+    }
+   ]
+  },
+  {
+   "text": "Et la première, c'est la nôtre : la BCE.",
+   "say": "Et la première, c'est la nôtre : la B.C.E.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LA PREMIÈRE ?",
+      "LA BCE"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Ce jeudi à 14 h 15, elle devrait monter son taux de dépôt d'un quart de point, à 2,75 %.",
+   "say": "Ce jeudi à quatorze heures quinze, elle devrait monter son taux de dépôt d'un quart de point.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAUX DE DÉPÔT · AVANT",
+      "value_to": 2.5,
+      "decimals": 2,
+      "suffix": " %",
+      "color": "gold",
+      "desc": "depuis le 16 sept. 2026"
+     },
+     "b_at_word": 14,
+     "b": {
+      "kicker": "ATTENDU À 14 H 15",
+      "value_to": 2.75,
+      "decimals": 2,
+      "suffix": " %",
+      "color": "green",
+      "desc": "+0,25 point · XTB · 16 déc. 2026 · FranceTransactions · 17 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Ce serait sa troisième hausse de l'année, après juin et septembre.",
+   "say": "Ce serait sa troisième hausse de l'année, après juin et septembre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b3.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b3b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "BCE · TAUX DE DÉPÔT EN 2026",
+     "rows": [
+      {
+       "name": "17 juin",
+       "pct": "2,25 %",
+       "at_word": 8,
+       "up": true
+      },
+      {
+       "name": "16 septembre",
+       "pct": "2,50 %",
+       "at_word": 10,
+       "up": true
+      },
+      {
+       "name": "17 décembre ?",
+       "pct": "2,75 %",
+       "at_word": 3,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "pause le 29 oct. · FranceTransactions · 17 déc. 2026 · XTB · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les 73 économistes interrogés par Reuters l'attendent tous.",
+   "say": "Les soixante-treize économistes interrogés par Reuters l'attendent tous.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "ÉCONOMISTES SONDÉS PAR REUTERS",
+     "value_from": 0,
+     "value_to": 73,
+     "decimals": 0,
+     "suffix": " / 73",
+     "color": "gold",
+     "pill": "ATTENDENT TOUS 2,75 %",
+     "desc": "≈ 99 % de probabilité selon les produits dérivés · XTB · 16 déc. 2026 · FranceTransactions · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors pourquoi serrer la vis, alors que l'économie ralentit ?",
+   "say": "Alors… pourquoi serrer la vis, alors que l'économie ralentit ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI",
+      "SERRER LA VIS ?"
+     ],
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "PMI flash de décembre : secteur privé de la zone euro au plus bas depuis 6 mois · XTB · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Cette décision, je la décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Cette décision, je la décortique en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "La réponse tient en un chiffre : l'inflation de la zone euro est encore à 3,7 %.",
+   "say": "La réponse tient en un chiffre : l'inflation de la zone euro est encore à près de quatre pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INFLATION · ZONE EURO",
+     "value_from": 0,
+     "value_to": 3.7,
+     "decimals": 1,
+     "suffix": " %",
+     "color": "red",
+     "pill": "NOVEMBRE 2026 · SUR UN AN",
+     "desc": "4,0 % en octobre · estimation rapide Eurostat · XTB · 1er déc. 2026 · FranceTransactions · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Presque le double de l'objectif de la BCE, fixé à 2 %.",
+   "say": "Presque le double de l'objectif de la B.C.E., fixé à deux pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b8.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b8b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PRESQUE LE DOUBLE",
+      "DE L'OBJECTIF : 2 %"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "objectif d'inflation de la BCE : 2 % · XTB · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En cause, l'énergie : ses prix grimpent encore de 18 % sur un an.",
+   "say": "En cause, l'énergie : ses prix grimpent encore de dix-huit pour cent sur un an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PRIX DE L'ÉNERGIE · ZONE EURO",
+     "value_from": 0,
+     "value_to": 18.1,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "red",
+     "pill": "NOVEMBRE 2026 · SUR UN AN",
+     "desc": "+21,0 % en octobre · XTB · 1er déc. 2026 · XTB · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La Banque d'Angleterre tranche aussi ce jeudi : hausse attendue, à 4,25 %.",
+   "say": "La Banque d'Angleterre tranche aussi ce jeudi : une hausse est attendue.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "name": "Londres · BoE",
+     "sub": "taux directeur · 4 % aujourd'hui",
+     "pct": "4,25 % ?",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "≈ 74 % de probabilité au 14 déc. · FranceTransactions · 14 déc. 2026 · Reuters via Boursorama · 17 déc. 09h42"
+    }
+   ]
+  },
+  {
+   "text": "Vendredi, ce sera le Japon, pour un taux au plus haut depuis 31 ans.",
+   "say": "Vendredi, ce sera le Japon… pour un taux au plus haut depuis trente et un ans.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "JAPON : PLUS HAUT",
+      "DEPUIS 31 ANS"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "1,25 % → 1,50 % attendu vendredi 18 déc. · Reuters via Boursorama · 17 déc. 09h42 · FranceTransactions · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et la Fed, elle, a déjà relevé les siens le 9 décembre.",
+   "say": "Et la Fed, elle, a déjà relevé les siens le neuf décembre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "TAUX DIRECTEURS · DÉCEMBRE 2026",
+     "rows": [
+      {
+       "name": "Fed · 9 déc.",
+       "pct": "4–4,25 %",
+       "at_word": 2,
+       "up": true
+      },
+      {
+       "name": "BCE · 17 déc. ?",
+       "pct": "2,75 %",
+       "at_word": 6,
+       "up": true
+      },
+      {
+       "name": "BoE · 17 déc. ?",
+       "pct": "4,25 %",
+       "at_word": 8,
+       "up": true
+      },
+      {
+       "name": "BoJ · 18 déc. ?",
+       "pct": "1,50 %",
+       "at_word": 11,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "FranceTransactions · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pour toi, ça se paie déjà : le crédit immobilier sur 20 ans tourne autour de 3,80 %.",
+   "say": "Pour toi, ça se paie déjà : le crédit immobilier sur vingt ans tourne autour de quatre pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "CRÉDIT IMMOBILIER · 20 ANS",
+     "value_from": 0,
+     "value_to": 3.8,
+     "decimals": 2,
+     "suffix": " %",
+     "color": "gold",
+     "pill": "TAUX MOYEN · DÉCEMBRE 2026",
+     "desc": "3,70 % en novembre · Meilleurtaux · 8 déc. 2026 · Pretto · déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et l'espoir d'une vraie baisse des taux de crédit en 2027 s'éloigne.",
+   "say": "Et l'espoir d'une vraie baisse des taux de crédit en deux mille vingt-sept… s'éloigne.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "FRANCETRANSACTIONS",
+     "right": "17 DÉC. 2026",
+     "tag": "CRÉDIT IMMOBILIER",
+     "headline": "Une baisse significative des taux de crédit en 2027 paraît moins probable",
+     "highlight": "moins probable",
+     "sub": "FranceTransactions · 17 déc. 2026 · FranceTransactions · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochaine date à surveiller : le 1er février, avec la révision du taux du Livret A.",
+   "say": "Prochaine date à surveiller : le premier février, avec la révision du taux du Livret A.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b16b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "1ER FÉVRIER",
+      "LIVRET A"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "révision du taux réglementé, sans hausse garantie · FranceTransactions · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, la BCE en fait-elle trop… ou pas assez ?",
+   "say": "Alors… la B.C.E. en fait-elle trop, ou pas assez ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b17.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b17b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TROP LOIN…",
+      "OU PAS ASSEZ ?"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "La prochaine décision qui touche ton argent, tu veux la subir ou la voir venir ? Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Déjà plus de 22 000 personnes. Lien en bio.",
+   "say": "La prochaine décision qui touche ton argent, tu veux la subir… ou la voir venir ? Sur mon Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Déjà plus de vingt-deux mille personnes. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "La BCE vient de trancher : mon analyse est en ligne",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 36,
+     "bio_at_word": 40,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

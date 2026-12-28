@@ -1,0 +1,436 @@
+{
+ "id": "ep66_opep_golfe",
+ "date_label": "29 novembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "coupable inattendu",
+ "cta_angle": "Pendant que les gros titres parlent de guerre, le vrai mouvement se jouait ailleurs",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://urgent.news/2026/11/29/opec-agrees-in-principle-to-keep-oil-quotas-unchanged-in-q1-2027",
+  "https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady",
+  "https://political.org/2026/11/29/opec-set-to-hold-oil-output-targets-steady-into-early-2027-as-iran-war-and-capacity-disputes-persist/",
+  "https://discoveryalert.com/news/opec-plus-production-targets-capacity-dispute-november-2026",
+  "https://rallies.ai/news/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist-5dd1caba71e96aae"
+ ],
+ "beats": [
+  {
+   "text": "Ce n'est pas l'OPEP qui a fait plonger le pétrole. C'est le retour des tankers du Golfe.",
+   "say": "Ce n'est pas l'OPEP qui a fait plonger le pétrole... C'est le retour des tankers du Golfe.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.55
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "Dimanche 29 novembre 2026 · OPEP+",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "PÉTROLE : LE VRAI",
+      "COUPABLE DE LA CHUTE",
+      "OPEP+ · DIM. 29/11"
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Le plus fou : le Brent a perdu près de 20 % en un mois. En pleine guerre avec l'Iran.",
+   "say": "Le plus fou... le Brent a perdu près de vingt pour cent en un mois. En pleine guerre avec l'Iran.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "−20 % EN UN MOIS",
+      "EN PLEINE GUERRE"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "DiscoveryAlert (Reuters) · 29 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Fin octobre, il frôlait 118 dollars le baril.",
+   "say": "Fin octobre, il frôlait cent dix-huit dollars le baril.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "BRENT · PIC DE FIN OCTOBRE",
+     "value_from": 90,
+     "value_to": 118,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " $",
+     "color": "gold",
+     "pill": "GUERRE AVEC L'IRAN",
+     "desc": "DiscoveryAlert (Reuters) · 29 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Vendredi soir, il a clôturé à 95 dollars. Le WTI américain, à 83.",
+   "say": "Vendredi soir, il a clôturé à quatre-vingt-quinze dollars... Le W.T.I. américain, à quatre-vingt-trois.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "BRENT · CLÔTURE VEN. 27/11",
+      "value_to": 95.44,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "−1,13 $ sur la séance"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "WTI · CLÔTURE VEN. 27/11",
+      "value_to": 83.08,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "political.org · DiscoveryAlert · 29 nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Selon Bloomberg, les exportateurs du Golfe ont retrouvé leurs livraisons d'avant-guerre.",
+   "say": "Selon Bloomberg, les exportateurs du Golfe ont retrouvé leurs livraisons d'avant-guerre.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.42
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "GOLFE PERSIQUE · PÉTROLE",
+     "right": "29 NOV.",
+     "tag": "RETOUR",
+     "headline": "Les exportateurs du Golfe ont rétabli leurs livraisons de brut aux niveaux d'avant-guerre",
+     "highlight": "niveaux d'avant-guerre",
+     "sub": "Bloomberg, via urgent.news · 29 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : cet après-midi, l'OPEP+ se réunit… et ne devrait rien changer.",
+   "say": "Résultat... cet après-midi, l'OPEP plus se réunit... et ne devrait rien changer.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "OPEP+ AUJOURD'HUI",
+      "RIEN NE BOUGE ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Accord de principe selon trois sources : quotas inchangés jusqu'à fin mars 2027.",
+   "say": "Accord de principe selon trois sources : quotas inchangés jusqu'à fin mars deux mille vingt-sept.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "OPEP+ · RÉUNION DU 29/11",
+     "right": "T1 2027",
+     "tag": "ACCORD",
+     "headline": "Accord de principe pour garder les objectifs de production inchangés au 1er trimestre 2027",
+     "highlight": "inchangés",
+     "sub": "Trois sources · Reuters, via Business Recorder · 28 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi le cartel laisse filer les prix ?",
+   "say": "Alors... pourquoi le cartel laisse filer les prix ?",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.45
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI IL LAISSE",
+      "FILER LES PRIX ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Le communiqué de ce soir, je le décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Le communiqué de ce soir, je le décortique en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 15
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Première raison : la plupart des membres pompent déjà presque à pleine capacité.",
+   "say": "Première raison... la plupart des membres pompent déjà presque à pleine capacité.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.4
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DÉJÀ PRESQUE",
+      "À PLEINE CAPACITÉ"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Bloomberg, via urgent.news · 29 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Deuxième raison : la guerre des quotas. L'Irak est évalué à 4,9 millions de barils par jour. Il en réclame près de 6.",
+   "say": "Deuxième raison... la guerre des quotas. L'Irak est évalué à près de cinq millions de barils par jour... Il en réclame près de six.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "IRAK · CAPACITÉ ÉVALUÉE",
+      "value_to": 4.9,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " M b/j",
+      "color": "red",
+      "desc": "Revue de capacité OPEP+ (préliminaire)"
+     },
+     "b_at_word": 18,
+     "b": {
+      "kicker": "IRAK · CE QUE BAGDAD VEUT",
+      "value_to": 6,
+      "decimals": 0,
+      "prefix": "≈ ",
+      "suffix": " M b/j",
+      "color": "gold",
+      "desc": "Reuters, via Business Recorder · 28 nov. 2026 · DiscoveryAlert (Reuters) · 29 nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et pour 2027, Rystad Energy voit un excédent mondial de 5 millions de barils par jour.",
+   "say": "Et pour deux mille vingt-sept, Rystad Energy voit un excédent mondial de cinq millions de barils par jour.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b15.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "EXCÉDENT MONDIAL ATTENDU EN 2027",
+     "value_from": 0,
+     "value_to": 5,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " M b/j",
+     "color": "red",
+     "pill": "≈ 5 % DE LA DEMANDE",
+     "desc": "Prévision Rystad Energy · Reuters, via Business Recorder · 28 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "TotalEnergies, Exxon, Shell, Aramco : tous exposés au prix du baril.",
+   "say": "TotalEnergies, Exxon, Shell, Aramco : tous exposés au prix du baril.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.45
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES MAJORS DU PÉTROLE",
+     "rows": [
+      {
+       "key": "TTE",
+       "name": "TotalEnergies",
+       "pct": "",
+       "up": true,
+       "at_word": 0
+      },
+      {
+       "key": "XOM",
+       "name": "ExxonMobil",
+       "pct": "",
+       "up": true,
+       "at_word": 1
+      },
+      {
+       "key": "SHEL",
+       "name": "Shell",
+       "pct": "",
+       "up": true,
+       "at_word": 2
+      },
+      {
+       "key": "ARAMCO",
+       "name": "Saudi Aramco",
+       "pct": "",
+       "up": true,
+       "at_word": 3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Verdict officiel ce soir. Réaction du baril lundi matin.",
+   "say": "Verdict officiel ce soir... Réaction du baril lundi matin.",
+   "bg": {
+    "clip": "b0b.mp4",
+    "ss": 6,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "Ce soir : communiqué OPEP+ · lundi 30/11 : réaction du baril",
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Et toi, cet hiver, c'est l'excédent ou la guerre qui gagne ? Dis-le en commentaire.",
+   "say": "Et toi, cet hiver, c'est l'excédent... ou la guerre qui gagne ? Dis-le en commentaire.",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "EXCÉDENT",
+      "OU GUERRE ?"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Pendant que les gros titres parlent de guerre, le vrai mouvement se jouait ailleurs. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, des analyses d'actions détaillées et des opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Pendant que les gros titres parlent de guerre... le vrai mouvement se jouait ailleurs. Sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, des analyses d'actions détaillées et des opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà... Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Pétrole : ce que l'OPEP+ ne dit pas",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 36,
+     "bio_at_word": 44,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

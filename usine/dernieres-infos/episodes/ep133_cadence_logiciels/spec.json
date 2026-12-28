@@ -1,0 +1,546 @@
+{
+ "id": "ep133_cadence_logiciels",
+ "date_label": "23 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "Pendant que tout le monde fixait Nvidia, sur mon Telegram on regardait ailleurs",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://koalagains.com/daily-top-movers/top-losers/details/584660c4-95c6-44d0-9d5a-508479e64e1e",
+  "https://unusualwhales.com/news/cadence-design-systems-stock-falls-tech-selloff-2026-12-22",
+  "https://www.gurufocus.com/news/9268183/cadence-design-systems-cdns-falls-139-gf-score-98100",
+  "https://www.gurufocus.com/news/9267785/cadence-design-systems-cdns-stock-is-down-76-today-chip-stocks-sell-off",
+  "https://www.tradingkey.com/news/market-movers/262358254-market-movers-cdns-20261222",
+  "https://headstart.news/articles/91ba37eb5e9d5503a167e8491870c35d",
+  "https://stocknews.ai/market-movers",
+  "https://www.benzinga.com/markets/equities/26/12/64398307/stock-market-today-dow-sp-500-futures-rise-ahead-of-pce-inflation-data-spcx-ant-kodk-in-focus"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Tout le monde regarde Nvidia. Le vrai choc a frappé ailleurs : Cadence, −13,9 % en une séance.",
+   "say": "Tout le monde regarde Nvidia. Le vrai choc a frappé ailleurs : Cadence… moins quatorze pour cent en une séance.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 23 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "TOUT LE MONDE",
+      "REGARDE NVIDIA…",
+      "LE CHOC EST AILLEURS"
+     ]
+    },
+    {
+     "type": "stock",
+     "key": "CDNS",
+     "name": "Cadence",
+     "sub": "Nasdaq · mardi 22 déc.",
+     "pct": "−13,9 %",
+     "up": false,
+     "size": "big",
+     "y": 1540,
+     "at_word": 11
+    }
+   ]
+  },
+  {
+   "text": "Mardi, l'action a fini à 277,71 $, contre 322,41 $ la veille.",
+   "say": "Mardi, l'action a fini sous les deux cent quatre-vingts dollars, contre plus de trois cent vingt la veille.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "CADENCE · LUNDI",
+      "logo": "CDNS",
+      "value_to": 322.41,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "gold",
+      "desc": "clôture 21 déc. · Unusual Whales · 22 déc. 2026"
+     },
+     "b_at_word": 5,
+     "b": {
+      "kicker": "CADENCE · MARDI",
+      "logo": "CDNS",
+      "value_to": 277.71,
+      "decimals": 2,
+      "suffix": " $",
+      "color": "red",
+      "desc": "clôture 22 déc. · GuruFocus · 22 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Plus de 13 milliards de dollars de valeur effacés en un jour.",
+   "say": "Plus de treize milliards de dollars de valeur… effacés en un jour.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "CDNS",
+     "kicker": "VALEUR BOURSIÈRE EFFACÉE",
+     "value_from": 0,
+     "value_to": 13,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": " Md$",
+     "color": "red",
+     "pill": "EN UNE SEULE SÉANCE",
+     "desc": "≈ 96,5 → 83,1 Md$ de capitalisation · calcul d'après Unusual Whales · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire. Son grand rival, Synopsys, a perdu plus de 10 %.",
+   "say": "Et ce n'est pas le pire. Son grand rival, Synopsys, a perdu plus de dix pour cent.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "SNPS",
+     "name": "Synopsys",
+     "sub": "le grand rival · 22 déc.",
+     "pct": "> −10 %",
+     "up": false,
+     "size": "big",
+     "y": 1440,
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "KoalaGains · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "L'indice des semi-conducteurs, lui, a lâché plus de 4 %.",
+   "say": "L'indice des semi-conducteurs, lui, a lâché plus de quatre pour cent.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "MARDI 22 DÉCEMBRE",
+     "rows": [
+      {
+       "name": "Semi-conducteurs (SOX) · plus de",
+       "pct": "−4 %",
+       "at_word": 0,
+       "key": "NDAQ"
+      },
+      {
+       "name": "Nasdaq Composite",
+       "pct": "−1,08 %",
+       "at_word": 5,
+       "key": "NDAQ"
+      },
+      {
+       "name": "Secteur tech S&P (XLK)",
+       "pct": "−2,28 %",
+       "at_word": 6,
+       "key": "NDAQ"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "KoalaGains · 22 déc. 2026 · StockNews.ai · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pourtant, Cadence ne fabrique aucune puce.",
+   "say": "Pourtant… Cadence ne fabrique aucune puce.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CADENCE NE FABRIQUE",
+      "AUCUNE PUCE"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Elle vend les logiciels qui servent à les dessiner.",
+   "say": "Elle vend les logiciels qui servent à les dessiner.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ELLE VEND",
+      "LES LOGICIELS",
+      "QUI LES DESSINENT"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "TradingKey · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi une telle panique sur des logiciels ?",
+   "say": "Alors, pourquoi une telle panique sur des logiciels ?",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI",
+      "UNE TELLE PANIQUE ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ce coup de froid sur la tech, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce coup de froid sur la tech, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 17
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Lundi, le Congrès américain a voté un paquet de lois pour freiner les puces vendues à la Chine.",
+   "say": "Lundi, le Congrès américain a voté un paquet de lois pour freiner les puces vendues à la Chine.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "CONGRÈS AMÉRICAIN",
+     "right": "21 DÉC. 2026",
+     "tag": "EXPORT DE PUCES",
+     "headline": "La Chambre adopte le paquet de contrôles à l'export vers la Chine : MATCH Act, AI Overwatch Act",
+     "highlight": "contrôles à l'export",
+     "sub": "KoalaGains · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "331 voix contre 0. Il ne manque que la signature de Donald Trump.",
+   "say": "Trois cent trente et une voix contre zéro. Il ne manque que la signature de Donald Trump.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "VOTE À LA CHAMBRE",
+     "value_from": 0,
+     "value_to": 331,
+     "decimals": 0,
+     "suffix": " – 0",
+     "color": "gold",
+     "pill": "SIGNATURE DE TRUMP ATTENDUE",
+     "desc": "Benzinga · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Les investisseurs craignent que les restrictions s'étendent aux logiciels de conception.",
+   "say": "Les investisseurs craignent que les restrictions s'étendent… aux logiciels de conception.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "MARCHÉS",
+     "right": "22 DÉC. 2026",
+     "tag": "LOGICIELS DE CONCEPTION",
+     "headline": "La crainte : des restrictions étendues aux logiciels de conception de puces",
+     "highlight": "logiciels de conception",
+     "sub": "TradingKey · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Or la Chine pèse environ 15 % des ventes de Cadence.",
+   "say": "Or, la Chine pèse environ quinze pour cent des ventes de Cadence.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "CDNS",
+     "kicker": "PART DE LA CHINE DANS LES VENTES",
+     "value_from": 0,
+     "value_to": 15,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " %",
+     "color": "red",
+     "pill": "CADENCE · EXPOSITION CHINE",
+     "desc": "15 à 16 % du chiffre d'affaires · TradingKey · 22 déc. 2026 · KoalaGains · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : l'action a perdu 33 % depuis son plus haut sur un an (416,69 $).",
+   "say": "Résultat : l'action a perdu un tiers depuis son plus haut sur un an.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "CDNS",
+     "name": "Cadence",
+     "sub": "vs plus haut 52 sem. (416,69 $)",
+     "pct": "−33 %",
+     "up": false,
+     "size": "big",
+     "y": 1440,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "GuruFocus · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et la Fed n'aide pas : 83 % de chances d'une hausse de taux en janvier.",
+   "say": "Et la Fed n'aide pas : plus de quatre-vingts pour cent de chances d'une hausse de taux en janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "HAUSSE DE LA FED EN JANVIER",
+     "value_from": 0,
+     "value_to": 82.7,
+     "decimals": 1,
+     "suffix": " %",
+     "color": "red",
+     "pill": "PROBABILITÉ · CME FEDWATCH",
+     "desc": "Benzinga · 23 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : les résultats de Cadence, attendus vers le 16 février.",
+   "say": "Prochain rendez-vous : les résultats de Cadence, attendus vers le seize février.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "À SURVEILLER",
+     "subtitle": "calendrier",
+     "rows": [
+      [
+       "Bientôt",
+       "Signature de la loi (Trump)",
+       "USD"
+      ],
+      [
+       "Janvier",
+       "Réunion de la Fed",
+       "USD"
+      ],
+      [
+       "≈ 16 févr.",
+       "Résultats annuels Cadence",
+       "CDNS"
+      ]
+     ],
+     "total": [
+      "Chine",
+      "≈ 15 % des ventes"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Unusual Whales · 22 déc. 2026 · TradingKey · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple coup de panique… ou début d'une guerre des logiciels ?",
+   "say": "Alors… simple coup de panique, ou début d'une guerre des logiciels ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUP DE PANIQUE…",
+      "OU GUERRE DES LOGICIELS ?"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Pendant que tout le monde fixait Nvidia, sur mon Telegram on regardait ailleurs. Chaque jour, j'y décortique l'actu géopolitique et financière, mes analyses d'actions détaillées et les opportunités en temps réel. Canal gratuit, déjà plus de 22 000 personnes. Lien en bio.",
+   "say": "Pendant que tout le monde fixait Nvidia… sur mon Telegram, on regardait ailleurs. Chaque jour, j'y décortique l'actu géopolitique et financière, mes analyses d'actions détaillées, et les opportunités en temps réel. Canal gratuit, déjà plus de vingt-deux mille personnes. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Cadence −13,9 % : ce que personne n'a vu venir",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 36,
+     "bio_at_word": 40,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

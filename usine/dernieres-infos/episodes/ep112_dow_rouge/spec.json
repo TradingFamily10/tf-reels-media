@@ -1,0 +1,562 @@
+{
+ "id": "ep112_dow_rouge",
+ "date_label": "16 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "coupable inattendu",
+ "cta_angle": "Un indice qui efface un an en cinq séances, ça ne se subit pas : ça s'anticipe",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.boursorama.com/bourse/actualites/le-s-p-500-recule-de-plus-de-1-le-dow-jones-passe-dans-le-rouge-pour-l-annee-2026-34475e2115f6eb4dd92e7f2c92ec239a",
+  "https://finance.yahoo.com/markets/live/stock-market-today-dow-erases-2026-gains-sp-500-and-nasdaq-sink-as-nvidia-stock-falls-fed-angst-grips-markets-213218523.html",
+  "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-15-wall-street-les-bonnes-nouvelles-doracle-eclipsees-par-linflation.html",
+  "https://www.nouvelles-du-monde.com/le-dow-jones-perd-162-et-bascule-dans-le-rouge-pour-2026/",
+  "https://fr.investing.com/news/stock-market-news/les-marches-actions-asiatiques-reculent-sous-la-pression-de-lia-et-de-la-fed-3737690",
+  "https://www.spreadex.com/financials/news-analysis/spreadex-market-update/15-12-2026"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "−786 points : le Dow Jones efface toute son année 2026.",
+   "say": "Moins sept cent quatre-vingt-six points… le Dow Jones efface toute son année deux mille vingt-six.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 16 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 1
+    },
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "WALL STREET",
+     "right": "15 DÉC. 2026",
+     "tag": "DOW JONES",
+     "headline": "Le Dow Jones passe dans le rouge pour l'année 2026",
+     "highlight": "dans le rouge",
+     "sub": "−786 points en une séance · Reuters via Boursorama · 15 déc. 2026 · Yahoo Finance · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le coupable n'est pas celui qu'on croit.",
+   "say": "Et le coupable… n'est pas celui qu'on croit.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE COUPABLE ?",
+      "PAS CELUI QU'ON CROIT"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Mardi soir, le Dow a perdu 1,6 %. Sa cinquième baisse d'affilée.",
+   "say": "Mardi soir, le Dow a perdu plus d'un et demi pour cent. Sa cinquième baisse d'affilée.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b2.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b2b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "DOW JONES · MARDI 15 DÉC.",
+     "rows": [
+      {
+       "name": "Clôture",
+       "pct": "47 713 pts",
+       "at_word": 3,
+       "up": false
+      },
+      {
+       "name": "Sur la séance",
+       "pct": "−1,62 %",
+       "at_word": 5,
+       "up": false
+      },
+      {
+       "name": "Baisses d'affilée",
+       "pct": "5",
+       "at_word": 8,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters via Boursorama · 15 déc. 2026 · Nouvelles du Monde · 16 déc. 2026 · Option Finance · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Il est désormais dans le rouge sur 2026, alors qu'il gagnait près de 14 % à son sommet.",
+   "say": "Il est désormais dans le rouge sur l'année… alors qu'il gagnait près de quatorze pour cent à son sommet.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "DOW JONES · 2026",
+      "value_to": 0.7,
+      "decimals": 1,
+      "prefix": "−",
+      "suffix": " %",
+      "color": "red",
+      "desc": "sur l'année au 15 déc."
+     },
+     "b_at_word": 13,
+     "b": {
+      "kicker": "À SON SOMMET DE 2026",
+      "value_to": 14,
+      "decimals": 0,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "près de 14 % · record de clôture le 5 août · Reuters via Boursorama · 15 déc. 2026 · Yahoo Finance · 15 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le S&P 500 lâche 1,3 %, et ses 11 secteurs finissent tous dans le rouge.",
+   "say": "Le S. et P. cinq cents lâche plus d'un pour cent, et ses onze secteurs finissent tous dans le rouge.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · MARDI",
+     "rows": [
+      {
+       "name": "S&P 500",
+       "pct": "−1,30 %",
+       "at_word": 1,
+       "up": false
+      },
+      {
+       "name": "Nasdaq",
+       "pct": "−0,87 %",
+       "at_word": 3,
+       "up": false
+      },
+      {
+       "name": "Secteurs",
+       "pct": "11/11",
+       "at_word": 8,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters via Boursorama · 15 déc. 2026 · Yahoo Finance · 15 déc. 2026 · Nouvelles du Monde · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qui a déclenché la chute ?",
+   "say": "Alors… qui a déclenché la chute ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI A DÉCLENCHÉ",
+      "LA CHUTE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "La suite, je la publie en temps réel sur mon Telegram. Lien en bio.",
+   "say": "La suite, je la publie en temps réel sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Un chiffre publié mardi : les prix à la production aux États-Unis.",
+   "say": "Un chiffre publié mardi : les prix à la production aux États-Unis.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b7.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b7b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "ÉTATS-UNIS",
+     "right": "15 DÉC. 2026",
+     "tag": "INFLATION",
+     "headline": "Les prix à la production de novembre plus forts que prévu",
+     "highlight": "plus forts que prévu",
+     "sub": "indice PPI hors énergie et alimentation · Option Finance · 15 déc. 2026 · Yahoo Finance · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Hors énergie et alimentation, ils grimpent de 4,9 % sur un an.",
+   "say": "Hors énergie et alimentation, ils grimpent de près de cinq pour cent sur un an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PRIX À LA PRODUCTION · USA",
+     "value_from": 0,
+     "value_to": 4.9,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "red",
+     "pill": "SUR UN AN · HORS ÉNERGIE ET ALIMENTATION",
+     "desc": "novembre 2026, contre 4,7 % en octobre · Option Finance · 15 déc. 2026 · Yahoo Finance · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : les marchés misent à environ 80 % sur une nouvelle hausse des taux de la Fed en janvier.",
+   "say": "Résultat : les marchés misent à environ quatre-vingts pour cent sur une nouvelle hausse des taux de la Fed en janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "HAUSSE DE LA FED EN JANVIER",
+     "value_from": 0,
+     "value_to": 80,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "PROBABILITÉ VUE PAR LES MARCHÉS",
+     "desc": "CME FedWatch · Investing.com · 16 déc. 2026 · Nouvelles du Monde · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Nvidia rechute de 3,6 %, à son plus bas depuis mai 2025.",
+   "say": "Et Nvidia rechute de plus de trois et demi pour cent… à son plus bas depuis mai deux mille vingt-cinq.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "plus bas depuis mai 2025",
+     "size": "big",
+     "y": 1480,
+     "at_word": 1,
+     "pct": "−3,56 %",
+     "up": false
+    },
+    {
+     "type": "source",
+     "text": "clôture 119,22 $ · Yahoo Finance · 15 déc. 2026 · Reuters via Boursorama · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Même Oracle, en hausse de près de 10 %, n'a pas sauvé la séance.",
+   "say": "Même Oracle, en hausse de près de dix pour cent, n'a pas sauvé la séance.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ORCL",
+     "name": "Oracle",
+     "sub": "après ses résultats",
+     "size": "big",
+     "y": 1480,
+     "at_word": 1,
+     "pct": "+9,9 %",
+     "up": true
+    },
+    {
+     "type": "source",
+     "text": "Reuters via Boursorama · 15 déc. 2026 · Option Finance · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et si tu as un ETF monde ou S&P 500 dans ton PEA, cette baisse, tu la ressens directement.",
+   "say": "Et si tu as un E.T.F. monde ou S. et P. cinq cents dans ton P.E.A., cette baisse, tu la ressens directement.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 14
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TON ETF MONDE",
+      "AUSSI CONCERNÉ"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Cette semaine, la BCE, la Banque d'Angleterre et la Banque du Japon devraient toutes relever leurs taux.",
+   "say": "Cette semaine, la B.C.E., la Banque d'Angleterre et la Banque du Japon devraient toutes relever leurs taux.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "HAUSSES ATTENDUES CETTE SEMAINE",
+     "rows": [
+      {
+       "name": "BCE",
+       "pct": "+0,25 pt",
+       "at_word": 3,
+       "up": false
+      },
+      {
+       "name": "Banque d'Angleterre",
+       "pct": "+0,25 pt",
+       "at_word": 6,
+       "up": false
+      },
+      {
+       "name": "Banque du Japon",
+       "pct": "+0,25 pt",
+       "at_word": 11,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "+0,25 point attendu pour chacune · Spreadex · 15 déc. 2026 · Investing.com · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple coup de froid… ou début d'une vraie correction ?",
+   "say": "Alors… simple coup de froid, ou début d'une vraie correction ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUP DE FROID…",
+      "OU VRAIE CORRECTION ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Un indice qui efface un an en cinq séances, ça ne se subit pas : ça s'anticipe. Sur mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Un indice qui efface un an en cinq séances, ça ne se subit pas : ça s'anticipe. Sur mon canal Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Wall Street dans le rouge : on décortique la suite ensemble",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 37,
+     "bio_at_word": 46,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ],
+ "dropped_beats": "Tokyo à l'ouverture (Nikkei près de −2 %) retiré au montage pour la durée"
+}

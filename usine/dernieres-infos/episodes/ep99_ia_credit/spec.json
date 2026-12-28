@@ -1,0 +1,463 @@
+{
+ "id": "ep99_ia_credit",
+ "date_label": "10 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Les milliards de l'IA bougent la nuit : je les suis à la trace sur Telegram",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.marketscreener.com/quote/stock/ANTHROPIC-PBC-209670355/news/Nscale-suspends-construction-of-Anthropic-computing-campus-over-lack-of-secured-financing-54917701/",
+  "https://thefactum.ai/articles/e6e1b05f-1bc5-4397-b7da-53304484f50f",
+  "https://247wallst.com/investing/2026/12/10/elon-musk-issues-grave-warning-about-financing-after-nscale-pauses-a-crucial-west-virginia-data-center-for-anthropic/",
+  "https://rollingout.com/2026/12/10/stock-market-today-today-cpi-fed-hike/",
+  "https://coinpedia.org/crypto-live-news/stock-market-today-wall-street-futures-fall-ahead-of-key-cpi-report/",
+  "https://sellthenews.org/live/timemachine/2026-12-10",
+  "https://www.boursorama.com/bourse/actualites/l-europe-au-ralenti-apres-la-fed-93b38bb13d75ef491ebfa8dc7127d2e8"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "45 milliards de dollars de contrat. Et le chantier vient de s'arrêter.",
+   "say": "Quarante-cinq milliards de dollars de contrat... Et le chantier vient de s'arrêter.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 10 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "VIRGINIE-OCCIDENTALE",
+     "right": "MER. 9 DÉC.",
+     "tag": "IA · CHANTIER À L'ARRÊT",
+     "headline": "Nscale met en pause le chantier du campus IA prévu pour Anthropic",
+     "highlight": "met en pause",
+     "sub": "MarketScreener · 10 déc. 2026 · The Factum · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce chantier, c'est un campus géant de l'IA en Virginie-Occidentale, pour Anthropic.",
+   "say": "Ce chantier, c'est un campus géant de l'I.A. en Virginie-Occidentale... pour Anthropic.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ANT",
+     "name": "Anthropic",
+     "sub": "client principal · 45 Md$ sur 6 ans",
+     "size": "big",
+     "y": 1480,
+     "at_word": 11
+    },
+    {
+     "type": "source",
+     "text": "MarketScreener · 10 déc. 2026 · The Factum · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Son constructeur, Nscale, l'admet : le financement n'est pas bouclé.",
+   "say": "Son constructeur, N-Scale, l'admet : le financement n'est pas bouclé.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "FINANCEMENT",
+      "PAS BOUCLÉ"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "MarketScreener · 10 déc. 2026 · 24/7 Wall St. · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : la garantie de crédit attendue de Nvidia n'est toujours pas signée.",
+   "say": "Et ce n'est pas le pire... la garantie de crédit attendue de Nvidia n'est toujours pas signée.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "garantie de crédit : toujours pas signée",
+     "y": 1480,
+     "at_word": 12
+    },
+    {
+     "type": "source",
+     "text": "The Factum · 10 déc. 2026 · 24/7 Wall St. · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : Nscale gèle ses embauches et renonce à un rachat de 1,65 milliard de dollars.",
+   "say": "Résultat : N-Scale gèle ses embauches et renonce à un rachat de plus d'un milliard et demi de dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "RACHAT ABANDONNÉ PAR NSCALE",
+     "value_from": 0,
+     "value_to": 1.65,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "red",
+     "pill": "EMBAUCHES GELÉES · FACTURES EN RETARD",
+     "desc": "The Factum · 10 déc. 2026 · 24/7 Wall St. · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "À Wall Street, le Nasdaq 100 recule de plus de 1 % avant l'ouverture.",
+   "say": "À Wall Street, le Nasdaq cent recule de plus de un pour cent avant l'ouverture.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · AVANT L'OUVERTURE · JEU. 10/12",
+     "rows": [
+      {
+       "name": "Nasdaq 100",
+       "key": "NDAQ",
+       "pct": "−1,1 %",
+       "at_word": 4,
+       "up": false
+      },
+      {
+       "name": "S&P 500",
+       "pct": "−0,7 %",
+       "at_word": 6,
+       "up": false
+      },
+      {
+       "name": "Dow Jones",
+       "pct": "−0,8 %",
+       "at_word": 11,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Coinpedia · 10 déc. 2026 · Rolling Out · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… pourquoi un seul chantier fait-il trembler toute la tech ?",
+   "say": "Alors... pourquoi un seul chantier fait-il trembler toute la tech ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN SEUL CHANTIER…",
+      "TOUTE LA TECH ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "La suite de ce feuilleton, je la publie en temps réel sur mon Telegram. Lien en bio.",
+   "say": "La suite de ce feuilleton, je la publie en temps réel sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 16
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que l'IA se construit à crédit. Et la dette coûte de plus en plus cher.",
+   "say": "Parce que l'I.A. se construit à crédit... Et la dette coûte de plus en plus cher.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'IA",
+      "À CRÉDIT"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Coinpedia · 10 déc. 2026 · 24/7 Wall St. · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Hier soir, la Fed a encore monté ses taux. Le taux à 10 ans américain frôle les 5 %.",
+   "say": "Hier soir, la Fed a encore monté ses taux. Le taux à dix ans américain frôle les cinq pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "FED · DEPUIS MERCREDI",
+      "value_to": 4.25,
+      "decimals": 2,
+      "prefix": "4 – ",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "+0,25 point, 2e hausse de 2026"
+     },
+     "b_at_word": 10,
+     "b": {
+      "kicker": "TAUX US À 10 ANS",
+      "value_to": 4.94,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "Rolling Out · 10 déc. 2026 · Sell the News (Bloomberg) · 10 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Nvidia l'a senti : −12 % en cinq séances.",
+   "say": "Nvidia l'a senti : moins douze pour cent en cinq séances.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "NVIDIA · CLÔTURE MER. 2/12",
+      "value_to": 151.72,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " $",
+      "color": "gold",
+      "desc": "Yahoo Finance",
+      "logo": "NVDA"
+     },
+     "b_at_word": 3,
+     "b": {
+      "kicker": "NVIDIA · CLÔTURE MER. 9/12",
+      "value_to": 132.82,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " $",
+      "color": "red",
+      "desc": "−12,5 % sur 5 séances · MarketScreener · 10 déc. 2026 · 24/7 Wall St. · 10 déc. 2026",
+      "logo": "NVDA"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Nscale promet de relancer le chantier dès que l'argent arrive, au 1er trimestre 2027.",
+   "say": "N-Scale promet de relancer le chantier dès que l'argent arrive... au premier trimestre deux mille vingt-sept.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "REPRISE ESPÉRÉE",
+      "DÉBUT 2027"
+     ],
+     "at_word": 12
+    },
+    {
+     "type": "source",
+     "text": "MarketScreener · 10 déc. 2026 · The Factum · 10 déc. 2026 · 24/7 Wall St. · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pour toi, c'est concret : un ETF Nasdaq ou Monde dans ton PEA, c'est beaucoup d'IA américaine.",
+   "say": "Pour toi, c'est concret... un E.T.F. Nasdaq ou Monde dans ton P.E.A., c'est beaucoup d'I.A. américaine.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "CONTRATS NASDAQ 100 · CE JEUDI",
+     "value_from": 0,
+     "value_to": -1.1,
+     "decimals": 1,
+     "suffix": " %",
+     "color": "red",
+     "pill": "LES GÉANTS DE L'IA DE TES ETF",
+     "keys": [
+      "NVDA",
+      "MSFT",
+      "META",
+      "GOOGL",
+      "AMZN"
+     ],
+     "desc": "Nvidia · Microsoft · Meta · Alphabet · Amazon · Coinpedia · 10 déc. 2026 · Rolling Out · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : l'inflation américaine de novembre, attendue à 3,7 %.",
+   "say": "Prochain test : l'inflation américaine de novembre... attendue à près de quatre pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "INFLATION US · NOVEMBRE · ATTENDUE",
+     "value_from": 0,
+     "value_to": 3.7,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "PUBLIÉE JEUDI 10/12 À 14 H 30",
+     "desc": "Rolling Out · 10 déc. 2026 · Coinpedia · 10 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors : simple trou d'air… ou première fissure dans la machine de l'IA ?",
+   "say": "Alors... simple trou d'air... ou première fissure dans la machine de l'I.A. ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TROU D'AIR…",
+      "OU 1RE FISSURE ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Les milliards de l'IA bougent souvent la nuit. Sur mon canal Telegram gratuit, je les suis à la trace : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes nous ont déjà rejoints. Le lien est en bio.",
+   "say": "Les milliards de l'I.A. bougent souvent la nuit... Sur mon canal Télégrame gratuit, je les suis à la trace : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes nous ont déjà rejoints. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "IA : le chantier d'Anthropic à l'arrêt, ce que ça change",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 36,
+     "bio_at_word": 46,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

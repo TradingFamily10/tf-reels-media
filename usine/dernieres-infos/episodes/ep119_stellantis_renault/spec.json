@@ -1,0 +1,605 @@
+{
+ "id": "ep119_stellantis_renault",
+ "date_label": "18 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Les chutes comme celle-ci, on les décortique à froid, sans panique",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.zonebourse.com/actualite-bourse/avis-d-analystes-du-jour-encore-une-degradation-sur-stellantis-ce7850ddd18bf624",
+  "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-18-avis-danalystes-france-trois-biotechs-et-stellantis-pour-terminer-la-semaine.html",
+  "https://www.boursorama.com/bourse/actualites/les-valeurs-a-suivre-a-paris-et-en-europe-072e64099e135e5eca22b1ed601daec2",
+  "https://www.boursorama.com/bourse/actualites/l-europe-ouvre-indecise-apres-ses-gains-de-la-veille-9665ff7b0993c0c924441f7c6fba5964",
+  "https://www.abcbourse.com/marches/stellantis-s-effondre-en-bourse-et-vaut-desormais-moins-que-renault_707752",
+  "https://www.tradingsat.com/stellantis-NL00150001Q9/actualites/stellantis-a-l-agonie-en-bourse-72-en-2026-stellantis-ecarte-une-augmentation-de-capital-et-le-titre-respire-un-peu-1175891.html",
+  "https://www.gurufocus.com/news/9261396/stellantis-stock-just-lost-its-crown-to-a-much-smaller-rival",
+  "https://stablecoininsider.org/why-is-stellantis-stock-down/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "−72 % depuis janvier. Stellantis vaut désormais moins que Renault.",
+   "say": "Moins soixante-douze pour cent depuis janvier. Stellantis… vaut désormais moins que Renault.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 72,
+     "prefix": "−",
+     "suffix": " %",
+     "unit": "DEPUIS LE 1ER JANVIER 2026",
+     "label": "Stellantis en Bourse",
+     "logos": [
+      "STLA",
+      "RNO"
+     ],
+     "reveal_at_word": 8,
+     "count_dur": 1.0
+    },
+    {
+     "type": "source",
+     "text": "−72 % · BFM Bourse · 17 déc. 2026 · −73 % · ABC Bourse · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : ce matin, JP Morgan coupe son objectif de 6 à 2 euros.",
+   "say": "Et ce n'est pas le pire : ce matin, J.P. Morgan coupe son objectif de six à deux euros.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "ANCIEN OBJECTIF",
+      "logo": "STLA",
+      "value_to": 6,
+      "decimals": 0,
+      "suffix": " €",
+      "color": "gold",
+      "desc": "JP Morgan · recommandation « neutre »"
+     },
+     "b_at_word": 15,
+     "b": {
+      "kicker": "NOUVEL OBJECTIF",
+      "logo": "STLA",
+      "value_to": 2,
+      "decimals": 0,
+      "suffix": " €",
+      "color": "red",
+      "desc": "« sous-pondérer » · Zonebourse · 18 déc. 2026 08h41 · Option Finance · 18 déc. 08h52"
+     }
+    }
+   ]
+  },
+  {
+   "text": "L'action recule encore de près de 5 %, autour de 2,50 euros.",
+   "say": "L'action recule encore de près de cinq pour cent, autour de deux euros cinquante.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b2.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b2b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "STLA",
+     "name": "Stellantis",
+     "sub": "vendredi 18 déc. · ≈ 2,50 €",
+     "pct": "≈ −5 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "2,504 € (−4,88 %) en séance · Reuters via Boursorama · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mercredi, sa valeur en Bourse est passée sous Renault. Une première depuis sa création.",
+   "say": "Mercredi, sa valeur en Bourse est passée sous Renault. Une première depuis sa création.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "STELLANTIS",
+      "logo": "STLA",
+      "value_to": 7.4,
+      "decimals": 1,
+      "suffix": " Md€",
+      "color": "red",
+      "desc": "valeur en Bourse · 16 déc. · ABC Bourse · 16 déc. 2026"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "RENAULT",
+      "logo": "RNO",
+      "value_to": 7.9,
+      "decimals": 1,
+      "suffix": " Md€",
+      "color": "gold",
+      "desc": "valeur en Bourse · GuruFocus · 17 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et il vend plus de deux fois plus de voitures que Renault.",
+   "say": "Et il vend plus de deux fois plus de voitures que Renault.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "VÉHICULES VENDUS EN 2025",
+     "rows": [
+      {
+       "key": "STLA",
+       "name": "Stellantis",
+       "pct": "5,5 millions",
+       "up": true,
+       "at_word": 2
+      },
+      {
+       "key": "RNO",
+       "name": "Renault",
+       "pct": "2,34 millions",
+       "up": true,
+       "at_word": 11
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "ABC Bourse · 16 déc. 2026 · BFM Bourse · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, qu'est-ce qui fait fuir les investisseurs ?",
+   "say": "Alors… qu'est-ce qui fait fuir les investisseurs ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b6b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI FAIT FUIR",
+      "LES INVESTISSEURS ?"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "STLA",
+     "name": "Stellantis",
+     "sub": "−72 % depuis janvier",
+     "size": "big",
+     "y": 1480,
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Premier coup : neuf usines nord-américaines mises à l'arrêt début 2027.",
+   "say": "Premier coup : neuf usines nord-américaines mises à l'arrêt début deux mille vingt-sept.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b8.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b8b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "9 USINES",
+      "À L'ARRÊT"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Amérique du Nord · 1 à 8 semaines début 2027 · Stablecoin Insider · 15 déc. 2026 · ABC Bourse · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Cette chute, je la décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Cette chute, je la décortique en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "En neuf mois, le groupe a brûlé 4,9 milliards d'euros de trésorerie.",
+   "say": "En neuf mois, le groupe a brûlé près de cinq milliards d'euros de trésorerie.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "STLA",
+     "kicker": "TRÉSORERIE BRÛLÉE · 9 MOIS",
+     "value_from": 0,
+     "value_to": 4.9,
+     "decimals": 1,
+     "suffix": " Md€",
+     "color": "red",
+     "pill": "FLUX DE TRÉSORERIE NÉGATIF",
+     "desc": "GuruFocus · 17 déc. 2026 · Stablecoin Insider · 15 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Selon Bloomberg, il retarde même des paiements à au moins quatre fournisseurs.",
+   "say": "Selon Bloomberg, il retarde même des paiements… à au moins quatre fournisseurs.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "BLOOMBERG",
+     "right": "17 DÉC. 2026",
+     "tag": "STELLANTIS",
+     "headline": "Paiements repoussés à au moins quatre fournisseurs, jusqu'au début de 2027",
+     "highlight": "au moins quatre fournisseurs",
+     "sub": "dont une facture de 50 M€ · Bloomberg via BFM Bourse · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Barclays, RBC, UBS : les banques dégradent le titre les unes après les autres.",
+   "say": "Barclays, R.B.C., U.B.S. : les banques dégradent le titre, les unes après les autres.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "OBJECTIFS DE COURS · DÉCEMBRE",
+     "rows": [
+      {
+       "name": "Barclays",
+       "pct": "10 € → 2,60 €",
+       "up": false,
+       "at_word": 0
+      },
+      {
+       "name": "RBC",
+       "pct": "3 € → 2 €",
+       "up": false,
+       "at_word": 1
+      },
+      {
+       "name": "UBS",
+       "pct": "vendre · 2,80 €",
+       "up": false,
+       "at_word": 2
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Stablecoin Insider · 15 déc. 2026 · GuruFocus · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Jeudi soir, Stellantis a dû l'écrire noir sur blanc : pas d'augmentation de capital.",
+   "say": "Jeudi soir, Stellantis a dû l'écrire noir sur blanc : pas d'augmentation de capital.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "STELLANTIS",
+     "right": "17 DÉC. 2026",
+     "tag": "COMMUNIQUÉ",
+     "headline": "« L'entreprise n'envisage pas d'augmentation de capital »",
+     "highlight": "pas d'augmentation de capital",
+     "sub": "publié peu avant la clôture · BFM Bourse · 17 déc. 2026 17h21"
+    },
+    {
+     "type": "stock",
+     "key": "STLA",
+     "name": "Stellantis",
+     "sub": "communiqué du 17 déc.",
+     "y": 1500,
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Et Renault n'est pas épargné : Bank of America l'a dégradé à son tour.",
+   "say": "Et Renault n'est pas épargné : Bank of America l'a dégradé à son tour.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "RNO",
+     "name": "Renault",
+     "sub": "Bank of America : « sous-performance »",
+     "size": "big",
+     "y": 1480,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "conditions industrielles jugées en dégradation en 2027 · ABC Bourse · 16 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : 2027, où Stellantis promet un cash positif. RBC en doute.",
+   "say": "Prochain test : deux mille vingt-sept, où Stellantis promet un cash positif. R.B.C. en doute.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "STELLANTIS · 2027",
+     "subtitle": "Le prochain test",
+     "rows": [
+      [
+       "Promesse",
+       "cash positif",
+       "STLA"
+      ],
+      [
+       "Arrêts d'usines",
+       "début 2027"
+      ]
+     ],
+     "total": [
+      "RBC",
+      "en doute"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "objectif réaffirmé fin oct. · Stablecoin Insider · 15 déc. 2026 · RBC : abandon jugé probable · BFM Bourse · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, Stellantis touche le fond… ou le pire est-il encore devant ?",
+   "say": "Alors… Stellantis touche le fond, ou le pire est-il encore devant ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b16.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b16b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE FOND…",
+      "OU LE PIRE ENCORE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Les chutes comme celle-ci, on les décortique à froid, sans panique, sur mon Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Lien en bio.",
+   "say": "Les chutes comme celle-ci, on les décortique à froid, sans panique, sur mon Télégrame gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Stellantis : la chute décortiquée à froid, sans panique",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 31,
+     "bio_at_word": 38,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

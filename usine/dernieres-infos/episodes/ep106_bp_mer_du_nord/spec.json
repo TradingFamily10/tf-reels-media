@@ -1,0 +1,480 @@
+{
+ "id": "ep106_bp_mer_du_nord",
+ "date_label": "14 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "le jour où",
+ "cta_angle": "Les géants bougent leurs pions sans prévenir : je te montre l'échiquier",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://fortune.com/2026/12/13/bp-exits-historic-uk-north-sea-60-years/",
+  "https://thisnewsroom.com/bp-north-sea-sale-serica-energy/",
+  "https://energynow.com/2026/12/north-sea-divestiture-bp-sells-north-sea-business-to-serica-energy-in-deal-worth-up-to-3-6-billion/",
+  "https://www.boursorama.com/bourse/actualites/resume-de-presse-financial-times-14-decembre-155bcd2f0501faffb9894001ec1caa52",
+  "https://insideai.news/news/ai-hardware-infrastructure/nvidia-stock-ai-selloff-central-banks/17055/",
+  "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026",
+  "https://energynewsbeat.co/crude-oil/iran-says-mines-hit-five-tankers-in-hormuz-and-israels-new-prime-minister-faces-his-first-test/"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Le jour où BP quitte la mer du Nord, après 62 ans : c'était hier.",
+   "say": "Le jour où B.P. quitte la mer du Nord, après soixante-deux ans... c'était hier.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 14 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "hook_bignum",
+     "value_to": 62,
+     "prefix": "",
+     "suffix": " ANS",
+     "unit": "EN MER DU NORD",
+     "label": "BP vend ses champs britanniques",
+     "logos": [
+      "BP",
+      "BP",
+      "BP",
+      "BP"
+     ],
+     "reveal_at_word": 13,
+     "count_dur": 1.0
+    }
+   ]
+  },
+  {
+   "text": "Le géant pétrolier vend ses champs britanniques à Serica Energy, pour jusqu'à 3,6 milliards de dollars.",
+   "say": "Le géant pétrolier vend ses champs britanniques à Sérica Énerdji, pour plus de trois milliards et demi de dollars.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "BP",
+     "name": "BP",
+     "sub": "cède la mer du Nord britannique",
+     "size": "big",
+     "y": 1480,
+     "at_word": 1
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "JUSQU'À",
+      "3,6 MILLIARDS $"
+     ],
+     "at_word": 12
+    },
+    {
+     "type": "source",
+     "text": "acheteur : Serica Energy (Londres) · Fortune · 13 déc. 2026 · EnergyNow · 13 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le plus surprenant : seulement 2,45 milliards sont payés tout de suite.",
+   "say": "Et ce n'est pas le plus surprenant : près de deux milliards et demi... sont payés tout de suite.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PRIX MAXIMUM",
+      "value_to": 3.6,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "avec les paiements conditionnels"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "PAYÉ À LA FINALISATION",
+      "value_to": 2.45,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " Md$",
+      "color": "red",
+      "desc": "Fortune · 13 déc. 2026 · ThisNewsroom · 13 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le reste, 1,15 milliard, dépend de la production future… et des impôts britanniques.",
+   "say": "Le reste, plus d'un milliard, dépend de la production future... et des impôts britanniques.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b3.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b3b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "1,15 MD$",
+      "SOUS CONDITIONS"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "production future + taxe britannique sur les profits exceptionnels · ThisNewsroom · 13 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors pourquoi lâcher un bassin que sa patronne juge pourtant « de grande qualité » ?",
+   "say": "Alors pourquoi lâcher un bassin que sa patronne juge pourtant... de grande qualité ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "MEG O'NEILL",
+     "right": "DIM. 13 DÉC.",
+     "tag": "DIRECTRICE GÉNÉRALE DE BP",
+     "headline": "« Un grand bassin, avec des ressources pétrolières et gazières de grande qualité »",
+     "highlight": "grande qualité",
+     "sub": "ThisNewsroom · 13 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sa réponse : la mer du Nord « ne rivalise plus pour le capital » du groupe.",
+   "say": "Sa réponse : la mer du Nord... ne rivalise plus pour le capital du groupe.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b7.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b7b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "« NE RIVALISE PLUS",
+      "POUR LE CAPITAL »"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Meg O'Neill, DG de BP · Fortune · 13 déc. 2026 · ThisNewsroom · 13 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Elle pèse moins de 10 % de la production de BP. Les États-Unis, près de 40 %.",
+   "say": "Elle pèse moins de dix pour cent de la production de B.P. Les États-Unis, près de quarante pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "MER DU NORD",
+      "value_to": 10,
+      "decimals": 0,
+      "prefix": "< ",
+      "suffix": " %",
+      "color": "red",
+      "desc": "de la production de BP"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "ÉTATS-UNIS",
+      "value_to": 40,
+      "decimals": 0,
+      "prefix": "≈ ",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "Fortune · 13 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Les grandes manœuvres du pétrole, je les décrypte chaque jour sur mon Telegram. Lien en bio.",
+   "say": "Les grandes manœuvres du pétrole, je les décrypte chaque jour sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 15
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "En Bourse, BP vaut environ 107 milliards de dollars. TotalEnergies, 178. Exxon, 622.",
+   "say": "En Bourse, B.P. vaut environ cent sept milliards de dollars. Total Énergies, cent soixante-dix-huit. Exxon... six cent vingt-deux.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_logos",
+     "kicker": "CAPITALISATION DE BP",
+     "value_from": 0,
+     "value_to": 107,
+     "decimals": 0,
+     "suffix": " Md$",
+     "color": "gold",
+     "pill": "TOTALENERGIES 178 · EXXON 622",
+     "keys": [
+      "BP",
+      "TTE",
+      "XOM"
+     ],
+     "desc": "BP · TotalEnergies · ExxonMobil · Fortune · 13 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et pendant que BP se retire, Exxon prépare 45 milliards de dollars pour devenir une puissance du gaz.",
+   "say": "Et pendant que B.P. se retire, Exxon prépare quarante-cinq milliards de dollars pour devenir une puissance du gaz.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 17
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "XOM",
+     "name": "ExxonMobil",
+     "sub": "offensive dans le gaz naturel liquéfié",
+     "size": "big",
+     "y": 1480,
+     "at_word": 6
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "45 MILLIARDS $",
+      "POUR LE GAZ"
+     ],
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "usines de GNL au Mozambique et en Papouasie · Financial Times via Reuters / Boursorama · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Côté baril, le Brent a perdu 7,5 % la semaine dernière, autour de 85 dollars.",
+   "say": "Côté baril, le Brent a perdu plus de sept pour cent la semaine dernière, autour de quatre-vingt-cinq dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "BRENT · LE BARIL",
+     "value_from": 92,
+     "value_to": 85,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " $",
+     "color": "red",
+     "pill": "−7,5 % LA SEMAINE DERNIÈRE",
+     "desc": "≈ 85 $ ce lundi matin · Inside AI · 14 déc. 2026 · Saxo · 14 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : mardi, la stratégie de BP. La vente, elle, ne sera bouclée que fin 2027.",
+   "say": "Prochain rendez-vous : mardi, la stratégie de B.P. La vente, elle, ne sera bouclée que fin deux mille vingt-sept.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 15 DÉC. · STRATÉGIE DE BP",
+     "at_word": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "VENTE BOUCLÉE",
+      "FIN 2027"
+     ],
+     "at_word": 12
+    },
+    {
+     "type": "source",
+     "text": "sous réserve des autorisations · ThisNewsroom · 13 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, simple grand ménage… ou le début de la fin pour le pétrole de la mer du Nord ?",
+   "say": "Alors, simple grand ménage... ou le début de la fin pour le pétrole de la mer du Nord ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "GRAND MÉNAGE…",
+      "OU DÉBUT DE LA FIN ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Les géants du pétrole bougent leurs pions sans prévenir. Sur mon canal Telegram gratuit, je te montre l'échiquier : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes y jouent déjà un coup d'avance. Le lien est en bio.",
+   "say": "Les géants du pétrole bougent leurs pions sans prévenir. Sur mon canal Télégrame gratuit, je te montre l'échiquier : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes y jouent déjà un coup d'avance. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "BP quitte la mer du Nord : ce que ça cache",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 35,
+     "bio_at_word": 47,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

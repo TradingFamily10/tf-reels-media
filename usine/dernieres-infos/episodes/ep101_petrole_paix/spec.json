@@ -1,0 +1,445 @@
+{
+ "id": "ep101_petrole_paix",
+ "date_label": "11 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "logowall",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Le pétrole peut se retourner en une nuit : je te préviens avant que ça touche ton plein",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.boursorama.com/bourse/actualites/la-geopolitique-et-les-doutes-sur-la-croissance-font-plonger-le-petrole-18ec5d99c740454e954f365fc5c06f9c",
+  "https://globaleye24.com/news/oil-slumps-5-pct-on-hopes-of-iran-de-escalation-4845",
+  "https://ca.finance.yahoo.com/news/oil-falls-us-house-vote-021031317.html",
+  "https://investinglive.com/commodities/oil-dips-as-us-house-votes-again-to-curb-iran-war-but-the-senate-is-the-real-test/",
+  "https://antigua.news/2026/12/11/brent-crude-oil-price-us-house-iran-war-vote-hormuz-eisenkot",
+  "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-decroche-de-pres-de-2-en-milieu-de-matinee-le-risque-de-censure-et-linflation-americaine-reveillent-la-peur-sur-les-marches-34235.html",
+  "https://www.boursorama.com/bourse/actualites/l-europe-vue-dans-le-rouge-apres-de-nouvelles-turbulences-dans-l-ia-e8d9b01e61264e91849eed6a8ec060b7",
+  "https://prix-du-carburant.com/actualites/gazole-seuil-2-euros-decembre-2026-12-08/",
+  "https://prix-du-carburant.com/actualites/prix-carburants-baisse-1-decembre-2026/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Le baril perd près de 5 % ce matin. Et pourtant, la guerre n'est pas finie.",
+   "say": "Le baril perd près de cinq pour cent ce matin... Et pourtant, la guerre n'est pas finie.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b0.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 11 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "screen_logos",
+     "kicker": "BRENT · CE VENDREDI MATIN",
+     "value_from": 0,
+     "value_to": 5,
+     "decimals": 0,
+     "prefix": "≈ −",
+     "suffix": " %",
+     "color": "red",
+     "pill": "ET LA GUERRE N'EST PAS FINIE",
+     "keys": [
+      "TTE",
+      "SHEL",
+      "BP",
+      "XOM",
+      "ARAMCO"
+     ],
+     "desc": "GlobalEye24 · AOF (Boursorama) · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le Brent retombe vers 86 dollars, son plus bas depuis août.",
+   "say": "Le Brent retombe vers quatre-vingt-six dollars... son plus bas depuis août.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "BRENT · PRIX DU BARIL",
+     "value_from": 90,
+     "value_to": 86,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " $",
+     "color": "red",
+     "pill": "PLUS BAS DEPUIS AOÛT",
+     "desc": "Plus de 90 $ mardi · AOF (Boursorama) · 11 déc. 2026 · GlobalEye24 · 11 déc. 2026 · Antigua News · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "À Paris, TotalEnergies fait partie des plus fortes baisses d'un CAC 40 en recul de 2 %.",
+   "say": "À Paris, TotalEnergies fait partie des plus fortes baisses d'un CAC quarante en recul de deux pour cent.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 2,
+     "title": "BOURSE DE PARIS · VEN. 11/12",
+     "subtitle": "En séance, vers 10 h 20",
+     "rows": [
+      [
+       "TotalEnergies",
+       "−3,5 %",
+       "TTE"
+      ],
+      [
+       "SBF 120",
+       "−1,9 %"
+      ]
+     ],
+     "total": [
+      "CAC 40",
+      "≈ −2 %"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Idéal Investisseur · 11 déc. 2026, 10 h 17 · Boursorama · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Premier déclencheur : jeudi soir, la Chambre américaine a voté pour stopper la guerre contre l'Iran.",
+   "say": "Premier déclencheur : jeudi soir, la Chambre américaine a voté pour stopper la guerre contre l'Iran.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "WASHINGTON",
+     "right": "JEU. 10 DÉC.",
+     "tag": "GUERRE EN IRAN",
+     "headline": "La Chambre vote pour stopper la guerre contre l'Iran sans feu vert du Congrès",
+     "highlight": "stopper la guerre",
+     "sub": "Reuters (Yahoo Finance) · 11 déc. 2026 · AOF (Boursorama) · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "213 voix contre 208. Quatre républicains ont voté avec les démocrates.",
+   "say": "Deux cent treize voix contre deux cent huit. Quatre républicains ont voté avec les démocrates.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "POUR",
+      "value_to": 213,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " voix",
+      "color": "gold",
+      "desc": "dont 4 républicains"
+     },
+     "b_at_word": 2,
+     "b": {
+      "kicker": "CONTRE",
+      "value_to": 208,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " voix",
+      "color": "red",
+      "desc": "4e vote de ce type · investingLive · 11 déc. 2026 · Antigua News · 11 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors… qui a vraiment fait plonger le pétrole ?",
+   "say": "Alors... qui a vraiment fait plonger le pétrole ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI A VRAIMENT FAIT",
+      "PLONGER LE PÉTROLE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce feuilleton, je le suis heure par heure sur mon Telegram. Lien en bio.",
+   "say": "Ce feuilleton, je le suis heure par heure sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Le deuxième déclencheur vient d'Israël : Benjamin Netanyahu n'est plus Premier ministre.",
+   "say": "Le deuxième déclencheur vient d'Israël... Benjamin Netanyahou n'est plus Premier ministre.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "NETANYAHU",
+      "ÉVINCÉ"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Reuters (Yahoo Finance) · 11 déc. 2026 · AOF (Boursorama) · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Jeudi, l'ancien chef de l'armée, Gadi Eisenkot, l'a évincé. Et selon des analystes, il pourrait moins réclamer de frappes contre l'Iran.",
+   "say": "Jeudi, l'ancien chef de l'armée, Gadi Eisenkot, l'a évincé... Et selon des analystes, il pourrait moins réclamer de frappes contre l'Iran.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "ISRAËL",
+     "right": "JEU. 10 DÉC.",
+     "tag": "NOUVEAU GOUVERNEMENT",
+     "headline": "Gadi Eisenkot évince Netanyahu avec un gouvernement minoritaire fragile",
+     "highlight": "évince Netanyahu",
+     "sub": "Reuters (Yahoo Finance) · 11 déc. 2026 · AOF (Boursorama) · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais attention : le marché joue la possibilité de la paix, pas la paix elle-même.",
+   "say": "Mais attention... le marché joue la possibilité de la paix. Pas la paix elle-même.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "ANALYSE",
+     "right": "VEN. 11 DÉC.",
+     "tag": "CITATION",
+     "headline": "« Les marchés intègrent la possibilité de la paix, pas la paix elle-même »",
+     "highlight": "pas la paix elle-même",
+     "sub": "Priyanka Sachdeva, Phillip Nova · Reuters (Yahoo Finance) · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Car Ormuz ne tourne toujours pas normalement : en novembre, 3,2 millions de barils par jour manquaient.",
+   "say": "Car Ormuz ne tourne toujours pas normalement : en novembre, plus de trois millions de barils par jour manquaient.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "BARILS / JOUR · NOVEMBRE",
+     "value_from": 0,
+     "value_to": 3.2,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " M",
+     "color": "gold",
+     "pill": "HORS MARCHÉ · 1,8 M EN OCTOBRE",
+     "desc": "EIA via Antigua News · 11 déc. 2026 · Ormuz pas revenu à la normale : Reuters (Yahoo Finance) · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pour toi, c'est le plein qui compte : le gazole tourne autour de 2 euros le litre.",
+   "say": "Pour toi, c'est le plein qui compte : le gazole tourne autour de deux euros le litre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "GAZOLE · FRANCE · 7 DÉC.",
+     "value_from": 0,
+     "value_to": 2.035,
+     "decimals": 3,
+     "prefix": "",
+     "suffix": " €",
+     "color": "gold",
+     "pill": "LE LITRE DE GAZOLE · MÉDIANE : 2,002 €/L",
+     "desc": "Carbu, iTransports via prix-du-carburant.com · 8 déc. 2026 · 2,053 € au 1er déc. (prix-du-carburant.com · 1er déc. 2026)"
+    }
+   ]
+  },
+  {
+   "text": "Il a déjà perdu 16 centimes en un mois. Environ 8 euros de moins sur un plein de 50 litres.",
+   "say": "Il a déjà perdu seize centimes en un mois. Environ huit euros de moins sur un plein de cinquante litres.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "GAZOLE · 7 NOV.",
+      "value_to": 2.195,
+      "decimals": 3,
+      "prefix": "",
+      "suffix": " €",
+      "color": "red",
+      "desc": "baromètre Skenta, 7 143 stations"
+     },
+     "b_at_word": 10,
+     "b": {
+      "kicker": "GAZOLE · 7 DÉC.",
+      "value_to": 2.031,
+      "decimals": 3,
+      "prefix": "",
+      "suffix": " €",
+      "color": "gold",
+      "desc": "−16 centimes · ≈ −8 € le plein de 50 L (calcul) · prix-du-carburant.com · 8 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : le Sénat américain, qui avait rejeté le même texte en novembre.",
+   "say": "Prochain test : le Sénat américain... qui avait rejeté le même texte en novembre.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PROCHAIN TEST :",
+      "LE SÉNAT AMÉRICAIN"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "Texte précédent rejeté en novembre · investingLive · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors : vraie désescalade… ou simple répit avant la prochaine flambée ?",
+   "say": "Alors... vraie désescalade... ou simple répit avant la prochaine flambée ?",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DÉSESCALADE…",
+      "OU SIMPLE RÉPIT ?"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Le pétrole peut se retourner en une nuit. Sur mon canal Telegram gratuit, je te préviens avant que ça touche ton plein : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de 22 000 personnes sont déjà avec nous. Le lien est en bio.",
+   "say": "Le pétrole peut se retourner en une nuit... Sur mon canal Télégrame gratuit, je te préviens avant que ça touche ton plein : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Plus de vingt-deux mille personnes sont déjà avec nous. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Pétrole −5 % : ce que ça change pour ton plein",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 39,
+     "bio_at_word": 49,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

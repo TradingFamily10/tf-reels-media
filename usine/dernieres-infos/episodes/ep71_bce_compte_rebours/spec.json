@@ -1,0 +1,477 @@
+{
+ "id": "ep71_bce_compte_rebours",
+ "date_label": "1er décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "Chaque matin, je fais le tri dans le bruit pour toi",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "voice_id": "voice_ed52485f-b64d-4dc4-8080-0847ae629dad",
+  "model": "elevenlabs-v3",
+  "speed": 1.08,
+  "stability": 0.5
+ },
+ "sources": [
+  "https://www.mondialchange.com/fr/blog/inflation-ralentissement-france-espagne-decision-bce",
+  "https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-november-2026-flash-preview",
+  "https://tradingeconomics.com/euro-area/inflation-cpi",
+  "https://www.francetransactions.com/actus/news-finances/inflation-en-zone-euro-octobre-2026.html",
+  "https://www.boursorama.com/actualite-economique/actualites/bce-la-croissance-de-la-zone-euro-devrait-depasser-les-previsions-en-2026-dit-lagarde-cfee085620811d66f1bb7db9d533a1d1",
+  "https://www.boursorama.com/bourse/actualites/hausse-prudente-en-vue-en-europe-avant-l-audition-du-patron-de-nvidia-actualise-eb8281004b5c20c6a7c134ba00a9a604",
+  "https://piqmarkets.com/story/euro-zone-factory-pmi-hits-54-month-high-of-53-0-in-november",
+  "https://www.zonebourse.com/actualite-bourse/la-inflation-allemande-ralentit-legerement-en-novembre-sous-la-effet-de-la-baisse-des-prix-de-la--ce7851dede8cf626"
+ ],
+ "broll_credits": "broll/credits.json",
+ "beats": [
+  {
+   "text": "Dans 16 jours, la BCE peut relever ses taux. Pour la troisième fois cette année.",
+   "say": "Dans seize jours, la B.C.E. peut relever ses taux... Pour la troisième fois cette année.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.46
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 1ER DÉCEMBRE 2026 · J-16",
+     "until_beat": 0
+    },
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "ZONE EURO · BANQUE CENTRALE",
+     "right": "17 DÉC.",
+     "tag": "BCE",
+     "headline": "Les marchés voient la BCE relever son taux de dépôt le 17 décembre",
+     "highlight": "relever son taux de dépôt",
+     "sub": "MondialChange · 30 nov. 2026 · Admirals · fin nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sur les marchés, la probabilité dépasse 90 %.",
+   "say": "Sur les marchés, la probabilité dépasse quatre-vingt-dix pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_gauge",
+     "kicker": "HAUSSE DE TAUX LE 17/12 ?",
+     "pill": "PROBABILITÉ : PLUS DE 90 %",
+     "desc": "Marchés monétaires · MondialChange · 30 nov. 2026 · Admirals · fin nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas un hasard : l'inflation de la zone euro a grimpé à 4 % en octobre.",
+   "say": "Et ce n'est pas un hasard... l'inflation de la zone euro a grimpé à quatre pour cent en octobre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "ZONE EURO · OCTOBRE",
+     "value_from": 0,
+     "value_to": 4.0,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "3,8 % EN SEPTEMBRE",
+     "desc": "Objectif de la BCE : 2 % · Eurostat, via Trading Economics · France Transactions · 4 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "L'énergie, elle, flambe de plus de 20 % sur un an.",
+   "say": "L'énergie, elle, flambe de plus de vingt pour cent sur un an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.35
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "ÉNERGIE · ZONE EURO · OCTOBRE",
+     "value_from": 0,
+     "value_to": 21.0,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "red",
+     "pill": "SUR UN AN",
+     "desc": "+20,8 % à +21 % selon les sources · Eurostat, via Trading Economics · France Transactions · 4 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En cause : le choc pétrolier au Moyen-Orient et les tensions autour d'Ormuz.",
+   "say": "En cause... le choc pétrolier au Moyen-Orient, et les tensions autour d'Ormuz.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.55,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CHOC PÉTROLIER",
+      "AU MOYEN-ORIENT"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Renchérissement du pétrole et tensions géopolitiques · France Transactions · 4 nov. 2026 · Admirals · fin nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le taux de dépôt est déjà à 2,50 %, après deux hausses en juin et en septembre.",
+   "say": "Le taux de dépôt est déjà à deux et demi pour cent... après deux hausses, en juin et en septembre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "TAUX DE DÉPÔT BCE",
+      "value_to": 2.5,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "Inchangé depuis le 29 octobre · Admirals · fin nov. 2026 · MondialChange · 30 nov. 2026"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "HAUSSES EN 2026",
+      "value_to": 2,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "color": "gold",
+      "desc": "Juin et septembre · Reuters, via Boursorama · 30 nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi la BCE voudrait-elle encore serrer la vis ?",
+   "say": "Alors... pourquoi la B.C.E. voudrait-elle encore serrer la vis ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI SERRER",
+      "ENCORE LA VIS ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Le 17, je suivrai la décision en direct sur mon Telegram. Lien en bio.",
+   "say": "Le dix-sept, je suivrai la décision en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que l'économie tient mieux que prévu.",
+   "say": "Parce que l'économie... tient mieux que prévu.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.62
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'ÉCONOMIE TIENT",
+      "MIEUX QUE PRÉVU"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce matin, l'industrie de la zone euro affiche sa plus forte croissance depuis quatre ans et demi.",
+   "say": "Ce matin, l'industrie de la zone euro affiche sa plus forte croissance depuis quatre ans et demi.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "kicker": "PMI INDUSTRIE · NOVEMBRE",
+     "value_from": 50,
+     "value_to": 53.0,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": "",
+     "color": "green",
+     "pill": "PLUS HAUT DEPUIS 54 MOIS",
+     "desc": "52,7 en octobre · au-dessus de 50 = croissance · S&P Global, via PiQ Markets · 1er déc. 2026 · Reuters, via Boursorama · 1er déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et hier, Christine Lagarde l'a dit : la croissance 2026 devrait dépasser ses prévisions.",
+   "say": "Et hier, Christine Lagarde l'a dit... la croissance deux mille vingt-six devrait dépasser ses prévisions.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "FRANCFORT · BCE",
+     "right": "30 NOV.",
+     "tag": "CITATION",
+     "headline": "« La croissance en 2026 devrait être supérieure à nos prévisions de septembre »",
+     "highlight": "supérieure à nos prévisions",
+     "sub": "Christine Lagarde · Reuters, via Boursorama · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais un pays fait tache : la France, seule en contraction, à 47,6.",
+   "say": "Mais un pays fait tache... la France, seule en contraction.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PMI INDUSTRIE · ZONE EURO",
+      "value_to": 53.0,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": "",
+      "color": "green",
+      "desc": "7 pays sur 8 en expansion"
+     },
+     "b_at_word": 6,
+     "b": {
+      "kicker": "PMI INDUSTRIE · FRANCE",
+      "value_to": 47.6,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": "",
+      "color": "red",
+      "desc": "Plus bas depuis février 2025 · S&P Global, via PiQ Markets · 1er déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Côté prix, ça respire un peu : 3,2 % en France en novembre, 4,1 % en Espagne.",
+   "say": "Côté prix, ça respire un peu... un peu plus de trois pour cent en France en novembre, un peu plus de quatre en Espagne.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "INFLATION · FRANCE · NOV.",
+      "value_to": 3.2,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "3,7 % en octobre"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "INFLATION · ESPAGNE · NOV.",
+      "value_to": 4.1,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "4,9 % en octobre · MondialChange · 30 nov. 2026 · Admirals · fin nov. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le dilemme : monter les taux, c'est souvent un crédit plus cher… pour une France qui freine déjà.",
+   "say": "Le dilemme... monter les taux, c'est souvent un crédit plus cher, pour une France qui freine déjà.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.5
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "at_word": 13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE DILEMME",
+      "DE LA BCE"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Rendez-vous jeudi 17 décembre, nouvelles prévisions à la clé.",
+   "say": "Rendez-vous jeudi dix-sept décembre... nouvelles prévisions à la clé.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 17 DÉCEMBRE · 14H15 · DÉCISION DE LA BCE",
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Nouvelles projections de la BCE · Admirals · fin nov. 2026 · MondialChange · 30 nov. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, la BCE doit-elle frapper encore… ou épargner une France qui ralentit ? Dis-le en commentaire.",
+   "say": "Alors... la B.C.E. doit-elle frapper encore, ou épargner une France qui ralentit ? Dis-le en commentaire.",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.6
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "FRAPPER ENCORE",
+      "OU ÉPARGNER ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Chaque matin, je fais le tri dans le bruit pour toi. Sur mon Telegram gratuit, plus de 22 000 personnes ont l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio.",
+   "say": "Chaque matin, je fais le tri dans le bruit pour toi... Sur mon Telegram gratuit, plus de vingt-deux mille personnes ont l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, et mes opportunités en temps réel. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "BCE, inflation, taux : le tri du matin est en ligne",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 17,
+     "bio_at_word": 37,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

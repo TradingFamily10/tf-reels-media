@@ -1,0 +1,531 @@
+{
+ "id": "ep123_dollar_roi",
+ "date_label": "20 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Chaque secousse des monnaies, je te l'explique sans jargon",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://finance.biggo.com/news/ced18b73-63b8-4180-be85-59ed3c1c9d52",
+  "https://www.financialmarkets.com/article/three-central-banks-tightened-or-leaned-hawkish-this-week-the-dollar-is-still-he",
+  "https://www.fxstreet.com/news/united-states-dollar-index-eyes-eighth-straight-weekly-gain-amid-hawkish-fed-outlook-202612181405",
+  "https://sesamedisk.com/euro-currency-slide-france-belgium-budget/",
+  "https://thecompanychronicle.com/story/weekend-brief-december-19-2026"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Plus de 10 % : c'est ce que l'euro a perdu face au dollar depuis fin janvier.",
+   "say": "Plus de dix pour cent… c'est ce que l'euro a perdu face au dollar depuis fin janvier.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.62,
+      "inset": 0,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "DIMANCHE 20 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "hook_bignum",
+     "value_to": 10,
+     "prefix": "−",
+     "suffix": " %",
+     "unit": "L'EURO FACE AU DOLLAR DEPUIS FIN JANVIER",
+     "label": "1,1974 $ → 1,0711 $ (cours BCE)",
+     "logos": [
+      "EUR",
+      "USD"
+     ],
+     "reveal_at_word": 11,
+     "count_dur": 1.0
+    },
+    {
+     "type": "source",
+     "text": "cours de référence BCE 28 janv. et 17 déc. 2026 · Sesamedisk · 17 déc. 2026 (cours BCE)"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire. Le dollar vient d'aligner 8 semaines de hausse d'affilée.",
+   "say": "Et ce n'est pas le pire. Le dollar vient d'aligner huit semaines de hausse d'affilée.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "DOLLAR · SEMAINES DE HAUSSE D'AFFILÉE",
+     "value_from": 0,
+     "value_to": 8,
+     "decimals": 0,
+     "suffix": "",
+     "color": "green",
+     "pill": "AU 18 DÉC. 2026",
+     "desc": "indice dollar · BigGo Finance · 19 déc. 2026 · FinancialMarkets · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sa plus longue série depuis juillet 2023, au plus haut depuis 21 mois.",
+   "say": "Sa plus longue série depuis juillet deux mille vingt-trois, au plus haut depuis vingt et un mois.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PLUS LONGUE SÉRIE",
+      "DEPUIS JUILLET 2023"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "stock",
+     "key": "USD",
+     "name": "Indice dollar",
+     "sub": "106,65 mercredi · plus haut depuis 21 mois",
+     "pct": "21 MOIS",
+     "up": true,
+     "y": 1500,
+     "at_word": 11
+    },
+    {
+     "type": "source",
+     "text": "FinancialMarkets · 18 déc. 2026 · FXStreet · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le plus fou ? Cette semaine, l'Europe et le Japon ont pourtant monté leurs taux.",
+   "say": "Le plus fou ? Cette semaine, l'Europe et le Japon ont pourtant monté leurs taux.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b3.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b3b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'EUROPE ET LE JAPON",
+      "MONTENT LEURS TAUX"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Jeudi, la BCE relève son taux. Vendredi, Tokyo fait pareil, au plus haut depuis 31 ans.",
+   "say": "Jeudi, la B.C.E. relève son taux. Vendredi, Tokyo fait pareil, au plus haut depuis trente et un ans.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.75,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "BCE · JEUDI 17 DÉC.",
+      "logo": "EUR",
+      "value_to": 2.75,
+      "decimals": 2,
+      "suffix": " %",
+      "color": "cyan",
+      "desc": "taux de dépôt · 3e hausse de 2026 · Sesamedisk · 17 déc. 2026 (cours BCE)"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "BANQUE DU JAPON · VEN. 18 DÉC.",
+      "logo": "JPY",
+      "value_to": 1.5,
+      "decimals": 1,
+      "suffix": " %",
+      "color": "green",
+      "desc": "plus haut depuis 1995 · FXStreet · 18 déc. 2026 · BigGo Finance · 19 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et pourtant, le yen est retombé au-delà de 161 yens pour un dollar.",
+   "say": "Et pourtant, le yen est retombé au-delà de cent soixante et un yens pour un dollar.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "JPY",
+     "name": "Yen",
+     "sub": "pour 1 dollar · vendredi 18 déc.",
+     "pct": "161,8 ¥",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "4e semaine de baisse du yen · BigGo Finance · 19 déc. 2026 · FinancialMarkets · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, pourquoi rien n'arrête le dollar ?",
+   "say": "Alors… pourquoi rien n'arrête le dollar ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI RIEN",
+      "N'ARRÊTE LE DOLLAR ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce bras de fer des monnaies, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce bras de fer des monnaies, je le suis en direct sur mon Télégrame. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 16
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Réponse : près de 5 %. Le rendement de la dette américaine à 10 ans vendredi.",
+   "say": "Réponse : presque cinq pour cent. Le rendement de la dette américaine à dix ans, vendredi.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "DETTE AMÉRICAINE À 10 ANS · RENDEMENT",
+     "value_from": 0,
+     "value_to": 4.98,
+     "decimals": 2,
+     "suffix": " %",
+     "color": "gold",
+     "pill": "VENDREDI 18 DÉC. 2026",
+     "desc": "4,88 % une semaine plus tôt · The Company Chronicle · 19 déc. 2026 · BigGo Finance · 19 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La Fed est déjà au-dessus de 4 % et annonce encore deux hausses en 2027.",
+   "say": "La Fed est déjà au-dessus de quatre pour cent, et annonce encore deux hausses en deux mille vingt-sept.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "FED",
+     "right": "9 DÉC. 2026",
+     "tag": "TAUX",
+     "headline": "La Fed relève ses taux à 4,00-4,25 % et signale deux hausses en 2027",
+     "highlight": "deux hausses en 2027",
+     "sub": "FXStreet · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : l'argent du monde entier file là où il rapporte le plus. Vers le dollar.",
+   "say": "Résultat : l'argent du monde entier file là où il rapporte le plus… vers le dollar.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b10.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b10b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 14
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'ARGENT FILE",
+      "VERS LE DOLLAR"
+     ],
+     "at_word": 14
+    },
+    {
+     "type": "source",
+     "text": "écarts de taux favorables au dollar · FinancialMarkets · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Même l'or recule : deuxième semaine de baisse, vers 3 675 dollars l'once.",
+   "say": "Même l'or recule : deuxième semaine de baisse, vers trois mille six cent soixante-quinze dollars l'once.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "XAU",
+     "name": "Or",
+     "sub": "2e semaine de baisse · contrat à terme",
+     "pct": "3 675 $",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "≈ −2 % sur la semaine · The Company Chronicle · 19 déc. 2026 · FXStreet · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pour toi, c'est concret : le pétrole se paie en dollars. Un euro faible le rend plus cher.",
+   "say": "Pour toi, c'est concret : le pétrole se paie en dollars. Un euro faible le rend plus cher.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE PÉTROLE SE PAIE",
+      "EN DOLLARS"
+     ],
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Et l'inflation en zone euro est déjà proche de 4 %, avec l'énergie à plus de 18 %.",
+   "say": "Et l'inflation en zone euro est déjà proche de quatre pour cent, avec l'énergie à plus de dix-huit pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "INFLATION ZONE EURO · NOV.",
+      "logo": "EUR",
+      "value_to": 3.7,
+      "decimals": 1,
+      "suffix": " %",
+      "color": "red",
+      "desc": "4,0 % en octobre · Sesamedisk · 17 déc. 2026 (cours BCE)"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "ÉNERGIE · SUR UN AN",
+      "logo": "EUR",
+      "value_to": 18.1,
+      "decimals": 1,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "red",
+      "desc": "objectif BCE : 2 % · Sesamedisk · 17 déc. 2026 (cours BCE)"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : mercredi 23 décembre, l'inflation PCE, l'indicateur préféré de la Fed.",
+   "say": "Prochain test : mercredi vingt-trois décembre, l'inflation P.C.E., l'indicateur préféré de la Fed.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "at_word": 0,
+     "title": "MERCREDI 23 DÉCEMBRE",
+     "subtitle": "La semaine du dollar",
+     "rows": [
+      [
+       "Inflation PCE (États-Unis)",
+       "l'indicateur de la Fed",
+       "USD"
+      ],
+      [
+       "Taux BCE à 2,75 %",
+       "entre en vigueur",
+       "EUR"
+      ]
+     ],
+     "total": [
+      "Lundi 21",
+      "BoJ à 1,5 % en vigueur"
+     ]
+    },
+    {
+     "type": "source",
+     "text": "FXStreet · 18 déc. 2026 · FinancialMarkets · 18 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, le dollar roi… jusqu'où ira-t-il ?",
+   "say": "Alors… le dollar roi, jusqu'où ira-t-il ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE DOLLAR ROI…",
+      "JUSQU'OÙ ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Le dollar, l'euro, le yen : chaque secousse des monnaies, je te l'explique sans jargon sur mon Telegram gratuit. L'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Lien en bio.",
+   "say": "Le dollar, l'euro, le yen : chaque secousse des monnaies, je te l'explique sans jargon sur mon Télégrame gratuit. L'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Dollar, euro, yen : la secousse expliquée sans jargon",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 34,
+     "bio_at_word": 41,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.8,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
