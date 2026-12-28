@@ -51,7 +51,7 @@ for f in os.listdir(WORK):
 shutil.copy(src, os.path.join(WORK, name))
 run(["git", "checkout", "-q", "--orphan", "_new"], cwd=WORK)
 run(["git", "add", "-A"], cwd=WORK)
-run(["git", "-c", "user.email=tradingfamily001@gmail.com", "-c", "user.name=Trading Family",
+run(["git", "-c", "user.email=" + os.environ.get("TF_GIT_EMAIL", "tf-robot@users.noreply.github.com"), "-c", "user.name=TF Robot",
      "commit", "-qm", f"Reels récents ({name})"], cwd=WORK)
 run(["git", "push", "-q", "-f", "origin", f"_new:{BRANCH}"], cwd=WORK)
 sha = run(["git", "rev-parse", "HEAD"], cwd=WORK).stdout.strip()

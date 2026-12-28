@@ -1,0 +1,490 @@
+{
+ "id": "ep148_yen_162",
+ "date_label": "28 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "Si tu veux comprendre avant les autres au lieu de subir",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://longbridge.com/en/news/309858635",
+  "https://finance.yahoo.com/markets/currencies/articles/explainer-japans-yen-intervention-dilemma-034919880.html",
+  "https://www.fxleaders.com/news/2026/12/28/usd-jpy-forecast-dollar-hits-162-45-as-boj-hike-talk-fails-to-lift-yen/",
+  "https://www.freemalaysiatoday.com/category/business/2026/12/28/euro-set-for-worst-year-since-2015-yen-on-intervention-watch",
+  "https://www.xtb.com/fr/analyses-marches/nasdaq-100-avant-ouverture-puces-fed-28-12-2026"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Tout le monde regarde Cuba. Le vrai danger est à Tokyo : 162,7 yens pour un dollar.",
+   "say": "Tout le monde regarde Cuba. Le vrai danger est à Tokyo : plus de cent soixante-deux yens pour un dollar.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.62,
+      "inset": 0,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 162,
+     "prefix": "",
+     "suffix": "",
+     "unit": "YENS POUR 1 DOLLAR",
+     "label": "162,7 ¥ lundi 28 déc. 2026 · plus bas depuis juillet",
+     "logos": [
+      "JPY",
+      "USD"
+     ],
+     "reveal_at_word": 12,
+     "count_dur": 1.0
+    },
+    {
+     "type": "source",
+     "text": "Zhitong via Longbridge · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce lundi, le yen tombe à son plus bas depuis juillet.",
+   "say": "Ce lundi, le yen tombe à son plus bas depuis juillet.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "LUNDI 28 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "stock",
+     "key": "JPY",
+     "name": "Yen japonais",
+     "sub": "162,7 ¥ pour 1 $ · lun. 28 déc.",
+     "pct": "−0,5 %",
+     "up": false,
+     "y": 1500,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "Zhitong via Longbridge · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : en juillet, à 163,99, il touchait son plus bas depuis les années 1980.",
+   "say": "Et ce n'est pas le pire : en juillet, à presque cent soixante-quatre, il touchait son plus bas depuis les années quatre-vingt.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "JPY",
+     "kicker": "JUILLET 2026 · LE FOND",
+     "value_from": 150,
+     "value_to": 163.99,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " ¥",
+     "color": "red",
+     "pill": "PLUS BAS DEPUIS LES ANNÉES 1980",
+     "desc": "pour 1 dollar · Reuters via Yahoo Finance · 17 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Tokyo avait alors dépensé 95 milliards de dollars pour le sauver.",
+   "say": "Tokyo avait alors dépensé quatre-vingt-quinze milliards de dollars pour le sauver.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "DÉPENSÉS PAR TOKYO",
+      "logo": "JPY",
+      "value_to": 15400,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "color": "gold",
+      "desc": "milliards de yens · intervention de l'été 2026"
+     },
+     "b_at_word": 4,
+     "b": {
+      "kicker": "SOIT ENVIRON",
+      "logo": "USD",
+      "value_to": 95,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " Md$",
+      "color": "gold",
+      "desc": "avec l'aide de Washington · Reuters via Yahoo Finance · 17 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le plus fou ? La Banque du Japon vient de monter son taux à 1,5 %, du jamais vu depuis 31 ans.",
+   "say": "Le plus fou ? La Banque du Japon vient de monter son taux à un et demi pour cent, du jamais vu depuis trente-et-un ans.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 4,
+     "left": "BANQUE DU JAPON",
+     "right": "DÉC. 2026",
+     "tag": "TOKYO",
+     "headline": "Le taux directeur passe à 1,5 %, du jamais vu depuis 1995",
+     "highlight": "depuis 1995",
+     "sub": "Zhitong via Longbridge · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le yen continue de glisser.",
+   "say": "Et le yen continue de glisser.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TAUX EN HAUSSE…",
+      "YEN EN BAISSE"
+     ],
+     "at_word": 2
+    }
+   ]
+  },
+  {
+   "text": "Alors… qui le fait plonger ?",
+   "say": "Alors… qui le fait plonger ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.6,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI FAIT",
+      "PLONGER LE YEN ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_38e4f34b.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Le coupable, c'est la Fed : ses taux sont à 4-4,25 %, presque trois fois ceux de Tokyo.",
+   "say": "Le coupable, c'est la Fed : ses taux dépassent quatre pour cent, presque trois fois ceux de Tokyo.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "FED · TAUX DIRECTEUR",
+      "logo": "USD",
+      "value_to": 4.25,
+      "decimals": 2,
+      "prefix": "4-",
+      "suffix": " %",
+      "color": "gold",
+      "desc": "depuis le 9 déc. 2026 · XTB · 28 déc. 2026"
+     },
+     "b_at_word": 15,
+     "b": {
+      "kicker": "BANQUE DU JAPON",
+      "logo": "JPY",
+      "value_to": 1.5,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "plus haut depuis 1995 · Zhitong via Longbridge · 28 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et les marchés voient 85 % de chances d'une nouvelle hausse en janvier.",
+   "say": "Et les marchés voient quatre-vingt-cinq pour cent de chances d'une nouvelle hausse en janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_gauge",
+     "kicker": "HAUSSE DE LA FED EN JANVIER ?",
+     "pill": "85 % DE PROBABILITÉ",
+     "desc": "CME FedWatch · Reuters via Free Malaysia Today · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : le dollar a pris près de 8 % en 2026.",
+   "say": "Résultat : le dollar a pris près de huit pour cent en deux mille vingt-six.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "USD",
+     "name": "Dollar (indice DXY)",
+     "sub": "sur 2026 · meilleure année depuis 2022",
+     "pct": "+8 %",
+     "up": true,
+     "size": "big",
+     "y": 1500,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Reuters via Free Malaysia Today · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et l'euro perd 8,9 % face à lui : sa pire année depuis 2015.",
+   "say": "Et l'euro perd près de neuf pour cent face à lui : sa pire année depuis deux mille quinze.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "FACE AU DOLLAR EN 2026",
+     "rows": [
+      {
+       "name": "Euro",
+       "pct": "−8,9 %",
+       "at_word": 1,
+       "up": false,
+       "key": "EUR"
+      },
+      {
+       "name": "Yen",
+       "pct": "−3,2 %",
+       "at_word": 8,
+       "up": false,
+       "key": "JPY"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "pire année de l'euro depuis 2015 · Reuters via Free Malaysia Today · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le piège ? Le marché est presque vide : 80 % d'options en moins sur le yen ce lundi.",
+   "say": "Le piège ? Le marché est presque vide : quatre-vingts pour cent d'options en moins sur le yen ce lundi.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "JPY",
+     "kicker": "OPTIONS SUR LE YEN · LUNDI",
+     "value_from": 0,
+     "value_to": 80,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": " %",
+     "color": "red",
+     "pill": "UN MARCHÉ PRESQUE VIDE",
+     "desc": "vs moyenne des 5 lundis précédents · Zhitong via Longbridge · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Tokyo a prévenu : le Japon « n'hésitera pas » à agir de façon décisive.",
+   "say": "Et Tokyo a prévenu : le Japon n'hésitera pas à agir de façon décisive.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 5,
+     "left": "MINISTÈRE DES FINANCES",
+     "right": "11 DÉC. 2026",
+     "tag": "TOKYO",
+     "headline": "Le Japon « n'hésitera pas » à agir de façon décisive si nécessaire",
+     "highlight": "agir de façon décisive",
+     "sub": "Satsuki Katayama · Zhitong via Longbridge · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "À surveiller : mercredi, le compte rendu de la Fed. Puis la Banque du Japon, les 21 et 22 janvier.",
+   "say": "À surveiller : mercredi, le compte rendu de la Fed. Puis la Banque du Japon, les vingt-et-un et vingt-deux janvier.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "MERCREDI : LA FED",
+      "21-22 JANV. : TOKYO"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "FX Leaders · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, Tokyo va-t-il dégainer avant… ou après la Fed ?",
+   "say": "Alors, Tokyo va-t-il dégainer avant… ou après la Fed ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "AVANT…",
+      "OU APRÈS LA FED ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon canal Telegram gratuit. Plus de 22 000 personnes y reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Entre dans le canal : lien en bio.",
+   "say": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon canal Telegram gratuit. Plus de vingt-deux mille personnes y reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Entre dans le canal : lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Yen à 162 : pourquoi Tokyo peut intervenir, et ce que ça change pour l'euro",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_38e4f34b.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 18,
+     "bio_at_word": 43,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
