@@ -1,0 +1,537 @@
+{
+ "id": "ep149_seoul_kospi",
+ "date_label": "29 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "logowall",
+ "hook_formula": "coupable inattendu",
+ "cta_angle": "Les marchés montent par l'escalier et descendent par l'ascenseur",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.tradingview.com/news/cnbctv:70aeb7017094b:0/",
+  "https://swedenherald.com/article/asian-stock-markets-rise-as-south-koreas-kospi-leads-gains",
+  "https://www.kucoin.com/news/flash/kospi-index-rises-22-in-2026-after-ai-driven-rally",
+  "https://en.bloomingbit.io/feed/news/126443",
+  "https://investinglive.com/news/investinglive-americas-fx-news-wrap-28-dec-us-stocks-fall-as-chip-concerns-temper-santa-claus-rally/",
+  "https://www.boursorama.com/bourse/actualites/agenda-france-international-semaine-du-28-decembre-4df450aeaa94bfea1a5f54fd371f767b"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Ce n'est pas la guerre qui a coupé la Bourse de Séoul en deux. C'est la puce qui l'avait fait doubler.",
+   "say": "Ce n'est pas la guerre qui a coupé la Bourse de Séoul en deux. C'est la puce qui l'avait fait doubler.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b0.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 29 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "screen_logos",
+     "kicker": "KOSPI · SÉOUL",
+     "value_from": 0,
+     "value_to": 46,
+     "decimals": 0,
+     "prefix": "−",
+     "suffix": " %",
+     "color": "red",
+     "pill": "DU 19 JUIN AU 11 DÉCEMBRE 2026",
+     "keys": [
+      "SSU",
+      "SKH",
+      "JPM",
+      "GS",
+      "C"
+     ],
+     "desc": "Samsung · SK hynix · JPMorgan · Goldman Sachs · Citi · Korea Exchange via Bloomingbit · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le 19 juin, le Kospi touchait 9 385 points : +118 % depuis janvier.",
+   "say": "Le dix-neuf juin, le Kospi touchait plus de neuf mille points : il avait plus que doublé depuis janvier.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "KRW",
+     "name": "Kospi (Séoul)",
+     "sub": "9 385 pts le 19 juin · record",
+     "pct": "+118 %",
+     "up": true,
+     "size": "big",
+     "y": 1500,
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "depuis le 2 janv. (4 310 pts) · Korea Exchange via Bloomingbit · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : le 11 décembre, il était retombé à 5 064 points.",
+   "say": "Et ce n'est pas le pire : le onze décembre, il était retombé à un peu plus de cinq mille points.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "KRW",
+     "kicker": "KOSPI · 11 DÉCEMBRE 2026",
+     "value_from": 9385,
+     "value_to": 5064,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " pts",
+     "color": "red",
+     "pill": "PRESQUE LA MOITIÉ EFFACÉE",
+     "desc": "clôture du 11 déc. · Korea Exchange via Bloomingbit · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Samsung et SK hynix ont perdu au moins la moitié de leur valeur depuis juin.",
+   "say": "Samsung et S.K. Hynix ont perdu au moins la moitié de leur valeur depuis juin.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "DEPUIS JUIN · AU MOINS",
+     "rows": [
+      {
+       "name": "Samsung",
+       "pct": "−50 %",
+       "at_word": 0,
+       "up": false,
+       "key": "SSU"
+      },
+      {
+       "name": "SK hynix",
+       "pct": "−50 %",
+       "at_word": 3,
+       "up": false,
+       "key": "SKH"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Bloomberg via KuCoin · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pourtant, sur l'année, les deux restent en hausse d'au moins 49 %.",
+   "say": "Pourtant, sur l'année, les deux restent en hausse d'au moins quarante-neuf pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "SAMSUNG · 2026",
+      "logo": "SSU",
+      "value_to": 49,
+      "decimals": 0,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "au moins · Bloomberg via KuCoin · 29 déc. 2026"
+     },
+     "b_at_word": 4,
+     "b": {
+      "kicker": "SK HYNIX · 2026",
+      "logo": "SKH",
+      "value_to": 49,
+      "decimals": 0,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "au moins · Bloomberg via KuCoin · 29 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors… qui a fait tomber Séoul ?",
+   "say": "Alors… qui a fait tomber Séoul ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 6,
+    "cx": 0.33,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI A FAIT",
+      "TOMBER SÉOUL ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ce grand huit, je le décrypte en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce grand huit, je le décrypte en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Le coupable, c'est l'I.A. : le marché doute que ces milliards investis rapportent un jour.",
+   "say": "Le coupable, c'est l'I.A. : le marché doute que ces milliards investis rapportent un jour.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "BOURSE DE SÉOUL",
+     "right": "DÉC. 2026",
+     "tag": "I.A.",
+     "headline": "Les doutes sur la rentabilité des investissements dans l'IA pèsent sur le Kospi",
+     "highlight": "rentabilité",
+     "sub": "Korea Exchange via Bloomingbit · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et les restrictions américaines sur les puces vers la Chine assombrissent encore le tableau.",
+   "say": "Et les restrictions américaines sur les puces vers la Chine assombrissent encore le tableau.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "PUCES",
+     "right": "29 DÉC. 2026",
+     "tag": "WASHINGTON",
+     "headline": "Les restrictions américaines sur les puces vers la Chine assombrissent les perspectives",
+     "highlight": "restrictions",
+     "sub": "CNBC TV18 via TradingView · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : JPMorgan a coupé son objectif 2027 de 12 500 à 7 200 points. −42 %.",
+   "say": "Résultat : J.P. Morgan a coupé son objectif pour deux mille vingt-sept de quarante-deux pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "JPMORGAN · AVANT",
+      "logo": "JPM",
+      "value_to": 12500,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " pts",
+      "color": "gold",
+      "desc": "objectif du Kospi"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "DEPUIS LE 8 DÉC.",
+      "logo": "JPM",
+      "value_to": 7200,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " pts",
+      "color": "red",
+      "desc": "−42 % · Korea Exchange via Bloomingbit · 11 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Goldman Sachs et Citi visent désormais 7 500 points.",
+   "say": "Goldman Sachs et Citi visent désormais sept mille cinq cents points.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "OBJECTIF KOSPI 2027 (POINTS)",
+     "rows": [
+      {
+       "name": "Goldman Sachs",
+       "pct": "7 500",
+       "at_word": 0,
+       "up": false,
+       "key": "GS"
+      },
+      {
+       "name": "Citi",
+       "pct": "7 500",
+       "at_word": 3,
+       "up": false,
+       "key": "C"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Korea Exchange via Bloomingbit · 11 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais ce mardi matin, surprise : le Kospi rebondit de 1,5 %.",
+   "say": "Mais ce mardi matin, surprise : le Kospi rebondit de un et demi pour cent.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.72,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "KRW",
+     "name": "Kospi (Séoul)",
+     "sub": "mardi 29 déc. · séance du matin",
+     "pct": "+1,5 %",
+     "up": true,
+     "size": "big",
+     "y": 1500,
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "CNBC TV18 via TradingView · 29 déc. 2026 · Sweden Herald · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "SK hynix bondit de 4 %, et Tokyo suit avec un Nikkei en hausse.",
+   "say": "S.K. Hynix bondit de quatre pour cent, et Tokyo suit, avec un Nikkei en hausse.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "ASIE · MARDI 29 DÉCEMBRE",
+     "rows": [
+      {
+       "name": "SK hynix",
+       "pct": "+4 %",
+       "at_word": 1,
+       "up": true,
+       "key": "SKH"
+      },
+      {
+       "name": "Nikkei 225 (Tokyo)",
+       "pct": "+0,9 %",
+       "at_word": 10,
+       "up": true,
+       "key": "JPY"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "CNBC TV18 via TradingView · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le twist ? Séoul craint aussi de nouvelles hausses de taux américains : le 10 ans y dépasse déjà 5 %.",
+   "say": "Le twist ? Séoul craint aussi de nouvelles hausses de taux américains : le dix ans y dépasse déjà cinq pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "TAUX US À 10 ANS",
+     "value_from": 4,
+     "value_to": 5.03,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "L'ARGENT CHER FAIT PEUR À SÉOUL",
+     "desc": "lundi 28 déc. · investingLive · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "À surveiller : mercredi à 20 h, le compte rendu de la Fed.",
+   "say": "À surveiller : mercredi à vingt heures, le compte rendu de la Fed.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "MERCREDI 20 H",
+      "LA FED PARLE"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Agenda Boursorama · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, ce rebond : vrai départ… ou simple respiration ?",
+   "say": "Alors, ce rebond : vrai départ… ou simple respiration ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "VRAI DÉPART…",
+      "OU RESPIRATION ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Les marchés montent par l'escalier et descendent par l'ascenseur. Sur mon canal Telegram gratuit, plus de 22 000 personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Accès gratuit : lien en bio.",
+   "say": "Les marchés montent par l'escalier et descendent par l'ascenseur. Sur mon canal Telegram gratuit, plus de vingt-deux mille personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Accès gratuit : lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Kospi : −46 % depuis juin, ce que les banques de Wall Street voient pour 2027",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 16,
+     "bio_at_word": 38,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

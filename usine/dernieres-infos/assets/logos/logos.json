@@ -1104,5 +1104,33 @@
   "img": "USDC.png",
   "tile": "#FFFFFF",
   "fit": "84%"
+ },
+ "JPM": {
+  "name": "JPMorgan Chase",
+  "ticker": "JPM",
+  "img": "JPM.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "GS": {
+  "name": "Goldman Sachs",
+  "ticker": "GS",
+  "img": "GS.png",
+  "tile": "#FFFFFF",
+  "fit": "86%"
+ },
+ "C": {
+  "name": "Citigroup",
+  "ticker": "C",
+  "img": "C.png",
+  "tile": "#FFFFFF",
+  "fit": "84%"
+ },
+ "KRW": {
+  "name": "Won",
+  "ticker": "Devise",
+  "img": "KRW.png",
+  "tile": "#121A24",
+  "fit": "80%"
  }
 }
