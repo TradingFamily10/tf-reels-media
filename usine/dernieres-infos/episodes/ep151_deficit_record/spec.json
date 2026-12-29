@@ -1,0 +1,519 @@
+{
+ "id": "ep151_deficit_record",
+ "date_label": "29 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Chaque matin, je fais le tri dans le bruit pour toi",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://stockanalysis.com/news/us-goods-trade-deficit-november-2026/",
+  "https://leprivatebanker.com/2026/12/28/u-s-goods-trade-deficit-widens-to-a-record-162-7-billion-in-november-as-capital-goods-imports-hit-181-5-billion/",
+  "https://thedeepdive.ca/us-goods-trade-deficit-hits-record-162-7-billion-as-ai-hardware-imports-surge/",
+  "https://moneywise.com/news/economy/us-trade-deficit-record-goods-imports-november-2026",
+  "https://www.xtb.com/en/market-analysis/morning-wrap-wall-street-stabilizes-precious-metals-recover-loses-after-the-sell-off-29-12-2026"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Trump taxe presque tout ce qui entre en Amérique. Et pourtant, le déficit commercial vient de battre un record.",
+   "say": "Trump taxe presque tout ce qui entre en Amérique. Et pourtant, le déficit commercial vient de battre un record.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 29 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "ÉTATS-UNIS",
+      "DÉFICIT RECORD",
+      "MALGRÉ LES TAXES"
+     ]
+    },
+    {
+     "type": "stock",
+     "key": "USD",
+     "name": "Déficit commercial US",
+     "sub": "biens · novembre 2026",
+     "pct": "RECORD",
+     "up": false,
+     "y": 1500,
+     "at_word": 12
+    }
+   ]
+  },
+  {
+   "text": "162,7 milliards de dollars de trou, en un seul mois : novembre.",
+   "say": "Près de cent soixante-trois milliards de dollars de trou, en un seul mois : novembre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "DÉFICIT DES BIENS · NOVEMBRE 2026",
+     "value_from": 0,
+     "value_to": 162.7,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": "",
+     "color": "red",
+     "pill": "MILLIARDS DE DOLLARS EN UN MOIS",
+     "desc": "Census Bureau via StockAnalysis · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Du jamais-vu depuis le début des relevés, en 1989.",
+   "say": "Du jamais-vu depuis le début des relevés, en mille neuf cent quatre-vingt-neuf.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "JAMAIS VU",
+      "DEPUIS 1989"
+     ],
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "début des relevés en janvier 1989 · Census Bureau via StockAnalysis · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : les économistes attendaient environ 146 milliards.",
+   "say": "Et ce n'est pas le pire : les économistes attendaient environ cent quarante-six milliards.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "ATTENDU · MD$",
+      "logo": "USD",
+      "value_to": 146,
+      "decimals": 0,
+      "prefix": "≈ ",
+      "suffix": "",
+      "color": "white",
+      "desc": "consensus · The Deep Dive · 29 déc. 2026"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "PUBLIÉ · MD$",
+      "logo": "USD",
+      "value_to": 162.7,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": "",
+      "color": "red",
+      "desc": "Census Bureau via StockAnalysis · 28 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Les importations grimpent à 373,6 milliards. Un record, elles aussi.",
+   "say": "Les importations grimpent à plus de trois cent soixante-dix milliards. Un record, elles aussi.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "ticket",
+     "title": "NOVEMBRE 2026",
+     "subtitle": "commerce de biens des États-Unis",
+     "rows": [
+      [
+       "Importations",
+       "373,6 Md$",
+       "USD"
+      ],
+      [
+       "Exportations",
+       "210,9 Md$",
+       "USD"
+      ]
+     ],
+     "total": [
+      "DÉFICIT",
+      "162,7 Md$",
+      "USD"
+     ],
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "Census Bureau via StockAnalysis · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pendant ce temps, les exportations reculent de 3 %.",
+   "say": "Pendant ce temps, les exportations reculent de trois pour cent.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "USD",
+     "name": "Exportations US",
+     "sub": "210,9 Md$ · novembre 2026",
+     "pct": "−3 %",
+     "up": false,
+     "size": "big",
+     "y": 1500,
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "Census Bureau via StockAnalysis · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… qu'est-ce que l'Amérique achète autant à l'étranger ?",
+   "say": "Alors… qu'est-ce que l'Amérique achète autant à l'étranger ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "MAIS QU'ACHÈTENT-ILS",
+      "AUTANT ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce genre de chiffre, je le décrypte chaque jour sur mon Telegram. Lien en bio.",
+   "say": "Ce genre de chiffre, je le décrypte chaque jour sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_38e4f34b.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "La réponse : les machines de l'intelligence artificielle.",
+   "say": "La réponse : les machines de l'intelligence artificielle.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LES MACHINES",
+      "DE L'IA"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Ordinateurs, puces, équipements télécoms : 181,5 milliards de biens d'équipement importés en novembre.",
+   "say": "Ordinateurs, puces, équipements télécoms : plus de cent quatre-vingts milliards de biens d'équipement importés en novembre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b9b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 3
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 4,
+     "left": "CENSUS BUREAU",
+     "right": "28 DÉC. 2026",
+     "tag": "BIENS D'ÉQUIPEMENT",
+     "headline": "Importations record de 181,5 milliards de dollars : ordinateurs, puces et télécoms en tête",
+     "highlight": "181,5 milliards de dollars",
+     "sub": "Census Bureau via Le Private Banker · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Près de la moitié de tout ce qui entre aux États-Unis. Et +77 % en un an.",
+   "say": "Près de la moitié de tout ce qui entre aux États-Unis. Et plus soixante-dix-sept pour cent en un an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "PART DES IMPORTATIONS US",
+      "value_to": 48.6,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "white",
+      "desc": "biens d'équipement · novembre 2026 · Census Bureau via Le Private Banker · 28 déc. 2026"
+     },
+     "b_at_word": 12,
+     "b": {
+      "kicker": "SUR UN AN",
+      "value_to": 77,
+      "decimals": 0,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "importations de biens d'équipement · Census Bureau via Le Private Banker · 28 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Parmi les plus gros déficits américains : Taïwan, le pays de TSMC, et la Corée du Sud, celui de Samsung.",
+   "say": "Parmi les plus gros déficits américains : Taïwan, le pays de T.S.M.C., et la Corée du Sud, celui de Samsung.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "TSM",
+     "name": "TSMC",
+     "sub": "Taïwan",
+     "y": 420,
+     "at_word": 10
+    },
+    {
+     "type": "stock",
+     "key": "SSU",
+     "name": "Samsung Electronics",
+     "sub": "Corée du Sud",
+     "y": 620,
+     "at_word": 18
+    },
+    {
+     "type": "source",
+     "text": "plus gros déficits US : Corée du Sud, Taïwan, Vietnam, Mexique (octobre) · The Deep Dive · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le revers : ce trou freine la croissance. La Fed d'Atlanta ne voit plus que 0,8 % au quatrième trimestre.",
+   "say": "Le revers : ce trou freine la croissance. La Fed d'Atlanta ne voit plus que moins d'un pour cent au quatrième trimestre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "CROISSANCE US · 4E TRIMESTRE 2026",
+     "value_from": 0,
+     "value_to": 0.8,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "ESTIMATION GDPNOW, FED D'ATLANTA",
+     "desc": "rythme annualisé · Moneywise · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le commerce extérieur, à lui seul, en retire plus de 2 points.",
+   "say": "Le commerce extérieur, à lui seul, en retire plus de deux points.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "−2,38 POINTS",
+      "DUS AU COMMERCE"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "GDPNow, Fed d'Atlanta · Moneywise · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : le 7 janvier, avec le rapport complet, services compris.",
+   "say": "Prochain rendez-vous : le sept janvier, avec le rapport complet, services compris.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 7 JANVIER 2027 · RAPPORT COMPLET",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "7 JANVIER,",
+      "LE RAPPORT COMPLET"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "biens et services · Census Bureau via StockAnalysis · 28 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, l'IA : moteur de l'Amérique… ou son nouveau gouffre ?",
+   "say": "Alors, l'I.A. : moteur de l'Amérique… ou son nouveau gouffre ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "MOTEUR…",
+      "OU GOUFFRE ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Un record que personne n'attendait, des machines qui coûtent une fortune. Chaque matin, je fais le tri dans le bruit pour toi sur mon canal Telegram gratuit. Plus de 22 000 personnes y reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Viens avec nous : lien en bio.",
+   "say": "Un record que personne n'attendait, des machines qui coûtent une fortune. Chaque matin, je fais le tri dans le bruit pour toi sur mon canal Telegram gratuit. Plus de vingt-deux mille personnes y reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Viens avec nous : lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Déficit US record : l'IA coûte une fortune à l'Amérique. Ce que ça change",
+     "imgs": [
+      "tg_4b2fa9a8.jpg",
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 29,
+     "bio_at_word": 53,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
