@@ -1,0 +1,505 @@
+{
+ "id": "ep150_ormuz_reserve",
+ "date_label": "29 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Quand le pétrole s'enflamme, la plupart des gens l'apprennent à la pompe",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/",
+  "https://afreeque.com/fr/news/le-brent-monte-a-91-21-dollars-apres-des-attaques-de-petroliers-a-hormuz",
+  "https://afreeque.com/en/news/strait-of-hormuz-two-oil-tankers-hit-one-sailor-injured",
+  "https://piqmarkets.com/story/brent-trades-at-91-21-as-fresh-tanker-attacks-hit-hormuz-shipping",
+  "https://prix-carburant.eu/article/reserve-strategique-petrole-usa-plus-bas-1982-decembre-2026",
+  "https://intelligenceoriginal.com/2026/12/29/intelligence-briefing-29-december-2026/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "255,7 millions de barils : la réserve de secours américaine est au plus bas depuis 1982.",
+   "say": "Deux cent cinquante-cinq millions de barils : la réserve de secours américaine est au plus bas depuis mille neuf cent quatre-vingt-deux.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MARDI 29 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "ÉTATS-UNIS · PÉTROLE",
+     "right": "25 DÉC. 2026",
+     "tag": "RÉSERVE",
+     "headline": "La réserve stratégique de pétrole américaine tombe à 255,7 millions de barils, au plus bas depuis 1982",
+     "highlight": "255,7 millions de barils",
+     "sub": "Département de l'Énergie US · prix-carburant.eu · 29 déc. 2026 · PIQ Markets · 29 déc. 2026"
+    },
+    {
+     "type": "stock",
+     "key": "USD",
+     "name": "Réserve stratégique US",
+     "sub": "plus bas depuis 1982",
+     "y": 1500,
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : lundi, deux pétroliers ont été touchés dans le détroit d'Ormuz.",
+   "say": "Et ce n'est pas le pire : lundi, deux pétroliers ont été touchés dans le détroit d'Ormuz.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 15
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "2 PÉTROLIERS",
+      "TOUCHÉS À ORMUZ"
+     ],
+     "at_word": 8
+    },
+    {
+     "type": "source",
+     "text": "UKMTO · Reuters via GMA News · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le premier, au large d'Oman. Un marin blessé.",
+   "say": "Le premier, au large d'Oman. Un marin blessé.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "UKMTO",
+     "right": "28 DÉC. 2026",
+     "tag": "ORMUZ",
+     "headline": "Un pétrolier touché à 9 milles nautiques à l'est de Kumzar, à Oman : un membre d'équipage blessé",
+     "highlight": "un membre d'équipage blessé",
+     "sub": "Reuters via GMA News · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le second, au nord de Khasab. Un projectile d'origine inconnue.",
+   "say": "Le second, au nord de Khasab. Un projectile d'origine inconnue.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.72,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PROJECTILE",
+      "D'ORIGINE INCONNUE"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "7 milles au nord de Khasab · Reuters via GMA News · 29 déc. 2026 · AFREEQUE · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Au moins 9 navires attaqués depuis le 24 décembre.",
+   "say": "Au moins neuf navires attaqués depuis le vingt-quatre décembre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BRENT",
+     "kicker": "NAVIRES ATTAQUÉS · AU MOINS",
+     "value_from": 0,
+     "value_to": 9,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "red",
+     "pill": "GOLFE · ORMUZ · OMAN DEPUIS LE 24 DÉC.",
+     "desc": "PIQ Markets · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce mardi matin, le baril de Brent remonte à 91 $.",
+   "say": "Ce mardi matin, le baril de Brent remonte à quatre-vingt-onze dollars.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "BRENT",
+     "name": "Brent · 91,21 $",
+     "sub": "mardi 29 déc. · 04 h 59 GMT",
+     "pct": "+1,2 %",
+     "up": true,
+     "size": "big",
+     "y": 1500,
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Reuters via AFREEQUE · 29 déc. 2026 · PIQ Markets · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… pourquoi l'Amérique a-t-elle vidé son bouclier pétrolier ?",
+   "say": "Alors… pourquoi l'Amérique a-t-elle vidé son bouclier pétrolier ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN BOUCLIER",
+      "PRESQUE VIDE ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ormuz, je le suis heure par heure sur mon Telegram. Lien en bio.",
+   "say": "Ormuz, je le suis heure par heure sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "En mars, les 32 pays de l'AIE ont lâché 400 millions de barils pour calmer les prix.",
+   "say": "En mars, les trente-deux pays de l'Agence internationale de l'énergie ont lâché quatre cents millions de barils pour calmer les prix.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BRENT",
+     "kicker": "MARS 2026 · 32 PAYS DE L'AIE",
+     "value_from": 0,
+     "value_to": 400,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " M",
+     "color": "gold",
+     "pill": "DE BARILS LÂCHÉS POUR CALMER LES PRIX",
+     "desc": "prix-carburant.eu · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "À eux seuls, les États-Unis en ont fourni 172 millions.",
+   "say": "À eux seuls, les États-Unis en ont fourni cent soixante-douze millions.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "AIE · 32 PAYS",
+      "logo": "BRENT",
+      "value_to": 400,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " M",
+      "color": "gold",
+      "desc": "barils libérés en mars"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "DONT ÉTATS-UNIS",
+      "logo": "USD",
+      "value_to": 172,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " M",
+      "color": "red",
+      "desc": "prix-carburant.eu · 29 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Il y a un an, la réserve comptait encore 413 millions de barils : −37 %.",
+   "say": "Il y a un an, la réserve comptait encore quatre cent treize millions de barils. Elle a fondu de plus d'un tiers.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "RÉSERVE STRATÉGIQUE US",
+     "value_from": 413,
+     "value_to": 255.7,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " M",
+     "color": "red",
+     "pill": "−37 % EN UN AN",
+     "desc": "il y a un an → 25 déc. 2026 · prix-carburant.eu · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Elle peut en stocker 714 millions. Elle n'est remplie qu'à 36 % seulement.",
+   "say": "Elle peut en stocker plus de sept cents millions. Elle n'est remplie qu'à trente-six pour cent seulement.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "RÉSERVE STRATÉGIQUE US",
+     "rows": [
+      {
+       "name": "Capacité autorisée",
+       "pct": "714 M",
+       "at_word": 3,
+       "up": true,
+       "key": "USD"
+      },
+      {
+       "name": "Remplissage",
+       "pct": "≈ 36 %",
+       "at_word": 8,
+       "up": false,
+       "key": "USD"
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "255,7 M / 714 M · prix-carburant.eu · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le twist : le Brent a pris près de 50 % depuis janvier… et le coussin n'a jamais été aussi mince.",
+   "say": "Le twist : le Brent a pris près de cinquante pour cent depuis janvier… et le coussin n'a jamais été aussi mince.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BRENT",
+     "kicker": "BRENT DEPUIS LE 1ER JANVIER 2026",
+     "value_from": 0,
+     "value_to": 48,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "LE COUSSIN N'A JAMAIS ÉTÉ AUSSI MINCE",
+     "desc": "PIQ Markets · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "À surveiller : début 2027, les barils prêtés doivent commencer à revenir.",
+   "say": "À surveiller : début deux mille vingt-sept, les barils prêtés doivent commencer à revenir.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DÉBUT 2027",
+      "LES BARILS REVIENNENT"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "plus de 216 M de barils prêtés à rendre · prix-carburant.eu · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais l'agence américaine de l'énergie voit encore la réserve tomber vers 241 millions au 1er semestre.",
+   "say": "Mais l'agence américaine de l'énergie voit encore la réserve tomber vers deux cent quarante millions au premier semestre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "PRÉVISION EIA · 1ER SEMESTRE 2027",
+     "value_from": 255.7,
+     "value_to": 241,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " M",
+     "color": "red",
+     "pill": "DE BARILS : ENCORE PLUS BAS",
+     "desc": "EIA, décembre 2026 · prix-carburant.eu · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, si Ormuz se ferme vraiment… qui aura encore du pétrole de secours ?",
+   "say": "Alors, si Ormuz se ferme vraiment… qui aura encore du pétrole de secours ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ET SI ORMUZ",
+      "SE FERMAIT VRAIMENT ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Quand le pétrole s'enflamme, la plupart des gens l'apprennent à la pompe. Sur mon canal Telegram gratuit, plus de 22 000 personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Rejoins la famille : lien en bio.",
+   "say": "Quand le pétrole s'enflamme, la plupart des gens l'apprennent à la pompe. Sur mon canal Telegram gratuit, plus de vingt-deux mille personnes reçoivent l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Rejoins la famille : lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Ormuz : 9 navires attaqués, réserve US au plus bas depuis 1982. Ce que ça change",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 19,
+     "bio_at_word": 42,
+     "button": "REJOINS LA FAMILLE"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "REJOINS LA FAMILLE",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

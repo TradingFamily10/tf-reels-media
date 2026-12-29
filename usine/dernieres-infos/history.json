@@ -2101,5 +2101,19 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/c04989490021b8a1b16f4c71069097cfeb26fc2c/2026-12-29_ep149_seoul_kospi.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=1873242691420571667",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-29",
+  "slot": "13:05",
+  "id": "ep150_ormuz_reserve",
+  "topic": "Ormuz + réserve stratégique US : 2 pétroliers touchés le lun. 28/12 près d'Oman (9 milles à l'est de Kumzar, 1 blessé ; 7 milles au nord de Khasab), projectiles d'origine inconnue (UKMTO via Reuters/GMA 29/12, AFREEQUE 29/12) ; au moins 9 navires attaqués depuis le 24/12 (PIQ Markets 29/12) ; Brent 91,21 $ +1,2 % mar. 29/12 04 h 59 GMT, +48 % depuis janvier (PIQ, AFREEQUE) ; réserve stratégique US 255,7 M barils au 25/12, plus bas depuis 1982, ≈ 413 M un an plus tôt (−37,2 %), capacité ≈ 714 M (≈ 36 %), AIE 400 M barils libérés en mars dont 172 M US, retours > 216 M barils à partir de début 2027, EIA : ≈ 241 M au 1er semestre 2027 (prix-carburant.eu 29/12). Logos BRENT, USD ; captures tg_3435c02c_top (CTA court) + tg_1eaa56f0, tg_3435c02c_top (tg_3435c02c entière écartée : photo d'une personnalité) ; aucune photo de personnalité. 87,4 s. Voix Hedra 1 appel (28 crédits) + phrases 2, 5, 11 refaites (5 crédits : « neuf milles » compris « 9000 », « 91 dollars » mal dit, « 36 % » coupé), --max-gap 0.05. Faster-whisper : HF en 429, modèle téléchargé après attente. Pixabay CDN 429 en urllib : téléchargement par curl. MP4 ré-encodé 408 → 86 Mo. Cuba / loi puces / yen / Kospi écartés (déjà traités).",
+  "hook_type": "headline",
+  "hook_formula": "chiffre choc",
+  "cta_angle": "Quand le pétrole s'enflamme, la plupart des gens l'apprennent à la pompe",
+  "title": "Ormuz frappé, la réserve US au plus bas depuis 1982",
+  "caption": "Deux pétroliers touchés à Ormuz… et l'Amérique n'a presque plus de pétrole de secours. 🛢️⚠️\n\nLundi 28 décembre, deux pétroliers ont été frappés par des projectiles d'origine inconnue au large d'Oman (UKMTO) ; au moins 9 navires ont été attaqués depuis le 24 décembre. La réserve stratégique américaine est tombée à 255,7 millions de barils au 25 décembre, au plus bas depuis le début des relevés en 1982, contre environ 413 millions un an plus tôt. Mardi matin, le Brent remontait à 91,21 $ (+1,2 %). À suivre : le retour des barils prêtés, prévu à partir de début 2027.\n\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\n\nContenu éducatif, pas un conseil en investissement.\n\n#petrole #ormuz #brent #geopolitique #investfamilyfr",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/068686bfb0d3a700fa85d3365d120b17b2996c84/2026-12-29_ep150_ormuz_reserve.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-3125455441107140022",
+  "tiktok": "metricool"
  }
 ]
