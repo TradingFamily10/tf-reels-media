@@ -1,0 +1,541 @@
+{
+ "id": "ep153_kering_vaches",
+ "date_label": "30 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "question",
+ "hook_formula": "question directe",
+ "cta_angle": "Ce que je viens de te raconter, mes abonnés l'ont lu avant tout le monde",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.moneyvox.fr/bourse/actualites/111929/bourse-de-paris-le-cac-40-atone-kering-souffre",
+  "https://www.lessentiel.lu/fr/story/polemique-dans-le-luxe-chez-gucci-les-riches-clients-compares-a-des-vaches-a-traire-103693985",
+  "https://www.boursorama.com/bourse/actualites/l-europe-ouvre-dans-le-vert-les-minutes-de-la-fed-dans-le-viseur-16d1736faba29261347403d4c36a33b1",
+  "https://www.abcbourse.com/marches/newsContent/704726",
+  "https://www.ideal-investisseur.fr/actions-b/laction-kering-plonge-a-14870-en-seance-un-plancher-inedit-depuis-le-brexit/32424.html",
+  "https://www.xtb.com/fr/analyses-marches/action-kering-depreciation-valentino"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Tu paies 2 300 € pour un sac ? Pour le patron de Kering, tu serais une vache à traire.",
+   "say": "Tu paies deux mille trois cents euros pour un sac ? Pour le patron de Kéring, tu serais une vache à traire.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.6,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 14
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "2 300 € LE SAC…",
+      "TOI, « VACHE À TRAIRE » ?"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "KER",
+     "name": "Kering",
+     "sub": "maison mère de Gucci",
+     "pct": "−3,0 %",
+     "up": false,
+     "y": 1480,
+     "at_word": 10
+    }
+   ]
+  },
+  {
+   "text": "Ce matin, Kering a chuté de 3 % à Paris, quand le CAC 40 bougeait à peine.",
+   "say": "Ce matin, Kéring a chuté de trois pour cent à Paris, quand le CAC quarante bougeait à peine.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "KERING · MER. 30/12 MATIN",
+      "logo": "KER",
+      "value_to": -3.0,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "145,68 € vers 9 h 40"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "CAC 40 · MÊME HEURE",
+      "logo": "CAC",
+      "value_to": 0.09,
+      "decimals": 2,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "white",
+      "desc": "8 403,53 pts · AFP via MoneyVox · 30 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "La cause ? Une vidéo publiée le 29 décembre sur Instagram.",
+   "say": "La cause ? Une vidéo publiée le vingt-neuf décembre sur Instagram.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 30 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 1
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UNE VIDÉO",
+      "PUBLIÉE LE 29/12"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "publiée sur Instagram par un ex-cadre en litige avec Kering · Financial Times via L'essentiel · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "On y entend Luca de Meo, directeur général de Kering, en réunion interne près de Florence.",
+   "say": "On y entend Luca dé Méo, directeur général de Kéring, en réunion interne près de Florence.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.68,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "FLORENCE",
+     "right": "DÉBUT DÉCEMBRE",
+     "tag": "RÉUNION INTERNE",
+     "headline": "Le directeur général de Kering filmé en réunion interne au siège de Gucci",
+     "highlight": "réunion interne",
+     "sub": "Financial Times via L'essentiel · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Selon le Financial Times, il compare ses plus gros clients à des vaches qu'on trait « jusqu'à l'épuisement ».",
+   "say": "Selon le Financial Times, il compare ses plus gros clients à des vaches qu'on trait… jusqu'à l'épuisement.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 8,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 5,
+     "left": "FINANCIAL TIMES",
+     "right": "29-30 DÉC.",
+     "tag": "CITATION",
+     "headline": "« Comme traire des vaches jusqu'à l'épuisement »",
+     "highlight": "traire des vaches",
+     "sub": "propos rapportés, vérifiés par le FT auprès de participants"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : il les décrit comme des « fous », prêts à dépenser jusqu'à 100 000 € par an.",
+   "say": "Et ce n'est pas le pire : il les décrit comme des fous, prêts à dépenser jusqu'à cent mille euros par an.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "KER",
+     "kicker": "LES « VIC » DE GUCCI",
+     "value_from": 0,
+     "value_to": 100000,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": "",
+     "color": "white",
+     "pill": "EUROS PAR AN ET PAR CLIENT",
+     "desc": "« fous » prêts à dépenser 20 000 à 100 000 € · Financial Times via L'essentiel · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… pourquoi quelques phrases font-elles autant de dégâts ?",
+   "say": "Alors… pourquoi quelques phrases font-elles autant de dégâts ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI AUTANT",
+      "DE DÉGÂTS ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce scandale, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce scandale, je le suis en direct sur mon Télégram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0.035
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce qu'elles touchent le point sensible de Gucci : ses prix.",
+   "say": "Parce qu'elles touchent le point sensible de Goutchi : ses prix.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE POINT SENSIBLE :",
+      "LES PRIX"
+     ],
+     "at_word": 4
+    }
+   ]
+  },
+  {
+   "text": "Le sac GG Marmont est passé d'un peu plus de 1 700 € à 2 300 €.",
+   "say": "Le sac G.G. Marmont est passé d'un peu plus de mille sept cents euros à deux mille trois cents euros.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "SAC GG MARMONT · AVANT",
+      "logo": "KER",
+      "value_to": 1700,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " €",
+      "color": "white",
+      "desc": "un peu plus de 1 700 €"
+     },
+     "b_at_word": 12,
+     "b": {
+      "kicker": "APRÈS LES HAUSSES",
+      "logo": "KER",
+      "value_to": 2300,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " €",
+      "color": "red",
+      "desc": "≈ +35 % · Financial Times via L'essentiel · 30 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Pendant que le coût du cuir aurait été divisé par deux, selon une dirigeante de Gucci.",
+   "say": "Pendant que le coût du cuir aurait été divisé par deux, selon une dirigeante de Goutchi.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE CUIR :",
+      "COÛT DIVISÉ PAR 2"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "selon Francesca Bellettini, enregistrement antérieur · Financial Times via L'essentiel · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Au troisième trimestre, les ventes de Gucci ont encore reculé de 6 %.",
+   "say": "Au troisième trimestre, les ventes de Goutchi ont encore reculé de six pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "KER",
+     "kicker": "GUCCI · VENTES T3 2026",
+     "value_from": 0,
+     "value_to": -6,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "1,29 MD€ · 3E ANNÉE DE BAISSE",
+     "desc": "ABC Bourse · 22 oct. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Kering prévoit au moins 125 fermetures nettes de magasins en 2026.",
+   "say": "Et Kéring prévoit au moins cent vingt-cinq fermetures nettes de magasins cette année.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "AU MOINS 125",
+      "MAGASINS FERMÉS"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "fermetures nettes prévues en 2026 · ABC Bourse · 22 oct. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En un an, l'action a perdu près de la moitié de sa valeur, sous son plancher du Brexit.",
+   "say": "En un an, l'action a perdu près de la moitié de sa valeur, sous son plancher du Brexit.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.7,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "KER",
+     "kicker": "ACTION KERING · SUR UN AN",
+     "value_from": 0,
+     "value_to": -49,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "SOUS SON PLANCHER DU BREXIT (2016)",
+     "desc": "148,78 € en 2016 · 145,68 € ce matin · Idéal Investisseur · 24-29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Gucci assure que ces extraits ne reflètent pas l'ensemble des échanges.",
+   "say": "Goutchi assure que ces extraits ne reflètent pas l'ensemble des échanges.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "GUCCI",
+     "right": "30 DÉC.",
+     "tag": "RÉPONSE",
+     "headline": "Les extraits « ne reflètent pas l'ensemble des discussions »",
+     "highlight": "ne reflètent pas",
+     "sub": "Financial Times via L'essentiel · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais en Italie, l'association Codacons demande à l'autorité de la concurrence de vérifier si les clients ont été trompés.",
+   "say": "Mais en Italie, l'association Codacons demande à l'autorité de la concurrence de vérifier si les clients ont été trompés.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "L'ITALIE SAISIT",
+      "LA CONCURRENCE"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "demande de l'association de consommateurs Codacons · Financial Times via L'essentiel · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : les résultats annuels de Kering, le 10 février.",
+   "say": "Prochain rendez-vous : les résultats annuels de Kéring, le dix février.",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.6,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "PROCHAIN RENDEZ-VOUS · 10 FÉVRIER 2027",
+     "until_beat": 0
+    },
+    {
+     "type": "stock",
+     "key": "KER",
+     "name": "Kering",
+     "sub": "résultats annuels · 10 février 2027 (XTB)",
+     "pct": "J-42",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "Simple maladresse… ou vraie fissure dans le modèle du luxe ?",
+   "say": "Simple maladresse… ou vraie fissure dans le modèle du luxe ?",
+   "bg": {
+    "clip": "b17.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "MALADRESSE…",
+      "OU FISSURE DU LUXE ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ce que je viens de te raconter, mes abonnés l'ont lu avant tout le monde. Sur mon canal Telegram gratuit, je décortique l'actu géopolitique et financière, j'analyse des actions en détail et je partage mes opportunités en temps réel. Plus de 22 000 personnes y sont déjà. Le lien est en bio.",
+   "say": "Ce que je viens de te raconter, mes abonnés l'ont lu avant tout le monde. Sur mon canal Télégram gratuit, je décortique l'actu géopolitique et financière, j'analyse des actions en détail et je partage mes opportunités en temps réel. Plus de vingt-deux mille personnes y sont déjà. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Kering, Gucci et les « vaches à traire » : ce qu'il faut retenir",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 41,
+     "bio_at_word": 50,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

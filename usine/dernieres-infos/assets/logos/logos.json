@@ -1139,5 +1139,12 @@
   "img": "SPX.png",
   "tile": "#121A24",
   "fit": "80%"
+ },
+ "CAC": {
+  "name": "CAC 40",
+  "ticker": "Indice",
+  "img": "CAC.png",
+  "tile": "#121A24",
+  "fit": "80%"
  }
 }
