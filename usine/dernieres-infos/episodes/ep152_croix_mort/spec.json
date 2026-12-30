@@ -1,0 +1,566 @@
+{
+ "id": "ep152_croix_mort",
+ "date_label": "30 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "chip",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "22 000 personnes ont déjà une longueur d'avance, il ne manque plus que toi",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+  "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take--30-december-2026-30122026",
+  "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Tout le monde regarde Nvidia. Le vrai signal, presque personne n'en parle.",
+   "say": "Tout le monde regarde Nvidia. Le vrai signal, presque personne n'en parle.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 30 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "stock",
+     "key": "NVDA",
+     "name": "Nvidia",
+     "sub": "≈ −25 % depuis janvier",
+     "pct": "−1,2 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 4
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE VRAI SIGNAL",
+      "EST AILLEURS"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Mardi, une « croix de la mort » est apparue sur le S&P 500.",
+   "say": "Mardi, une croix de la mort est apparue sur le S. and P. cinq cents.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CROIX DE LA MORT",
+      "SUR LE S&P 500"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "stock",
+     "key": "SPX",
+     "name": "S&P 500",
+     "sub": "clôture mar. 29/12 · 7 393,40 pts",
+     "pct": "−0,3 %",
+     "up": false,
+     "y": 1480,
+     "at_word": 10
+    },
+    {
+     "type": "source",
+     "text": "StockTitan · 29 déc. 2026 · Saxo · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Une première depuis avril 2025.",
+   "say": "Une première depuis avril deux mille vingt-cinq.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_gauge",
+     "kicker": "« DEATH CROSS » · S&P 500",
+     "pill": "1RE FOIS DEPUIS AVRIL 2025",
+     "desc": "moyenne 50 jours sous moyenne 200 jours · StockTitan · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Concrètement : la moyenne des 50 dernières séances passe sous celle des 200.",
+   "say": "Concrètement : la moyenne des cinquante dernières séances passe sous celle des deux cents.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "MOYENNE COURTE",
+      "logo": "SPX",
+      "value_to": 50,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " j",
+      "color": "red",
+      "desc": "passe dessous ↓"
+     },
+     "b_at_word": 11,
+     "b": {
+      "kicker": "MOYENNE LONGUE",
+      "logo": "SPX",
+      "value_to": 200,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " j",
+      "color": "white",
+      "desc": "S&P 500 · Saxo · 30 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Beaucoup de traders y voient un signal de faiblesse.",
+   "say": "Beaucoup de traders y voient un signal de faiblesse.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN SIGNAL",
+      "DE FAIBLESSE"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "lecture d'une partie des traders · StockTitan · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : mardi, Micron a chuté de 4,5 %, Nvidia de 1,2 %.",
+   "say": "Et ce n'est pas le pire : mardi, Micron a chuté de plus de quatre pour cent, Nvidia de plus d'un pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · CLÔTURE MAR. 29/12",
+     "rows": [
+      {
+       "name": "Micron",
+       "key": "MU",
+       "pct": "−4,5 %",
+       "at_word": 7,
+       "up": false
+      },
+      {
+       "name": "Nvidia",
+       "key": "NVDA",
+       "pct": "−1,2 %",
+       "at_word": 12,
+       "up": false
+      },
+      {
+       "name": "Alphabet",
+       "key": "GOOGL",
+       "pct": "−1,6 %",
+       "at_word": 13,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "AP via BNN Bloomberg · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Nvidia a perdu environ 25 % depuis janvier, après son record d'octobre.",
+   "say": "Nvidia a perdu environ vingt-cinq pour cent depuis janvier, après son record d'octobre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b6.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "NVDA",
+     "kicker": "NVIDIA · DEPUIS JANVIER 2026",
+     "value_from": 0,
+     "value_to": -25,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " %",
+     "color": "red",
+     "pill": "APRÈS SON RECORD D'OCTOBRE",
+     "desc": "AP via BNN Bloomberg · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… qui tire vraiment Wall Street vers le bas ?",
+   "say": "Alors… qui tire vraiment Wall Street vers le bas ?",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI TIRE WALL STREET",
+      "VERS LE BAS ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce signal, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce signal, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Le suspect numéro un : le taux à 10 ans américain.",
+   "say": "Le suspect numéro un : le taux à dix ans américain.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "SUSPECT N°1 :",
+      "LE TAUX À 10 ANS"
+     ],
+     "at_word": 1
+    },
+    {
+     "type": "stock",
+     "key": "USD",
+     "name": "Taux US à 10 ans",
+     "sub": "clôture 5,06 % · mar. 29/12",
+     "pct": "5,06 %",
+     "up": false,
+     "y": 1480,
+     "at_word": 5
+    }
+   ]
+  },
+  {
+   "text": "Il a touché 5,10 % en séance, son plus haut depuis près de quatre semaines.",
+   "say": "Il a dépassé cinq pour cent en séance, son plus haut depuis près de quatre semaines.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "TAUX US À 10 ANS · MAR. 29/12",
+     "value_from": 4.9,
+     "value_to": 5.1,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "PLUS HAUT DEPUIS PRÈS DE 4 SEMAINES",
+     "desc": "plus haut en séance · clôture 5,06 % · AP via BNN Bloomberg · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Quand l'État américain paie plus de 5 % pour emprunter, les actions chères attirent moins.",
+   "say": "Quand l'État américain paie plus de cinq pour cent pour emprunter, les actions chères attirent moins.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "OBLIGATIONS > 5 %",
+      "ACTIONS CHÈRES −"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "taux 10 ans 5,06 %, 30 ans 5,46 % · Saxo · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Deuxième coup : vendredi, une loi américaine durcit l'accès de la Chine aux puces avancées.",
+   "say": "Deuxième coup : vendredi, une loi américaine durcit l'accès de la Chine aux puces avancées.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b12.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b12b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 10
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 4,
+     "left": "WASHINGTON",
+     "right": "VENDREDI",
+     "tag": "PUCES & CHINE",
+     "headline": "Une loi américaine durcit l'accès de la Chine aux puces et machines avancées",
+     "highlight": "puces et machines avancées",
+     "sub": "AP via BNN Bloomberg · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le moral des ménages américains a chuté de 10 points en décembre.",
+   "say": "Et le moral des ménages américains a chuté de dix points en décembre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "MÉNAGES US · NOV.",
+      "logo": "USD",
+      "value_to": 102.4,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": "",
+      "color": "white",
+      "desc": "Conference Board"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "DÉCEMBRE 2026",
+      "logo": "USD",
+      "value_to": 92.2,
+      "decimals": 1,
+      "prefix": "",
+      "suffix": "",
+      "color": "red",
+      "desc": "−10,2 points · Saxo · 30 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Pourtant, le S&P 500 gagne encore environ 8 % sur l'année.",
+   "say": "Pourtant, le S. and P. cinq cents gagne encore environ huit pour cent sur l'année.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "SPX",
+     "name": "S&P 500",
+     "sub": "à 5,5 % de son record d'octobre",
+     "pct": "≈ +8 % EN 2026",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "AP via BNN Bloomberg · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce soir à 20 h, la Fed publie le compte rendu de sa réunion de décembre, celle de la hausse des taux.",
+   "say": "Ce soir à vingt heures, la Fed publie le compte rendu de sa réunion de décembre, celle de la hausse des taux.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "CE SOIR · 20 H (PARIS) · MINUTES DE LA FED",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CE SOIR 20 H :",
+      "LES MINUTES DE LA FED"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "réunion de décembre, hausse des taux · AP via BNN Bloomberg · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Simple coup de froid de fin d'année… ou début d'une vraie correction ?",
+   "say": "Simple coup de froid de fin d'année… ou début d'une vraie correction ?",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUP DE FROID…",
+      "OU CORRECTION ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ce genre de signal, la plupart le découvrent trop tard. Plus de 22 000 personnes ont déjà une longueur d'avance sur mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Il ne manque plus que toi : lien en bio.",
+   "say": "Ce genre de signal, la plupart le découvrent trop tard. Plus de vingt-deux mille personnes ont déjà une longueur d'avance sur mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Il ne manque plus que toi : lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Croix de la mort sur le S&P 500 : ce que ça change vraiment",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 12,
+     "bio_at_word": 47,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

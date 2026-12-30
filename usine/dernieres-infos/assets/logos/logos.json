@@ -1132,5 +1132,12 @@
   "img": "KRW.png",
   "tile": "#121A24",
   "fit": "80%"
+ },
+ "SPX": {
+  "name": "S&P 500",
+  "ticker": "Indice",
+  "img": "SPX.png",
+  "tile": "#121A24",
+  "fit": "80%"
  }
 }
