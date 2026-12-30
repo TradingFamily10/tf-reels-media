@@ -1,0 +1,474 @@
+{
+ "id": "ep154_gemini_cyber",
+ "date_label": "30 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "logowall",
+ "hook_formula": "le jour où",
+ "cta_angle": "La prochaine secousse, tu veux la subir ou la voir venir ?",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html",
+  "https://www.fool.com/investing/2026/12/29/why-fortinet-stock-is-up-today/",
+  "https://thereader.ai/news/market/google-gemini-breach-sends-cybersecurity-stocks-higher-6b347bf8f296fb12e3f0375d",
+  "https://tradingkey.com/analysis/stocks/us-stocks/262365132-palo-alto-stock-forecast-panw-514-31-fibonacci-resistance-gemini-breach-record-close-119-times-earnings-468-42-support-december-30-2026-tradingkey",
+  "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+  "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+  "https://premarketdaily.com/2026/12/30/benchmark-treasury-yield-above-5-sets-the-bar-for-stocks-before-fed-minutes/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Le jour où un hacker a volé le code de deux I.A. de Google… ce sont les actions de cybersécurité qui ont bondi.",
+   "say": "Le jour où un hacker a volé le code de deux I.A. de Google… ce sont les actions de cybersécurité qui ont bondi.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b0.mp4",
+     "ss": 1,
+     "cx": 0.4,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 30 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "screen_logos",
+     "kicker": "CYBERSÉCURITÉ · CE MATIN",
+     "value_from": 0,
+     "value_to": 3.8,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "FORTINET CE MATIN, APRÈS LE VOL CHEZ GOOGLE",
+     "keys": [
+      "GOOGL",
+      "CRWD",
+      "PANW",
+      "FTNT"
+     ],
+     "desc": "Alphabet · CrowdStrike · Palo Alto Networks · Fortinet · Reuters via Yahoo Finance · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mardi, Fortinet a pris 2,6 %. Palo Alto a clôturé à un record, 507,71 $.",
+   "say": "Mardi, Fortinet a pris plus de deux pour cent. Palo Alto a clôturé à un record, plus de cinq cents dollars.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.55,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "FORTINET · MAR. 29/12",
+      "logo": "FTNT",
+      "value_to": 2.57,
+      "decimals": 2,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "clôture 208,01 $ · Motley Fool · 29 déc. 2026"
+     },
+     "b_at_word": 5,
+     "b": {
+      "kicker": "PALO ALTO · RECORD DE CLÔTURE",
+      "logo": "PANW",
+      "value_to": 507.71,
+      "decimals": 2,
+      "prefix": "",
+      "suffix": " $",
+      "color": "gold",
+      "desc": "+1,52 % le 29/12 · TradingKey · 30 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : ce matin, avant Wall Street, CrowdStrike et Palo Alto prenaient encore 3,7 %.",
+   "say": "Et ce n'est pas le pire : ce matin, avant Wall Street, CrowdStrike et Palo Alto prenaient encore près de quatre pour cent.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ET CE N'EST",
+      "PAS LE PIRE"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "CRWD",
+     "name": "CrowdStrike",
+     "sub": "avant-Bourse · mer. 30/12",
+     "pct": "+3,7 %",
+     "up": true,
+     "y": 1320,
+     "at_word": 11
+    },
+    {
+     "type": "stock",
+     "key": "PANW",
+     "name": "Palo Alto Networks",
+     "sub": "avant-Bourse · Reuters via Yahoo Finance · 30 déc. 2026",
+     "pct": "+3,7 %",
+     "up": true,
+     "y": 1540,
+     "at_word": 13
+    }
+   ]
+  },
+  {
+   "text": "Que s'est-il passé ? Les 24 et 25 décembre, un pirate entre dans un environnement de test de Google.",
+   "say": "Que s'est-il passé ? Le vingt-quatre et le vingt-cinq décembre, un pirate entre dans un environnement de test de Google.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "24 ET 25",
+      "DÉCEMBRE"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "environnement de test cloud hébergeant les modèles Gemini · BleepingComputer · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Il exploite une faille liée aux identifiants d'un employé.",
+   "say": "Il exploite une faille liée aux identifiants d'un employé.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "GOOGLE",
+     "right": "29 DÉC. 2026",
+     "tag": "INTRUSION",
+     "headline": "Le pirate a exploité une faille liée aux identifiants d'un employé",
+     "highlight": "identifiants d'un employé",
+     "sub": "BleepingComputer · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et il repart avec le code de deux modèles : Gemini 4 Hydrogen et Gemini 4 Carbon.",
+   "say": "Et il repart avec le code de deux modèles : Gémini quatre Hydrogène, et Gémini quatre Carbone.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.45,
+      "inset": 0
+     },
+     {
+      "clip": "b6b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "GEMINI 4 HYDROGEN",
+      "GEMINI 4 CARBON"
+     ],
+     "at_word": 9
+    },
+    {
+     "type": "stock",
+     "key": "GOOGL",
+     "name": "Google",
+     "sub": "code de 2 modèles d'IA volé",
+     "y": 1500,
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "text": "Alors… pourquoi ce vol fait-il monter d'autres actions ?",
+   "say": "Alors… pourquoi ce vol fait-il monter d'autres actions ?",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0.035
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI LES AUTRES",
+      "EN PROFITENT ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce dossier, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce dossier, je le suis en direct sur mon Télégram. Lien en bio.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "La réponse tient en une phrase : si Google peut se faire voler, tout le monde peut.",
+   "say": "La réponse tient en une phrase : si Google peut se faire voler… tout le monde peut.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "SI GOOGLE TOMBE…",
+      "TOUT LE MONDE PEUT"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Fortinet affiche déjà environ 44 % de hausse sur le seul mois de décembre.",
+   "say": "Fortinet affiche déjà environ quarante-quatre pour cent de hausse sur le seul mois de décembre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.62,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "FTNT",
+     "kicker": "FORTINET · DÉCEMBRE 2026",
+     "value_from": 0,
+     "value_to": 44,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "SUR LE SEUL MOIS DE DÉCEMBRE",
+     "desc": "environ +44 % au 29 déc. · Motley Fool · 29 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais voici le détail qui glace : Carbon a des capacités avancées en cybersécurité.",
+   "say": "Mais voici le détail qui glace : Carbone a des capacités avancées en cybersécurité.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 18,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "CARBON :",
+      "EXPERT EN CYBER"
+     ],
+     "at_word": 6
+    }
+   ]
+  },
+  {
+   "text": "Google le gardait loin du public, pour des raisons de sécurité.",
+   "say": "Google le gardait loin du public, pour des raisons de sécurité.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "GARDÉ LOIN",
+      "DU PUBLIC"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "Carbon, lancé fin octobre, non diffusé au public pour raisons de sécurité · ABC News · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le FBI enquête, selon le Financial Times, et Alphabet a déclaré l'incident au gendarme de la Bourse américaine.",
+   "say": "Le F.B.I. enquête, selon le Financial Times, et Alphabet a déclaré l'incident au gendarme de la Bourse américaine.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 1,
+     "left": "WASHINGTON",
+     "right": "30 DÉC. 2026",
+     "tag": "ENQUÊTE",
+     "headline": "Le FBI enquête, Alphabet déclare l'incident à la SEC",
+     "highlight": "Le FBI enquête",
+     "sub": "Financial Times via ABC News · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain rendez-vous : ce soir à 20 h, les minutes de la Fed, avec un marché qui parie à 85 % sur une hausse des taux en janvier.",
+   "say": "Prochain rendez-vous : ce soir à vingt heures, les minutes de la Fed, avec un marché qui parie à quatre-vingt-cinq pour cent sur une hausse des taux en janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b16.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "CE SOIR 20 H (PARIS) · MINUTES DE LA FED",
+     "until_beat": 0
+    },
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "HAUSSE DES TAUX EN JANVIER ?",
+     "value_from": 0,
+     "value_to": 85,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " %",
+     "color": "gold",
+     "pill": "PROBABILITÉ SELON LE MARCHÉ",
+     "desc": "CME FedWatch · Reuters via Yahoo Finance · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, l'I.A. sera-t-elle la meilleure alliée des hackers… ou leur cible préférée ?",
+   "say": "Alors, l'I.A. sera-t-elle la meilleure alliée des hackers… ou leur cible préférée ?",
+   "bg": {
+    "clip": "b17.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "ALLIÉE DES HACKERS…",
+      "OU LEUR CIBLE ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "La prochaine secousse, tu veux la subir ou la voir venir ? Sur mon canal Telegram gratuit, je décortique l'actu géopolitique et financière, avec mes analyses d'actions détaillées et mes opportunités en temps réel. On est déjà plus de 22 000. Le lien est en bio.",
+   "say": "La prochaine secousse, tu veux la subir… ou la voir venir ? Sur mon canal Télégram gratuit, je décortique l'actu géopolitique et financière, avec mes analyses d'actions détaillées et mes opportunités en temps réel. On est déjà plus de vingt-deux mille. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Vol de code chez Google : pourquoi la cybersécurité grimpe",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 38,
+     "bio_at_word": 43,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

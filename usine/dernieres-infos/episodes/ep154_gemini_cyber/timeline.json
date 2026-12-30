@@ -1,0 +1,3685 @@
+{
+ "fps": 30,
+ "duration": 85.241,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 5.781,
+   "w0": 0,
+   "w1": 22,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 5.841,
+   "end": 11.309,
+   "w0": 23,
+   "w1": 35,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 11.369,
+   "end": 16.985,
+   "w0": 36,
+   "w1": 53,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 17.045,
+   "end": 22.393,
+   "w0": 54,
+   "w1": 71,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 22.453,
+   "end": 25.336,
+   "w0": 72,
+   "w1": 80,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 25.396,
+   "end": 30.417,
+   "w0": 81,
+   "w1": 96,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 30.477,
+   "end": 33.193,
+   "w0": 97,
+   "w1": 104,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 33.253,
+   "end": 36.719,
+   "w0": 105,
+   "w1": 117,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 36.779,
+   "end": 40.547,
+   "w0": 118,
+   "w1": 133,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 40.607,
+   "end": 45.094,
+   "w0": 134,
+   "w1": 146,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 45.154,
+   "end": 49.946,
+   "w0": 147,
+   "w1": 159,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 50.006,
+   "end": 53.056,
+   "w0": 160,
+   "w1": 170,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 53.116,
+   "end": 59.296,
+   "w0": 171,
+   "w1": 188,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 59.356,
+   "end": 66.479,
+   "w0": 189,
+   "w1": 214,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 66.539,
+   "end": 70.454,
+   "w0": 215,
+   "w1": 226,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 70.514,
+   "end": 83.931,
+   "w0": 227,
+   "w1": 270,
+   "voice": "episodes/ep154_gemini_cyber/voice/beat_15.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "Le",
+   "start": 0.0,
+   "end": 0.16,
+   "beat": 0
+  },
+  {
+   "w": "jour",
+   "start": 0.16,
+   "end": 0.38,
+   "beat": 0
+  },
+  {
+   "w": "où",
+   "start": 0.38,
+   "end": 0.54,
+   "beat": 0
+  },
+  {
+   "w": "un",
+   "start": 0.54,
+   "end": 0.66,
+   "beat": 0
+  },
+  {
+   "w": "hacker",
+   "start": 0.66,
+   "end": 0.98,
+   "beat": 0
+  },
+  {
+   "w": "a",
+   "start": 0.98,
+   "end": 1.34,
+   "beat": 0
+  },
+  {
+   "w": "volé",
+   "start": 1.34,
+   "end": 1.58,
+   "beat": 0
+  },
+  {
+   "w": "le",
+   "start": 1.58,
+   "end": 1.66,
+   "beat": 0
+  },
+  {
+   "w": "code",
+   "start": 1.66,
+   "end": 1.92,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 1.92,
+   "end": 2.16,
+   "beat": 0
+  },
+  {
+   "w": "deux",
+   "start": 2.16,
+   "end": 2.41,
+   "beat": 0
+  },
+  {
+   "w": "I.A.",
+   "start": 2.41,
+   "end": 2.66,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 2.66,
+   "end": 2.8,
+   "beat": 0
+  },
+  {
+   "w": "Google…",
+   "start": 2.8,
+   "end": 3.08,
+   "beat": 0
+  },
+  {
+   "w": "ce",
+   "start": 3.32,
+   "end": 3.5,
+   "beat": 0
+  },
+  {
+   "w": "sont",
+   "start": 3.5,
+   "end": 3.64,
+   "beat": 0
+  },
+  {
+   "w": "les",
+   "start": 3.64,
+   "end": 3.74,
+   "beat": 0
+  },
+  {
+   "w": "actions",
+   "start": 3.74,
+   "end": 4.0,
+   "beat": 0
+  },
+  {
+   "w": "de",
+   "start": 4.0,
+   "end": 4.18,
+   "beat": 0
+  },
+  {
+   "w": "cybersécurité",
+   "start": 4.42,
+   "end": 4.88,
+   "beat": 0
+  },
+  {
+   "w": "qui",
+   "start": 4.88,
+   "end": 5.2,
+   "beat": 0
+  },
+  {
+   "w": "ont",
+   "start": 5.2,
+   "end": 5.34,
+   "beat": 0
+  },
+  {
+   "w": "bondi.",
+   "start": 5.34,
+   "end": 5.76,
+   "beat": 0
+  },
+  {
+   "w": "Mardi,",
+   "start": 5.841,
+   "end": 6.301,
+   "beat": 1
+  },
+  {
+   "w": "Fortinet",
+   "start": 6.501,
+   "end": 6.901,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 6.901,
+   "end": 7.181,
+   "beat": 1
+  },
+  {
+   "w": "pris",
+   "start": 7.181,
+   "end": 7.301,
+   "beat": 1
+  },
+  {
+   "w": "2,6 %.",
+   "start": 7.621,
+   "end": 8.181,
+   "beat": 1
+  },
+  {
+   "w": "Palo",
+   "start": 8.181,
+   "end": 8.481,
+   "beat": 1
+  },
+  {
+   "w": "Alto",
+   "start": 8.481,
+   "end": 8.681,
+   "beat": 1
+  },
+  {
+   "w": "a",
+   "start": 8.681,
+   "end": 8.861,
+   "beat": 1
+  },
+  {
+   "w": "clôturé",
+   "start": 8.861,
+   "end": 9.361,
+   "beat": 1
+  },
+  {
+   "w": "à",
+   "start": 9.361,
+   "end": 9.361,
+   "beat": 1
+  },
+  {
+   "w": "un",
+   "start": 9.361,
+   "end": 9.561,
+   "beat": 1
+  },
+  {
+   "w": "record,",
+   "start": 9.561,
+   "end": 9.961,
+   "beat": 1
+  },
+  {
+   "w": "507,71 $.",
+   "start": 9.961,
+   "end": 11.081,
+   "beat": 1
+  },
+  {
+   "w": "Et",
+   "start": 11.369,
+   "end": 11.489,
+   "beat": 2
+  },
+  {
+   "w": "ce",
+   "start": 11.489,
+   "end": 11.589,
+   "beat": 2
+  },
+  {
+   "w": "n'est",
+   "start": 11.649,
+   "end": 11.729,
+   "beat": 2
+  },
+  {
+   "w": "pas",
+   "start": 11.729,
+   "end": 11.829,
+   "beat": 2
+  },
+  {
+   "w": "le",
+   "start": 11.829,
+   "end": 11.949,
+   "beat": 2
+  },
+  {
+   "w": "pire :",
+   "start": 11.949,
+   "end": 12.349,
+   "beat": 2
+  },
+  {
+   "w": "ce",
+   "start": 12.469,
+   "end": 12.609,
+   "beat": 2
+  },
+  {
+   "w": "matin,",
+   "start": 12.609,
+   "end": 12.909,
+   "beat": 2
+  },
+  {
+   "w": "avant",
+   "start": 13.109,
+   "end": 13.269,
+   "beat": 2
+  },
+  {
+   "w": "Wall",
+   "start": 13.269,
+   "end": 13.489,
+   "beat": 2
+  },
+  {
+   "w": "Street,",
+   "start": 13.489,
+   "end": 13.749,
+   "beat": 2
+  },
+  {
+   "w": "CrowdStrike",
+   "start": 13.969,
+   "end": 14.609,
+   "beat": 2
+  },
+  {
+   "w": "et",
+   "start": 14.609,
+   "end": 14.789,
+   "beat": 2
+  },
+  {
+   "w": "Palo",
+   "start": 14.789,
+   "end": 15.069,
+   "beat": 2
+  },
+  {
+   "w": "Alto",
+   "start": 15.069,
+   "end": 15.309,
+   "beat": 2
+  },
+  {
+   "w": "prenaient",
+   "start": 15.309,
+   "end": 15.949,
+   "beat": 2
+  },
+  {
+   "w": "encore",
+   "start": 15.949,
+   "end": 15.949,
+   "beat": 2
+  },
+  {
+   "w": "3,7 %.",
+   "start": 15.949,
+   "end": 16.729,
+   "beat": 2
+  },
+  {
+   "w": "Que",
+   "start": 17.045,
+   "end": 17.165,
+   "beat": 3
+  },
+  {
+   "w": "s'est-il",
+   "start": 17.285,
+   "end": 17.325,
+   "beat": 3
+  },
+  {
+   "w": "passé ?",
+   "start": 17.445,
+   "end": 17.745,
+   "beat": 3
+  },
+  {
+   "w": "Les",
+   "start": 17.885,
+   "end": 17.965,
+   "beat": 3
+  },
+  {
+   "w": "24",
+   "start": 17.965,
+   "end": 18.345,
+   "beat": 3
+  },
+  {
+   "w": "et",
+   "start": 18.345,
+   "end": 18.545,
+   "beat": 3
+  },
+  {
+   "w": "25",
+   "start": 18.605,
+   "end": 18.945,
+   "beat": 3
+  },
+  {
+   "w": "décembre,",
+   "start": 18.945,
+   "end": 19.505,
+   "beat": 3
+  },
+  {
+   "w": "un",
+   "start": 19.585,
+   "end": 19.665,
+   "beat": 3
+  },
+  {
+   "w": "pirate",
+   "start": 19.665,
+   "end": 19.925,
+   "beat": 3
+  },
+  {
+   "w": "entre",
+   "start": 19.925,
+   "end": 20.305,
+   "beat": 3
+  },
+  {
+   "w": "dans",
+   "start": 20.305,
+   "end": 20.505,
+   "beat": 3
+  },
+  {
+   "w": "un",
+   "start": 20.505,
+   "end": 20.685,
+   "beat": 3
+  },
+  {
+   "w": "environnement",
+   "start": 20.685,
+   "end": 21.225,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 21.225,
+   "end": 21.345,
+   "beat": 3
+  },
+  {
+   "w": "test",
+   "start": 21.345,
+   "end": 21.585,
+   "beat": 3
+  },
+  {
+   "w": "de",
+   "start": 21.585,
+   "end": 21.865,
+   "beat": 3
+  },
+  {
+   "w": "Google.",
+   "start": 21.865,
+   "end": 22.085,
+   "beat": 3
+  },
+  {
+   "w": "Il",
+   "start": 22.453,
+   "end": 22.593,
+   "beat": 4
+  },
+  {
+   "w": "exploite",
+   "start": 22.593,
+   "end": 23.013,
+   "beat": 4
+  },
+  {
+   "w": "une",
+   "start": 23.013,
+   "end": 23.153,
+   "beat": 4
+  },
+  {
+   "w": "faille",
+   "start": 23.153,
+   "end": 23.533,
+   "beat": 4
+  },
+  {
+   "w": "liée",
+   "start": 23.533,
+   "end": 23.933,
+   "beat": 4
+  },
+  {
+   "w": "aux",
+   "start": 23.933,
+   "end": 24.033,
+   "beat": 4
+  },
+  {
+   "w": "identifiants",
+   "start": 24.033,
+   "end": 24.653,
+   "beat": 4
+  },
+  {
+   "w": "d'un",
+   "start": 24.733,
+   "end": 24.813,
+   "beat": 4
+  },
+  {
+   "w": "employé.",
+   "start": 24.813,
+   "end": 25.273,
+   "beat": 4
+  },
+  {
+   "w": "Et",
+   "start": 25.396,
+   "end": 25.536,
+   "beat": 5
+  },
+  {
+   "w": "il",
+   "start": 25.536,
+   "end": 25.636,
+   "beat": 5
+  },
+  {
+   "w": "repart",
+   "start": 25.636,
+   "end": 26.016,
+   "beat": 5
+  },
+  {
+   "w": "avec",
+   "start": 26.016,
+   "end": 26.156,
+   "beat": 5
+  },
+  {
+   "w": "le",
+   "start": 26.156,
+   "end": 26.356,
+   "beat": 5
+  },
+  {
+   "w": "code",
+   "start": 26.356,
+   "end": 26.616,
+   "beat": 5
+  },
+  {
+   "w": "de",
+   "start": 26.616,
+   "end": 26.836,
+   "beat": 5
+  },
+  {
+   "w": "deux",
+   "start": 26.836,
+   "end": 27.056,
+   "beat": 5
+  },
+  {
+   "w": "modèles :",
+   "start": 27.056,
+   "end": 27.496,
+   "beat": 5
+  },
+  {
+   "w": "Gemini",
+   "start": 27.496,
+   "end": 28.276,
+   "beat": 5
+  },
+  {
+   "w": "4",
+   "start": 28.276,
+   "end": 28.276,
+   "beat": 5
+  },
+  {
+   "w": "Hydrogen",
+   "start": 28.276,
+   "end": 28.996,
+   "beat": 5
+  },
+  {
+   "w": "et",
+   "start": 28.996,
+   "end": 29.136,
+   "beat": 5
+  },
+  {
+   "w": "Gemini",
+   "start": 29.136,
+   "end": 29.836,
+   "beat": 5
+  },
+  {
+   "w": "4",
+   "start": 29.836,
+   "end": 29.836,
+   "beat": 5
+  },
+  {
+   "w": "Carbon.",
+   "start": 29.836,
+   "end": 30.116,
+   "beat": 5
+  },
+  {
+   "w": "Alors…",
+   "start": 30.477,
+   "end": 30.677,
+   "beat": 6
+  },
+  {
+   "w": "pourquoi",
+   "start": 30.677,
+   "end": 31.097,
+   "beat": 6
+  },
+  {
+   "w": "ce",
+   "start": 31.097,
+   "end": 31.337,
+   "beat": 6
+  },
+  {
+   "w": "vol",
+   "start": 31.337,
+   "end": 31.597,
+   "beat": 6
+  },
+  {
+   "w": "fait-il",
+   "start": 31.597,
+   "end": 31.797,
+   "beat": 6
+  },
+  {
+   "w": "monter",
+   "start": 31.977,
+   "end": 32.297,
+   "beat": 6
+  },
+  {
+   "w": "d'autres",
+   "start": 32.577,
+   "end": 32.697,
+   "beat": 6
+  },
+  {
+   "w": "actions ?",
+   "start": 32.697,
+   "end": 33.037,
+   "beat": 6
+  },
+  {
+   "w": "Ce",
+   "start": 33.253,
+   "end": 33.453,
+   "beat": 7
+  },
+  {
+   "w": "dossier,",
+   "start": 33.453,
+   "end": 33.893,
+   "beat": 7
+  },
+  {
+   "w": "je",
+   "start": 33.893,
+   "end": 34.053,
+   "beat": 7
+  },
+  {
+   "w": "le",
+   "start": 34.053,
+   "end": 34.173,
+   "beat": 7
+  },
+  {
+   "w": "suis",
+   "start": 34.173,
+   "end": 34.353,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 34.353,
+   "end": 34.533,
+   "beat": 7
+  },
+  {
+   "w": "direct",
+   "start": 34.533,
+   "end": 34.813,
+   "beat": 7
+  },
+  {
+   "w": "sur",
+   "start": 34.813,
+   "end": 35.133,
+   "beat": 7
+  },
+  {
+   "w": "mon",
+   "start": 35.133,
+   "end": 35.273,
+   "beat": 7
+  },
+  {
+   "w": "Telegram.",
+   "start": 35.273,
+   "end": 35.993,
+   "beat": 7
+  },
+  {
+   "w": "Lien",
+   "start": 35.993,
+   "end": 36.153,
+   "beat": 7
+  },
+  {
+   "w": "en",
+   "start": 36.153,
+   "end": 36.433,
+   "beat": 7
+  },
+  {
+   "w": "bio.",
+   "start": 36.433,
+   "end": 36.613,
+   "beat": 7
+  },
+  {
+   "w": "La",
+   "start": 36.779,
+   "end": 36.939,
+   "beat": 8
+  },
+  {
+   "w": "réponse",
+   "start": 36.939,
+   "end": 37.259,
+   "beat": 8
+  },
+  {
+   "w": "tient",
+   "start": 37.259,
+   "end": 37.659,
+   "beat": 8
+  },
+  {
+   "w": "en",
+   "start": 37.659,
+   "end": 37.759,
+   "beat": 8
+  },
+  {
+   "w": "une",
+   "start": 37.759,
+   "end": 37.939,
+   "beat": 8
+  },
+  {
+   "w": "phrase :",
+   "start": 37.939,
+   "end": 38.339,
+   "beat": 8
+  },
+  {
+   "w": "si",
+   "start": 38.519,
+   "end": 38.639,
+   "beat": 8
+  },
+  {
+   "w": "Google",
+   "start": 38.639,
+   "end": 38.919,
+   "beat": 8
+  },
+  {
+   "w": "peut",
+   "start": 38.919,
+   "end": 39.179,
+   "beat": 8
+  },
+  {
+   "w": "se",
+   "start": 39.179,
+   "end": 39.319,
+   "beat": 8
+  },
+  {
+   "w": "faire",
+   "start": 39.319,
+   "end": 39.519,
+   "beat": 8
+  },
+  {
+   "w": "voler,",
+   "start": 39.519,
+   "end": 39.839,
+   "beat": 8
+  },
+  {
+   "w": "tout",
+   "start": 39.919,
+   "end": 40.019,
+   "beat": 8
+  },
+  {
+   "w": "le",
+   "start": 40.019,
+   "end": 40.139,
+   "beat": 8
+  },
+  {
+   "w": "monde",
+   "start": 40.139,
+   "end": 40.279,
+   "beat": 8
+  },
+  {
+   "w": "peut.",
+   "start": 40.279,
+   "end": 40.459,
+   "beat": 8
+  },
+  {
+   "w": "Fortinet",
+   "start": 40.607,
+   "end": 41.147,
+   "beat": 9
+  },
+  {
+   "w": "affiche",
+   "start": 41.147,
+   "end": 41.607,
+   "beat": 9
+  },
+  {
+   "w": "déjà",
+   "start": 41.607,
+   "end": 41.827,
+   "beat": 9
+  },
+  {
+   "w": "environ",
+   "start": 41.827,
+   "end": 42.047,
+   "beat": 9
+  },
+  {
+   "w": "44 %",
+   "start": 42.047,
+   "end": 42.627,
+   "beat": 9
+  },
+  {
+   "w": "de",
+   "start": 43.067,
+   "end": 43.327,
+   "beat": 9
+  },
+  {
+   "w": "hausse",
+   "start": 43.327,
+   "end": 43.727,
+   "beat": 9
+  },
+  {
+   "w": "sur",
+   "start": 43.727,
+   "end": 43.887,
+   "beat": 9
+  },
+  {
+   "w": "le",
+   "start": 43.887,
+   "end": 44.007,
+   "beat": 9
+  },
+  {
+   "w": "seul",
+   "start": 44.007,
+   "end": 44.247,
+   "beat": 9
+  },
+  {
+   "w": "mois",
+   "start": 44.247,
+   "end": 44.467,
+   "beat": 9
+  },
+  {
+   "w": "de",
+   "start": 44.467,
+   "end": 44.607,
+   "beat": 9
+  },
+  {
+   "w": "décembre.",
+   "start": 44.607,
+   "end": 45.067,
+   "beat": 9
+  },
+  {
+   "w": "Mais",
+   "start": 45.154,
+   "end": 45.334,
+   "beat": 10
+  },
+  {
+   "w": "voici",
+   "start": 45.334,
+   "end": 45.674,
+   "beat": 10
+  },
+  {
+   "w": "le",
+   "start": 45.674,
+   "end": 45.794,
+   "beat": 10
+  },
+  {
+   "w": "détail",
+   "start": 45.794,
+   "end": 46.114,
+   "beat": 10
+  },
+  {
+   "w": "qui",
+   "start": 46.114,
+   "end": 46.294,
+   "beat": 10
+  },
+  {
+   "w": "glace :",
+   "start": 46.294,
+   "end": 46.734,
+   "beat": 10
+  },
+  {
+   "w": "Carbon",
+   "start": 46.854,
+   "end": 47.354,
+   "beat": 10
+  },
+  {
+   "w": "a",
+   "start": 47.354,
+   "end": 47.494,
+   "beat": 10
+  },
+  {
+   "w": "des",
+   "start": 47.494,
+   "end": 47.594,
+   "beat": 10
+  },
+  {
+   "w": "capacités",
+   "start": 47.594,
+   "end": 48.134,
+   "beat": 10
+  },
+  {
+   "w": "avancées",
+   "start": 48.134,
+   "end": 48.774,
+   "beat": 10
+  },
+  {
+   "w": "en",
+   "start": 48.774,
+   "end": 48.954,
+   "beat": 10
+  },
+  {
+   "w": "cybersécurité.",
+   "start": 49.234,
+   "end": 49.594,
+   "beat": 10
+  },
+  {
+   "w": "Google",
+   "start": 50.006,
+   "end": 50.266,
+   "beat": 11
+  },
+  {
+   "w": "le",
+   "start": 50.266,
+   "end": 50.526,
+   "beat": 11
+  },
+  {
+   "w": "gardait",
+   "start": 50.526,
+   "end": 50.846,
+   "beat": 11
+  },
+  {
+   "w": "loin",
+   "start": 50.846,
+   "end": 51.046,
+   "beat": 11
+  },
+  {
+   "w": "du",
+   "start": 51.046,
+   "end": 51.226,
+   "beat": 11
+  },
+  {
+   "w": "public,",
+   "start": 51.226,
+   "end": 51.586,
+   "beat": 11
+  },
+  {
+   "w": "pour",
+   "start": 51.586,
+   "end": 51.826,
+   "beat": 11
+  },
+  {
+   "w": "des",
+   "start": 51.826,
+   "end": 51.986,
+   "beat": 11
+  },
+  {
+   "w": "raisons",
+   "start": 51.986,
+   "end": 52.286,
+   "beat": 11
+  },
+  {
+   "w": "de",
+   "start": 52.286,
+   "end": 52.386,
+   "beat": 11
+  },
+  {
+   "w": "sécurité.",
+   "start": 52.386,
+   "end": 52.666,
+   "beat": 11
+  },
+  {
+   "w": "Le",
+   "start": 53.116,
+   "end": 53.256,
+   "beat": 12
+  },
+  {
+   "w": "FBI",
+   "start": 53.256,
+   "end": 53.716,
+   "beat": 12
+  },
+  {
+   "w": "enquête,",
+   "start": 53.716,
+   "end": 54.416,
+   "beat": 12
+  },
+  {
+   "w": "selon",
+   "start": 54.576,
+   "end": 54.736,
+   "beat": 12
+  },
+  {
+   "w": "le",
+   "start": 54.736,
+   "end": 54.876,
+   "beat": 12
+  },
+  {
+   "w": "Financial",
+   "start": 54.876,
+   "end": 55.236,
+   "beat": 12
+  },
+  {
+   "w": "Times,",
+   "start": 55.236,
+   "end": 55.736,
+   "beat": 12
+  },
+  {
+   "w": "et",
+   "start": 55.736,
+   "end": 55.936,
+   "beat": 12
+  },
+  {
+   "w": "Alphabet",
+   "start": 55.936,
+   "end": 56.436,
+   "beat": 12
+  },
+  {
+   "w": "a",
+   "start": 56.616,
+   "end": 56.696,
+   "beat": 12
+  },
+  {
+   "w": "déclaré",
+   "start": 56.696,
+   "end": 57.116,
+   "beat": 12
+  },
+  {
+   "w": "l'incident",
+   "start": 57.216,
+   "end": 57.616,
+   "beat": 12
+  },
+  {
+   "w": "au",
+   "start": 57.616,
+   "end": 57.816,
+   "beat": 12
+  },
+  {
+   "w": "gendarme",
+   "start": 57.816,
+   "end": 58.236,
+   "beat": 12
+  },
+  {
+   "w": "de",
+   "start": 58.236,
+   "end": 58.296,
+   "beat": 12
+  },
+  {
+   "w": "la",
+   "start": 58.296,
+   "end": 58.416,
+   "beat": 12
+  },
+  {
+   "w": "Bourse",
+   "start": 58.416,
+   "end": 58.656,
+   "beat": 12
+  },
+  {
+   "w": "américaine.",
+   "start": 58.656,
+   "end": 59.216,
+   "beat": 12
+  },
+  {
+   "w": "Prochain",
+   "start": 59.356,
+   "end": 59.716,
+   "beat": 13
+  },
+  {
+   "w": "rendez-vous :",
+   "start": 59.716,
+   "end": 59.916,
+   "beat": 13
+  },
+  {
+   "w": "ce",
+   "start": 60.416,
+   "end": 60.516,
+   "beat": 13
+  },
+  {
+   "w": "soir",
+   "start": 60.516,
+   "end": 60.816,
+   "beat": 13
+  },
+  {
+   "w": "à",
+   "start": 60.816,
+   "end": 61.016,
+   "beat": 13
+  },
+  {
+   "w": "20",
+   "start": 61.016,
+   "end": 61.416,
+   "beat": 13
+  },
+  {
+   "w": "h,",
+   "start": 61.416,
+   "end": 61.556,
+   "beat": 13
+  },
+  {
+   "w": "les",
+   "start": 61.556,
+   "end": 61.636,
+   "beat": 13
+  },
+  {
+   "w": "minutes",
+   "start": 61.636,
+   "end": 61.936,
+   "beat": 13
+  },
+  {
+   "w": "de",
+   "start": 61.936,
+   "end": 62.096,
+   "beat": 13
+  },
+  {
+   "w": "la",
+   "start": 62.096,
+   "end": 62.216,
+   "beat": 13
+  },
+  {
+   "w": "Fed,",
+   "start": 62.216,
+   "end": 62.496,
+   "beat": 13
+  },
+  {
+   "w": "avec",
+   "start": 62.496,
+   "end": 62.756,
+   "beat": 13
+  },
+  {
+   "w": "un",
+   "start": 62.756,
+   "end": 62.916,
+   "beat": 13
+  },
+  {
+   "w": "marché",
+   "start": 62.916,
+   "end": 63.196,
+   "beat": 13
+  },
+  {
+   "w": "qui",
+   "start": 63.196,
+   "end": 63.376,
+   "beat": 13
+  },
+  {
+   "w": "parie",
+   "start": 63.376,
+   "end": 63.716,
+   "beat": 13
+  },
+  {
+   "w": "à",
+   "start": 63.716,
+   "end": 63.856,
+   "beat": 13
+  },
+  {
+   "w": "85 %",
+   "start": 63.856,
+   "end": 64.316,
+   "beat": 13
+  },
+  {
+   "w": "sur",
+   "start": 64.796,
+   "end": 65.116,
+   "beat": 13
+  },
+  {
+   "w": "une",
+   "start": 65.116,
+   "end": 65.276,
+   "beat": 13
+  },
+  {
+   "w": "hausse",
+   "start": 65.276,
+   "end": 65.576,
+   "beat": 13
+  },
+  {
+   "w": "des",
+   "start": 65.576,
+   "end": 65.656,
+   "beat": 13
+  },
+  {
+   "w": "taux",
+   "start": 65.656,
+   "end": 65.876,
+   "beat": 13
+  },
+  {
+   "w": "en",
+   "start": 65.876,
+   "end": 66.096,
+   "beat": 13
+  },
+  {
+   "w": "janvier.",
+   "start": 66.096,
+   "end": 66.456,
+   "beat": 13
+  },
+  {
+   "w": "Alors,",
+   "start": 66.539,
+   "end": 66.759,
+   "beat": 14
+  },
+  {
+   "w": "l'I.A.",
+   "start": 67.199,
+   "end": 67.359,
+   "beat": 14
+  },
+  {
+   "w": "sera-t-elle",
+   "start": 67.359,
+   "end": 67.619,
+   "beat": 14
+  },
+  {
+   "w": "la",
+   "start": 67.919,
+   "end": 68.059,
+   "beat": 14
+  },
+  {
+   "w": "meilleure",
+   "start": 68.059,
+   "end": 68.419,
+   "beat": 14
+  },
+  {
+   "w": "alliée",
+   "start": 68.419,
+   "end": 68.659,
+   "beat": 14
+  },
+  {
+   "w": "des",
+   "start": 68.659,
+   "end": 68.739,
+   "beat": 14
+  },
+  {
+   "w": "hackers…",
+   "start": 68.739,
+   "end": 69.039,
+   "beat": 14
+  },
+  {
+   "w": "ou",
+   "start": 69.279,
+   "end": 69.359,
+   "beat": 14
+  },
+  {
+   "w": "leur",
+   "start": 69.359,
+   "end": 69.479,
+   "beat": 14
+  },
+  {
+   "w": "cible",
+   "start": 69.479,
+   "end": 69.839,
+   "beat": 14
+  },
+  {
+   "w": "préférée ?",
+   "start": 69.839,
+   "end": 70.419,
+   "beat": 14
+  },
+  {
+   "w": "La",
+   "start": 70.514,
+   "end": 70.654,
+   "beat": 15
+  },
+  {
+   "w": "prochaine",
+   "start": 70.654,
+   "end": 70.954,
+   "beat": 15
+  },
+  {
+   "w": "secousse,",
+   "start": 70.954,
+   "end": 71.494,
+   "beat": 15
+  },
+  {
+   "w": "tu",
+   "start": 71.574,
+   "end": 71.674,
+   "beat": 15
+  },
+  {
+   "w": "veux",
+   "start": 71.674,
+   "end": 71.814,
+   "beat": 15
+  },
+  {
+   "w": "la",
+   "start": 71.814,
+   "end": 71.934,
+   "beat": 15
+  },
+  {
+   "w": "subir",
+   "start": 71.934,
+   "end": 72.274,
+   "beat": 15
+  },
+  {
+   "w": "ou",
+   "start": 72.274,
+   "end": 72.634,
+   "beat": 15
+  },
+  {
+   "w": "la",
+   "start": 72.634,
+   "end": 72.754,
+   "beat": 15
+  },
+  {
+   "w": "voir",
+   "start": 72.754,
+   "end": 72.934,
+   "beat": 15
+  },
+  {
+   "w": "venir ?",
+   "start": 72.934,
+   "end": 73.274,
+   "beat": 15
+  },
+  {
+   "w": "Sur",
+   "start": 73.454,
+   "end": 73.554,
+   "beat": 15
+  },
+  {
+   "w": "mon",
+   "start": 73.554,
+   "end": 73.694,
+   "beat": 15
+  },
+  {
+   "w": "canal",
+   "start": 73.694,
+   "end": 73.954,
+   "beat": 15
+  },
+  {
+   "w": "Telegram",
+   "start": 73.954,
+   "end": 74.534,
+   "beat": 15
+  },
+  {
+   "w": "gratuit,",
+   "start": 74.534,
+   "end": 74.774,
+   "beat": 15
+  },
+  {
+   "w": "je",
+   "start": 75.094,
+   "end": 75.154,
+   "beat": 15
+  },
+  {
+   "w": "décortique",
+   "start": 75.154,
+   "end": 75.694,
+   "beat": 15
+  },
+  {
+   "w": "l'actu",
+   "start": 75.794,
+   "end": 76.054,
+   "beat": 15
+  },
+  {
+   "w": "géopolitique",
+   "start": 76.054,
+   "end": 76.914,
+   "beat": 15
+  },
+  {
+   "w": "et",
+   "start": 76.914,
+   "end": 77.014,
+   "beat": 15
+  },
+  {
+   "w": "financière,",
+   "start": 77.014,
+   "end": 77.694,
+   "beat": 15
+  },
+  {
+   "w": "avec",
+   "start": 77.694,
+   "end": 77.894,
+   "beat": 15
+  },
+  {
+   "w": "mes",
+   "start": 77.894,
+   "end": 78.094,
+   "beat": 15
+  },
+  {
+   "w": "analyses",
+   "start": 78.094,
+   "end": 78.434,
+   "beat": 15
+  },
+  {
+   "w": "d'actions",
+   "start": 78.614,
+   "end": 78.834,
+   "beat": 15
+  },
+  {
+   "w": "détaillées",
+   "start": 78.834,
+   "end": 79.474,
+   "beat": 15
+  },
+  {
+   "w": "et",
+   "start": 79.474,
+   "end": 79.594,
+   "beat": 15
+  },
+  {
+   "w": "mes",
+   "start": 79.594,
+   "end": 79.714,
+   "beat": 15
+  },
+  {
+   "w": "opportunités",
+   "start": 79.714,
+   "end": 80.454,
+   "beat": 15
+  },
+  {
+   "w": "en",
+   "start": 80.454,
+   "end": 80.694,
+   "beat": 15
+  },
+  {
+   "w": "temps",
+   "start": 80.694,
+   "end": 80.834,
+   "beat": 15
+  },
+  {
+   "w": "réel.",
+   "start": 80.834,
+   "end": 81.194,
+   "beat": 15
+  },
+  {
+   "w": "On",
+   "start": 81.274,
+   "end": 81.354,
+   "beat": 15
+  },
+  {
+   "w": "est",
+   "start": 81.354,
+   "end": 81.494,
+   "beat": 15
+  },
+  {
+   "w": "déjà",
+   "start": 81.494,
+   "end": 81.734,
+   "beat": 15
+  },
+  {
+   "w": "plus",
+   "start": 81.734,
+   "end": 81.954,
+   "beat": 15
+  },
+  {
+   "w": "de",
+   "start": 81.954,
+   "end": 82.134,
+   "beat": 15
+  },
+  {
+   "w": "22 000.",
+   "start": 82.474,
+   "end": 82.714,
+   "beat": 15
+  },
+  {
+   "w": "Le",
+   "start": 82.934,
+   "end": 83.034,
+   "beat": 15
+  },
+  {
+   "w": "lien",
+   "start": 83.034,
+   "end": 83.294,
+   "beat": 15
+  },
+  {
+   "w": "est",
+   "start": 83.294,
+   "end": 83.514,
+   "beat": 15
+  },
+  {
+   "w": "en",
+   "start": 83.514,
+   "end": 83.654,
+   "beat": 15
+  },
+  {
+   "w": "bio.",
+   "start": 83.654,
+   "end": 83.834,
+   "beat": 15
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "beat": 0,
+   "end": 0.54
+  },
+  {
+   "start": 0.54,
+   "lines": [
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   "beat": 0,
+   "end": 1.58
+  },
+  {
+   "start": 1.58,
+   "lines": [
+    [
+     7,
+     8
+    ],
+    [
+     9,
+     10
+    ]
+   ],
+   "beat": 0,
+   "end": 2.41
+  },
+  {
+   "start": 2.41,
+   "lines": [
+    [
+     11
+    ]
+   ],
+   "beat": 0,
+   "end": 2.66
+  },
+  {
+   "start": 2.66,
+   "lines": [
+    [
+     12,
+     13
+    ]
+   ],
+   "beat": 0,
+   "end": 3.32
+  },
+  {
+   "start": 3.32,
+   "lines": [
+    [
+     14,
+     15
+    ],
+    [
+     16,
+     17
+    ]
+   ],
+   "beat": 0,
+   "end": 4.0
+  },
+  {
+   "start": 4.0,
+   "lines": [
+    [
+     18,
+     19
+    ],
+    [
+     20,
+     21
+    ]
+   ],
+   "beat": 0,
+   "end": 5.34
+  },
+  {
+   "start": 5.34,
+   "lines": [
+    [
+     22
+    ]
+   ],
+   "beat": 0,
+   "end": 5.841
+  },
+  {
+   "start": 5.841,
+   "lines": [
+    [
+     23
+    ],
+    [
+     24,
+     25,
+     26
+    ]
+   ],
+   "beat": 1,
+   "end": 7.621
+  },
+  {
+   "start": 7.621,
+   "lines": [
+    [
+     27
+    ]
+   ],
+   "beat": 1,
+   "end": 8.181
+  },
+  {
+   "start": 8.181,
+   "lines": [
+    [
+     28,
+     29
+    ],
+    [
+     30,
+     31
+    ]
+   ],
+   "beat": 1,
+   "end": 9.361
+  },
+  {
+   "start": 9.361,
+   "lines": [
+    [
+     32,
+     33,
+     34
+    ]
+   ],
+   "beat": 1,
+   "end": 9.961
+  },
+  {
+   "start": 9.961,
+   "lines": [
+    [
+     35
+    ]
+   ],
+   "beat": 1,
+   "end": 11.369
+  },
+  {
+   "start": 11.369,
+   "lines": [
+    [
+     36,
+     37
+    ],
+    [
+     38,
+     39
+    ]
+   ],
+   "beat": 2,
+   "end": 11.829
+  },
+  {
+   "start": 11.829,
+   "lines": [
+    [
+     40,
+     41
+    ]
+   ],
+   "beat": 2,
+   "end": 12.469
+  },
+  {
+   "start": 12.469,
+   "lines": [
+    [
+     42,
+     43
+    ]
+   ],
+   "beat": 2,
+   "end": 13.109
+  },
+  {
+   "start": 13.109,
+   "lines": [
+    [
+     44,
+     45
+    ],
+    [
+     46
+    ]
+   ],
+   "beat": 2,
+   "end": 13.969
+  },
+  {
+   "start": 13.969,
+   "lines": [
+    [
+     47
+    ],
+    [
+     48,
+     49,
+     50
+    ]
+   ],
+   "beat": 2,
+   "end": 15.309
+  },
+  {
+   "start": 15.309,
+   "lines": [
+    [
+     51
+    ],
+    [
+     52,
+     53
+    ]
+   ],
+   "beat": 2,
+   "end": 17.045
+  },
+  {
+   "start": 17.045,
+   "lines": [
+    [
+     54,
+     55
+    ],
+    [
+     56
+    ]
+   ],
+   "beat": 3,
+   "end": 17.885
+  },
+  {
+   "start": 17.885,
+   "lines": [
+    [
+     57,
+     58,
+     59,
+     60
+    ]
+   ],
+   "beat": 3,
+   "end": 18.945
+  },
+  {
+   "start": 18.945,
+   "lines": [
+    [
+     61,
+     62
+    ],
+    [
+     63,
+     64
+    ]
+   ],
+   "beat": 3,
+   "end": 20.305
+  },
+  {
+   "start": 20.305,
+   "lines": [
+    [
+     65,
+     66
+    ],
+    [
+     67
+    ]
+   ],
+   "beat": 3,
+   "end": 21.225
+  },
+  {
+   "start": 21.225,
+   "lines": [
+    [
+     68,
+     69
+    ],
+    [
+     70,
+     71
+    ]
+   ],
+   "beat": 3,
+   "end": 22.453
+  },
+  {
+   "start": 22.453,
+   "lines": [
+    [
+     72,
+     73
+    ],
+    [
+     74,
+     75
+    ]
+   ],
+   "beat": 4,
+   "end": 23.533
+  },
+  {
+   "start": 23.533,
+   "lines": [
+    [
+     76,
+     77
+    ],
+    [
+     78
+    ]
+   ],
+   "beat": 4,
+   "end": 24.733
+  },
+  {
+   "start": 24.733,
+   "lines": [
+    [
+     79,
+     80
+    ]
+   ],
+   "beat": 4,
+   "end": 25.396
+  },
+  {
+   "start": 25.396,
+   "lines": [
+    [
+     81,
+     82
+    ],
+    [
+     83,
+     84
+    ]
+   ],
+   "beat": 5,
+   "end": 26.156
+  },
+  {
+   "start": 26.156,
+   "lines": [
+    [
+     85,
+     86
+    ],
+    [
+     87,
+     88
+    ]
+   ],
+   "beat": 5,
+   "end": 27.056
+  },
+  {
+   "start": 27.056,
+   "lines": [
+    [
+     89
+    ]
+   ],
+   "beat": 5,
+   "end": 27.496
+  },
+  {
+   "start": 27.496,
+   "lines": [
+    [
+     90,
+     91
+    ],
+    [
+     92
+    ]
+   ],
+   "beat": 5,
+   "end": 28.996
+  },
+  {
+   "start": 28.996,
+   "lines": [
+    [
+     93,
+     94
+    ],
+    [
+     95,
+     96
+    ]
+   ],
+   "beat": 5,
+   "end": 30.477
+  },
+  {
+   "start": 30.477,
+   "lines": [
+    [
+     97
+    ]
+   ],
+   "beat": 6,
+   "end": 30.677
+  },
+  {
+   "start": 30.677,
+   "lines": [
+    [
+     98,
+     99
+    ],
+    [
+     100,
+     101
+    ]
+   ],
+   "beat": 6,
+   "end": 31.977
+  },
+  {
+   "start": 31.977,
+   "lines": [
+    [
+     102,
+     103
+    ],
+    [
+     104
+    ]
+   ],
+   "beat": 6,
+   "end": 33.253
+  },
+  {
+   "start": 33.253,
+   "lines": [
+    [
+     105,
+     106
+    ]
+   ],
+   "beat": 7,
+   "end": 33.893
+  },
+  {
+   "start": 33.893,
+   "lines": [
+    [
+     107,
+     108,
+     109
+    ]
+   ],
+   "beat": 7,
+   "end": 34.353
+  },
+  {
+   "start": 34.353,
+   "lines": [
+    [
+     110,
+     111,
+     112
+    ]
+   ],
+   "beat": 7,
+   "end": 35.133
+  },
+  {
+   "start": 35.133,
+   "lines": [
+    [
+     113,
+     114
+    ]
+   ],
+   "beat": 7,
+   "end": 35.993
+  },
+  {
+   "start": 35.993,
+   "lines": [
+    [
+     115,
+     116,
+     117
+    ]
+   ],
+   "beat": 7,
+   "end": 36.779
+  },
+  {
+   "start": 36.779,
+   "lines": [
+    [
+     118,
+     119
+    ],
+    [
+     120
+    ]
+   ],
+   "beat": 8,
+   "end": 37.659
+  },
+  {
+   "start": 37.659,
+   "lines": [
+    [
+     121,
+     122
+    ],
+    [
+     123
+    ]
+   ],
+   "beat": 8,
+   "end": 38.519
+  },
+  {
+   "start": 38.519,
+   "lines": [
+    [
+     124,
+     125
+    ],
+    [
+     126,
+     127
+    ]
+   ],
+   "beat": 8,
+   "end": 39.319
+  },
+  {
+   "start": 39.319,
+   "lines": [
+    [
+     128,
+     129
+    ]
+   ],
+   "beat": 8,
+   "end": 39.919
+  },
+  {
+   "start": 39.919,
+   "lines": [
+    [
+     130,
+     131
+    ],
+    [
+     132,
+     133
+    ]
+   ],
+   "beat": 8,
+   "end": 40.607
+  },
+  {
+   "start": 40.607,
+   "lines": [
+    [
+     134
+    ],
+    [
+     135,
+     136
+    ]
+   ],
+   "beat": 9,
+   "end": 41.827
+  },
+  {
+   "start": 41.827,
+   "lines": [
+    [
+     137,
+     138
+    ],
+    [
+     139,
+     140
+    ]
+   ],
+   "beat": 9,
+   "end": 43.727
+  },
+  {
+   "start": 43.727,
+   "lines": [
+    [
+     141,
+     142
+    ],
+    [
+     143,
+     144
+    ]
+   ],
+   "beat": 9,
+   "end": 44.467
+  },
+  {
+   "start": 44.467,
+   "lines": [
+    [
+     145,
+     146
+    ]
+   ],
+   "beat": 9,
+   "end": 45.154
+  },
+  {
+   "start": 45.154,
+   "lines": [
+    [
+     147,
+     148
+    ],
+    [
+     149,
+     150
+    ]
+   ],
+   "beat": 10,
+   "end": 46.114
+  },
+  {
+   "start": 46.114,
+   "lines": [
+    [
+     151,
+     152
+    ]
+   ],
+   "beat": 10,
+   "end": 46.854
+  },
+  {
+   "start": 46.854,
+   "lines": [
+    [
+     153,
+     154,
+     155
+    ],
+    [
+     156
+    ]
+   ],
+   "beat": 10,
+   "end": 48.134
+  },
+  {
+   "start": 48.134,
+   "lines": [
+    [
+     157,
+     158
+    ],
+    [
+     159
+    ]
+   ],
+   "beat": 10,
+   "end": 50.006
+  },
+  {
+   "start": 50.006,
+   "lines": [
+    [
+     160,
+     161
+    ],
+    [
+     162,
+     163
+    ]
+   ],
+   "beat": 11,
+   "end": 51.046
+  },
+  {
+   "start": 51.046,
+   "lines": [
+    [
+     164,
+     165
+    ]
+   ],
+   "beat": 11,
+   "end": 51.586
+  },
+  {
+   "start": 51.586,
+   "lines": [
+    [
+     166,
+     167
+    ],
+    [
+     168
+    ]
+   ],
+   "beat": 11,
+   "end": 52.286
+  },
+  {
+   "start": 52.286,
+   "lines": [
+    [
+     169,
+     170
+    ]
+   ],
+   "beat": 11,
+   "end": 53.116
+  },
+  {
+   "start": 53.116,
+   "lines": [
+    [
+     171,
+     172
+    ],
+    [
+     173
+    ]
+   ],
+   "beat": 12,
+   "end": 54.576
+  },
+  {
+   "start": 54.576,
+   "lines": [
+    [
+     174,
+     175
+    ],
+    [
+     176,
+     177
+    ]
+   ],
+   "beat": 12,
+   "end": 55.736
+  },
+  {
+   "start": 55.736,
+   "lines": [
+    [
+     178,
+     179
+    ],
+    [
+     180,
+     181
+    ]
+   ],
+   "beat": 12,
+   "end": 57.216
+  },
+  {
+   "start": 57.216,
+   "lines": [
+    [
+     182
+    ],
+    [
+     183,
+     184
+    ]
+   ],
+   "beat": 12,
+   "end": 58.236
+  },
+  {
+   "start": 58.236,
+   "lines": [
+    [
+     185,
+     186,
+     187
+    ],
+    [
+     188
+    ]
+   ],
+   "beat": 12,
+   "end": 59.356
+  },
+  {
+   "start": 59.356,
+   "lines": [
+    [
+     189
+    ],
+    [
+     190
+    ]
+   ],
+   "beat": 13,
+   "end": 60.416
+  },
+  {
+   "start": 60.416,
+   "lines": [
+    [
+     191,
+     192,
+     193,
+     194
+    ]
+   ],
+   "beat": 13,
+   "end": 61.416
+  },
+  {
+   "start": 61.416,
+   "lines": [
+    [
+     195,
+     196
+    ],
+    [
+     197
+    ]
+   ],
+   "beat": 13,
+   "end": 61.936
+  },
+  {
+   "start": 61.936,
+   "lines": [
+    [
+     198,
+     199,
+     200
+    ]
+   ],
+   "beat": 13,
+   "end": 62.496
+  },
+  {
+   "start": 62.496,
+   "lines": [
+    [
+     201,
+     202
+    ],
+    [
+     203
+    ]
+   ],
+   "beat": 13,
+   "end": 63.196
+  },
+  {
+   "start": 63.196,
+   "lines": [
+    [
+     204,
+     205
+    ],
+    [
+     206,
+     207
+    ]
+   ],
+   "beat": 13,
+   "end": 64.796
+  },
+  {
+   "start": 64.796,
+   "lines": [
+    [
+     208,
+     209
+    ],
+    [
+     210
+    ]
+   ],
+   "beat": 13,
+   "end": 65.576
+  },
+  {
+   "start": 65.576,
+   "lines": [
+    [
+     211,
+     212
+    ],
+    [
+     213,
+     214
+    ]
+   ],
+   "beat": 13,
+   "end": 66.539
+  },
+  {
+   "start": 66.539,
+   "lines": [
+    [
+     215,
+     216
+    ]
+   ],
+   "beat": 14,
+   "end": 67.359
+  },
+  {
+   "start": 67.359,
+   "lines": [
+    [
+     217
+    ],
+    [
+     218,
+     219
+    ]
+   ],
+   "beat": 14,
+   "end": 68.419
+  },
+  {
+   "start": 68.419,
+   "lines": [
+    [
+     220,
+     221
+    ],
+    [
+     222
+    ]
+   ],
+   "beat": 14,
+   "end": 69.279
+  },
+  {
+   "start": 69.279,
+   "lines": [
+    [
+     223,
+     224,
+     225
+    ],
+    [
+     226
+    ]
+   ],
+   "beat": 14,
+   "end": 70.514
+  },
+  {
+   "start": 70.514,
+   "lines": [
+    [
+     227,
+     228
+    ],
+    [
+     229
+    ]
+   ],
+   "beat": 15,
+   "end": 71.574
+  },
+  {
+   "start": 71.574,
+   "lines": [
+    [
+     230,
+     231
+    ],
+    [
+     232,
+     233
+    ]
+   ],
+   "beat": 15,
+   "end": 72.274
+  },
+  {
+   "start": 72.274,
+   "lines": [
+    [
+     234,
+     235,
+     236
+    ],
+    [
+     237
+    ]
+   ],
+   "beat": 15,
+   "end": 73.454
+  },
+  {
+   "start": 73.454,
+   "lines": [
+    [
+     238,
+     239,
+     240
+    ],
+    [
+     241
+    ]
+   ],
+   "beat": 15,
+   "end": 74.534
+  },
+  {
+   "start": 74.534,
+   "lines": [
+    [
+     242,
+     243
+    ],
+    [
+     244
+    ]
+   ],
+   "beat": 15,
+   "end": 75.794
+  },
+  {
+   "start": 75.794,
+   "lines": [
+    [
+     245
+    ],
+    [
+     246
+    ]
+   ],
+   "beat": 15,
+   "end": 76.914
+  },
+  {
+   "start": 76.914,
+   "lines": [
+    [
+     247,
+     248
+    ]
+   ],
+   "beat": 15,
+   "end": 77.694
+  },
+  {
+   "start": 77.694,
+   "lines": [
+    [
+     249,
+     250
+    ],
+    [
+     251
+    ]
+   ],
+   "beat": 15,
+   "end": 78.614
+  },
+  {
+   "start": 78.614,
+   "lines": [
+    [
+     252
+    ],
+    [
+     253
+    ]
+   ],
+   "beat": 15,
+   "end": 79.474
+  },
+  {
+   "start": 79.474,
+   "lines": [
+    [
+     254,
+     255
+    ],
+    [
+     256
+    ]
+   ],
+   "beat": 15,
+   "end": 80.454
+  },
+  {
+   "start": 80.454,
+   "lines": [
+    [
+     257,
+     258
+    ],
+    [
+     259
+    ]
+   ],
+   "beat": 15,
+   "end": 81.274
+  },
+  {
+   "start": 81.274,
+   "lines": [
+    [
+     260,
+     261,
+     262
+    ]
+   ],
+   "beat": 15,
+   "end": 81.734
+  },
+  {
+   "start": 81.734,
+   "lines": [
+    [
+     263,
+     264
+    ],
+    [
+     265
+    ]
+   ],
+   "beat": 15,
+   "end": 82.934
+  },
+  {
+   "start": 82.934,
+   "lines": [
+    [
+     266,
+     267,
+     268
+    ]
+   ],
+   "beat": 15,
+   "end": 83.514
+  },
+  {
+   "start": 83.514,
+   "lines": [
+    [
+     269,
+     270
+    ]
+   ],
+   "beat": 15,
+   "end": 84.131
+  }
+ ],
+ "overlays": [
+  {
+   "type": "date",
+   "text": "MERCREDI 30 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+   "until_beat": 0,
+   "start": 0.0,
+   "end": 5.841
+  },
+  {
+   "type": "screen_logos",
+   "kicker": "CYBERSÉCURITÉ · CE MATIN",
+   "value_from": 0,
+   "value_to": 3.8,
+   "decimals": 1,
+   "prefix": "+",
+   "suffix": " %",
+   "color": "green",
+   "pill": "FORTINET CE MATIN, APRÈS LE VOL CHEZ GOOGLE",
+   "keys": [
+    "GOOGL",
+    "CRWD",
+    "PANW",
+    "FTNT"
+   ],
+   "desc": "Alphabet · CrowdStrike · Palo Alto Networks · Fortinet · Reuters via Yahoo Finance · 30 déc. 2026",
+   "start": 0.0,
+   "end": 5.841
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "FORTINET · MAR. 29/12",
+    "logo": "FTNT",
+    "value_to": 2.57,
+    "decimals": 2,
+    "prefix": "+",
+    "suffix": " %",
+    "color": "green",
+    "desc": "clôture 208,01 $ · Motley Fool · 29 déc. 2026"
+   },
+   "b_at_word": 5,
+   "b": {
+    "kicker": "PALO ALTO · RECORD DE CLÔTURE",
+    "logo": "PANW",
+    "value_to": 507.71,
+    "decimals": 2,
+    "prefix": "",
+    "suffix": " $",
+    "color": "gold",
+    "desc": "+1,52 % le 29/12 · TradingKey · 30 déc. 2026"
+   },
+   "start": 5.841,
+   "end": 11.369,
+   "b_t": 8.181,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "ET CE N'EST",
+    "PAS LE PIRE"
+   ],
+   "at_word": 0,
+   "start": 11.369,
+   "end": 17.045
+  },
+  {
+   "type": "stock",
+   "key": "CRWD",
+   "name": "CrowdStrike",
+   "sub": "avant-Bourse · mer. 30/12",
+   "pct": "+3,7 %",
+   "up": true,
+   "y": 1320,
+   "at_word": 11,
+   "start": 13.969,
+   "end": 17.045
+  },
+  {
+   "type": "stock",
+   "key": "PANW",
+   "name": "Palo Alto Networks",
+   "sub": "avant-Bourse · Reuters via Yahoo Finance · 30 déc. 2026",
+   "pct": "+3,7 %",
+   "up": true,
+   "y": 1540,
+   "at_word": 13,
+   "start": 14.789,
+   "end": 17.045
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "24 ET 25",
+    "DÉCEMBRE"
+   ],
+   "at_word": 4,
+   "start": 17.965,
+   "end": 22.453
+  },
+  {
+   "type": "source",
+   "text": "environnement de test cloud hébergeant les modèles Gemini · BleepingComputer · 29 déc. 2026",
+   "start": 17.045,
+   "end": 22.453
+  },
+  {
+   "type": "news",
+   "at_word": 3,
+   "left": "GOOGLE",
+   "right": "29 DÉC. 2026",
+   "tag": "INTRUSION",
+   "headline": "Le pirate a exploité une faille liée aux identifiants d'un employé",
+   "highlight": "identifiants d'un employé",
+   "sub": "BleepingComputer · 29 déc. 2026",
+   "start": 23.153,
+   "end": 25.396
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "GEMINI 4 HYDROGEN",
+    "GEMINI 4 CARBON"
+   ],
+   "at_word": 9,
+   "start": 27.496,
+   "end": 30.477
+  },
+  {
+   "type": "stock",
+   "key": "GOOGL",
+   "name": "Google",
+   "sub": "code de 2 modèles d'IA volé",
+   "y": 1500,
+   "at_word": 8,
+   "start": 27.056,
+   "end": 30.477
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "POURQUOI LES AUTRES",
+    "EN PROFITENT ?"
+   ],
+   "at_word": 1,
+   "start": 30.677,
+   "end": 33.253
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_3435c02c_top.jpg",
+   "bio_at_word": 12,
+   "start": 33.253,
+   "end": 36.779,
+   "bio_t": 36.433
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "SI GOOGLE TOMBE…",
+    "TOUT LE MONDE PEUT"
+   ],
+   "at_word": 6,
+   "start": 38.519,
+   "end": 40.607
+  },
+  {
+   "type": "screen_counter",
+   "logo": "FTNT",
+   "kicker": "FORTINET · DÉCEMBRE 2026",
+   "value_from": 0,
+   "value_to": 44,
+   "decimals": 0,
+   "prefix": "+",
+   "suffix": " %",
+   "color": "green",
+   "pill": "SUR LE SEUL MOIS DE DÉCEMBRE",
+   "desc": "environ +44 % au 29 déc. · Motley Fool · 29 déc. 2026",
+   "start": 40.607,
+   "end": 45.154
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "CARBON :",
+    "EXPERT EN CYBER"
+   ],
+   "at_word": 6,
+   "start": 46.854,
+   "end": 50.006
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "GARDÉ LOIN",
+    "DU PUBLIC"
+   ],
+   "at_word": 3,
+   "start": 50.846,
+   "end": 53.116
+  },
+  {
+   "type": "source",
+   "text": "Carbon, lancé fin octobre, non diffusé au public pour raisons de sécurité · ABC News · 30 déc. 2026",
+   "start": 50.006,
+   "end": 53.116
+  },
+  {
+   "type": "news",
+   "at_word": 1,
+   "left": "WASHINGTON",
+   "right": "30 DÉC. 2026",
+   "tag": "ENQUÊTE",
+   "headline": "Le FBI enquête, Alphabet déclare l'incident à la SEC",
+   "highlight": "Le FBI enquête",
+   "sub": "Financial Times via ABC News · 30 déc. 2026",
+   "start": 53.256,
+   "end": 59.356
+  },
+  {
+   "type": "date",
+   "text": "CE SOIR 20 H (PARIS) · MINUTES DE LA FED",
+   "until_beat": 0,
+   "start": 59.356,
+   "end": 66.539
+  },
+  {
+   "type": "screen_counter",
+   "logo": "USD",
+   "kicker": "HAUSSE DES TAUX EN JANVIER ?",
+   "value_from": 0,
+   "value_to": 85,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " %",
+   "color": "gold",
+   "pill": "PROBABILITÉ SELON LE MARCHÉ",
+   "desc": "CME FedWatch · Reuters via Yahoo Finance · 30 déc. 2026",
+   "start": 59.356,
+   "end": 66.539
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "ALLIÉE DES HACKERS…",
+    "OU LEUR CIBLE ?"
+   ],
+   "at_word": 0,
+   "start": 66.539,
+   "end": 70.514
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Vol de code chez Google : pourquoi la cybersécurité grimpe",
+   "imgs": [
+    "tg_1eaa56f0.jpg",
+    "tg_3435c02c_top.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 38,
+   "bio_at_word": 43,
+   "button": "ACCÈS GRATUIT",
+   "start": 70.514,
+   "end": 84.041,
+   "subs_t": 82.474,
+   "bio_t": 83.654
+  }
+ ],
+ "bg": [
+  {
+   "screen": true,
+   "under": {
+    "clip": "b0.mp4",
+    "ss": 1,
+    "cx": 0.4,
+    "inset": 0
+   },
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.4,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep154_gemini_cyber/broll/b0.mp4",
+   "start": 0.0,
+   "end": 5.841,
+   "beat": 0
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.55,
+    "inset": 0
+   },
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.55,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep154_gemini_cyber/broll/b1.mp4",
+   "start": 5.841,
+   "end": 11.369,
+   "beat": 1
+  },
+  {
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep154_gemini_cyber/broll/b2.mp4",
+   "start": 11.369,
+   "end": 17.045,
+   "beat": 2
+  },
+  {
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep154_gemini_cyber/broll/b4.mp4",
+   "start": 17.045,
+   "end": 19.625,
+   "beat": 3
+  },
+  {
+   "clip": "b4b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "at_word": 9,
+   "src": "episodes/ep154_gemini_cyber/broll/b4b.mp4",
+   "start": 19.625,
+   "end": 22.453,
+   "beat": 3
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep154_gemini_cyber/broll/b5.mp4",
+   "start": 22.453,
+   "end": 25.396,
+   "beat": 4
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.45,
+   "inset": 0,
+   "src": "episodes/ep154_gemini_cyber/broll/b6.mp4",
+   "start": 25.396,
+   "end": 27.456,
+   "beat": 5
+  },
+  {
+   "clip": "b6b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "at_word": 9,
+   "src": "episodes/ep154_gemini_cyber/broll/b6b.mp4",
+   "start": 27.456,
+   "end": 30.477,
+   "beat": 5
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0.035,
+   "src": "episodes/ep154_gemini_cyber/broll/b7.mp4",
+   "start": 30.477,
+   "end": 33.253,
+   "beat": 6
+  },
+  {
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep154_gemini_cyber/broll/b8.mp4",
+   "start": 33.253,
+   "end": 36.779,
+   "beat": 7
+  },
+  {
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep154_gemini_cyber/broll/b9.mp4",
+   "start": 36.779,
+   "end": 40.607,
+   "beat": 8
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.62,
+    "inset": 0
+   },
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.62,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep154_gemini_cyber/broll/b11.mp4",
+   "start": 40.607,
+   "end": 45.154,
+   "beat": 9
+  },
+  {
+   "clip": "b13.mp4",
+   "ss": 18,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep154_gemini_cyber/broll/b13.mp4",
+   "start": 45.154,
+   "end": 50.006,
+   "beat": 10
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep154_gemini_cyber/broll/b14.mp4",
+   "start": 50.006,
+   "end": 53.116,
+   "beat": 11
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep154_gemini_cyber/broll/b15.mp4",
+   "start": 53.116,
+   "end": 59.356,
+   "beat": 12
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b16.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep154_gemini_cyber/broll/b16.mp4",
+   "start": 59.356,
+   "end": 66.539,
+   "beat": 13
+  },
+  {
+   "clip": "b17.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep154_gemini_cyber/broll/b17.mp4",
+   "start": 66.539,
+   "end": 70.514,
+   "beat": 14
+  },
+  {
+   "blur_prev": true,
+   "start": 70.514,
+   "end": 85.241,
+   "beat": 15
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 0,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 0.1,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 0.3,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 0.39,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 0.48,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 0.57,
+   "k": "pop",
+   "g": 0.55
+  },
+  {
+   "t": 5.811,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 5.961,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 8.181,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 8.231,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 11.369,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 13.969,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 14.789,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 16.995,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 17.965,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 19.575,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 22.403,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 23.153,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 25.346,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 27.056,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 27.406,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 27.496,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 30.427,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 30.677,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 33.203,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 33.253,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 36.433,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 36.729,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 38.519,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 40.547,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 40.727,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 46.854,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 49.956,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 50.846,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 53.066,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 53.256,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 59.296,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 59.476,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 66.539,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 70.464,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 70.564,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 70.864,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 82.474,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 83.441,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 83.654,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 84.041,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   84.041,
+   86.241
+  ]
+ ],
+ "endcard": {
+  "start": 84.041,
+  "button": "ACCÈS GRATUIT",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "30 décembre 2026"
+}

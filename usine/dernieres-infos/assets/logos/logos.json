@@ -1146,5 +1146,12 @@
   "img": "CAC.png",
   "tile": "#121A24",
   "fit": "80%"
+ },
+ "FTNT": {
+  "name": "Fortinet",
+  "ticker": "FTNT",
+  "img": "FTNT.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
  }
 }
