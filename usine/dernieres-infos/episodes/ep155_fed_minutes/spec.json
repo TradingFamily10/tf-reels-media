@@ -1,0 +1,571 @@
+{
+ "id": "ep155_fed_minutes",
+ "date_label": "31 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "2027 commence dans quelques heures : ne la démarre pas en subissant les marchés",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived",
+  "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/",
+  "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-30-wall-street-le-rallye-de-noel-tourne-au-sapin.html",
+  "https://globaleye24.com/news/wall-street-closes-lower-as-fed-minutes-point-to-more-hikes-7671"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Dans 27 jours, la Fed peut encore monter ses taux. Les marchés y croient à 85 %.",
+   "say": "Dans vingt-sept jours, la Fed peut encore monter ses taux. Les marchés y croient à quatre-vingt-cinq pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 11
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 85,
+     "prefix": "",
+     "suffix": " %",
+     "unit": "DE CHANCES DE HAUSSE EN JANVIER",
+     "label": "Fed · réunion des 26-27 janv. 2027 · CME via AP",
+     "logos": [
+      "USD",
+      "SPX",
+      "NVDA",
+      "META"
+     ],
+     "reveal_at_word": 11,
+     "count_dur": 1.0
+    },
+    {
+     "type": "source",
+     "text": "AP via Finance in Time · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mercredi soir, la Fed a publié le compte rendu de sa réunion de décembre.",
+   "say": "Mercredi soir, la Fed a publié le compte rendu de sa réunion de décembre.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "MERCREDI 30 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LES MINUTES",
+      "DE LA FED"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "réunion des 8-9 décembre · Eurasia Business News · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Presque tous ses responsables jugent que d'autres hausses seront appropriées.",
+   "say": "Presque tous ses responsables jugent que d'autres hausses seront appropriées.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 0,
+     "left": "RÉSERVE FÉDÉRALE",
+     "right": "MER. 30/12",
+     "tag": "MINUTES",
+     "headline": "« Presque tous » les responsables jugent que d'autres hausses de taux seront appropriées",
+     "highlight": "d'autres hausses de taux",
+     "sub": "AP via Finance in Time · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : deux d'entre eux n'excluent pas des hausses de plus d'un quart de point.",
+   "say": "Et ce n'est pas le pire : deux d'entre eux n'excluent pas des hausses de plus d'un quart de point.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "HAUSSE CLASSIQUE",
+      "logo": "USD",
+      "value_to": 25,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " pb",
+      "color": "white",
+      "desc": "un quart de point"
+     },
+     "b_at_word": 14,
+     "b": {
+      "kicker": "2 RESPONSABLES",
+      "logo": "USD",
+      "value_to": 25,
+      "decimals": 0,
+      "prefix": "> ",
+      "suffix": " pb",
+      "color": "red",
+      "desc": "« si nécessaire » · Option Finance · 30 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Son taux dépasse déjà 4 %, après la hausse de décembre.",
+   "say": "Son taux dépasse déjà quatre pour cent, après la hausse de décembre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b4.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "TAUX DIRECTEUR DE LA FED",
+     "value_from": 3.5,
+     "value_to": 4.25,
+     "decimals": 2,
+     "prefix": "4 – ",
+     "suffix": " %",
+     "color": "red",
+     "pill": "APRÈS LA HAUSSE DE DÉCEMBRE",
+     "desc": "fourchette 4 – 4,25 % · Eurasia Business News · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Résultat : Wall Street a reculé pour la troisième séance d'affilée.",
+   "say": "Résultat : Wall Street a reculé pour la troisième séance d'affilée.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "3E SÉANCE",
+      "DE BAISSE D'AFFILÉE"
+     ],
+     "at_word": 7
+    },
+    {
+     "type": "stock",
+     "key": "SPX",
+     "name": "S&P 500",
+     "sub": "clôture mer. 30/12 · 7 331,44 pts",
+     "pct": "−0,84 %",
+     "up": false,
+     "y": 1480,
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Le S&P 500 perd 0,84 %, et les 11 secteurs finissent dans le rouge.",
+   "say": "Le S. and P. cinq cents perd près d'un pour cent, et les onze secteurs finissent dans le rouge.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b6.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b6b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "WALL STREET · CLÔTURE MER. 30/12",
+     "rows": [
+      {
+       "name": "S&P 500",
+       "key": "SPX",
+       "pct": "−0,84 %",
+       "at_word": 1,
+       "up": false
+      },
+      {
+       "name": "Nasdaq",
+       "key": "NDAQ",
+       "pct": "−0,83 %",
+       "at_word": 3,
+       "up": false
+      },
+      {
+       "name": "Dow Jones",
+       "key": "USD",
+       "pct": "−0,98 %",
+       "at_word": 7,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "11 secteurs sur 11 en baisse · Eurasia Business News · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Nvidia lâche 2,5 %, Meta 2,3 %.",
+   "say": "Nvidia lâche plus de deux pour cent, Méta aussi.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES GÉANTS RECULENT · MER. 30/12",
+     "rows": [
+      {
+       "name": "Nvidia",
+       "key": "NVDA",
+       "pct": "−2,5 %",
+       "at_word": 0,
+       "up": false
+      },
+      {
+       "name": "Meta",
+       "key": "META",
+       "pct": "−2,3 %",
+       "at_word": 3,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "AP via Finance in Time · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… pourquoi la Fed refuse-t-elle de lever le pied ?",
+   "say": "Alors… pourquoi la Fed refuse-t-elle de lever le pied ?",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI LA FED",
+      "NE LÂCHE RIEN ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "La suite, je la publie en temps réel sur mon Telegram. Lien en bio.",
+   "say": "La suite, je la publie en temps réel sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que l'inflation ne recule plus : la plupart parlent d'une désinflation au point mort.",
+   "say": "Parce que l'inflation ne recule plus : la plupart parlent d'une désinflation au point mort.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DÉSINFLATION",
+      "AU POINT MORT"
+     ],
+     "at_word": 10
+    },
+    {
+     "type": "source",
+     "text": "minutes de la Fed · Option Finance · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et plusieurs en accusent en partie… les investissements massifs dans l'IA.",
+   "say": "Et plusieurs en accusent en partie… les investissements massifs dans l'I.A.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b11.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b11b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 7,
+     "left": "MINUTES DE LA FED",
+     "right": "DÉC. 2026",
+     "tag": "INFLATION",
+     "headline": "Plusieurs responsables attribuent en partie les pressions sur les prix aux investissements massifs dans l'IA",
+     "highlight": "investissements massifs dans l'IA",
+     "sub": "Option Finance · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Pendant ce temps, le taux américain à 10 ans reste au-dessus de 5 %.",
+   "say": "Pendant ce temps, le taux américain à dix ans reste au-dessus de cinq pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "TAUX US À 10 ANS · MER. 30/12",
+     "value_from": 4.8,
+     "value_to": 5.07,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "AU-DESSUS DE 5 %",
+     "desc": "AP via Finance in Time · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le dollar grimpe à son plus haut depuis mars 2025 : près de 9 % de hausse cette année.",
+   "say": "Et le dollar grimpe à son plus haut depuis mars deux mille vingt-cinq : près de neuf pour cent de hausse cette année.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b13.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "INDICE DOLLAR · EN 2026",
+     "value_from": 0,
+     "value_to": 9,
+     "decimals": 0,
+     "prefix": "≈ +",
+     "suffix": " %",
+     "color": "green",
+     "pill": "PLUS HAUT DEPUIS LE 3 MARS 2025",
+     "desc": "106,94 · AP via Finance in Time · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le S&P 500 file vers un quatrième mois de baisse d'affilée.",
+   "say": "Le S. and P. cinq cents file vers un quatrième mois de baisse d'affilée.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "SPX",
+     "name": "S&P 500",
+     "sub": "décembre à 1 séance de la fin · 4e mois de baisse ?",
+     "pct": "−0,18 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "GlobalEye24 · 30 déc. 2026 · AP via Finance in Time · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Aujourd'hui à 14 h 30, dernier chiffre de l'année : le chômage américain. Puis la Fed, les 26 et 27 janvier.",
+   "say": "Aujourd'hui à quatorze heures trente, dernier chiffre de l'année : le chômage américain. Puis la Fed, les vingt-six et vingt-sept janvier.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 12
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "AUJOURD'HUI 14 H 30 · PUIS FED LES 26-27 JANVIER",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "14 H 30 : CHÔMAGE US",
+      "26-27 JANV. : LA FED"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Option Finance · 30 déc. 2026 · AP via Finance in Time · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Simple fin d'année frileuse… ou début d'un long hiver pour la Bourse ?",
+   "say": "Simple fin d'année frileuse… ou début d'un long hiver pour la Bourse ?",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "FIN D'ANNÉE FRILEUSE…",
+      "OU LONG HIVER ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "2027 commence dans quelques heures. Ne la démarre pas en subissant les marchés : rejoins les plus de 22 000 personnes de mon canal Telegram gratuit. L'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio.",
+   "say": "Deux mille vingt-sept commence dans quelques heures. Ne la démarre pas en subissant les marchés : rejoins les plus de vingt-deux mille personnes de mon canal Telegram gratuit. L'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Minutes de la Fed : ce qui attend les marchés en janvier",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 17,
+     "bio_at_word": 41,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
