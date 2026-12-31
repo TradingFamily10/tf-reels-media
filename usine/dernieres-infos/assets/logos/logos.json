@@ -1160,5 +1160,40 @@
   "img": "CUIVRE.png",
   "tile": "#121A24",
   "fit": "84%"
+ },
+ "MRNA": {
+  "name": "Moderna",
+  "ticker": "MRNA",
+  "img": "MRNA.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "OKTA": {
+  "name": "Okta",
+  "ticker": "OKTA",
+  "img": "OKTA.png",
+  "tile": "#121A24",
+  "fit": "80%"
+ },
+ "FICO": {
+  "name": "Fair Isaac",
+  "ticker": "FICO",
+  "img": "FICO.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "MRK": {
+  "name": "Merck",
+  "ticker": "MRK",
+  "img": "MRK.png",
+  "tile": "#FFFFFF",
+  "fit": "80%"
+ },
+ "DJI": {
+  "name": "Dow Jones",
+  "ticker": "Indice",
+  "img": "DJI.png",
+  "tile": "#121A24",
+  "fit": "80%"
  }
 }

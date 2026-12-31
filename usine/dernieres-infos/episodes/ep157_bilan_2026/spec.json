@@ -1,0 +1,512 @@
+{
+ "id": "ep157_bilan_2026",
+ "date_label": "31 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "chip",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "En 2027, ne découvre plus les gagnants le 31 décembre",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://historyofmarket.com/sp500/best-performing-stocks/",
+  "https://fr.investing.com/news/stock-market-news/le-dow-jones-repasse-sous-50000-pts-avant-la-derniere-seance-de-2026-la-fed-inquiete-3748272",
+  "https://financefeeds.com/fr/action-moderna-en-hausse-751-pourcent-2026-melanome/",
+  "https://www.xtb.com/fr/analyses-marches/calendrier-economique-brent-chomage-usa-31-12-2026",
+  "https://www.tikr.com/blog/coinbase-is-down-57-in-2026-and-got-hacked-on-christmas-is-it-time-to-sell-or-load-up"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "2026, l'année de l'IA… Et pourtant, la meilleure action de Wall Street n'a rien à voir avec elle.",
+   "say": "Deux mille vingt-six, l'année de l'I.A.… Et pourtant, la meilleure action de Wall Street n'a rien à voir avec elle.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.6,
+      "inset": 0,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 31 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "2026, L'ANNÉE",
+      "DE L'IA… ET POURTANT"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "MRNA",
+     "name": "Moderna",
+     "sub": "n°1 du S&P 500 en 2026 · historyofmarket.com · clôture du 30 déc. 2026",
+     "pct": "+781 %",
+     "up": true,
+     "size": "big",
+     "y": 1520,
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "C'est Moderna : plus de 780 % depuis janvier.",
+   "say": "C'est Moderna : plus de sept cent quatre-vingts pour cent depuis janvier.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "MRNA",
+     "kicker": "MODERNA DEPUIS LE 1ER JANVIER",
+     "value_from": 0,
+     "value_to": 781,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "MEILLEURE ACTION DU S&P 500 EN 2026",
+     "desc": "dividendes réinvestis · historyofmarket.com · clôture du 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ce jeudi, dernière séance de l'année : le Dow Jones est retombé sous les 50 000 points.",
+   "say": "Ce jeudi, dernière séance de l'année : le Dow Jones est retombé sous les cinquante mille points.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "DJI",
+     "name": "Dow Jones",
+     "sub": "49 962 points · clôture mer. 30/12",
+     "pct": "-0,98 %",
+     "up": false,
+     "y": 1480,
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Investing.com · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sur l'année, le S&P 500 prend environ 7 %… mais 165 de ses actions sont dans le rouge.",
+   "say": "Sur l'année, le S. and P. cinq cents prend environ sept pour cent… mais cent soixante-cinq de ses actions sont dans le rouge.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.62,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "S&P 500 EN 2026",
+      "logo": "SPX",
+      "value_to": 7.1,
+      "decimals": 1,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "à une séance de la fin d'année · Investing.com · 31 déc. 2026"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "ACTIONS EN BAISSE EN 2026",
+      "logo": "SPX",
+      "value_to": 165,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": "",
+      "color": "red",
+      "desc": "sur 497 sociétés classées · historyofmarket.com · clôture du 30 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Derrière Moderna, le podium est tech : Okta, Dell et Sandisk, près de +190 % chacune.",
+   "say": "Derrière Moderna, le podium est tech : Okta, Dell et Sandisk, près de cent quatre-vingt-dix pour cent chacune.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.55,
+      "inset": 0
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.6,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LE PODIUM DERRIÈRE MODERNA",
+     "rows": [
+      {
+       "name": "Okta",
+       "key": "OKTA",
+       "pct": "+193,8 %",
+       "at_word": 6,
+       "up": true
+      },
+      {
+       "name": "Dell",
+       "key": "DELL",
+       "pct": "+188,5 %",
+       "at_word": 7,
+       "up": true
+      },
+      {
+       "name": "Sandisk",
+       "key": "SNDK",
+       "pct": "+188,3 %",
+       "at_word": 9,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "depuis le 1er janvier · historyofmarket.com · clôture du 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… comment un labo du Covid a-t-il battu toutes les stars de l'IA ?",
+   "say": "Alors… comment un labo du Covid a-t-il battu toutes les stars de l'I.A. ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "UN LABO DU COVID",
+      "DEVANT L'IA ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ces gagnants, je les décortique en direct sur mon Telegram. Lien en bio.",
+   "say": "Ces gagnants, je les décortique en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.55,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "La réponse : un vaccin contre le mélanome, développé avec Merck.",
+   "say": "La réponse : un vaccin contre le mélanome, développé avec Merck.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.4,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LE VACCIN CONTRE LE MÉLANOME",
+     "rows": [
+      {
+       "name": "Moderna",
+       "key": "MRNA",
+       "pct": "ARN messager",
+       "at_word": 3,
+       "up": true
+      },
+      {
+       "name": "Merck",
+       "key": "MRK",
+       "pct": "partenaire",
+       "at_word": 9,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "intismeran autogene · FinanceFeeds · 25 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le 19 août, des résultats de phase 3 font bondir l'action de 177 % en une seule séance.",
+   "say": "Le dix-neuf août, des résultats de phase trois font bondir l'action de cent soixante-dix-sept pour cent, en une seule séance.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.62,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MRNA",
+     "name": "Moderna",
+     "sub": "en une séance · 19 août 2026 · résultats de phase 3",
+     "pct": "+177 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "FinanceFeeds · 25 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Associé au Keytruda, il réduit de 42 % le risque de récidive ou de décès, selon Reuters.",
+   "say": "Associé au Kitrouda, il réduit de quarante-deux pour cent le risque de récidive ou de décès, selon Reuters.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "MRK",
+     "kicker": "RISQUE DE RÉCIDIVE OU DE DÉCÈS",
+     "value_from": 0,
+     "value_to": 42,
+     "decimals": 0,
+     "prefix": "-",
+     "suffix": " %",
+     "color": "green",
+     "pill": "AVEC KEYTRUDA · ESSAI DE 1 137 PATIENTS",
+     "desc": "par rapport au Keytruda seul · Reuters via FinanceFeeds · 25 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et le 22 décembre, la FDA lui a accordé un examen prioritaire.",
+   "say": "Et le vingt-deux décembre, la F.D.A. lui a accordé un examen prioritaire.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 5,
+     "left": "FDA · ÉTATS-UNIS",
+     "right": "22/12",
+     "tag": "EXAMEN PRIORITAIRE",
+     "headline": "Le vaccin de Moderna et Merck obtient un examen prioritaire, décision d'ici le 28 juin 2027",
+     "highlight": "examen prioritaire",
+     "sub": "FinanceFeeds · 25 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais regarde l'autre bout du classement. Fair Isaac, l'inventeur du score de crédit FICO, perd 64 %.",
+   "say": "Mais regarde l'autre bout du classement. Fair Isaac, l'inventeur du score de crédit Faïko, perd soixante-quatre pour cent.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.42,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "FICO",
+     "name": "Fair Isaac (FICO)",
+     "sub": "dernière du S&P 500 en 2026 · clôture 30/12",
+     "pct": "-64,2 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "historyofmarket.com · clôture du 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Coinbase chute de près de 59 %, Intuit de près de 58 %.",
+   "say": "Coinbase et Intuit chutent de près de soixante pour cent.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LE BAS DU CLASSEMENT 2026",
+     "rows": [
+      {
+       "name": "Fair Isaac",
+       "key": "FICO",
+       "pct": "-64,2 %",
+       "at_word": 0,
+       "up": false
+      },
+      {
+       "name": "Coinbase",
+       "key": "COIN",
+       "pct": "-58,7 %",
+       "at_word": 0,
+       "up": false
+      },
+      {
+       "name": "Intuit",
+       "key": "INTU",
+       "pct": "-57,8 %",
+       "at_word": 6,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "depuis le 1er janvier · historyofmarket.com · clôture du 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Vendredi, Wall Street est fermée. Le 8 janvier, l'emploi américain. Puis la Fed, les 26 et 27 janvier.",
+   "say": "Vendredi, Wall Street est fermée. Le huit janvier, l'emploi américain. Puis la Fed, les vingt-six et vingt-sept janvier.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.55,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "8 JANVIER : L'EMPLOI US",
+      "26-27 JANVIER : LA FED"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Wall Street fermée le 1er janvier · XTB · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, en 2027… les gagnants seront-ils encore là où personne ne les attend ?",
+   "say": "Alors, en deux mille vingt-sept… les gagnants seront-ils encore là où personne ne les attend ?",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.55,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "2027 : OÙ SERONT",
+      "LES GAGNANTS ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "En 2027, ne découvre plus les gagnants le 31 décembre. Rejoins mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. On est déjà plus de 22 000. Lien en bio.",
+   "say": "En deux mille vingt-sept, ne découvre plus les gagnants le trente et un décembre. Rejoins mon canal Telegram gratuit : l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, et mes opportunités en temps réel. On est déjà plus de vingt-deux mille. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Bilan 2026 : gagnants et perdants de Wall Street décortiqués",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 35,
+     "bio_at_word": 38,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
