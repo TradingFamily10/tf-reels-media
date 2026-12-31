@@ -2185,5 +2185,19 @@
   "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/1c0c2c52d91c17eda0bf6f1128731676ef37884d/2026-12-31_ep155_fed_minutes.mp4",
   "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-9017569630436178661",
   "tiktok": "metricool"
+ },
+ {
+  "date": "2026-12-31",
+  "slot": "13:05",
+  "id": "ep156_cuivre_taxe",
+  "topic": "Taxe US de 15 % sur le cuivre raffiné importé dès le 1/01/2027, 30 % au 1/01/2028 (proclamation Maison-Blanche mer. 30/12, Reuters via The Standard / Investing 30-31/12) ; cuivre LME +plus de 9 % (AFP via Boursorama 31/12 ; +8 % à 12 930 $/t à 03:53 GMT, Reuters), COMEX jusqu'à +18 % en séance (Bloomberg via Swissinfo 31/12) ; US importent ≈ la moitié de leur cuivre, Chili 46 % du raffiné importé, 2 fonderies seulement (Freeport-McMoRan, Rio Tinto), stocks ≈ 1,7 Mt = 1 an (CRU), T. Waterer (KCM) : vise le raffinage chinois ; twist Brent +5,35 % à 88,83 $ vers 10 h (Euronews) sur info NYT de possibles frappes US sur l'Iran ; taux US 10 ans 5,14 %, en route vers 1re fin d'année > 5 % depuis 2001 (Swissinfo). Logos CUIVRE (créé : « Cu / CUIVRE » sur fond sombre), FCX, RIO, BRENT, USD ; captures tg_3435c02c_top (CTA court) + tg_1eaa56f0, tg_3435c02c_top ; aucune photo de personnalité. 84,0 s. Voix Hedra 1 appel (28 crédits), --max-gap 0.05 ; phrase « stocks 1,7 Mt » retirée au montage (86,7 → 84 s). Date/source superposées corrigées avant rendu. MP4 ré-encodé 370 → 82 Mo, verif_mp4 OK en ligne.",
+  "hook_type": "breaking",
+  "hook_formula": "chiffre choc",
+  "cta_angle": "Si tu veux comprendre avant les autres au lieu de subir",
+  "title": "Cuivre taxé à 15 % : le métal bondit de 9 %",
+  "caption": "Pourquoi Washington taxe un métal dont l'Amérique a tant besoin ? 🇺🇸🔶\n\nUne proclamation de la Maison-Blanche publiée mercredi 30 décembre impose dès le 1er janvier 2027 une taxe de 15 % sur le cuivre raffiné importé, puis 30 % au 1er janvier 2028. Le cuivre a bondi de plus de 9 % à Londres et jusqu'à 18 % en séance à New York. Les États-Unis importent environ la moitié de leur cuivre, dont 46 % du raffiné depuis le Chili, et n'ont que deux fonderies en activité (Freeport-McMoRan, Rio Tinto). Dans le même temps, le Brent gagne plus de 5 % vers 89 $ sur des informations du New York Times évoquant de possibles frappes sur l'Iran, et le taux US à 10 ans touche 5,14 % (Reuters, AFP, Bloomberg, Euronews, 30-31 déc. 2026).\n\nToute l'actu décortiquée, mes analyses d'actions et mes opportunités en temps réel sur mon canal Telegram gratuit (lien en bio).\n\nContenu éducatif, pas un conseil en investissement.\n\n#cuivre #matierespremieres #bourse #petrole #investfamilyfr",
+  "media_url": "https://raw.githubusercontent.com/TradingFamily10/tf-reels-media/f799df65fc9792f8ed5b5b6fa1f7379e911eada7/2026-12-31_ep156_cuivre_taxe.mp4",
+  "planner_url": "https://app.metricool.com/planner/calendar?blogId=7946352&openWithPostUuid=-2039688561302683576",
+  "tiktok": "metricool"
  }
 ]

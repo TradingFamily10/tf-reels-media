@@ -1153,5 +1153,12 @@
   "img": "FTNT.png",
   "tile": "#FFFFFF",
   "fit": "80%"
+ },
+ "CUIVRE": {
+  "name": "Cuivre",
+  "ticker": "Cuivre",
+  "img": "CUIVRE.png",
+  "tile": "#121A24",
+  "fit": "84%"
  }
 }

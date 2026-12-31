@@ -1,0 +1,505 @@
+{
+ "id": "ep156_cuivre_taxe",
+ "date_label": "31 décembre 2026",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Si tu veux comprendre avant les autres au lieu de subir",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.thestandard.com.hk/finance/article/352771/Trump-imposes-15-tariff-on-refined-copper-imports-from-January-1",
+  "https://ca.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5032885",
+  "https://www.boursorama.com/bourse/actualites/l-europe-vue-en-baisse-lors-de-la-derniere-seance-de-2026-actualise-2615c54db5ec176681e5d4f27fe703e3",
+  "https://www.swissinfo.ch/eng/oil-jump-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744",
+  "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Une seule signature de Trump, et le cuivre bondit de plus de 9 % à Londres.",
+   "say": "Une seule signature de Trump… et le cuivre bondit de plus de neuf pour cent à Londres.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.42,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "JEUDI 31 DÉCEMBRE 2026 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "CUIVRE +9 %",
+      "UNE SIGNATURE",
+      "DE TRUMP"
+     ]
+    },
+    {
+     "type": "stock",
+     "key": "CUIVRE",
+     "name": "Cuivre · Londres (LME)",
+     "sub": "jeu. 31/12 · AFP via Boursorama",
+     "pct": "+9 %",
+     "up": true,
+     "size": "big",
+     "y": 1520,
+     "at_word": 8
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : à New York, il a pris jusqu'à 18 % en séance.",
+   "say": "Et ce n'est pas le pire : à New York, il a pris jusqu'à dix-huit pour cent en séance.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "CUIVRE",
+     "name": "Cuivre · New York",
+     "sub": "plus forte hausse en séance · jeu. 31/12",
+     "pct": "jusqu'à +18 %",
+     "up": true,
+     "y": 1480,
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Bloomberg via Swissinfo · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mercredi soir, la Maison-Blanche a publié une taxe de 15 % sur le cuivre raffiné importé.",
+   "say": "Mercredi soir, la Maison-Blanche a publié une taxe de quinze pour cent sur le cuivre raffiné importé.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "MAISON-BLANCHE",
+     "right": "MER. 30/12",
+     "tag": "PROCLAMATION",
+     "headline": "Les États-Unis imposent une taxe de 15 % sur les importations de cuivre raffiné",
+     "highlight": "15 % sur les importations",
+     "sub": "Reuters via The Standard · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Elle s'applique dès demain, 1er janvier, et doublera à 30 % en 2028.",
+   "say": "Elle s'applique dès demain, premier janvier, et doublera à trente pour cent en deux mille vingt-huit.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.6,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "1ER JANVIER 2027",
+      "logo": "CUIVRE",
+      "value_to": 15,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " %",
+      "color": "white",
+      "desc": "taxe sur le cuivre raffiné"
+     },
+     "b_at_word": 7,
+     "b": {
+      "kicker": "1ER JANVIER 2028",
+      "logo": "CUIVRE",
+      "value_to": 30,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "la taxe double · Reuters via The Standard · 31 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Le cuivre, c'est le métal des réseaux électriques, des voitures électriques et des data centers.",
+   "say": "Le cuivre, c'est le métal des réseaux électriques, des voitures électriques et des data centers.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b4.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b4b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "RÉSEAUX, VOITURES,",
+      "DATA CENTERS"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Reuters via Investing.com · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors… pourquoi taxer un métal dont l'Amérique a autant besoin ?",
+   "say": "Alors… pourquoi taxer un métal dont l'Amérique a autant besoin ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.42,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI TAXER",
+      "CE MÉTAL ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.55,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Les États-Unis importent environ la moitié de leur cuivre.",
+   "say": "Les États-Unis importent environ la moitié de leur cuivre.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.6,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "CUIVRE",
+     "kicker": "CUIVRE CONSOMMÉ AUX ÉTATS-UNIS",
+     "value_from": 0,
+     "value_to": 50,
+     "decimals": 0,
+     "prefix": "≈ ",
+     "suffix": " %",
+     "color": "red",
+     "pill": "IMPORTÉ CHAQUE ANNÉE",
+     "desc": "Reuters via The Standard · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et 46 % de leur cuivre raffiné importé vient du Chili.",
+   "say": "Et près de la moitié de leur cuivre raffiné importé vient du Chili.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.72,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "CUIVRE",
+     "name": "Chili",
+     "sub": "part des importations US de cuivre raffiné",
+     "pct": "46 %",
+     "up": true,
+     "y": 1480,
+     "at_word": 9
+    },
+    {
+     "type": "source",
+     "text": "devant le Canada, le Congo, le Pérou et le Mexique · Reuters via The Standard · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Sur leur sol, il ne reste que deux fonderies en activité : Freeport-McMoRan et Rio Tinto.",
+   "say": "Sur leur sol, il ne reste que deux fonderies en activité : Freeport Mac-Moran… et Rio Tinto.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.62,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES 2 SEULES FONDERIES AMÉRICAINES",
+     "rows": [
+      {
+       "name": "Freeport-McMoRan",
+       "key": "FCX",
+       "pct": "fonderie n°1",
+       "at_word": 11,
+       "up": true
+      },
+      {
+       "name": "Rio Tinto",
+       "key": "RIO",
+       "pct": "fonderie n°2",
+       "at_word": 13,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Reuters via The Standard · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Washington invoque la sécurité nationale. Un analyste y voit une cible : le raffinage chinois.",
+   "say": "Washington invoque la sécurité nationale. Un analyste y voit une cible : le raffinage chinois.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.55,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 6,
+     "left": "KCM TRADE · SYDNEY",
+     "right": "31/12",
+     "tag": "ANALYSE",
+     "headline": "Selon Tim Waterer, la taxe vise clairement la domination chinoise du raffinage",
+     "highlight": "domination chinoise du raffinage",
+     "sub": "Reuters via The Standard · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais le cuivre n'est pas seul : le Brent bondit de plus de 5 %, vers 89 dollars.",
+   "say": "Mais le cuivre n'est pas seul : le pétrole Brent bondit de plus de cinq pour cent.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "BRENT",
+     "name": "Pétrole Brent",
+     "sub": "88,83 $ le baril · jeu. 31/12 vers 10 h",
+     "pct": "+5,35 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 7
+    },
+    {
+     "type": "source",
+     "text": "Euronews · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "En cause : Trump envisagerait de nouvelles frappes sur l'Iran, selon le New York Times.",
+   "say": "En cause : Trump envisagerait de nouvelles frappes sur l'Iran, selon le New York Times.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.55,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "NEW YORK TIMES",
+     "right": "31/12",
+     "tag": "IRAN",
+     "headline": "Trump envisagerait de nouvelles frappes sur l'Iran, aucune décision finale",
+     "highlight": "nouvelles frappes sur l'Iran",
+     "sub": "selon le New York Times · Euronews · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le taux américain à 10 ans touche 5,14 %. Il file vers sa 1re fin d'année au-dessus de 5 % depuis 2001.",
+   "say": "Le taux américain à dix ans dépasse cinq pour cent. Il file vers sa première fin d'année à ce niveau depuis deux mille un.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b14.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "TAUX AMÉRICAIN À 10 ANS · 31/12",
+     "value_from": 4.8,
+     "value_to": 5.14,
+     "decimals": 2,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "1RE FIN D'ANNÉE > 5 % DEPUIS 2001 ?",
+     "desc": "Bloomberg via Swissinfo · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Demain, la taxe entre en vigueur. Et le Chili devrait réclamer une exemption.",
+   "say": "Demain, la taxe entre en vigueur. Et le Chili devrait réclamer une exemption.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b15.mp4",
+      "ss": 1,
+      "cx": 0.42,
+      "inset": 0
+     },
+     {
+      "clip": "b15b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 8
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "1ER JANVIER : 15 %",
+      "LE CHILI EXEMPTÉ ?"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Craig Lang, CRU · Reuters via The Standard · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Alors, ce cuivre taxé… il va freiner l'IA, ou faire flamber l'inflation ?",
+   "say": "Alors, ce cuivre taxé… il va freiner l'I.A., ou faire flamber l'inflation ?",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.4,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "FREIN POUR L'IA…",
+      "OU INFLATION ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon canal Telegram gratuit. L'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et mes opportunités en temps réel. On est déjà plus de 22 000. Lien en bio.",
+   "say": "Si tu veux comprendre avant les autres au lieu de subir, rejoins mon canal Telegram gratuit. L'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées, et mes opportunités en temps réel. On est déjà plus de vingt-deux mille. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Cuivre taxé, pétrole en feu : ce qui change pour 2027",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 36,
+     "bio_at_word": 39,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
