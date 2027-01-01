@@ -1,0 +1,501 @@
+{
+ "id": "ep160_petrole_iran",
+ "date_label": "1er janvier 2027",
+ "brand": "Invest Family Fr",
+ "hook_type": "bignum",
+ "hook_formula": "chiffre choc",
+ "cta_angle": "Lundi les marchés rouvrent : chaque jour je fais le tri dans le bruit pour toi",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/",
+  "https://easternherald.com/market/oil-prices-today-january-1-2027-brent-90-trump-iran-nothing-imminent/",
+  "https://www.samuelandcotrading.com/morning-market-brief-1-january-2027-iran-talks-copper-tariff/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "+7 % en une seule séance. Le pétrole a terminé 2026 en feu.",
+   "say": "Plus sept pour cent en une seule séance... Le pétrole a terminé deux mille vingt-six en feu.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "hook_bignum",
+     "value_to": 7,
+     "prefix": "+",
+     "suffix": " %",
+     "unit": "EN UNE SEULE SÉANCE · BRENT",
+     "label": "jeudi 31 déc. 2026 · The National",
+     "logos": [
+      "BRENT",
+      "IRN",
+      "USD",
+      "ARAMCO"
+     ],
+     "reveal_at_word": 6,
+     "count_dur": 1.0
+    },
+    {
+     "type": "source",
+     "text": "The National · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Jeudi 31 décembre, le Brent a clôturé à 90,33 dollars le baril.",
+   "say": "Jeudi trente et un décembre, le Brent a clôturé à plus de quatre-vingt-dix dollars le baril.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 1ER JANVIER 2027 · DERNIÈRES INFOS",
+     "until_beat": 1
+    },
+    {
+     "type": "stock",
+     "key": "BRENT",
+     "name": "Brent · 90,33 $",
+     "sub": "clôture jeu. 31/12 · contrat de mars",
+     "pct": "+7,1 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 4
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : +48 % sur l'année, du jamais-vu depuis 2021.",
+   "say": "Et ce n'est pas le pire : plus quarante-huit pour cent sur l'année. Du jamais-vu depuis deux mille vingt et un.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BRENT",
+     "kicker": "LE BRENT EN 2026",
+     "value_from": 0,
+     "value_to": 48,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "PLUS FORTE HAUSSE DEPUIS 2021",
+     "desc": "2025 : −18,5 % · The National · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Le déclencheur : la Maison-Blanche envisagerait de nouvelles frappes sur l'Iran.",
+   "say": "Le déclencheur : la Maison-Blanche envisagerait de nouvelles frappes sur l'Iran.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "WASHINGTON · MAISON-BLANCHE",
+     "right": "31/12",
+     "tag": "IRAN",
+     "headline": "La Maison-Blanche envisage de nouvelles frappes sur l'Iran",
+     "highlight": "nouvelles frappes",
+     "sub": "selon le New York Times · Samuel & Co Trading · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Donald Trump assure qu'il n'y a « rien d'imminent ». Mais selon lui, l'Iran « se comporte mal ».",
+   "say": "Donald Trump assure qu'il n'y a rien d'imminent. Mais selon lui, l'Iran se comporte mal.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 7,
+     "left": "DONALD TRUMP",
+     "right": "31/12",
+     "tag": "DÉCLARATION",
+     "headline": "« Rien d'imminent »… mais l'Iran « se comporte mal »",
+     "highlight": "Rien d'imminent",
+     "sub": "Reuters via Eastern Herald · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Téhéran, lui, se dit « prêt pour la guerre ».",
+   "say": "Téhéran, lui, se dit prêt pour la guerre.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TÉHÉRAN SE DIT PRÊT",
+      "POUR LA GUERRE"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "The National · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Alors… pourquoi le marché réagit aussi fort ?",
+   "say": "Alors… pourquoi le marché réagit aussi fort ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POURQUOI UNE TELLE",
+      "RÉACTION ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette crise, je la décrypte en temps réel sur mon Telegram. Lien en bio.",
+   "say": "Cette crise, je la décrypte en temps réel sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Parce que le blocus américain a déjà stoppé les exportations de pétrole iranien, selon Kpler.",
+   "say": "Parce que le blocus américain a déjà stoppé les exportations de pétrole iranien, selon Kpler.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "BLOCUS AMÉRICAIN :",
+      "EXPORTS STOPPÉS"
+     ],
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "Kpler via The National · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Environ 43 millions de barils iraniens restent bloqués dans le Golfe.",
+   "say": "Environ quarante-trois millions de barils iraniens restent bloqués dans le Golfe.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "IRN",
+     "kicker": "BARILS IRANIENS BLOQUÉS",
+     "value_from": 0,
+     "value_to": 43,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " M",
+     "color": "red",
+     "pill": "REVENUS À ZÉRO APRÈS MI-JANVIER",
+     "desc": "estimations Kpler · The National · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Et le 31 décembre, l'Arabie saoudite a intercepté des missiles houthis visant Riyad.",
+   "say": "Et le trente et un décembre, l'Arabie saoudite a intercepté des missiles houthis visant Riyad.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 7,
+     "left": "ARABIE SAOUDITE · COALITION",
+     "right": "31/12",
+     "tag": "HOUTHIS",
+     "headline": "Des missiles houthis interceptés en direction de Riyad",
+     "highlight": "interceptés",
+     "sub": "Saudi Gazette via Eastern Herald · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Pendant ce temps, Saudi Aramco brade son pétrole en Asie : sa plus forte remise depuis au moins 2003.",
+   "say": "Pendant ce temps, Saudi Aramco brade son pétrole en Asie : sa plus forte remise depuis au moins deux mille trois.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "ARAMCO",
+     "name": "Saudi Aramco",
+     "sub": "Arab Light : 8 $ sous la référence Oman/Dubaï",
+     "size": "big",
+     "y": 1480,
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "prix de janvier pour l'Asie · The National · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Le piège, pour nous, c'est le dollar : +9 % en 2026 face aux grandes devises.",
+   "say": "Le piège, pour nous, c'est le dollar : plus neuf pour cent en deux mille vingt-six face aux grandes devises.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "LE DOLLAR EN 2026",
+     "value_from": 0,
+     "value_to": 9.3,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "INDICE DOLLAR · 107,46 PTS",
+     "desc": "face aux grandes devises · Samuel & Co Trading · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "L'euro a perdu environ 10 % : le baril payé en euros pèse encore plus lourd.",
+   "say": "L'euro a perdu environ dix pour cent : le baril payé en euros pèse encore plus lourd.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b13.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b13b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "EUR",
+     "name": "Euro / dollar · 1,0544",
+     "sub": "sur l'année 2026",
+     "pct": "≈ −10 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Samuel & Co Trading · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Pourtant, les banques voient le baril baisser : 78 dollars fin 2027 pour Goldman Sachs.",
+   "say": "Pourtant, les banques voient le baril baisser : soixante-dix-huit dollars fin deux mille vingt-sept pour Goldman Sachs.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "PRÉVISIONS POUR LE BRENT",
+     "rows": [
+      {
+       "name": "EIA · moyenne 2027",
+       "key": "USD",
+       "pct": "85 $",
+       "at_word": 2,
+       "up": false
+      },
+      {
+       "name": "Goldman Sachs · fin 2027",
+       "key": "GS",
+       "pct": "78 $",
+       "at_word": 12,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "The National · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "À surveiller : lundi 4 janvier, réouverture des marchés. Un seul mot de Trump peut tout changer.",
+   "say": "À surveiller : lundi quatre janvier, réouverture des marchés. Un seul mot de Trump peut tout changer.",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LUNDI 4 JANVIER :",
+      "RETOUR DES MARCHÉS"
+     ],
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "stocks US (EIA) mercredi 6 janvier · Eastern Herald · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Frappe ou accord : selon toi, qui cède le premier ?",
+   "say": "Frappe ou accord : selon toi, qui cède le premier ?",
+   "bg": {
+    "clip": "b16.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "FRAPPE OU ACCORD :",
+      "QUI CÈDE LE PREMIER ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Lundi, les marchés rouvrent avec cette question sur la table. Sur mon canal Telegram gratuit, je fais le tri dans le bruit pour plus de 22 000 personnes : actu géopolitique et financière décortiquée, analyses d'actions détaillées, opportunités en temps réel. Lien en bio.",
+   "say": "Lundi, les marchés rouvrent avec cette question sur la table. Sur mon canal Telegram gratuit, je fais le tri dans le bruit pour plus de vingt-deux mille personnes : actu géopolitique et financière décortiquée, analyses d'actions détaillées, opportunités en temps réel. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Pétrole, Iran, Trump : ce qui se joue avant lundi",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 25,
+     "bio_at_word": 41,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

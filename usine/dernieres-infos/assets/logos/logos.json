@@ -1209,5 +1209,12 @@
   "img": "CAD.png",
   "tile": "#121A24",
   "fit": "84%"
+ },
+ "IRN": {
+  "name": "Iran",
+  "ticker": "Pays",
+  "img": "IRN.png",
+  "tile": "#121A24",
+  "fit": "84%"
  }
 }
