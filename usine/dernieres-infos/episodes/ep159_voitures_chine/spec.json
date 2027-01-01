@@ -1,0 +1,480 @@
+{
+ "id": "ep159_voitures_chine",
+ "date_label": "1er janvier 2027",
+ "brand": "Invest Family Fr",
+ "hook_type": "headline",
+ "hook_formula": "personne n'en parle",
+ "cta_angle": "Les décisions qui font bouger ton argent tombent un soir de fête : ne les découvre plus au réveil",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.boursorama.com/actualite-economique/actualites/pekin-prevoit-une-riposte-apres-l-interdiction-de-la-vente-de-voitures-chinoises-aux-etats-unis-253eade71acdcede35cb78bd7db9b478",
+  "https://www.boursorama.com/actualite-economique/actualites/washington-renforce-les-surtaxes-sur-les-voitures-canadiennes-et-cherche-a-attirer-les-constructeurs-6f8d9a167b3cec3c10b00fac6072e60d",
+  "https://en.wikipedia.org/wiki/Connected_Vehicle_Security_Act",
+  "https://www.dhnet.be/conso/auto-moto/2026/12/22/les-etats-unis-sappretent-a-interdire-les-voitures-chinoises-pendant-quinze-ans-un-defi-aussi-pour-les-constructeurs-europeens-4FQW2C35SJDERIHELWSLEMCYP4/",
+  "https://bytewire.news/china-vows-retaliation-trump-signs-law-banning-chinese-cars/"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Tout le monde regarde la trêve en Ukraine. Le vrai choc du Nouvel An est ailleurs.",
+   "say": "Tout le monde regarde la trêve en Ukraine... Le vrai choc du Nouvel An est ailleurs.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 1ER JANVIER 2027 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "news",
+     "at_word": 9,
+     "left": "WASHINGTON · LOI SIGNÉE",
+     "right": "30/12",
+     "tag": "GUERRE COMMERCIALE",
+     "headline": "Trump interdit les voitures chinoises aux États-Unis jusqu'en 2042",
+     "highlight": "jusqu'en 2042",
+     "sub": "AFP via Boursorama · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Donald Trump vient de signer une loi : plus aucune voiture chinoise vendue aux États-Unis avant 2042.",
+   "say": "Donald Trump vient de signer une loi : plus aucune voiture chinoise vendue aux États-Unis avant deux mille quarante-deux.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "CHN",
+     "kicker": "VOITURES CHINOISES BANNIES",
+     "value_from": 0,
+     "value_to": 15,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " ans",
+     "color": "red",
+     "pill": "JUSQU'EN 2042 AU MOINS",
+     "desc": "importation, fabrication et vente · AFP via Boursorama · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : la loi vise aussi les pièces et les logiciels liés à la Chine.",
+   "say": "Et ce n'est pas le pire : la loi vise aussi les pièces et les logiciels liés à la Chine.",
+   "bg": {
+    "clip": "b2.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "PIÈCES + LOGICIELS",
+      "LIÉS À LA CHINE"
+     ],
+     "at_word": 11
+    },
+    {
+     "type": "source",
+     "text": "Connected Vehicle Security Act · AFP via Boursorama · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Au Congrès, le texte est passé par 405 voix contre 7.",
+   "say": "Au Congrès, le texte est passé par quatre cent cinq voix contre sept.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "POUR",
+      "logo": "USD",
+      "value_to": 405,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " voix",
+      "color": "green",
+      "desc": "Chambre des représentants · 17/12"
+     },
+     "b_at_word": 9,
+     "b": {
+      "kicker": "CONTRE",
+      "logo": "USD",
+      "value_to": 7,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " voix",
+      "color": "red",
+      "desc": "vote final · Congress.gov / Wikipédia"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors… qui va payer la facture de ce mur ?",
+   "say": "Alors… qui va payer la facture de ce mur ?",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI VA PAYER",
+      "LA FACTURE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "say": "Ce bras de fer, je le suis en direct sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 14
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier visé : BYD. Mais ses voitures étaient déjà bloquées par des droits de douane prohibitifs.",
+   "say": "Premier visé : B.Y.D. Mais ses voitures étaient déjà bloquées par des droits de douane prohibitifs.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "BYD",
+     "name": "BYD",
+     "sub": "déjà bloqué par les droits de douane US",
+     "size": "big",
+     "y": 1480,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "AFP via Boursorama · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Pékin promet des mesures de riposte « résolues », annoncées « en temps voulu ».",
+   "say": "Pékin promet des mesures de riposte résolues, annoncées en temps voulu.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b7.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b7b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 5,
+     "left": "PÉKIN · MINISTÈRE DU COMMERCE",
+     "right": "1/01",
+     "tag": "CHINE",
+     "headline": "Pékin promet des « mesures de riposte résolues »",
+     "highlight": "riposte résolues",
+     "sub": "AFP via Boursorama · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Même l'Europe est touchée : Polestar, propriété du chinois Geely, brade ses stocks avant de quitter les États-Unis.",
+   "say": "Même l'Europe est touchée : Polestar, propriété du chinois Geely, brade ses stocks avant de quitter les États-Unis.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "POLESTAR (GEELY)",
+      "QUITTE LES USA"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "DH · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Mercedes, détenu à près de 20 % par des actionnaires chinois, passe tout juste.",
+   "say": "Et Mercedes, détenu à près de vingt pour cent par des actionnaires chinois, passe tout juste.",
+   "bg": {
+    "clip": "b9.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "MBG",
+     "name": "Mercedes-Benz",
+     "sub": "≈ 19,7 % du capital : BAIC + fondateur de Geely",
+     "size": "big",
+     "y": 1480,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "DH · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le seuil retenu : 25 % de capital chinois, abaissé à 20 % dès 2030.",
+   "say": "Le seuil retenu : vingt-cinq pour cent de capital chinois, abaissé à vingt pour cent dès deux mille trente.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b10.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "CHN",
+     "kicker": "SEUIL DE CAPITAL CHINOIS",
+     "value_from": 0,
+     "value_to": 25,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "ABAISSÉ À 20 % DÈS 2030",
+     "desc": "DH · 22 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais le même jour, Trump a aussi frappé son voisin : 35 % sur les voitures canadiennes, contre 25 %.",
+   "say": "Mais le même jour, Trump a aussi frappé son voisin : trente-cinq pour cent sur les voitures canadiennes, contre vingt-cinq.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b11.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "AVANT",
+      "logo": "CAD",
+      "value_to": 25,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "voitures, camions, pièces du Canada"
+     },
+     "b_at_word": 10,
+     "b": {
+      "kicker": "APRÈS LE DÉCRET",
+      "logo": "CAD",
+      "value_to": 35,
+      "decimals": 0,
+      "prefix": "",
+      "suffix": " %",
+      "color": "red",
+      "desc": "décret signé jeudi · AFP via Boursorama · 1er janv. 2027"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Sauf 10 % pour les constructeurs qui lancent une production aux États-Unis avant fin 2027.",
+   "say": "Sauf dix pour cent pour les constructeurs qui lancent une production aux États-Unis avant fin deux mille vingt-sept.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "10 % SEULEMENT",
+      "SI TU PRODUIS AUX USA"
+     ],
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "avant fin 2027 · AFP via Boursorama · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Ottawa juge ces mesures « injustifiées », et a toujours riposté au dollar près.",
+   "say": "Ottawa juge ces mesures injustifiées, et a toujours riposté au dollar près.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 4,
+     "left": "OTTAWA · MARK CARNEY",
+     "right": "1/01",
+     "tag": "CANADA",
+     "headline": "Des mesures « injustifiées », contraires à l'accord ACEUM",
+     "highlight": "injustifiées",
+     "sub": "AFP via Boursorama · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "À surveiller : la riposte chinoise, et l'entrée en vigueur des 35 % canadiens.",
+   "say": "À surveiller : la riposte chinoise, et l'entrée en vigueur des trente-cinq pour cent canadiens.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "RIPOSTE CHINOISE",
+      "+ 35 % CANADA"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Alors, 2027 : l'année où la guerre commerciale passe par ta voiture ?",
+   "say": "Alors, deux mille vingt-sept : l'année où la guerre commerciale passe par ta voiture ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LA GUERRE PASSE",
+      "PAR TA VOITURE ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Les décisions qui font bouger ton argent tombent souvent un soir de fête. Chaque jour, je les décortique pour plus de 22 000 personnes sur mon canal Telegram gratuit : actu géopolitique et financière, analyses d'actions détaillées, opportunités en temps réel. Ne les découvre plus au réveil. Lien en bio.",
+   "say": "Les décisions qui font bouger ton argent tombent souvent un soir de fête. Chaque jour, je les décortique pour plus de vingt-deux mille personnes sur mon canal Telegram gratuit : actu géopolitique et financière, analyses d'actions détaillées, opportunités en temps réel. Ne les découvre plus au réveil. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Voitures chinoises bannies des USA : ce que prépare Pékin",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 21,
+     "bio_at_word": 47,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}

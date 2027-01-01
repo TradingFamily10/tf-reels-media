@@ -1195,5 +1195,19 @@
   "img": "DJI.png",
   "tile": "#121A24",
   "fit": "80%"
+ },
+ "CHN": {
+  "name": "Chine",
+  "ticker": "Pays",
+  "img": "CHN.png",
+  "tile": "#121A24",
+  "fit": "84%"
+ },
+ "CAD": {
+  "name": "Canada",
+  "ticker": "Pays",
+  "img": "CAD.png",
+  "tile": "#121A24",
+  "fit": "84%"
  }
 }

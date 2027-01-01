@@ -1,0 +1,3693 @@
+{
+ "fps": 30,
+ "duration": 87.327,
+ "has_voice": true,
+ "beats": [
+  {
+   "i": 0,
+   "start": 0.0,
+   "end": 3.527,
+   "w0": 0,
+   "w1": 15,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_00.wav"
+  },
+  {
+   "i": 1,
+   "start": 3.587,
+   "end": 9.351,
+   "w0": 16,
+   "w1": 31,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_01.wav"
+  },
+  {
+   "i": 2,
+   "start": 9.411,
+   "end": 13.676,
+   "w0": 32,
+   "w1": 50,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_02.wav"
+  },
+  {
+   "i": 3,
+   "start": 13.736,
+   "end": 17.235,
+   "w0": 51,
+   "w1": 61,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_03.wav"
+  },
+  {
+   "i": 4,
+   "start": 17.295,
+   "end": 19.217,
+   "w0": 62,
+   "w1": 70,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_04.wav"
+  },
+  {
+   "i": 5,
+   "start": 19.277,
+   "end": 22.708,
+   "w0": 71,
+   "w1": 85,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_05.wav"
+  },
+  {
+   "i": 6,
+   "start": 22.768,
+   "end": 28.276,
+   "w0": 86,
+   "w1": 100,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_06.wav"
+  },
+  {
+   "i": 7,
+   "start": 28.336,
+   "end": 32.286,
+   "w0": 101,
+   "w1": 111,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_07.wav"
+  },
+  {
+   "i": 8,
+   "start": 32.346,
+   "end": 38.007,
+   "w0": 112,
+   "w1": 128,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_08.wav"
+  },
+  {
+   "i": 9,
+   "start": 38.067,
+   "end": 42.677,
+   "w0": 129,
+   "w1": 142,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_09.wav"
+  },
+  {
+   "i": 10,
+   "start": 42.737,
+   "end": 48.024,
+   "w0": 143,
+   "w1": 154,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_10.wav"
+  },
+  {
+   "i": 11,
+   "start": 48.084,
+   "end": 54.227,
+   "w0": 155,
+   "w1": 171,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_11.wav"
+  },
+  {
+   "i": 12,
+   "start": 54.287,
+   "end": 59.845,
+   "w0": 172,
+   "w1": 185,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_12.wav"
+  },
+  {
+   "i": 13,
+   "start": 59.905,
+   "end": 64.178,
+   "w0": 186,
+   "w1": 197,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_13.wav"
+  },
+  {
+   "i": 14,
+   "start": 64.238,
+   "end": 68.714,
+   "w0": 198,
+   "w1": 209,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_14.wav"
+  },
+  {
+   "i": 15,
+   "start": 68.774,
+   "end": 72.665,
+   "w0": 210,
+   "w1": 220,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_15.wav"
+  },
+  {
+   "i": 16,
+   "start": 72.725,
+   "end": 86.017,
+   "w0": 221,
+   "w1": 268,
+   "voice": "episodes/ep159_voitures_chine/voice/beat_16.wav"
+  }
+ ],
+ "words": [
+  {
+   "w": "Tout",
+   "start": 0.0,
+   "end": 0.14,
+   "beat": 0
+  },
+  {
+   "w": "le",
+   "start": 0.14,
+   "end": 0.22,
+   "beat": 0
+  },
+  {
+   "w": "monde",
+   "start": 0.22,
+   "end": 0.32,
+   "beat": 0
+  },
+  {
+   "w": "regarde",
+   "start": 0.32,
+   "end": 0.62,
+   "beat": 0
+  },
+  {
+   "w": "la",
+   "start": 0.62,
+   "end": 0.76,
+   "beat": 0
+  },
+  {
+   "w": "trêve",
+   "start": 0.76,
+   "end": 1.0,
+   "beat": 0
+  },
+  {
+   "w": "en",
+   "start": 1.0,
+   "end": 1.04,
+   "beat": 0
+  },
+  {
+   "w": "Ukraine.",
+   "start": 1.04,
+   "end": 1.3,
+   "beat": 0
+  },
+  {
+   "w": "Le",
+   "start": 1.68,
+   "end": 1.78,
+   "beat": 0
+  },
+  {
+   "w": "vrai",
+   "start": 1.78,
+   "end": 2.0,
+   "beat": 0
+  },
+  {
+   "w": "choc",
+   "start": 2.0,
+   "end": 2.34,
+   "beat": 0
+  },
+  {
+   "w": "du",
+   "start": 2.34,
+   "end": 2.54,
+   "beat": 0
+  },
+  {
+   "w": "Nouvel",
+   "start": 2.54,
+   "end": 2.84,
+   "beat": 0
+  },
+  {
+   "w": "An",
+   "start": 2.84,
+   "end": 2.92,
+   "beat": 0
+  },
+  {
+   "w": "est",
+   "start": 2.92,
+   "end": 3.06,
+   "beat": 0
+  },
+  {
+   "w": "ailleurs.",
+   "start": 3.06,
+   "end": 3.34,
+   "beat": 0
+  },
+  {
+   "w": "Donald",
+   "start": 3.587,
+   "end": 3.827,
+   "beat": 1
+  },
+  {
+   "w": "Trump",
+   "start": 3.827,
+   "end": 4.187,
+   "beat": 1
+  },
+  {
+   "w": "vient",
+   "start": 4.187,
+   "end": 4.427,
+   "beat": 1
+  },
+  {
+   "w": "de",
+   "start": 4.427,
+   "end": 4.607,
+   "beat": 1
+  },
+  {
+   "w": "signer",
+   "start": 4.607,
+   "end": 4.887,
+   "beat": 1
+  },
+  {
+   "w": "une",
+   "start": 4.887,
+   "end": 4.947,
+   "beat": 1
+  },
+  {
+   "w": "loi :",
+   "start": 4.947,
+   "end": 5.147,
+   "beat": 1
+  },
+  {
+   "w": "plus",
+   "start": 5.287,
+   "end": 5.407,
+   "beat": 1
+  },
+  {
+   "w": "aucune",
+   "start": 5.407,
+   "end": 5.887,
+   "beat": 1
+  },
+  {
+   "w": "voiture",
+   "start": 5.887,
+   "end": 6.187,
+   "beat": 1
+  },
+  {
+   "w": "chinoise",
+   "start": 6.187,
+   "end": 6.827,
+   "beat": 1
+  },
+  {
+   "w": "vendue",
+   "start": 6.827,
+   "end": 7.207,
+   "beat": 1
+  },
+  {
+   "w": "aux",
+   "start": 7.207,
+   "end": 7.327,
+   "beat": 1
+  },
+  {
+   "w": "États-Unis",
+   "start": 7.327,
+   "end": 7.507,
+   "beat": 1
+  },
+  {
+   "w": "avant",
+   "start": 7.847,
+   "end": 8.207,
+   "beat": 1
+  },
+  {
+   "w": "2042.",
+   "start": 8.207,
+   "end": 8.987,
+   "beat": 1
+  },
+  {
+   "w": "Et",
+   "start": 9.411,
+   "end": 9.551,
+   "beat": 2
+  },
+  {
+   "w": "ce",
+   "start": 9.551,
+   "end": 9.631,
+   "beat": 2
+  },
+  {
+   "w": "n'est",
+   "start": 9.651,
+   "end": 9.711,
+   "beat": 2
+  },
+  {
+   "w": "pas",
+   "start": 9.711,
+   "end": 9.811,
+   "beat": 2
+  },
+  {
+   "w": "le",
+   "start": 9.811,
+   "end": 9.891,
+   "beat": 2
+  },
+  {
+   "w": "pire :",
+   "start": 9.891,
+   "end": 10.171,
+   "beat": 2
+  },
+  {
+   "w": "la",
+   "start": 10.291,
+   "end": 10.351,
+   "beat": 2
+  },
+  {
+   "w": "loi",
+   "start": 10.351,
+   "end": 10.531,
+   "beat": 2
+  },
+  {
+   "w": "vise",
+   "start": 10.531,
+   "end": 10.931,
+   "beat": 2
+  },
+  {
+   "w": "aussi",
+   "start": 10.931,
+   "end": 11.111,
+   "beat": 2
+  },
+  {
+   "w": "les",
+   "start": 11.111,
+   "end": 11.331,
+   "beat": 2
+  },
+  {
+   "w": "pièces",
+   "start": 11.331,
+   "end": 11.731,
+   "beat": 2
+  },
+  {
+   "w": "et",
+   "start": 11.731,
+   "end": 11.871,
+   "beat": 2
+  },
+  {
+   "w": "les",
+   "start": 11.871,
+   "end": 11.991,
+   "beat": 2
+  },
+  {
+   "w": "logiciels",
+   "start": 11.991,
+   "end": 12.671,
+   "beat": 2
+  },
+  {
+   "w": "liés",
+   "start": 12.671,
+   "end": 13.091,
+   "beat": 2
+  },
+  {
+   "w": "à",
+   "start": 13.091,
+   "end": 13.151,
+   "beat": 2
+  },
+  {
+   "w": "la",
+   "start": 13.151,
+   "end": 13.231,
+   "beat": 2
+  },
+  {
+   "w": "Chine.",
+   "start": 13.231,
+   "end": 13.551,
+   "beat": 2
+  },
+  {
+   "w": "Au",
+   "start": 13.736,
+   "end": 13.876,
+   "beat": 3
+  },
+  {
+   "w": "Congrès,",
+   "start": 13.876,
+   "end": 14.296,
+   "beat": 3
+  },
+  {
+   "w": "le",
+   "start": 14.356,
+   "end": 14.496,
+   "beat": 3
+  },
+  {
+   "w": "texte",
+   "start": 14.496,
+   "end": 14.876,
+   "beat": 3
+  },
+  {
+   "w": "est",
+   "start": 14.876,
+   "end": 14.876,
+   "beat": 3
+  },
+  {
+   "w": "passé",
+   "start": 14.876,
+   "end": 15.156,
+   "beat": 3
+  },
+  {
+   "w": "par",
+   "start": 15.156,
+   "end": 15.396,
+   "beat": 3
+  },
+  {
+   "w": "405",
+   "start": 15.396,
+   "end": 16.216,
+   "beat": 3
+  },
+  {
+   "w": "voix",
+   "start": 16.216,
+   "end": 16.416,
+   "beat": 3
+  },
+  {
+   "w": "contre",
+   "start": 16.416,
+   "end": 16.676,
+   "beat": 3
+  },
+  {
+   "w": "7.",
+   "start": 16.676,
+   "end": 17.016,
+   "beat": 3
+  },
+  {
+   "w": "Alors…",
+   "start": 17.295,
+   "end": 17.515,
+   "beat": 4
+  },
+  {
+   "w": "qui",
+   "start": 17.515,
+   "end": 17.815,
+   "beat": 4
+  },
+  {
+   "w": "va",
+   "start": 17.815,
+   "end": 17.955,
+   "beat": 4
+  },
+  {
+   "w": "payer",
+   "start": 17.955,
+   "end": 18.135,
+   "beat": 4
+  },
+  {
+   "w": "la",
+   "start": 18.135,
+   "end": 18.275,
+   "beat": 4
+  },
+  {
+   "w": "facture",
+   "start": 18.275,
+   "end": 18.575,
+   "beat": 4
+  },
+  {
+   "w": "de",
+   "start": 18.575,
+   "end": 18.675,
+   "beat": 4
+  },
+  {
+   "w": "ce",
+   "start": 18.675,
+   "end": 18.835,
+   "beat": 4
+  },
+  {
+   "w": "mur ?",
+   "start": 18.835,
+   "end": 19.055,
+   "beat": 4
+  },
+  {
+   "w": "Ce",
+   "start": 19.277,
+   "end": 19.457,
+   "beat": 5
+  },
+  {
+   "w": "bras",
+   "start": 19.457,
+   "end": 19.637,
+   "beat": 5
+  },
+  {
+   "w": "de",
+   "start": 19.637,
+   "end": 19.737,
+   "beat": 5
+  },
+  {
+   "w": "fer,",
+   "start": 19.737,
+   "end": 19.917,
+   "beat": 5
+  },
+  {
+   "w": "je",
+   "start": 19.917,
+   "end": 20.097,
+   "beat": 5
+  },
+  {
+   "w": "le",
+   "start": 20.097,
+   "end": 20.217,
+   "beat": 5
+  },
+  {
+   "w": "suis",
+   "start": 20.217,
+   "end": 20.437,
+   "beat": 5
+  },
+  {
+   "w": "en",
+   "start": 20.437,
+   "end": 20.637,
+   "beat": 5
+  },
+  {
+   "w": "direct",
+   "start": 20.637,
+   "end": 20.957,
+   "beat": 5
+  },
+  {
+   "w": "sur",
+   "start": 20.957,
+   "end": 21.217,
+   "beat": 5
+  },
+  {
+   "w": "mon",
+   "start": 21.217,
+   "end": 21.337,
+   "beat": 5
+  },
+  {
+   "w": "Telegram.",
+   "start": 21.337,
+   "end": 21.977,
+   "beat": 5
+  },
+  {
+   "w": "Lien",
+   "start": 22.037,
+   "end": 22.197,
+   "beat": 5
+  },
+  {
+   "w": "en",
+   "start": 22.197,
+   "end": 22.437,
+   "beat": 5
+  },
+  {
+   "w": "bio.",
+   "start": 22.437,
+   "end": 22.577,
+   "beat": 5
+  },
+  {
+   "w": "Premier",
+   "start": 22.768,
+   "end": 23.068,
+   "beat": 6
+  },
+  {
+   "w": "visé :",
+   "start": 23.068,
+   "end": 23.588,
+   "beat": 6
+  },
+  {
+   "w": "BYD.",
+   "start": 23.788,
+   "end": 24.448,
+   "beat": 6
+  },
+  {
+   "w": "Mais",
+   "start": 24.628,
+   "end": 24.768,
+   "beat": 6
+  },
+  {
+   "w": "ses",
+   "start": 24.768,
+   "end": 24.908,
+   "beat": 6
+  },
+  {
+   "w": "voitures",
+   "start": 24.908,
+   "end": 25.388,
+   "beat": 6
+  },
+  {
+   "w": "étaient",
+   "start": 25.388,
+   "end": 25.608,
+   "beat": 6
+  },
+  {
+   "w": "déjà",
+   "start": 25.608,
+   "end": 25.968,
+   "beat": 6
+  },
+  {
+   "w": "bloquées",
+   "start": 25.968,
+   "end": 26.388,
+   "beat": 6
+  },
+  {
+   "w": "par",
+   "start": 26.388,
+   "end": 26.588,
+   "beat": 6
+  },
+  {
+   "w": "des",
+   "start": 26.588,
+   "end": 26.728,
+   "beat": 6
+  },
+  {
+   "w": "droits",
+   "start": 26.728,
+   "end": 26.988,
+   "beat": 6
+  },
+  {
+   "w": "de",
+   "start": 26.988,
+   "end": 27.068,
+   "beat": 6
+  },
+  {
+   "w": "douane",
+   "start": 27.068,
+   "end": 27.348,
+   "beat": 6
+  },
+  {
+   "w": "prohibitifs.",
+   "start": 27.348,
+   "end": 28.208,
+   "beat": 6
+  },
+  {
+   "w": "Pékin",
+   "start": 28.336,
+   "end": 28.656,
+   "beat": 7
+  },
+  {
+   "w": "promet",
+   "start": 28.656,
+   "end": 28.996,
+   "beat": 7
+  },
+  {
+   "w": "des",
+   "start": 28.996,
+   "end": 29.216,
+   "beat": 7
+  },
+  {
+   "w": "mesures",
+   "start": 29.216,
+   "end": 29.576,
+   "beat": 7
+  },
+  {
+   "w": "de",
+   "start": 29.576,
+   "end": 29.716,
+   "beat": 7
+  },
+  {
+   "w": "riposte",
+   "start": 29.716,
+   "end": 30.256,
+   "beat": 7
+  },
+  {
+   "w": "« résolues »,",
+   "start": 30.256,
+   "end": 30.796,
+   "beat": 7
+  },
+  {
+   "w": "annoncées",
+   "start": 30.796,
+   "end": 31.436,
+   "beat": 7
+  },
+  {
+   "w": "« en",
+   "start": 31.436,
+   "end": 31.636,
+   "beat": 7
+  },
+  {
+   "w": "temps",
+   "start": 31.636,
+   "end": 31.756,
+   "beat": 7
+  },
+  {
+   "w": "voulu ».",
+   "start": 31.756,
+   "end": 32.136,
+   "beat": 7
+  },
+  {
+   "w": "Même",
+   "start": 32.346,
+   "end": 32.586,
+   "beat": 8
+  },
+  {
+   "w": "l'Europe",
+   "start": 32.746,
+   "end": 32.906,
+   "beat": 8
+  },
+  {
+   "w": "est",
+   "start": 32.906,
+   "end": 33.066,
+   "beat": 8
+  },
+  {
+   "w": "touchée :",
+   "start": 33.066,
+   "end": 33.406,
+   "beat": 8
+  },
+  {
+   "w": "Polestar,",
+   "start": 33.606,
+   "end": 33.946,
+   "beat": 8
+  },
+  {
+   "w": "propriété",
+   "start": 34.086,
+   "end": 34.546,
+   "beat": 8
+  },
+  {
+   "w": "du",
+   "start": 34.546,
+   "end": 34.726,
+   "beat": 8
+  },
+  {
+   "w": "chinois",
+   "start": 34.726,
+   "end": 35.046,
+   "beat": 8
+  },
+  {
+   "w": "Geely,",
+   "start": 35.046,
+   "end": 35.806,
+   "beat": 8
+  },
+  {
+   "w": "brade",
+   "start": 35.806,
+   "end": 36.066,
+   "beat": 8
+  },
+  {
+   "w": "ses",
+   "start": 36.066,
+   "end": 36.206,
+   "beat": 8
+  },
+  {
+   "w": "stocks",
+   "start": 36.206,
+   "end": 36.526,
+   "beat": 8
+  },
+  {
+   "w": "avant",
+   "start": 36.526,
+   "end": 36.806,
+   "beat": 8
+  },
+  {
+   "w": "de",
+   "start": 36.806,
+   "end": 37.006,
+   "beat": 8
+  },
+  {
+   "w": "quitter",
+   "start": 37.006,
+   "end": 37.286,
+   "beat": 8
+  },
+  {
+   "w": "les",
+   "start": 37.286,
+   "end": 37.426,
+   "beat": 8
+  },
+  {
+   "w": "États-Unis.",
+   "start": 37.426,
+   "end": 37.626,
+   "beat": 8
+  },
+  {
+   "w": "Et",
+   "start": 38.067,
+   "end": 38.187,
+   "beat": 9
+  },
+  {
+   "w": "Mercedes,",
+   "start": 38.187,
+   "end": 38.527,
+   "beat": 9
+  },
+  {
+   "w": "détenu",
+   "start": 38.907,
+   "end": 39.347,
+   "beat": 9
+  },
+  {
+   "w": "à",
+   "start": 39.347,
+   "end": 39.527,
+   "beat": 9
+  },
+  {
+   "w": "près",
+   "start": 39.527,
+   "end": 39.687,
+   "beat": 9
+  },
+  {
+   "w": "de",
+   "start": 39.687,
+   "end": 39.867,
+   "beat": 9
+  },
+  {
+   "w": "20 %",
+   "start": 39.867,
+   "end": 40.107,
+   "beat": 9
+  },
+  {
+   "w": "par",
+   "start": 40.467,
+   "end": 40.667,
+   "beat": 9
+  },
+  {
+   "w": "des",
+   "start": 40.667,
+   "end": 40.807,
+   "beat": 9
+  },
+  {
+   "w": "actionnaires",
+   "start": 40.807,
+   "end": 41.247,
+   "beat": 9
+  },
+  {
+   "w": "chinois,",
+   "start": 41.247,
+   "end": 41.667,
+   "beat": 9
+  },
+  {
+   "w": "passe",
+   "start": 41.807,
+   "end": 41.987,
+   "beat": 9
+  },
+  {
+   "w": "tout",
+   "start": 41.987,
+   "end": 42.187,
+   "beat": 9
+  },
+  {
+   "w": "juste.",
+   "start": 42.187,
+   "end": 42.447,
+   "beat": 9
+  },
+  {
+   "w": "Le",
+   "start": 42.737,
+   "end": 42.917,
+   "beat": 10
+  },
+  {
+   "w": "seuil",
+   "start": 42.917,
+   "end": 43.217,
+   "beat": 10
+  },
+  {
+   "w": "retenu :",
+   "start": 43.217,
+   "end": 43.677,
+   "beat": 10
+  },
+  {
+   "w": "25 %",
+   "start": 43.817,
+   "end": 44.217,
+   "beat": 10
+  },
+  {
+   "w": "de",
+   "start": 44.577,
+   "end": 44.777,
+   "beat": 10
+  },
+  {
+   "w": "capital",
+   "start": 44.777,
+   "end": 45.097,
+   "beat": 10
+  },
+  {
+   "w": "chinois,",
+   "start": 45.097,
+   "end": 45.677,
+   "beat": 10
+  },
+  {
+   "w": "abaissé",
+   "start": 45.917,
+   "end": 46.397,
+   "beat": 10
+  },
+  {
+   "w": "à",
+   "start": 46.397,
+   "end": 46.537,
+   "beat": 10
+  },
+  {
+   "w": "20 %",
+   "start": 46.537,
+   "end": 46.777,
+   "beat": 10
+  },
+  {
+   "w": "dès",
+   "start": 47.177,
+   "end": 47.477,
+   "beat": 10
+  },
+  {
+   "w": "2030.",
+   "start": 47.477,
+   "end": 47.817,
+   "beat": 10
+  },
+  {
+   "w": "Mais",
+   "start": 48.084,
+   "end": 48.384,
+   "beat": 11
+  },
+  {
+   "w": "le",
+   "start": 48.384,
+   "end": 48.484,
+   "beat": 11
+  },
+  {
+   "w": "même",
+   "start": 48.484,
+   "end": 48.624,
+   "beat": 11
+  },
+  {
+   "w": "jour,",
+   "start": 48.624,
+   "end": 48.904,
+   "beat": 11
+  },
+  {
+   "w": "Trump",
+   "start": 49.144,
+   "end": 49.384,
+   "beat": 11
+  },
+  {
+   "w": "a",
+   "start": 49.384,
+   "end": 49.604,
+   "beat": 11
+  },
+  {
+   "w": "aussi",
+   "start": 49.604,
+   "end": 49.824,
+   "beat": 11
+  },
+  {
+   "w": "frappé",
+   "start": 49.824,
+   "end": 50.324,
+   "beat": 11
+  },
+  {
+   "w": "son",
+   "start": 50.324,
+   "end": 50.444,
+   "beat": 11
+  },
+  {
+   "w": "voisin :",
+   "start": 50.444,
+   "end": 50.884,
+   "beat": 11
+  },
+  {
+   "w": "35 %",
+   "start": 50.984,
+   "end": 51.304,
+   "beat": 11
+  },
+  {
+   "w": "sur",
+   "start": 51.744,
+   "end": 52.004,
+   "beat": 11
+  },
+  {
+   "w": "les",
+   "start": 52.004,
+   "end": 52.124,
+   "beat": 11
+  },
+  {
+   "w": "voitures",
+   "start": 52.124,
+   "end": 52.484,
+   "beat": 11
+  },
+  {
+   "w": "canadiennes,",
+   "start": 52.484,
+   "end": 53.204,
+   "beat": 11
+  },
+  {
+   "w": "contre",
+   "start": 53.204,
+   "end": 53.404,
+   "beat": 11
+  },
+  {
+   "w": "25 %.",
+   "start": 53.404,
+   "end": 53.784,
+   "beat": 11
+  },
+  {
+   "w": "Sauf",
+   "start": 54.287,
+   "end": 54.687,
+   "beat": 12
+  },
+  {
+   "w": "10 %",
+   "start": 54.687,
+   "end": 54.987,
+   "beat": 12
+  },
+  {
+   "w": "pour",
+   "start": 55.387,
+   "end": 55.607,
+   "beat": 12
+  },
+  {
+   "w": "les",
+   "start": 55.607,
+   "end": 55.687,
+   "beat": 12
+  },
+  {
+   "w": "constructeurs",
+   "start": 55.687,
+   "end": 56.307,
+   "beat": 12
+  },
+  {
+   "w": "qui",
+   "start": 56.307,
+   "end": 56.567,
+   "beat": 12
+  },
+  {
+   "w": "lancent",
+   "start": 56.567,
+   "end": 56.887,
+   "beat": 12
+  },
+  {
+   "w": "une",
+   "start": 56.887,
+   "end": 57.027,
+   "beat": 12
+  },
+  {
+   "w": "production",
+   "start": 57.027,
+   "end": 57.467,
+   "beat": 12
+  },
+  {
+   "w": "aux",
+   "start": 57.467,
+   "end": 57.827,
+   "beat": 12
+  },
+  {
+   "w": "États-Unis",
+   "start": 57.827,
+   "end": 58.027,
+   "beat": 12
+  },
+  {
+   "w": "avant",
+   "start": 58.387,
+   "end": 58.727,
+   "beat": 12
+  },
+  {
+   "w": "fin",
+   "start": 58.727,
+   "end": 58.987,
+   "beat": 12
+  },
+  {
+   "w": "2027.",
+   "start": 58.987,
+   "end": 59.647,
+   "beat": 12
+  },
+  {
+   "w": "Ottawa",
+   "start": 59.905,
+   "end": 60.205,
+   "beat": 13
+  },
+  {
+   "w": "juge",
+   "start": 60.205,
+   "end": 60.785,
+   "beat": 13
+  },
+  {
+   "w": "ces",
+   "start": 60.785,
+   "end": 60.945,
+   "beat": 13
+  },
+  {
+   "w": "mesures",
+   "start": 60.945,
+   "end": 61.245,
+   "beat": 13
+  },
+  {
+   "w": "« injustifiées »,",
+   "start": 61.245,
+   "end": 62.185,
+   "beat": 13
+  },
+  {
+   "w": "et",
+   "start": 62.185,
+   "end": 62.365,
+   "beat": 13
+  },
+  {
+   "w": "a",
+   "start": 62.365,
+   "end": 62.465,
+   "beat": 13
+  },
+  {
+   "w": "toujours",
+   "start": 62.465,
+   "end": 62.745,
+   "beat": 13
+  },
+  {
+   "w": "riposté",
+   "start": 62.745,
+   "end": 63.385,
+   "beat": 13
+  },
+  {
+   "w": "au",
+   "start": 63.385,
+   "end": 63.545,
+   "beat": 13
+  },
+  {
+   "w": "dollar",
+   "start": 63.545,
+   "end": 63.705,
+   "beat": 13
+  },
+  {
+   "w": "près.",
+   "start": 63.705,
+   "end": 64.025,
+   "beat": 13
+  },
+  {
+   "w": "À",
+   "start": 64.238,
+   "end": 64.358,
+   "beat": 14
+  },
+  {
+   "w": "surveiller :",
+   "start": 64.358,
+   "end": 64.898,
+   "beat": 14
+  },
+  {
+   "w": "la",
+   "start": 64.898,
+   "end": 65.078,
+   "beat": 14
+  },
+  {
+   "w": "riposte",
+   "start": 65.078,
+   "end": 65.618,
+   "beat": 14
+  },
+  {
+   "w": "chinoise,",
+   "start": 65.618,
+   "end": 66.158,
+   "beat": 14
+  },
+  {
+   "w": "et",
+   "start": 66.158,
+   "end": 66.298,
+   "beat": 14
+  },
+  {
+   "w": "l'entrée",
+   "start": 66.458,
+   "end": 66.718,
+   "beat": 14
+  },
+  {
+   "w": "en",
+   "start": 66.718,
+   "end": 66.818,
+   "beat": 14
+  },
+  {
+   "w": "vigueur",
+   "start": 66.818,
+   "end": 67.258,
+   "beat": 14
+  },
+  {
+   "w": "des",
+   "start": 67.258,
+   "end": 67.398,
+   "beat": 14
+  },
+  {
+   "w": "35 %",
+   "start": 67.398,
+   "end": 67.798,
+   "beat": 14
+  },
+  {
+   "w": "canadiens.",
+   "start": 68.138,
+   "end": 68.678,
+   "beat": 14
+  },
+  {
+   "w": "Alors,",
+   "start": 68.774,
+   "end": 68.994,
+   "beat": 15
+  },
+  {
+   "w": "2027 :",
+   "start": 69.174,
+   "end": 69.874,
+   "beat": 15
+  },
+  {
+   "w": "l'année",
+   "start": 70.254,
+   "end": 70.494,
+   "beat": 15
+  },
+  {
+   "w": "où",
+   "start": 70.494,
+   "end": 70.694,
+   "beat": 15
+  },
+  {
+   "w": "la",
+   "start": 70.694,
+   "end": 70.834,
+   "beat": 15
+  },
+  {
+   "w": "guerre",
+   "start": 70.834,
+   "end": 70.994,
+   "beat": 15
+  },
+  {
+   "w": "commerciale",
+   "start": 70.994,
+   "end": 71.694,
+   "beat": 15
+  },
+  {
+   "w": "passe",
+   "start": 71.694,
+   "end": 71.834,
+   "beat": 15
+  },
+  {
+   "w": "par",
+   "start": 71.834,
+   "end": 71.994,
+   "beat": 15
+  },
+  {
+   "w": "ta",
+   "start": 71.994,
+   "end": 72.094,
+   "beat": 15
+  },
+  {
+   "w": "voiture ?",
+   "start": 72.094,
+   "end": 72.314,
+   "beat": 15
+  },
+  {
+   "w": "Les",
+   "start": 72.725,
+   "end": 72.885,
+   "beat": 16
+  },
+  {
+   "w": "décisions",
+   "start": 72.885,
+   "end": 73.385,
+   "beat": 16
+  },
+  {
+   "w": "qui",
+   "start": 73.385,
+   "end": 73.525,
+   "beat": 16
+  },
+  {
+   "w": "font",
+   "start": 73.525,
+   "end": 73.705,
+   "beat": 16
+  },
+  {
+   "w": "bouger",
+   "start": 73.705,
+   "end": 74.045,
+   "beat": 16
+  },
+  {
+   "w": "ton",
+   "start": 74.045,
+   "end": 74.125,
+   "beat": 16
+  },
+  {
+   "w": "argent",
+   "start": 74.125,
+   "end": 74.465,
+   "beat": 16
+  },
+  {
+   "w": "tombent",
+   "start": 74.465,
+   "end": 75.125,
+   "beat": 16
+  },
+  {
+   "w": "souvent",
+   "start": 75.125,
+   "end": 75.125,
+   "beat": 16
+  },
+  {
+   "w": "un",
+   "start": 75.125,
+   "end": 75.225,
+   "beat": 16
+  },
+  {
+   "w": "soir",
+   "start": 75.225,
+   "end": 75.365,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 75.365,
+   "end": 75.545,
+   "beat": 16
+  },
+  {
+   "w": "fête.",
+   "start": 75.545,
+   "end": 75.825,
+   "beat": 16
+  },
+  {
+   "w": "Chaque",
+   "start": 75.905,
+   "end": 76.165,
+   "beat": 16
+  },
+  {
+   "w": "jour,",
+   "start": 76.165,
+   "end": 76.345,
+   "beat": 16
+  },
+  {
+   "w": "je",
+   "start": 76.525,
+   "end": 76.565,
+   "beat": 16
+  },
+  {
+   "w": "les",
+   "start": 76.565,
+   "end": 76.685,
+   "beat": 16
+  },
+  {
+   "w": "décortique",
+   "start": 76.685,
+   "end": 77.205,
+   "beat": 16
+  },
+  {
+   "w": "pour",
+   "start": 77.205,
+   "end": 77.325,
+   "beat": 16
+  },
+  {
+   "w": "plus",
+   "start": 77.325,
+   "end": 77.465,
+   "beat": 16
+  },
+  {
+   "w": "de",
+   "start": 77.465,
+   "end": 77.605,
+   "beat": 16
+  },
+  {
+   "w": "22 000",
+   "start": 77.885,
+   "end": 78.045,
+   "beat": 16
+  },
+  {
+   "w": "personnes",
+   "start": 78.045,
+   "end": 78.445,
+   "beat": 16
+  },
+  {
+   "w": "sur",
+   "start": 78.445,
+   "end": 78.665,
+   "beat": 16
+  },
+  {
+   "w": "mon",
+   "start": 78.665,
+   "end": 78.785,
+   "beat": 16
+  },
+  {
+   "w": "canal",
+   "start": 78.785,
+   "end": 79.025,
+   "beat": 16
+  },
+  {
+   "w": "Telegram",
+   "start": 79.025,
+   "end": 79.905,
+   "beat": 16
+  },
+  {
+   "w": "gratuit :",
+   "start": 79.905,
+   "end": 79.905,
+   "beat": 16
+  },
+  {
+   "w": "actu",
+   "start": 80.085,
+   "end": 80.345,
+   "beat": 16
+  },
+  {
+   "w": "géopolitique",
+   "start": 80.345,
+   "end": 80.985,
+   "beat": 16
+  },
+  {
+   "w": "et",
+   "start": 80.985,
+   "end": 81.045,
+   "beat": 16
+  },
+  {
+   "w": "financière,",
+   "start": 81.045,
+   "end": 81.625,
+   "beat": 16
+  },
+  {
+   "w": "analyses",
+   "start": 81.705,
+   "end": 81.965,
+   "beat": 16
+  },
+  {
+   "w": "d'actions",
+   "start": 82.145,
+   "end": 82.285,
+   "beat": 16
+  },
+  {
+   "w": "détaillées,",
+   "start": 82.285,
+   "end": 82.805,
+   "beat": 16
+  },
+  {
+   "w": "opportunités",
+   "start": 82.925,
+   "end": 83.465,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 83.465,
+   "end": 83.605,
+   "beat": 16
+  },
+  {
+   "w": "temps",
+   "start": 83.605,
+   "end": 83.745,
+   "beat": 16
+  },
+  {
+   "w": "réel.",
+   "start": 83.745,
+   "end": 84.105,
+   "beat": 16
+  },
+  {
+   "w": "Ne",
+   "start": 84.165,
+   "end": 84.225,
+   "beat": 16
+  },
+  {
+   "w": "les",
+   "start": 84.225,
+   "end": 84.305,
+   "beat": 16
+  },
+  {
+   "w": "découvre",
+   "start": 84.305,
+   "end": 84.745,
+   "beat": 16
+  },
+  {
+   "w": "plus",
+   "start": 84.745,
+   "end": 84.925,
+   "beat": 16
+  },
+  {
+   "w": "au",
+   "start": 84.925,
+   "end": 85.025,
+   "beat": 16
+  },
+  {
+   "w": "réveil.",
+   "start": 85.025,
+   "end": 85.425,
+   "beat": 16
+  },
+  {
+   "w": "Lien",
+   "start": 85.505,
+   "end": 85.705,
+   "beat": 16
+  },
+  {
+   "w": "en",
+   "start": 85.705,
+   "end": 85.805,
+   "beat": 16
+  },
+  {
+   "w": "bio.",
+   "start": 85.805,
+   "end": 85.985,
+   "beat": 16
+  }
+ ],
+ "pages": [
+  {
+   "start": 0.0,
+   "lines": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "beat": 0,
+   "end": 0.62
+  },
+  {
+   "start": 0.62,
+   "lines": [
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "beat": 0,
+   "end": 1.68
+  },
+  {
+   "start": 1.68,
+   "lines": [
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   "beat": 0,
+   "end": 2.34
+  },
+  {
+   "start": 2.34,
+   "lines": [
+    [
+     11,
+     12
+    ],
+    [
+     13,
+     14
+    ]
+   ],
+   "beat": 0,
+   "end": 3.06
+  },
+  {
+   "start": 3.06,
+   "lines": [
+    [
+     15
+    ]
+   ],
+   "beat": 0,
+   "end": 3.587
+  },
+  {
+   "start": 3.587,
+   "lines": [
+    [
+     16
+    ],
+    [
+     17,
+     18
+    ]
+   ],
+   "beat": 1,
+   "end": 4.427
+  },
+  {
+   "start": 4.427,
+   "lines": [
+    [
+     19,
+     20
+    ],
+    [
+     21,
+     22
+    ]
+   ],
+   "beat": 1,
+   "end": 5.287
+  },
+  {
+   "start": 5.287,
+   "lines": [
+    [
+     23,
+     24
+    ],
+    [
+     25
+    ]
+   ],
+   "beat": 1,
+   "end": 6.187
+  },
+  {
+   "start": 6.187,
+   "lines": [
+    [
+     26,
+     27
+    ]
+   ],
+   "beat": 1,
+   "end": 7.207
+  },
+  {
+   "start": 7.207,
+   "lines": [
+    [
+     28,
+     29
+    ],
+    [
+     30,
+     31
+    ]
+   ],
+   "beat": 1,
+   "end": 9.411
+  },
+  {
+   "start": 9.411,
+   "lines": [
+    [
+     32,
+     33
+    ],
+    [
+     34,
+     35
+    ]
+   ],
+   "beat": 2,
+   "end": 9.811
+  },
+  {
+   "start": 9.811,
+   "lines": [
+    [
+     36,
+     37
+    ]
+   ],
+   "beat": 2,
+   "end": 10.291
+  },
+  {
+   "start": 10.291,
+   "lines": [
+    [
+     38,
+     39
+    ],
+    [
+     40,
+     41
+    ]
+   ],
+   "beat": 2,
+   "end": 11.111
+  },
+  {
+   "start": 11.111,
+   "lines": [
+    [
+     42,
+     43,
+     44
+    ]
+   ],
+   "beat": 2,
+   "end": 11.871
+  },
+  {
+   "start": 11.871,
+   "lines": [
+    [
+     45,
+     46
+    ],
+    [
+     47
+    ]
+   ],
+   "beat": 2,
+   "end": 13.091
+  },
+  {
+   "start": 13.091,
+   "lines": [
+    [
+     48,
+     49,
+     50
+    ]
+   ],
+   "beat": 2,
+   "end": 13.736
+  },
+  {
+   "start": 13.736,
+   "lines": [
+    [
+     51,
+     52
+    ]
+   ],
+   "beat": 3,
+   "end": 14.356
+  },
+  {
+   "start": 14.356,
+   "lines": [
+    [
+     53,
+     54
+    ],
+    [
+     55,
+     56
+    ]
+   ],
+   "beat": 3,
+   "end": 15.156
+  },
+  {
+   "start": 15.156,
+   "lines": [
+    [
+     57,
+     58
+    ],
+    [
+     59,
+     60
+    ]
+   ],
+   "beat": 3,
+   "end": 16.676
+  },
+  {
+   "start": 16.676,
+   "lines": [
+    [
+     61
+    ]
+   ],
+   "beat": 3,
+   "end": 17.295
+  },
+  {
+   "start": 17.295,
+   "lines": [
+    [
+     62
+    ]
+   ],
+   "beat": 4,
+   "end": 17.515
+  },
+  {
+   "start": 17.515,
+   "lines": [
+    [
+     63,
+     64,
+     65
+    ]
+   ],
+   "beat": 4,
+   "end": 18.135
+  },
+  {
+   "start": 18.135,
+   "lines": [
+    [
+     66,
+     67,
+     68
+    ]
+   ],
+   "beat": 4,
+   "end": 18.675
+  },
+  {
+   "start": 18.675,
+   "lines": [
+    [
+     69,
+     70
+    ]
+   ],
+   "beat": 4,
+   "end": 19.277
+  },
+  {
+   "start": 19.277,
+   "lines": [
+    [
+     71,
+     72
+    ],
+    [
+     73,
+     74
+    ]
+   ],
+   "beat": 5,
+   "end": 19.917
+  },
+  {
+   "start": 19.917,
+   "lines": [
+    [
+     75,
+     76,
+     77
+    ]
+   ],
+   "beat": 5,
+   "end": 20.437
+  },
+  {
+   "start": 20.437,
+   "lines": [
+    [
+     78,
+     79,
+     80
+    ]
+   ],
+   "beat": 5,
+   "end": 21.217
+  },
+  {
+   "start": 21.217,
+   "lines": [
+    [
+     81,
+     82
+    ]
+   ],
+   "beat": 5,
+   "end": 22.037
+  },
+  {
+   "start": 22.037,
+   "lines": [
+    [
+     83,
+     84,
+     85
+    ]
+   ],
+   "beat": 5,
+   "end": 22.768
+  },
+  {
+   "start": 22.768,
+   "lines": [
+    [
+     86,
+     87
+    ]
+   ],
+   "beat": 6,
+   "end": 23.788
+  },
+  {
+   "start": 23.788,
+   "lines": [
+    [
+     88
+    ]
+   ],
+   "beat": 6,
+   "end": 24.628
+  },
+  {
+   "start": 24.628,
+   "lines": [
+    [
+     89,
+     90
+    ],
+    [
+     91,
+     92
+    ]
+   ],
+   "beat": 6,
+   "end": 25.608
+  },
+  {
+   "start": 25.608,
+   "lines": [
+    [
+     93
+    ],
+    [
+     94,
+     95
+    ]
+   ],
+   "beat": 6,
+   "end": 26.588
+  },
+  {
+   "start": 26.588,
+   "lines": [
+    [
+     96,
+     97
+    ],
+    [
+     98,
+     99
+    ]
+   ],
+   "beat": 6,
+   "end": 27.348
+  },
+  {
+   "start": 27.348,
+   "lines": [
+    [
+     100
+    ]
+   ],
+   "beat": 6,
+   "end": 28.336
+  },
+  {
+   "start": 28.336,
+   "lines": [
+    [
+     101,
+     102
+    ],
+    [
+     103,
+     104
+    ]
+   ],
+   "beat": 7,
+   "end": 29.576
+  },
+  {
+   "start": 29.576,
+   "lines": [
+    [
+     105,
+     106
+    ],
+    [
+     107
+    ]
+   ],
+   "beat": 7,
+   "end": 30.796
+  },
+  {
+   "start": 30.796,
+   "lines": [
+    [
+     108
+    ],
+    [
+     109,
+     110
+    ]
+   ],
+   "beat": 7,
+   "end": 31.756
+  },
+  {
+   "start": 31.756,
+   "lines": [
+    [
+     111
+    ]
+   ],
+   "beat": 7,
+   "end": 32.346
+  },
+  {
+   "start": 32.346,
+   "lines": [
+    [
+     112
+    ],
+    [
+     113,
+     114
+    ]
+   ],
+   "beat": 8,
+   "end": 33.066
+  },
+  {
+   "start": 33.066,
+   "lines": [
+    [
+     115
+    ]
+   ],
+   "beat": 8,
+   "end": 33.606
+  },
+  {
+   "start": 33.606,
+   "lines": [
+    [
+     116
+    ],
+    [
+     117
+    ]
+   ],
+   "beat": 8,
+   "end": 34.546
+  },
+  {
+   "start": 34.546,
+   "lines": [
+    [
+     118,
+     119
+    ],
+    [
+     120
+    ]
+   ],
+   "beat": 8,
+   "end": 35.806
+  },
+  {
+   "start": 35.806,
+   "lines": [
+    [
+     121,
+     122
+    ],
+    [
+     123,
+     124
+    ]
+   ],
+   "beat": 8,
+   "end": 36.806
+  },
+  {
+   "start": 36.806,
+   "lines": [
+    [
+     125,
+     126,
+     127
+    ],
+    [
+     128
+    ]
+   ],
+   "beat": 8,
+   "end": 38.067
+  },
+  {
+   "start": 38.067,
+   "lines": [
+    [
+     129,
+     130
+    ]
+   ],
+   "beat": 9,
+   "end": 38.907
+  },
+  {
+   "start": 38.907,
+   "lines": [
+    [
+     131,
+     132,
+     133
+    ]
+   ],
+   "beat": 9,
+   "end": 39.687
+  },
+  {
+   "start": 39.687,
+   "lines": [
+    [
+     134,
+     135,
+     136
+    ]
+   ],
+   "beat": 9,
+   "end": 40.667
+  },
+  {
+   "start": 40.667,
+   "lines": [
+    [
+     137,
+     138
+    ],
+    [
+     139
+    ]
+   ],
+   "beat": 9,
+   "end": 41.807
+  },
+  {
+   "start": 41.807,
+   "lines": [
+    [
+     140,
+     141
+    ],
+    [
+     142
+    ]
+   ],
+   "beat": 9,
+   "end": 42.737
+  },
+  {
+   "start": 42.737,
+   "lines": [
+    [
+     143,
+     144
+    ],
+    [
+     145
+    ]
+   ],
+   "beat": 10,
+   "end": 43.817
+  },
+  {
+   "start": 43.817,
+   "lines": [
+    [
+     146,
+     147,
+     148
+    ],
+    [
+     149
+    ]
+   ],
+   "beat": 10,
+   "end": 45.917
+  },
+  {
+   "start": 45.917,
+   "lines": [
+    [
+     150,
+     151
+    ],
+    [
+     152,
+     153
+    ]
+   ],
+   "beat": 10,
+   "end": 47.477
+  },
+  {
+   "start": 47.477,
+   "lines": [
+    [
+     154
+    ]
+   ],
+   "beat": 10,
+   "end": 48.084
+  },
+  {
+   "start": 48.084,
+   "lines": [
+    [
+     155,
+     156
+    ],
+    [
+     157,
+     158
+    ]
+   ],
+   "beat": 11,
+   "end": 49.144
+  },
+  {
+   "start": 49.144,
+   "lines": [
+    [
+     159,
+     160
+    ],
+    [
+     161,
+     162
+    ]
+   ],
+   "beat": 11,
+   "end": 50.324
+  },
+  {
+   "start": 50.324,
+   "lines": [
+    [
+     163,
+     164
+    ]
+   ],
+   "beat": 11,
+   "end": 50.984
+  },
+  {
+   "start": 50.984,
+   "lines": [
+    [
+     165,
+     166
+    ],
+    [
+     167,
+     168
+    ]
+   ],
+   "beat": 11,
+   "end": 52.484
+  },
+  {
+   "start": 52.484,
+   "lines": [
+    [
+     169
+    ],
+    [
+     170,
+     171
+    ]
+   ],
+   "beat": 11,
+   "end": 54.287
+  },
+  {
+   "start": 54.287,
+   "lines": [
+    [
+     172
+    ],
+    [
+     173,
+     174
+    ]
+   ],
+   "beat": 12,
+   "end": 55.607
+  },
+  {
+   "start": 55.607,
+   "lines": [
+    [
+     175,
+     176
+    ]
+   ],
+   "beat": 12,
+   "end": 56.307
+  },
+  {
+   "start": 56.307,
+   "lines": [
+    [
+     177,
+     178
+    ],
+    [
+     179,
+     180
+    ]
+   ],
+   "beat": 12,
+   "end": 57.467
+  },
+  {
+   "start": 57.467,
+   "lines": [
+    [
+     181,
+     182
+    ],
+    [
+     183,
+     184
+    ]
+   ],
+   "beat": 12,
+   "end": 58.987
+  },
+  {
+   "start": 58.987,
+   "lines": [
+    [
+     185
+    ]
+   ],
+   "beat": 12,
+   "end": 59.905
+  },
+  {
+   "start": 59.905,
+   "lines": [
+    [
+     186,
+     187
+    ],
+    [
+     188,
+     189
+    ]
+   ],
+   "beat": 13,
+   "end": 61.245
+  },
+  {
+   "start": 61.245,
+   "lines": [
+    [
+     190
+    ],
+    [
+     191,
+     192
+    ]
+   ],
+   "beat": 13,
+   "end": 62.465
+  },
+  {
+   "start": 62.465,
+   "lines": [
+    [
+     193,
+     194
+    ],
+    [
+     195,
+     196
+    ]
+   ],
+   "beat": 13,
+   "end": 63.705
+  },
+  {
+   "start": 63.705,
+   "lines": [
+    [
+     197
+    ]
+   ],
+   "beat": 13,
+   "end": 64.238
+  },
+  {
+   "start": 64.238,
+   "lines": [
+    [
+     198,
+     199
+    ]
+   ],
+   "beat": 14,
+   "end": 64.898
+  },
+  {
+   "start": 64.898,
+   "lines": [
+    [
+     200,
+     201
+    ],
+    [
+     202
+    ]
+   ],
+   "beat": 14,
+   "end": 66.158
+  },
+  {
+   "start": 66.158,
+   "lines": [
+    [
+     203,
+     204
+    ],
+    [
+     205,
+     206
+    ]
+   ],
+   "beat": 14,
+   "end": 67.258
+  },
+  {
+   "start": 67.258,
+   "lines": [
+    [
+     207,
+     208
+    ],
+    [
+     209
+    ]
+   ],
+   "beat": 14,
+   "end": 68.774
+  },
+  {
+   "start": 68.774,
+   "lines": [
+    [
+     210,
+     211
+    ]
+   ],
+   "beat": 15,
+   "end": 70.254
+  },
+  {
+   "start": 70.254,
+   "lines": [
+    [
+     212,
+     213
+    ],
+    [
+     214,
+     215
+    ]
+   ],
+   "beat": 15,
+   "end": 70.994
+  },
+  {
+   "start": 70.994,
+   "lines": [
+    [
+     216,
+     217
+    ]
+   ],
+   "beat": 15,
+   "end": 71.834
+  },
+  {
+   "start": 71.834,
+   "lines": [
+    [
+     218,
+     219
+    ],
+    [
+     220
+    ]
+   ],
+   "beat": 15,
+   "end": 72.725
+  },
+  {
+   "start": 72.725,
+   "lines": [
+    [
+     221,
+     222
+    ],
+    [
+     223,
+     224
+    ]
+   ],
+   "beat": 16,
+   "end": 73.705
+  },
+  {
+   "start": 73.705,
+   "lines": [
+    [
+     225,
+     226
+    ],
+    [
+     227,
+     228
+    ]
+   ],
+   "beat": 16,
+   "end": 75.125
+  },
+  {
+   "start": 75.125,
+   "lines": [
+    [
+     229
+    ],
+    [
+     230,
+     231
+    ]
+   ],
+   "beat": 16,
+   "end": 75.365
+  },
+  {
+   "start": 75.365,
+   "lines": [
+    [
+     232,
+     233
+    ]
+   ],
+   "beat": 16,
+   "end": 75.905
+  },
+  {
+   "start": 75.905,
+   "lines": [
+    [
+     234,
+     235
+    ]
+   ],
+   "beat": 16,
+   "end": 76.525
+  },
+  {
+   "start": 76.525,
+   "lines": [
+    [
+     236,
+     237
+    ],
+    [
+     238
+    ]
+   ],
+   "beat": 16,
+   "end": 77.205
+  },
+  {
+   "start": 77.205,
+   "lines": [
+    [
+     239,
+     240
+    ],
+    [
+     241,
+     242
+    ]
+   ],
+   "beat": 16,
+   "end": 78.045
+  },
+  {
+   "start": 78.045,
+   "lines": [
+    [
+     243
+    ],
+    [
+     244,
+     245,
+     246
+    ]
+   ],
+   "beat": 16,
+   "end": 79.025
+  },
+  {
+   "start": 79.025,
+   "lines": [
+    [
+     247,
+     248
+    ]
+   ],
+   "beat": 16,
+   "end": 80.085
+  },
+  {
+   "start": 80.085,
+   "lines": [
+    [
+     249,
+     250
+    ]
+   ],
+   "beat": 16,
+   "end": 80.985
+  },
+  {
+   "start": 80.985,
+   "lines": [
+    [
+     251,
+     252
+    ]
+   ],
+   "beat": 16,
+   "end": 81.705
+  },
+  {
+   "start": 81.705,
+   "lines": [
+    [
+     253,
+     254
+    ]
+   ],
+   "beat": 16,
+   "end": 82.285
+  },
+  {
+   "start": 82.285,
+   "lines": [
+    [
+     255
+    ],
+    [
+     256
+    ]
+   ],
+   "beat": 16,
+   "end": 83.465
+  },
+  {
+   "start": 83.465,
+   "lines": [
+    [
+     257,
+     258
+    ],
+    [
+     259
+    ]
+   ],
+   "beat": 16,
+   "end": 84.165
+  },
+  {
+   "start": 84.165,
+   "lines": [
+    [
+     260,
+     261
+    ],
+    [
+     262
+    ]
+   ],
+   "beat": 16,
+   "end": 84.745
+  },
+  {
+   "start": 84.745,
+   "lines": [
+    [
+     263,
+     264
+    ],
+    [
+     265
+    ]
+   ],
+   "beat": 16,
+   "end": 85.505
+  },
+  {
+   "start": 85.505,
+   "lines": [
+    [
+     266,
+     267,
+     268
+    ]
+   ],
+   "beat": 16,
+   "end": 86.217
+  }
+ ],
+ "overlays": [
+  {
+   "type": "date",
+   "text": "VENDREDI 1ER JANVIER 2027 · DERNIÈRES INFOS",
+   "until_beat": 0,
+   "start": 0.0,
+   "end": 3.587
+  },
+  {
+   "type": "news",
+   "at_word": 9,
+   "left": "WASHINGTON · LOI SIGNÉE",
+   "right": "30/12",
+   "tag": "GUERRE COMMERCIALE",
+   "headline": "Trump interdit les voitures chinoises aux États-Unis jusqu'en 2042",
+   "highlight": "jusqu'en 2042",
+   "sub": "AFP via Boursorama · 1er janv. 2027",
+   "start": 1.78,
+   "end": 3.587
+  },
+  {
+   "type": "screen_counter",
+   "logo": "CHN",
+   "kicker": "VOITURES CHINOISES BANNIES",
+   "value_from": 0,
+   "value_to": 15,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " ans",
+   "color": "red",
+   "pill": "JUSQU'EN 2042 AU MOINS",
+   "desc": "importation, fabrication et vente · AFP via Boursorama · 1er janv. 2027",
+   "start": 3.587,
+   "end": 9.411
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "PIÈCES + LOGICIELS",
+    "LIÉS À LA CHINE"
+   ],
+   "at_word": 11,
+   "start": 11.331,
+   "end": 13.736
+  },
+  {
+   "type": "source",
+   "text": "Connected Vehicle Security Act · AFP via Boursorama · 1er janv. 2027",
+   "start": 9.411,
+   "end": 13.736
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "POUR",
+    "logo": "USD",
+    "value_to": 405,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " voix",
+    "color": "green",
+    "desc": "Chambre des représentants · 17/12"
+   },
+   "b_at_word": 9,
+   "b": {
+    "kicker": "CONTRE",
+    "logo": "USD",
+    "value_to": 7,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " voix",
+    "color": "red",
+    "desc": "vote final · Congress.gov / Wikipédia"
+   },
+   "start": 13.736,
+   "end": 17.295,
+   "b_t": 16.416
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "QUI VA PAYER",
+    "LA FACTURE ?"
+   ],
+   "at_word": 1,
+   "start": 17.515,
+   "end": 19.277
+  },
+  {
+   "type": "phone",
+   "mode": "mini",
+   "img": "tg_1eaa56f0.jpg",
+   "bio_at_word": 14,
+   "start": 19.277,
+   "end": 22.768,
+   "bio_t": 22.437
+  },
+  {
+   "type": "stock",
+   "key": "BYD",
+   "name": "BYD",
+   "sub": "déjà bloqué par les droits de douane US",
+   "size": "big",
+   "y": 1480,
+   "at_word": 2,
+   "start": 23.788,
+   "end": 28.336
+  },
+  {
+   "type": "source",
+   "text": "AFP via Boursorama · 1er janv. 2027",
+   "start": 22.768,
+   "end": 28.336
+  },
+  {
+   "type": "news",
+   "at_word": 5,
+   "left": "PÉKIN · MINISTÈRE DU COMMERCE",
+   "right": "1/01",
+   "tag": "CHINE",
+   "headline": "Pékin promet des « mesures de riposte résolues »",
+   "highlight": "riposte résolues",
+   "sub": "AFP via Boursorama · 1er janv. 2027",
+   "start": 29.716,
+   "end": 32.346
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "POLESTAR (GEELY)",
+    "QUITTE LES USA"
+   ],
+   "at_word": 4,
+   "start": 33.606,
+   "end": 38.067
+  },
+  {
+   "type": "source",
+   "text": "DH · 22 déc. 2026",
+   "start": 32.346,
+   "end": 38.067
+  },
+  {
+   "type": "stock",
+   "key": "MBG",
+   "name": "Mercedes-Benz",
+   "sub": "≈ 19,7 % du capital : BAIC + fondateur de Geely",
+   "size": "big",
+   "y": 1480,
+   "at_word": 1,
+   "start": 38.187,
+   "end": 42.737
+  },
+  {
+   "type": "source",
+   "text": "DH · 22 déc. 2026",
+   "start": 38.067,
+   "end": 42.737
+  },
+  {
+   "type": "screen_counter",
+   "logo": "CHN",
+   "kicker": "SEUIL DE CAPITAL CHINOIS",
+   "value_from": 0,
+   "value_to": 25,
+   "decimals": 0,
+   "prefix": "",
+   "suffix": " %",
+   "color": "red",
+   "pill": "ABAISSÉ À 20 % DÈS 2030",
+   "desc": "DH · 22 déc. 2026",
+   "start": 42.737,
+   "end": 48.084
+  },
+  {
+   "type": "screen_duo",
+   "a": {
+    "kicker": "AVANT",
+    "logo": "CAD",
+    "value_to": 25,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " %",
+    "color": "red",
+    "desc": "voitures, camions, pièces du Canada"
+   },
+   "b_at_word": 10,
+   "b": {
+    "kicker": "APRÈS LE DÉCRET",
+    "logo": "CAD",
+    "value_to": 35,
+    "decimals": 0,
+    "prefix": "",
+    "suffix": " %",
+    "color": "red",
+    "desc": "décret signé jeudi · AFP via Boursorama · 1er janv. 2027"
+   },
+   "start": 48.084,
+   "end": 54.287,
+   "b_t": 50.984,
+   "cut_in": true
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "10 % SEULEMENT",
+    "SI TU PRODUIS AUX USA"
+   ],
+   "at_word": 1,
+   "start": 54.687,
+   "end": 59.905
+  },
+  {
+   "type": "source",
+   "text": "avant fin 2027 · AFP via Boursorama · 1er janv. 2027",
+   "start": 54.287,
+   "end": 59.905
+  },
+  {
+   "type": "news",
+   "at_word": 4,
+   "left": "OTTAWA · MARK CARNEY",
+   "right": "1/01",
+   "tag": "CANADA",
+   "headline": "Des mesures « injustifiées », contraires à l'accord ACEUM",
+   "highlight": "injustifiées",
+   "sub": "AFP via Boursorama · 1er janv. 2027",
+   "start": 61.245,
+   "end": 64.238
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "RIPOSTE CHINOISE",
+    "+ 35 % CANADA"
+   ],
+   "at_word": 1,
+   "start": 64.358,
+   "end": 68.774
+  },
+  {
+   "type": "bigtitle",
+   "lines": [
+    "LA GUERRE PASSE",
+    "PAR TA VOITURE ?"
+   ],
+   "at_word": 0,
+   "start": 68.774,
+   "end": 72.725
+  },
+  {
+   "type": "cta_telegram",
+   "notif": "Voitures chinoises bannies des USA : ce que prépare Pékin",
+   "imgs": [
+    "tg_3435c02c_top.jpg",
+    "tg_1eaa56f0.jpg"
+   ],
+   "subs": 22760,
+   "subs_at_word": 21,
+   "bio_at_word": 47,
+   "button": "ENTRE DANS LE CANAL",
+   "start": 72.725,
+   "end": 86.127,
+   "subs_t": 77.885,
+   "bio_t": 85.805
+  }
+ ],
+ "bg": [
+  {
+   "clip": "b0.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b0.mp4",
+   "start": 0.0,
+   "end": 1.74,
+   "beat": 0
+  },
+  {
+   "clip": "b0b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "at_word": 9,
+   "src": "episodes/ep159_voitures_chine/broll/b0b.mp4",
+   "start": 1.74,
+   "end": 3.587,
+   "beat": 0
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b1.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep159_voitures_chine/broll/b1.mp4",
+   "start": 3.587,
+   "end": 9.411,
+   "beat": 1
+  },
+  {
+   "clip": "b2.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b2.mp4",
+   "start": 9.411,
+   "end": 13.736,
+   "beat": 2
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b3.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep159_voitures_chine/broll/b3.mp4",
+   "start": 13.736,
+   "end": 17.295,
+   "beat": 3
+  },
+  {
+   "clip": "b4.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b4.mp4",
+   "start": 17.295,
+   "end": 19.277,
+   "beat": 4
+  },
+  {
+   "clip": "b5.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b5.mp4",
+   "start": 19.277,
+   "end": 22.768,
+   "beat": 5
+  },
+  {
+   "clip": "b6.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b6.mp4",
+   "start": 22.768,
+   "end": 28.336,
+   "beat": 6
+  },
+  {
+   "clip": "b7.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b7.mp4",
+   "start": 28.336,
+   "end": 30.756,
+   "beat": 7
+  },
+  {
+   "clip": "b7b.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "at_word": 7,
+   "src": "episodes/ep159_voitures_chine/broll/b7b.mp4",
+   "start": 30.756,
+   "end": 32.346,
+   "beat": 7
+  },
+  {
+   "clip": "b8.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b8.mp4",
+   "start": 32.346,
+   "end": 38.067,
+   "beat": 8
+  },
+  {
+   "clip": "b9.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b9.mp4",
+   "start": 38.067,
+   "end": 42.737,
+   "beat": 9
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b10.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep159_voitures_chine/broll/b10.mp4",
+   "start": 42.737,
+   "end": 48.084,
+   "beat": 10
+  },
+  {
+   "screen": true,
+   "under": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "clip": "b11.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "blur": true,
+   "src": "episodes/ep159_voitures_chine/broll/b11.mp4",
+   "start": 48.084,
+   "end": 54.287,
+   "beat": 11
+  },
+  {
+   "clip": "b12.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b12.mp4",
+   "start": 54.287,
+   "end": 59.905,
+   "beat": 12
+  },
+  {
+   "clip": "b13.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b13.mp4",
+   "start": 59.905,
+   "end": 64.238,
+   "beat": 13
+  },
+  {
+   "clip": "b14.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b14.mp4",
+   "start": 64.238,
+   "end": 68.774,
+   "beat": 14
+  },
+  {
+   "clip": "b15.mp4",
+   "ss": 1,
+   "cx": 0.5,
+   "inset": 0,
+   "src": "episodes/ep159_voitures_chine/broll/b15.mp4",
+   "start": 68.774,
+   "end": 72.725,
+   "beat": 15
+  },
+  {
+   "blur_prev": true,
+   "start": 72.725,
+   "end": 87.327,
+   "beat": 16
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0,
+   "k": "boom",
+   "g": 1.0
+  },
+  {
+   "t": 1.69,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 1.78,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 3.527,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 3.707,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 11.331,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 13.676,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 13.856,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 16.416,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 16.466,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 17.515,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 19.227,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 19.277,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 22.437,
+   "k": "pop",
+   "g": 0.8
+  },
+  {
+   "t": 22.718,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 23.788,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 28.286,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 29.716,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 30.706,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 32.296,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 33.606,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 38.017,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 38.187,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 42.677,
+   "k": "whoosh",
+   "g": 0.8
+  },
+  {
+   "t": 42.857,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 48.054,
+   "k": "swish",
+   "g": 0.6
+  },
+  {
+   "t": 48.204,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 50.984,
+   "k": "pop",
+   "g": 0.7
+  },
+  {
+   "t": 51.034,
+   "k": "count",
+   "g": 0.55
+  },
+  {
+   "t": 54.687,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 59.855,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 61.245,
+   "k": "pop",
+   "g": 0.9
+  },
+  {
+   "t": 64.188,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 64.358,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 68.724,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 68.774,
+   "k": "boom",
+   "g": 0.9
+  },
+  {
+   "t": 72.675,
+   "k": "cut",
+   "g": 0.35
+  },
+  {
+   "t": 72.775,
+   "k": "ding",
+   "g": 0.9
+  },
+  {
+   "t": 73.075,
+   "k": "whoosh",
+   "g": 0.7
+  },
+  {
+   "t": 77.885,
+   "k": "count",
+   "g": 0.6
+  },
+  {
+   "t": 85.527,
+   "k": "rise",
+   "g": 0.7
+  },
+  {
+   "t": 85.805,
+   "k": "pop",
+   "g": 1.0
+  },
+  {
+   "t": 86.127,
+   "k": "boom",
+   "g": 0.9
+  }
+ ],
+ "hide_subs": [
+  [
+   86.127,
+   88.327
+  ]
+ ],
+ "endcard": {
+  "start": 86.127,
+  "button": "ENTRE DANS LE CANAL",
+  "small": "Telegram gratuit · lien en bio"
+ },
+ "date_label": "1er janvier 2027"
+}
