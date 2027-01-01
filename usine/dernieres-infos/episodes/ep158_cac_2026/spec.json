@@ -1,0 +1,541 @@
+{
+ "id": "ep158_cac_2026",
+ "date_label": "1er janvier 2027",
+ "brand": "Invest Family Fr",
+ "hook_type": "question",
+ "hook_formula": "question directe",
+ "cta_angle": "En 2027, ne regarde plus ton PEA en fin d'année : suis-le avec nous",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.ideal-investisseur.fr/bourse-cryptos/bourse-280-pour-le-cac-40-375-pour-soitec-69-pour-stellantis-les-grands-ecarts-de-2026-34380.html",
+  "https://www.france-epargne.fr/news/cac-40-paris-gagne-moins-de-3-en-2026-contre-pres-de-12-pour-les-actions-europeennes",
+  "https://www.boursorama.com/bourse/actualites/les-bourses-americaines-terminent-2026-en-baisse-pour-une-quatrieme-seance-consecutive-64c3f37ce95b0ebe09817a73c11cf019"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Ton PEA a-t-il vraiment gagné de l'argent en 2026 ?",
+   "say": "Ton P.E.A. a-t-il vraiment gagné de l'argent en deux mille vingt-six ?",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.55,
+      "inset": 0,
+      "at_word": 4
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "VENDREDI 1ER JANVIER 2027 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "bigtitle",
+     "lines": [
+      "TON PEA A-T-IL",
+      "VRAIMENT GAGNÉ ?"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "stock",
+     "key": "CAC",
+     "name": "CAC 40",
+     "sub": "bilan 2026 · hors dividendes",
+     "pct": "+2,80 %",
+     "up": true,
+     "size": "big",
+     "y": 1520,
+     "at_word": 4
+    }
+   ]
+  },
+  {
+   "text": "Le CAC 40 finit l'année à 8 378 points : à peine +2,8 %.",
+   "say": "Le CAC quarante finit l'année à près de huit mille quatre cents points : à peine plus de deux pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b1.mp4",
+     "ss": 1,
+     "cx": 0.55,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "CAC",
+     "kicker": "LE CAC 40 EN 2026",
+     "value_from": 0,
+     "value_to": 2.8,
+     "decimals": 1,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "CLÔTURE DU 31/12 : 8 377,92 POINTS",
+     "desc": "hors dividendes · Idéal Investisseur · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : les actions européennes, elles, ont pris près de 12 %.",
+   "say": "Et ce n'est pas le pire : les actions européennes, elles, ont pris près de douze pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.6,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_duo",
+     "a": {
+      "kicker": "CAC 40 EN 2026",
+      "logo": "CAC",
+      "value_to": 2.8,
+      "decimals": 1,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "Paris · Idéal Investisseur · 31 déc. 2026"
+     },
+     "b_at_word": 8,
+     "b": {
+      "kicker": "STOXX EUROPE 600",
+      "logo": "EUR",
+      "value_to": 11.9,
+      "decimals": 1,
+      "prefix": "+",
+      "suffix": " %",
+      "color": "green",
+      "desc": "actions européennes · France Épargne · 31 déc. 2026"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Alors… qui a plombé la Bourse de Paris ?",
+   "say": "Alors… qui a plombé la Bourse de Paris ?",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.4,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI A PLOMBÉ",
+      "LA BOURSE DE PARIS ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Ce bilan, je le décortique valeur par valeur sur mon Telegram. Lien en bio.",
+   "say": "Ce bilan, je le décortique valeur par valeur sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Le premier coupable : le luxe. LVMH −43 %, Hermès −44 %, Kering −52 %.",
+   "say": "Le premier coupable : le luxe. L.V.M.H., Hermès, Kering… tous plus de quarante pour cent sous l'eau.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b5.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b5b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 5
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LE LUXE EN 2026",
+     "rows": [
+      {
+       "name": "LVMH",
+       "key": "MC",
+       "pct": "-43,0 %",
+       "at_word": 5,
+       "up": false
+      },
+      {
+       "name": "Hermès",
+       "key": "RMS",
+       "pct": "-43,8 %",
+       "at_word": 7,
+       "up": false
+      },
+      {
+       "name": "Kering",
+       "key": "KER",
+       "pct": "-51,7 %",
+       "at_word": 9,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "hors dividendes · Idéal Investisseur · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "La clientèle chinoise et celle du Golfe ont fermé le portefeuille.",
+   "say": "La clientèle chinoise et celle du Golfe ont fermé le portefeuille.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.6,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 2,
+     "left": "BILAN 2026 · LUXE",
+     "right": "31/12",
+     "tag": "CAC 40",
+     "headline": "Le luxe plombé par le recul de la clientèle chinoise et du Golfe",
+     "highlight": "clientèle chinoise et du Golfe",
+     "sub": "France Épargne · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le deuxième : Stellantis, −69 % en un an, de 9,40 € à moins de 3 €.",
+   "say": "Le deuxième : Stellantis, presque soixante-dix pour cent de chute en un an, à moins de trois euros.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.4,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "STLA",
+     "name": "Stellantis",
+     "sub": "de 9,40 € à 2,886 € · pire valeur du CAC 40",
+     "pct": "-69,3 %",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "Idéal Investisseur · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Une perte nette de 22,3 milliards d'euros sur 2025, et le dividende 2026 suspendu.",
+   "say": "Une perte nette de plus de vingt-deux milliards d'euros sur deux mille vingt-cinq, et le dividende suspendu.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "STLA",
+     "kicker": "PERTE NETTE DE STELLANTIS EN 2025",
+     "value_from": 0,
+     "value_to": 22,
+     "decimals": 0,
+     "prefix": "-",
+     "suffix": " Md€",
+     "color": "red",
+     "pill": "DIVIDENDE 2026 SUSPENDU",
+     "desc": "22,3 Md€ · dont 25,4 Md€ de charges exceptionnelles · Idéal Investisseur · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Mais d'autres ont flambé : STMicroelectronics +86 %, TotalEnergies +45 %.",
+   "say": "Mais d'autres ont flambé : S.T. Micro presque quatre-vingt-dix pour cent, TotalEnergies plus de quarante pour cent.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b9.mp4",
+      "ss": 1,
+      "cx": 0.55,
+      "inset": 0
+     },
+     {
+      "clip": "b9b.mp4",
+      "ss": 1,
+      "cx": 0.4,
+      "inset": 0,
+      "at_word": 6
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "LES GAGNANTS DU CAC 40",
+     "rows": [
+      {
+       "name": "STMicro",
+       "key": "STM",
+       "pct": "+86,3 %",
+       "at_word": 4,
+       "up": true
+      },
+      {
+       "name": "TotalEnergies",
+       "key": "TTE",
+       "pct": "+44,7 %",
+       "at_word": 6,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "hors dividendes · France Épargne · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Soitec, spécialiste des puces, a pris +375 % sur l'année.",
+   "say": "Et Soitec, spécialiste des puces, a presque quintuplé sur l'année.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.45,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "SOI",
+     "name": "Soitec",
+     "sub": "n°1 du SBF 120 en 2026",
+     "pct": "+375 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "Idéal Investisseur · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le vrai frein de Paris ? La dette française et l'incertitude avant la présidentielle 2027.",
+   "say": "Le vrai frein de Paris ? La dette française, et l'incertitude avant la présidentielle de deux mille vingt-sept.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.62,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DETTE FRANÇAISE",
+      "+ PRÉSIDENTIELLE 2027"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "Idéal Investisseur · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Ajoute un pétrole Brent à 90 $, en hausse d'environ 46 % en un an.",
+   "say": "Ajoute un pétrole Brent à quatre-vingt-dix dollars, en hausse de près de moitié en un an.",
+   "bg": {
+    "clip": "b12.mp4",
+    "ss": 1,
+    "cx": 0.22,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "BRENT",
+     "name": "Pétrole Brent",
+     "sub": "≈ 90 $ le baril · depuis fin 2025",
+     "pct": "+46 %",
+     "up": true,
+     "y": 1480,
+     "at_word": 3
+    },
+    {
+     "type": "source",
+     "text": "Idéal Investisseur · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Et Wall Street a bouclé 2026 sur une quatrième séance de baisse d'affilée.",
+   "say": "Et Wall Street a bouclé l'année sur une quatrième séance de baisse d'affilée.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.45,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "31/12 : 4E BAISSE D'AFFILÉE",
+     "rows": [
+      {
+       "name": "Dow Jones",
+       "key": "DJI",
+       "pct": "-0,88 %",
+       "at_word": 1,
+       "up": false
+      },
+      {
+       "name": "S&P 500",
+       "key": "SPX",
+       "pct": "-0,90 %",
+       "at_word": 8,
+       "up": false
+      },
+      {
+       "name": "Nasdaq",
+       "key": "NDAQ",
+       "pct": "-0,96 %",
+       "at_word": 11,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "Boursorama · 31 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Prochain test : la réouverture de Paris lundi 4 janvier, puis l'emploi américain le 8.",
+   "say": "Prochain test : la réouverture de Paris lundi quatre janvier, puis l'emploi américain le huit.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "4/01 : PARIS ROUVRE",
+      "8/01 : EMPLOI US"
+     ],
+     "at_word": 3
+    }
+   ]
+  },
+  {
+   "text": "2027 : le luxe rebondit… ou Paris reste à la traîne ?",
+   "say": "Deux mille vingt-sept : le luxe rebondit… ou Paris reste à la traîne ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "2027 : LE LUXE REBONDIT…",
+      "OU PARIS À LA TRAÎNE ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Toute cette année, j'ai décortiqué les marchés chaque jour pour plus de 22 000 personnes sur mon canal Telegram gratuit : actu géopolitique et financière, analyses d'actions détaillées, opportunités en temps réel. En 2027, ne regarde plus ton PEA en fin d'année : suis-le avec nous. Lien en bio.",
+   "say": "Toute cette année, j'ai décortiqué les marchés chaque jour pour plus de vingt-deux mille personnes sur mon canal Telegram gratuit : actu géopolitique et financière, analyses d'actions détaillées, opportunités en temps réel. En deux mille vingt-sept, ne regarde plus ton P.E.A. en fin d'année : suis-le avec nous. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Bilan 2026 du CAC 40 : gagnants, perdants et pièges pour 2027",
+     "imgs": [
+      "tg_1eaa56f0.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 12,
+     "bio_at_word": 45,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
