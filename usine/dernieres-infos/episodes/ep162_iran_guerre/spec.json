@@ -1,0 +1,438 @@
+{
+ "id": "ep162_iran_guerre",
+ "date_label": "2 janvier 2027",
+ "brand": "Invest Family Fr",
+ "hook_type": "logowall",
+ "hook_formula": "compte à rebours",
+ "cta_angle": "Lundi beaucoup découvriront les cours au réveil : nos abonnés auront déjà l'actu décortiquée",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/",
+  "https://en.sedaily.com/world/2027/01/02/oil-nears-100-as-us-israel-strike-iran-straining-energy",
+  "https://www.nacionale.com/en/articles/will-gas-prices-go-up-after-new-iran-strikes-january-2027-oil-90-markets-reopen-sunday",
+  "https://www.meforum.org/mef-reports/flash-brief-u-s-and-israeli-strikes-on-iran-january-1-2027",
+  "https://tldrdailynews.com/news/business/geopolitics-and-markets/us-and-israel-launch-new-strikes-on-iran-driving-oil-higher-and-bitcoin-lower-ne4czahjwe",
+  "https://www.ouest-france.fr/monde/iran/video-guerre-en-iran-les-etats-unis-et-israel-ont-frappe-le-pays-durant-la-nuit-de-nombreuses-explosions-dans-le-pays-05081350-74ee-4513-b572-028188774833"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "Dans moins de 48 heures, la Bourse rouvre. Et la guerre avec l'Iran vient de repartir.",
+   "say": "Dans moins de quarante-huit heures, la Bourse rouvre... Et la guerre avec l'Iran vient de repartir.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b0.mp4",
+     "ss": 1,
+     "cx": 0.35,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "SAMEDI 2 JANVIER 2027 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "screen_logos",
+     "kicker": "AVANT LA RÉOUVERTURE",
+     "value_from": 0,
+     "value_to": 48,
+     "decimals": 0,
+     "prefix": "< ",
+     "suffix": " h",
+     "color": "gold",
+     "pill": "GUERRE RELANCÉE CONTRE L'IRAN",
+     "keys": [
+      "IRN",
+      "BRENT",
+      "BTC",
+      "USD"
+     ],
+     "desc": "Paris lun. 4 janv. 9 h · Nacionale (Reuters, NBC) · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Depuis vendredi, les États-Unis et Israël frappent l'Iran : des explosions signalées dans 12 villes.",
+   "say": "Depuis vendredi, les États-Unis et Israël frappent l'Iran : des explosions signalées dans douze villes.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b1.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b1b.mp4",
+      "ss": 1,
+      "cx": 0.7,
+      "inset": 0,
+      "at_word": 9
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 9,
+     "left": "IRAN · FRAPPES US-ISRAËL",
+     "right": "1-2/01",
+     "tag": "GUERRE",
+     "headline": "Explosions signalées dans 12 villes iraniennes, dont Téhéran et Machhad",
+     "highlight": "12 villes",
+     "sub": "Middle East Forum · 1er janv. 2027 · Ouest-France 2 janv."
+    }
+   ]
+  },
+  {
+   "text": "En face, Téhéran riposte : des missiles tirés vers Israël, l'Arabie saoudite et le Koweït.",
+   "say": "En face, Téhéran riposte : des missiles tirés vers Israël, l'Arabie saoudite et le Koweït.",
+   "bg": {
+    "clip": "b2b.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "MISSILES VERS ISRAËL,",
+      "RIYAD ET LE KOWEÏT"
+     ],
+     "at_word": 5
+    },
+    {
+     "type": "source",
+     "text": "5 missiles interceptés selon l'armée saoudienne · Nacionale (Reuters, NBC) · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : le pétrole avait flambé avant même la première frappe.",
+   "say": "Et ce n'est pas le pire : le pétrole avait flambé avant même la première frappe.",
+   "bg": {
+    "clip": "b3.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "LE PÉTROLE AVAIT",
+      "DÉJÀ FLAMBÉ"
+     ],
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Jeudi, le Brent a bondi de 7 % en une séance, à plus de 90 dollars.",
+   "say": "Jeudi, le Brent a bondi de sept pour cent en une séance, à plus de quatre-vingt-dix dollars.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "BRENT",
+     "name": "Brent · 90,33 $",
+     "sub": "clôture jeu. 31 déc. 2026 · contrat de mars",
+     "pct": "+7,1 %",
+     "up": true,
+     "size": "big",
+     "y": 1480,
+     "at_word": 2
+    },
+    {
+     "type": "source",
+     "text": "ICE Londres · Seoul Economic Daily · 2 janv. 2027 · The National · 2 janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Sur 2026, il a pris 48 %. Sa plus forte hausse depuis cinq ans.",
+   "say": "Sur l'année, il a pris quarante-huit pour cent. Sa plus forte hausse depuis cinq ans.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b5.mp4",
+     "ss": 1,
+     "cx": 0.55,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BRENT",
+     "kicker": "LE BRENT SUR 2026",
+     "value_from": 0,
+     "value_to": 48,
+     "decimals": 0,
+     "prefix": "+",
+     "suffix": " %",
+     "color": "green",
+     "pill": "PLUS FORTE HAUSSE DEPUIS 2021",
+     "desc": "The National · 2 janv. 2027 · Reuters"
+    }
+   ]
+  },
+  {
+   "text": "Alors… jusqu'où peut-il monter quand les marchés vont rouvrir ?",
+   "say": "Alors... jusqu'où peut-il monter quand les marchés vont rouvrir ?",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.65,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "JUSQU'OÙ",
+      "PEUT-IL MONTER ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette guerre, je la suis heure par heure sur mon Telegram. Lien en bio.",
+   "say": "Cette guerre, je la suis heure par heure sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b7.mp4",
+    "ss": 1,
+    "cx": 0.45,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_3435c02c_top.jpg",
+     "bio_at_word": 13
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Un indicateur coté le week-end montre déjà le brut américain en hausse de près de 10 %.",
+   "say": "Un indicateur coté le week-end montre déjà le brut américain en hausse de près de dix pour cent.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b8.mp4",
+     "ss": 1,
+     "cx": 0.4,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BRENT",
+     "kicker": "BRUT US · COTÉ LE WEEK-END",
+     "value_from": 0,
+     "value_to": 10,
+     "decimals": 0,
+     "prefix": "≈ +",
+     "suffix": " %",
+     "color": "green",
+     "pill": "AVANT LA RÉOUVERTURE DE DIMANCHE SOIR",
+     "desc": "indicateur coté le week-end · NBC News via Nacionale · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Dans le détroit d'Ormuz, Téhéran affirme que deux pétroliers ont pris feu sur des mines.",
+   "say": "Dans le détroit d'Ormuz, Téhéran affirme que deux pétroliers ont pris feu sur des mines.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 3,
+     "left": "DÉTROIT D'ORMUZ",
+     "right": "1/01",
+     "tag": "SELON TÉHÉRAN",
+     "headline": "Deux pétroliers en feu après avoir heurté des mines",
+     "highlight": "en feu",
+     "sub": "marine iranienne · non confirmé · Middle East Forum · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Et les réserves d'urgence sont à sec : un milliard de barils puisés depuis le début du conflit.",
+   "say": "Et les réserves d'urgence sont à sec : un milliard de barils puisés depuis le début du conflit.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "BRENT",
+     "kicker": "BARILS PUISÉS DANS LES STOCKS",
+     "value_from": 0,
+     "value_to": 1,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " milliard",
+     "color": "red",
+     "pill": "DEPUIS LE DÉBUT DE LA GUERRE",
+     "desc": "ministre émirien S. Al Jaber, nov. 2026 · Seoul Economic Daily · 2 janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Un stratège de l'université George Mason voit le Brent approcher 95 dollars. Au-delà de 100 ? Tout dépendra de la riposte iranienne.",
+   "say": "Un stratège de l'université George Mason voit le Brent approcher quatre-vingt-quinze dollars. Au-delà de cent ? Tout dépendra de la riposte iranienne.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.2,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "BRENT : LES SCÉNARIOS",
+     "rows": [
+      {
+       "name": "Clôture du 31/12",
+       "key": "BRENT",
+       "pct": "90 $",
+       "at_word": 0,
+       "up": true
+      },
+      {
+       "name": "Prochains jours",
+       "key": "BRENT",
+       "pct": "≈ 95 $",
+       "at_word": 9,
+       "up": true
+      },
+      {
+       "name": "Si la riposte s'étend",
+       "key": "BRENT",
+       "pct": "100 $ ?",
+       "at_word": 12,
+       "up": true
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "U. Shokri (George Mason Univ.) · The National · 2 janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Dimanche soir, le pétrole se remet à coter. Et le même jour, les démocrates prennent le Congrès en promettant de freiner la guerre.",
+   "say": "Dimanche soir, le pétrole se remet à coter. Et le même jour, les démocrates prennent le Congrès en promettant de freiner la guerre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b14.mp4",
+      "ss": 1,
+      "cx": 0.55,
+      "inset": 0
+     },
+     {
+      "clip": "b14b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 13
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "DIMANCHE SOIR :",
+      "LE PÉTROLE ROUVRE"
+     ],
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "nouveau Congrès le 3 janv. · Bitcoin Magazine via TLDR · 2 janv. 2027 · Nacionale (Reuters, NBC) · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Alors : simple coup de chaud… ou retour du baril à 100 dollars ?",
+   "say": "Alors : simple coup de chaud... ou retour du baril à cent dollars ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "COUP DE CHAUD",
+      "OU BARIL À 100 $ ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Lundi, beaucoup découvriront les cours au réveil. Sur mon canal Telegram gratuit, plus de 22 000 personnes auront déjà l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et les opportunités en temps réel. Le lien est en bio.",
+   "say": "Lundi, beaucoup découvriront les cours au réveil. Sur mon canal Telegram gratuit, plus de vingt-deux mille personnes auront déjà l'actu géopolitique et financière décortiquée, mes analyses d'actions détaillées et les opportunités en temps réel. Le lien est en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Iran : ce qui attend le pétrole à la réouverture",
+     "imgs": [
+      "tg_1eaa56f0_top.jpg",
+      "tg_3435c02c_top.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 14,
+     "bio_at_word": 37,
+     "button": "ACCÈS GRATUIT"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ACCÈS GRATUIT",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
