@@ -1216,5 +1216,26 @@
   "img": "IRN.png",
   "tile": "#121A24",
   "fit": "84%"
+ },
+ "RUS": {
+  "name": "Russie",
+  "ticker": "Pays",
+  "img": "RUS.png",
+  "tile": "#121A24",
+  "fit": "84%"
+ },
+ "TTF": {
+  "name": "Gaz européen (TTF)",
+  "ticker": "TTF",
+  "img": "TTF.png",
+  "tile": "#121A24",
+  "fit": "84%"
+ },
+ "GNL": {
+  "name": "Gaz naturel liquéfié",
+  "ticker": "GNL",
+  "img": "GNL.png",
+  "tile": "#121A24",
+  "fit": "84%"
  }
 }

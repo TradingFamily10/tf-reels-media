@@ -1,0 +1,478 @@
+{
+ "id": "ep161_gnl_russe",
+ "date_label": "2 janvier 2027",
+ "brand": "Invest Family Fr",
+ "hook_type": "breaking",
+ "hook_formula": "contre-intuitif",
+ "cta_angle": "Ces bascules ne font jamais la une mais finissent sur ta facture : vois-les venir",
+ "cta_type": "notif_scroll",
+ "voice": {
+  "engine": "hedra",
+  "voice": "Clément 2",
+  "model": "elevenlabs-v3",
+  "speed": 1.08
+ },
+ "sources": [
+  "https://en.lb.ua/news/2027/01/01/57112_eu_ban_russian_liquefied_natural.html",
+  "https://euperspectives.eu/2027/01/eu-ends-russian-lng-imports/",
+  "https://serbia-energy.eu/eu-closes-yamal-lngs-last-legal-route-as-ttf-opens-2027-at-nearly-e67-mwh/",
+  "https://oskarhallgrimsson.substack.com/p/eu-russian-lng-ban-yamal-2027"
+ ],
+ "broll_credits": "broll_credits.json",
+ "beats": [
+  {
+   "text": "L'Europe bannit le gaz liquéfié russe. Et pourtant, elle en a acheté plus qu'avant la guerre.",
+   "say": "L'Europe bannit le gaz liquéfié russe... Et pourtant, elle en a acheté plus qu'avant la guerre.",
+   "bg": {
+    "shots": [
+     {
+      "clip": "b0.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0
+     },
+     {
+      "clip": "b0b.mp4",
+      "ss": 1,
+      "cx": 0.5,
+      "inset": 0,
+      "at_word": 7
+     }
+    ]
+   },
+   "overlays": [
+    {
+     "type": "date",
+     "text": "SAMEDI 2 JANVIER 2027 · DERNIÈRES INFOS",
+     "until_beat": 0
+    },
+    {
+     "type": "breaking",
+     "label": "DERNIÈRES INFOS",
+     "lines": [
+      "GNL RUSSE",
+      "BANNI",
+      "D'EUROPE"
+     ]
+    },
+    {
+     "type": "stock",
+     "key": "RUS",
+     "name": "GNL russe · interdit dans l'UE",
+     "sub": "depuis le 1er janv. 2027 · LB.ua",
+     "size": "big",
+     "y": 1520,
+     "at_word": 7
+    }
+   ]
+  },
+  {
+   "text": "Depuis le 1er janvier, le dernier accès légal du GNL russe aux ports européens est fermé.",
+   "say": "Depuis le premier janvier, le dernier accès légal du gaz liquéfié russe aux ports européens est fermé.",
+   "bg": {
+    "clip": "b1.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 5,
+     "left": "UNION EUROPÉENNE · SANCTIONS",
+     "right": "1/01",
+     "tag": "GNL RUSSE",
+     "headline": "Le dernier accès légal du GNL de Yamal aux ports européens se ferme",
+     "highlight": "dernier accès légal",
+     "sub": "fin des contrats à long terme · Serbia Energy · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Et ce n'est pas le pire : en onze mois, l'Europe en a importé 17 milliards de mètres cubes. Plus que sur toute l'année 2021.",
+   "say": "Et ce n'est pas le pire : en onze mois, l'Europe en a importé dix-sept milliards de mètres cubes. Plus que sur toute l'année deux mille vingt et un.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b2.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "GNL",
+     "kicker": "GNL RUSSE IMPORTÉ PAR L'UE",
+     "value_from": 0,
+     "value_to": 17,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md m³",
+     "color": "red",
+     "pill": "PLUS QUE TOUTE L'ANNÉE 2021",
+     "desc": "11 premiers mois de 2026 · LB.ua · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "La facture : environ 10 milliards d'euros versés au seul projet russe Yamal.",
+   "say": "La facture : environ dix milliards d'euros versés au seul projet russe Yamal.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b3.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "RUS",
+     "kicker": "PAYÉS AU PROJET YAMAL",
+     "value_from": 0,
+     "value_to": 10,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md€",
+     "color": "red",
+     "pill": "≈ 10,3 MD€ · 3 MD€ DE PLUS QU'EN 2025",
+     "desc": "11 premiers mois de 2026 · Razom We Stand via LB.ua · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Et le premier client européen de Yamal… c'est la France.",
+   "say": "Et le premier client européen de Yamal... c'est la France.",
+   "bg": {
+    "clip": "b4.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "1ER CLIENT EUROPÉEN",
+      "DE YAMAL : LA FRANCE"
+     ],
+     "at_word": 6
+    },
+    {
+     "type": "source",
+     "text": "6,1 Mt en 11 mois, devant la Belgique · EU Perspectives · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Alors… qui va payer la note maintenant ?",
+   "say": "Alors... qui va payer la note maintenant ?",
+   "bg": {
+    "clip": "b5.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "QUI VA PAYER",
+      "LA NOTE ?"
+     ],
+     "at_word": 1
+    }
+   ]
+  },
+  {
+   "text": "Cette bascule, je la suis chaque jour sur mon Telegram. Lien en bio.",
+   "say": "Cette bascule, je la suis chaque jour sur mon Telegram. Lien en bio.",
+   "bg": {
+    "clip": "b6.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "phone",
+     "mode": "mini",
+     "img": "tg_1eaa56f0.jpg",
+     "bio_at_word": 12
+    }
+   ],
+   "cta": "short"
+  },
+  {
+   "text": "Premier signe : fin décembre, 25 des 29 méthaniers de Yamal naviguaient à vide.",
+   "say": "Premier signe : fin décembre, vingt-cinq des vingt-neuf méthaniers de Yamal naviguaient à vide.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b7.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "RUS",
+     "kicker": "MÉTHANIERS YAMAL À VIDE",
+     "value_from": 0,
+     "value_to": 25,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " / 29",
+     "color": "red",
+     "pill": "AU 29 DÉCEMBRE 2026",
+     "desc": "Urgewald via O. Hallgrímsson · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "Le gaz européen, lui, a rouvert 2027 à près de 67 euros le mégawattheure.",
+   "say": "Le gaz européen, lui, a rouvert deux mille vingt-sept à près de soixante-sept euros le mégawattheure.",
+   "bg": {
+    "clip": "b8.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "TTF",
+     "name": "Gaz TTF · 66,75 €",
+     "sub": "par MWh · ouverture du 1er janv. 2027",
+     "pct": "−20 % déc.",
+     "up": false,
+     "size": "big",
+     "y": 1480,
+     "at_word": 1
+    },
+    {
+     "type": "source",
+     "text": "remonté au-dessus de 65 € le 31/12 · Serbia Energy · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Et nos réserves sont basses : 54,7 % de remplissage le 24 décembre, presque un record à la baisse.",
+   "say": "Et nos réserves sont basses : à peine plus de cinquante-quatre pour cent, presque un record à la baisse.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b9.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "TTF",
+     "kicker": "STOCKS DE GAZ DE L'UE",
+     "value_from": 0,
+     "value_to": 54.7,
+     "decimals": 1,
+     "prefix": "",
+     "suffix": " %",
+     "color": "red",
+     "pill": "24 DÉC. · RECORD 2021 : 54,7 %",
+     "desc": "54,74 % contre 54,66 % en 2021 · LB.ua · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "L'Agence internationale de l'énergie prévient : elles pourraient tomber sous 10 % fin mars.",
+   "say": "L'Agence internationale de l'énergie prévient : elles pourraient tomber sous dix pour cent fin mars.",
+   "bg": {
+    "clip": "b10.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "news",
+     "at_word": 4,
+     "left": "AGENCE INTERNATIONALE DE L'ÉNERGIE",
+     "right": "HIVER",
+     "tag": "ALERTE",
+     "headline": "Les stocks européens pourraient tomber sous 10 % fin mars 2027",
+     "highlight": "sous 10 %",
+     "sub": "capacité utile · AIE via EU Perspectives · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Le grand gagnant ? Les États-Unis : 63 % du GNL importé par l'Europe vient déjà de chez eux.",
+   "say": "Le grand gagnant ? Les États-Unis : soixante-trois pour cent du gaz liquéfié importé par l'Europe vient déjà de chez eux.",
+   "bg": {
+    "clip": "b11.mp4",
+    "ss": 1,
+    "cx": 0.3,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "tickers",
+     "title": "QUI FOURNIT LE GNL DE L'UE ?",
+     "rows": [
+      {
+       "name": "États-Unis",
+       "key": "USD",
+       "pct": "63 %",
+       "at_word": 4,
+       "up": true
+      },
+      {
+       "name": "Russie",
+       "key": "RUS",
+       "pct": "15 %",
+       "at_word": 11,
+       "up": false
+      }
+     ]
+    },
+    {
+     "type": "source",
+     "text": "11 premiers mois de 2026 · LB.ua · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Et Washington veut vendre 45 milliards de dollars de GNL à l'Europe sur 13 ans.",
+   "say": "Et Washington veut vendre quarante-cinq milliards de dollars de gaz liquéfié à l'Europe sur treize ans.",
+   "bg": {
+    "screen": true,
+    "under": {
+     "clip": "b12.mp4",
+     "ss": 1,
+     "cx": 0.5,
+     "inset": 0
+    }
+   },
+   "overlays": [
+    {
+     "type": "screen_counter",
+     "logo": "USD",
+     "kicker": "GNL AMÉRICAIN PROPOSÉ À L'EUROPE",
+     "value_from": 0,
+     "value_to": 45,
+     "decimals": 0,
+     "prefix": "",
+     "suffix": " Md$",
+     "color": "gold",
+     "pill": "SUR 13 ANS",
+     "desc": "LB.ua · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "TotalEnergies, actionnaire de Yamal, compte continuer à vendre ce gaz… hors d'Europe.",
+   "say": "TotalEnergies, actionnaire de Yamal, compte continuer à vendre ce gaz... hors d'Europe.",
+   "bg": {
+    "clip": "b13.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "stock",
+     "key": "TTE",
+     "name": "TotalEnergies",
+     "sub": "actionnaire de Yamal LNG · ventes hors UE",
+     "size": "big",
+     "y": 1480,
+     "at_word": 0
+    },
+    {
+     "type": "source",
+     "text": "Urgewald via O. Hallgrímsson · 30 déc. 2026"
+    }
+   ]
+  },
+  {
+   "text": "À surveiller : le 30 septembre 2027, c'est le gaz russe par gazoduc qui doit s'arrêter.",
+   "say": "À surveiller : le trente septembre, c'est le gaz russe par gazoduc qui doit s'arrêter.",
+   "bg": {
+    "clip": "b14.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "30 SEPTEMBRE 2027 :",
+      "FIN DU GAZ PAR TUYAU"
+     ],
+     "at_word": 4
+    },
+    {
+     "type": "source",
+     "text": "Hongrie et Slovaquie contestent devant la CJUE · EU Perspectives · 1er janv. 2027"
+    }
+   ]
+  },
+  {
+   "text": "Indépendance ou nouvelle dépendance : selon toi, l'Europe a vraiment gagné ?",
+   "say": "Indépendance ou nouvelle dépendance : selon toi, l'Europe a vraiment gagné ?",
+   "bg": {
+    "clip": "b15.mp4",
+    "ss": 1,
+    "cx": 0.5,
+    "inset": 0
+   },
+   "overlays": [
+    {
+     "type": "bigtitle",
+     "lines": [
+      "INDÉPENDANCE OU",
+      "NOUVELLE",
+      "DÉPENDANCE ?"
+     ],
+     "at_word": 0
+    }
+   ]
+  },
+  {
+   "text": "Ces bascules ne font jamais la une. Mais elles finissent toujours sur ta facture. Sur mon canal Telegram gratuit, plus de 22 000 personnes les voient venir : actu géopolitique et financière décortiquée, analyses d'actions détaillées, opportunités en temps réel. Lien en bio.",
+   "say": "Ces bascules ne font jamais la une. Mais elles finissent toujours sur ta facture. Sur mon canal Telegram gratuit, plus de vingt-deux mille personnes les voient venir : actu géopolitique et financière décortiquée, analyses d'actions détaillées, opportunités en temps réel. Lien en bio.",
+   "bg": {
+    "blur_prev": true
+   },
+   "overlays": [
+    {
+     "type": "cta_telegram",
+     "notif": "Gaz russe coupé : ce qui change pour ta facture cet hiver",
+     "imgs": [
+      "tg_3435c02c_top.jpg",
+      "tg_38e4f34b.jpg",
+      "tg_1eaa56f0.jpg"
+     ],
+     "subs": 22760,
+     "subs_at_word": 21,
+     "bio_at_word": 40,
+     "button": "ENTRE DANS LE CANAL"
+    }
+   ],
+   "cta": "long",
+   "endcard": {
+    "duration": 1.2,
+    "button": "ENTRE DANS LE CANAL",
+    "small": "Telegram gratuit · lien en bio"
+   }
+  }
+ ]
+}
